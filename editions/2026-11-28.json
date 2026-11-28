@@ -1,0 +1,290 @@
+{
+ "date": "2026-11-28",
+ "coversFrom": "2026-11-27T08:00:00+01:00",
+ "coversTo": "2026-11-28T12:45:00+01:00",
+ "generatedAt": "2026-11-28T12:45:00+01:00",
+ "lede": "Spain votes on Sunday with Pedro Sánchez's Socialists trailing in the polls. An Israeli strike killed two Médecins Sans Frontières workers at a Gaza clinic, and Ukraine is pushing its long-range strikes deeper into Russia.",
+ "sections": [
+  {
+   "key": "world",
+   "items": [
+    {
+     "headline": "Gaza.",
+     "summary": "An Israeli strike on a medical clinic killed two staff of Médecins Sans Frontières. Israel's army says it targeted Hamas fighters. The World Health Organization condemned the attack and MSF demanded accountability.",
+     "links": [
+      {
+       "source": "BBC",
+       "url": "https://www.bbc.co.uk/news/articles/cm5y10yydln3o"
+      },
+      {
+       "source": "Financial Times",
+       "url": "https://www.ft.com/content/b50e55af-58a3-452b-a282-4d4be735229c"
+      },
+      {
+       "source": "de Volkskrant",
+       "url": "https://www.volkskrant.nl/buitenland/twee-medewerkers-artsen-zonder-grenzen-gedood-bij-luchtaanval-op-kliniek-in-gaza~b7968ae6/"
+      }
+     ],
+     "background": {
+      "text": "The war began with the Hamas-led attack on southern Israel on 7 October 2023, in which about 1,200 people were killed and 251 taken hostage. Israel and Hamas agreed a US-brokered ceasefire in October last year, but violence has continued and Israeli strikes happen almost daily in Hamas-controlled areas, home to 2.1 million mostly displaced people. Gaza's Hamas-run health ministry, whose figures the UN considers reliable, says more than 74,770 people have been killed in Israeli attacks since the war began. MSF says 17 of its staff have now been killed in Gaza.",
+      "links": [
+       {
+        "source": "BBC",
+        "url": "https://www.bbc.co.uk/news/articles/cm5y10yydln3o"
+       }
+      ]
+     }
+    },
+    {
+     "headline": "Strait of Hormuz.",
+     "summary": "Iran is striking the same ships twice to scare traffic away from the strait. At least six vessels have been hit this way in the past two months.",
+     "links": [
+      {
+       "source": "Financial Times",
+       "url": "https://www.ft.com/content/f9c4da80-cc2c-4b0b-b083-b7acd0337790"
+      }
+     ],
+     "background": {
+      "text": "The strait connects the Gulf to the Gulf of Oman and normally carries about a fifth of the world's oil and gas. After US and Israeli air strikes on Iran began in late February, Iran hit back at Israel, US bases and Gulf states, and blocked the strait, causing wild swings in energy prices. Merchant ships there have been attacked repeatedly since; by mid-October the UN's International Maritime Organization counted at least 24 seafarers killed in 106 confirmed incidents.",
+      "links": [
+       {
+        "source": "BBC",
+        "url": "https://www.bbc.co.uk/news/articles/cqgmrr9ekr7ko"
+       },
+       {
+        "source": "BBC",
+        "url": "https://www.bbc.co.uk/news/articles/crkg7q97z078o"
+       }
+      ]
+     }
+    },
+    {
+     "headline": "Afghanistan.",
+     "summary": "An explosion killed ten students and injured more than 100. The interior ministry blamed carelessness at a nearby explosives depot.",
+     "links": [
+      {
+       "source": "BBC",
+       "url": "https://www.bbc.co.uk/news/articles/ckp80jyz6dl8o"
+      }
+     ]
+    },
+    {
+     "headline": "OpenAI v Apple.",
+     "summary": "OpenAI countersued Apple, accusing it of stealing trade secrets and of coercing suppliers that work for both firms. The legal fight between the two tech giants is escalating.",
+     "links": [
+      {
+       "source": "Financial Times",
+       "url": "https://www.ft.com/content/af599e07-d44c-4068-ab84-6ee3c85551d4"
+      },
+      {
+       "source": "de Volkskrant",
+       "url": "https://www.volkskrant.nl/tech/liveblog-tech-musk-ai-meta-amazon~b96b97a1/"
+      }
+     ],
+     "background": {
+      "text": "In July Apple sued OpenAI, two former Apple employees and io Products, the design firm founded by former Apple designer Jony Ive that OpenAI bought for $6.5bn. Apple says ex-staff who joined OpenAI took part in a \"pattern of theft\" of confidential information as OpenAI moves into consumer hardware. OpenAI's countersuit, filed on Friday in California, says Apple obtained OpenAI secrets by rehiring an employee who had worked at OpenAI for six months. Apple denies the claims. The two companies used to work together: Apple built ChatGPT into its devices.",
+      "links": [
+       {
+        "source": "BBC",
+        "url": "https://www.bbc.co.uk/news/articles/cm15ekqvlezeo"
+       },
+       {
+        "source": "BBC",
+        "url": "https://www.bbc.co.uk/news/articles/cy8w379e091o"
+       }
+      ]
+     }
+    },
+    {
+     "headline": "Canada.",
+     "summary": "The Supreme Court largely upheld Quebec's ban on religious symbols for public servants. Muslim, Sikh and Catholic teachers had challenged the law; a Muslim group called the ruling a significant setback.",
+     "links": [
+      {
+       "source": "BBC",
+       "url": "https://www.bbc.co.uk/news/articles/cq3dgpy9lem3o"
+      },
+      {
+       "source": "The New York Times",
+       "url": "https://www.nytimes.com/2026/11/27/world/canada/canada-supreme-court-quebec-religion-bill-21.html"
+      }
+     ],
+     "background": {
+      "text": "Quebec passed the law, known as Bill 21, in 2019. It used the constitution's \"notwithstanding clause\", which lets governments override certain rights such as freedom of religion. Quebec says the law protects its state secularism (laïcité); critics say it falls hardest on Muslim women who wear the hijab. The court upheld the ban but struck out the part barring elected officials from covering their faces for religious reasons, and said courts may still judge whether such laws respect the Charter of Rights.",
+      "links": [
+       {
+        "source": "BBC",
+        "url": "https://www.bbc.co.uk/news/articles/cq3dgpy9lem3o"
+       }
+      ]
+     }
+    },
+    {
+     "headline": "South Africa.",
+     "summary": "Herman Mashaba became mayor of Johannesburg after a deal with the ANC, shutting out Helen Zille, whose party won the most votes. Separately, S&P upgraded the country's credit rating after years of stagnation.",
+     "links": [
+      {
+       "source": "The New York Times",
+       "url": "https://www.nytimes.com/2026/11/27/world/africa/johannesburg-mayor-zille-mashaba-anc.html"
+      },
+      {
+       "source": "Financial Times",
+       "url": "https://www.ft.com/content/892ffe2f-1641-4e3d-b0d6-2693ca15cc95"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "europe",
+   "items": [
+    {
+     "headline": "Spain.",
+     "summary": "Spaniards vote in a snap election on Sunday after eight years of Socialist-led rule. Polls favour the conservative Alberto Núñez Feijóo, and Santiago Abascal's Vox could become the first far-right party in government since Franco.",
+     "links": [
+      {
+       "source": "BBC",
+       "url": "https://www.bbc.co.uk/news/articles/c6wy4ejnyvdyo"
+      },
+      {
+       "source": "The New York Times",
+       "url": "https://www.nytimes.com/2026/11/28/world/europe/spain-pedro-sanchez-conservatives-election.html"
+      },
+      {
+       "source": "Financial Times",
+       "url": "https://www.ft.com/content/ad9ff980-d165-42ef-8c74-4ff5acabe09a"
+      }
+     ],
+     "background": {
+      "text": "Pedro Sánchez called the vote eight months early after MPs rejected his housing reforms and the Catalan party Junts withdrew its support. Property prices and rents rose more than 80% between 2015 and 2025 while wages lagged. Voters are also focused on the cost of living, corruption cases around Sánchez's circle and immigration. A majority needs 176 of the 350 seats in Congress. Feijóo's People's Party narrowly leads the polls but would probably need the backing of Vox, which could almost double its 33 seats. Polls open Sunday at 09:00.",
+      "links": [
+       {
+        "source": "BBC",
+        "url": "https://www.bbc.co.uk/news/articles/c6wy4ejnyvdyo"
+       }
+      ]
+     }
+    },
+    {
+     "headline": "Ukraine.",
+     "summary": "Ukraine's long-range strikes on Russian fuel, weapons factories and finances are growing in scale, despite criticism from the Trump administration. Russian attacks killed ten people in Ukraine. Volodymyr Zelensky told the BBC that America is not pushing Russia hard enough in peace talks.",
+     "links": [
+      {
+       "source": "The New York Times",
+       "url": "https://www.nytimes.com/2026/11/28/world/europe/ukraine-russia-long-range-strikes.html"
+      },
+      {
+       "source": "BBC",
+       "url": "https://www.bbc.co.uk/news/articles/c820q9wgrpyyo"
+      },
+      {
+       "source": "de Volkskrant",
+       "url": "https://www.volkskrant.nl/buitenland/tien-doden-door-russische-aanvallen-op-oekraine~b34eb585/"
+      }
+     ],
+     "background": {
+      "text": "Russia's full-scale invasion is now nearly five years old. US envoys Jared Kushner and Steve Witkoff are trying to broker a peace deal; the latest round of talks, in Abu Dhabi this month, made no clear progress, and Zelensky expects talks to resume in December. Russian missile and drone strikes are growing more frequent and deadly, with civilian deaths at an all-time high, and recent attacks on Kyiv have targeted power stations and bridges over the Dnipro. Ukraine has stepped up its own long-range strikes on Russian oil refineries and on ships carrying weapons or fuel.",
+      "links": [
+       {
+        "source": "BBC",
+        "url": "https://www.bbc.co.uk/news/articles/c820q9wgrpyyo"
+       }
+      ]
+     }
+    },
+    {
+     "headline": "France.",
+     "summary": "S&P cut France's credit outlook to negative, saying political instability will make the deficit harder to tackle. Officials say far-right vigilantes have clashed with left-wing activists in at least ten towns during weeks of anti-government unrest.",
+     "links": [
+      {
+       "source": "Financial Times",
+       "url": "https://www.ft.com/content/4e16110a-9604-4455-8557-4edece5df01a"
+      },
+      {
+       "source": "The New York Times",
+       "url": "https://www.nytimes.com/2026/11/28/world/europe/france-right-gangs-unrest.html"
+      }
+     ],
+     "background": {
+      "text": "The wave of protests began in September over poor conditions in high schools, then spread to universities, workers and a revived yellow-vest movement against high prices. Unions want a higher minimum wage and more money for public services. On 17 October more than 2,000 shops were looted and historic buildings set on fire. Prime Minister Sébastien Lecornu has little room to give, as the government seeks tens of billions of euros in savings to cut the deficit to 5% of GDP. The presidential election is due in April and May 2027.",
+      "links": [
+       {
+        "source": "BBC",
+        "url": "https://www.bbc.co.uk/news/articles/ckx2qzv835pgo"
+       },
+       {
+        "source": "BBC",
+        "url": "https://www.bbc.co.uk/news/articles/cq772vedgepro"
+       }
+      ]
+     }
+    },
+    {
+     "headline": "Turkey.",
+     "summary": "The owner of Halk TV, a pro-opposition channel whose offices were raided last month, says officials have destroyed it. It is the latest in a series of crackdowns on critical media.",
+     "links": [
+      {
+       "source": "BBC",
+       "url": "https://www.bbc.co.uk/news/articles/cq36gk151xkdo"
+      }
+     ],
+     "background": {
+      "text": "Halk TV was raided last month and placed under a government-appointed administrator; this week nine people linked to it were arrested on charges including money laundering and spreading misleading information. Earlier this month the authorities also took control of Sozcu TV, another pro-opposition network. President Erdoğan has widened a crackdown on dissent since his narrow re-election in 2023, and his main rival, Istanbul mayor Ekrem İmamoğlu, has been jailed on charges he denies. The government says it does not detain journalists for their work.",
+      "links": [
+       {
+        "source": "BBC",
+        "url": "https://www.bbc.co.uk/news/articles/cq36gk151xkdo"
+       }
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "key": "netherlands",
+   "items": [
+    {
+     "headline": "VVD.",
+     "summary": "Dilan Yesilgöz's position as leader is wobbling as the party holds its congress in Den Bosch today, after colleagues openly tried to weaken her this week. VVD cabinet ministers have rallied behind her.",
+     "links": [
+      {
+       "source": "NRC",
+       "url": "https://www.nrc.nl/nieuws/2026/11/28/wat-gebeurt-er-zaterdag-op-het-vvd-congres-in-den-bosch-waar-de-vraag-over-het-leiderschap-van-yesilgoz-speelt-a4942473"
+      },
+      {
+       "source": "de Volkskrant",
+       "url": "https://www.volkskrant.nl/politiek/vvd-ers-uit-kabinet-gaan-om-bekritiseerde-politiek-leider-yesilgoz-heen-staan~b29823c5/"
+      }
+     ],
+     "background": {
+      "text": "Criticism of Yesilgöz, who is also defence minister, has been building for months. In August party grandees Loek Hermans, Johan Remkes and Ed Nijpels tried to get party chairman Ton van Nimwegen to remove her. This week former minister Christianne van der Wal suggested on TV that she could not be both minister and party leader. Yesilgöz speaks to the congress at 15:15, and by then it should be clear whether she stays on.",
+      "links": [
+       {
+        "source": "NRC",
+        "url": "https://www.nrc.nl/nieuws/2026/11/28/wat-gebeurt-er-zaterdag-op-het-vvd-congres-in-den-bosch-waar-de-vraag-over-het-leiderschap-van-yesilgoz-speelt-a4942473"
+       }
+      ]
+     }
+    },
+    {
+     "headline": "Nexperia.",
+     "summary": "Investors in Wingtech, the Chinese owner of the Nijmegen chipmaker, are growing restless after a year of conflict between its Chinese and European arms.",
+     "links": [
+      {
+       "source": "NRC",
+       "url": "https://www.nrc.nl/nieuws/2026/11/27/na-een-jaar-van-conflict-stijgt-de-onrust-onder-de-investeerders-in-wingtech-de-chinese-eigenaar-van-nexperia-a4942285"
+      }
+     ],
+     "background": {
+      "text": "Just over a year ago the Dutch Enterprise Chamber suspended Nexperia's chief executive and owner Zhang Xuezheng over suspected conflicts of interest and took away his control of his shares. Since then the Chinese factory and the European head office in Nijmegen have operated separately; Wingtech still owns the company but does not control the European arm. The dispute also caused diplomatic tension between China and the Netherlands. Wingtech's shares have fallen to about 9 yuan, from about 45 before the conflict, and it could be delisted if it cannot file accounts for 2026 next spring. The Dutch government says it is up to the companies to sort it out.",
+      "links": [
+       {
+        "source": "NRC",
+        "url": "https://www.nrc.nl/nieuws/2026/11/27/na-een-jaar-van-conflict-stijgt-de-onrust-onder-de-investeerders-in-wingtech-de-chinese-eigenaar-van-nexperia-a4942285"
+       }
+      ]
+     }
+    }
+   ]
+  }
+ ]
+}

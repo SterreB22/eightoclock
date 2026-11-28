@@ -1,0 +1,235 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="description" content="A short morning news briefing at 8:00: the world, Europe and the Netherlands, from BBC, The Economist, NRC, de Volkskrant, Reuters, the FT and The New York Times.">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Eight O'Clock">
+<meta name="theme-color" content="#f6f7f8" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#0f1216" media="(prefers-color-scheme: dark)">
+<link rel="icon" href="icon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<link rel="manifest" href="manifest.webmanifest">
+<title>The Eight O'Clock</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Newsreader:opsz,wght@6..72,400;6..72,600;6..72,700&family=Instrument+Sans:wght@400;500;600&display=swap">
+<style>
+/* Layout: one narrow reading column, like a folded morning sheet. Edition masthead, three sections, archive strip at the foot. */
+:root {
+  --bg: #f6f7f8;
+  --paper: #ffffff;
+  --ink: #15191f;
+  --muted: #5d6673;
+  --rule: #dde1e6;
+  --accent: #1f5e7a;
+  --accent-soft: #e3eef3;
+  --display: "Newsreader", "Iowan Old Style", Georgia, serif;
+  --text: "Newsreader", "Iowan Old Style", Georgia, serif;
+  --ui: "Instrument Sans", -apple-system, "Helvetica Neue", Arial, sans-serif;
+}
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) {
+  --bg: #0f1216; --paper: #161a20; --ink: #e8ebef; --muted: #9aa3ae; --rule: #2a3038; --accent: #7fb8d1; --accent-soft: #1c2a32; color-scheme: dark } }
+:root[data-theme="dark"] {
+  --bg: #0f1216; --paper: #161a20; --ink: #e8ebef; --muted: #9aa3ae; --rule: #2a3038; --accent: #7fb8d1; --accent-soft: #1c2a32; color-scheme: dark }
+
+* { box-sizing: border-box }
+html { padding-top: env(safe-area-inset-top, 0px); padding-bottom: env(safe-area-inset-bottom, 0px) }
+body { margin: 0 }
+body { background: var(--bg); color: var(--ink); font-family: var(--text); font-size: 18px; line-height: 1.5;
+  padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px)); padding-block: 28px 48px;
+  -webkit-text-size-adjust: 100% }
+.wrap { max-width: 620px; margin: 0 auto; display: flex; flex-direction: column; gap: 32px }
+
+.mast { display: flex; flex-direction: column; gap: 6px; padding-bottom: 18px; border-bottom: 2px solid var(--ink) }
+.mast .kicker { font-family: var(--ui); font-size: 12px; font-weight: 600; letter-spacing: .12em; text-transform: uppercase; color: var(--accent) }
+.mast h1 { font-family: var(--display); font-weight: 700; font-size: clamp(34px, 9vw, 46px); line-height: 1.02; margin: 0; letter-spacing: -.01em; text-wrap: balance }
+.mast .date { font-family: var(--display); font-size: 20px; font-style: italic; color: var(--ink) }
+.mast .span { font-family: var(--ui); font-size: 13px; color: var(--muted); font-variant-numeric: tabular-nums }
+
+.lede { font-size: 20px; line-height: 1.45; margin: 0; text-wrap: pretty }
+
+section { display: flex; flex-direction: column; gap: 4px }
+section h2 { font-family: var(--ui); font-size: 13px; font-weight: 600; letter-spacing: .14em; text-transform: uppercase; color: var(--muted);
+  margin: 0 0 4px; display: flex; align-items: center; gap: 10px }
+section h2::after { content: ""; flex: 1; height: 1px; background: var(--rule) }
+
+.item { padding-block: 14px; border-bottom: 1px solid var(--rule); display: flex; flex-direction: column; gap: 8px }
+.item:last-child { border-bottom: 0 }
+.item p { margin: 0; text-wrap: pretty }
+.item .hl { font-weight: 700 }
+.links { display: flex; flex-wrap: wrap; gap: 8px }
+.links a { font-family: var(--ui); font-size: 13px; font-weight: 500; color: var(--accent); background: var(--accent-soft); text-decoration: none;
+  padding: 5px 10px; border-radius: 999px; display: inline-flex; align-items: center; gap: 5px; min-height: 30px }
+.links a:focus-visible, .archive button:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px }
+.links a::after { content: "↗"; font-size: 12px }
+
+.archive { display: flex; flex-direction: column; gap: 10px; padding-top: 18px; border-top: 2px solid var(--ink) }
+.archive h3 { font-family: var(--ui); font-size: 12px; font-weight: 600; letter-spacing: .12em; text-transform: uppercase; color: var(--muted); margin: 0 }
+.days { display: flex; gap: 8px; overflow-x: auto; padding-bottom: 4px; -webkit-overflow-scrolling: touch }
+.archive button { font-family: var(--ui); font-size: 14px; font-variant-numeric: tabular-nums; border: 1px solid var(--rule); background: var(--paper); color: var(--ink);
+  border-radius: 10px; padding: 8px 12px; white-space: nowrap; cursor: pointer; min-height: 40px }
+.archive button[aria-current="true"] { background: var(--ink); color: var(--bg); border-color: var(--ink) }
+.foot { font-family: var(--ui); font-size: 12px; color: var(--muted); line-height: 1.5 }
+
+.bg { margin: 0 }
+.bg summary { list-style: none; cursor: pointer; font-family: var(--ui); font-size: 13px; font-weight: 600; color: var(--ink);
+  border: 1px solid var(--rule); border-radius: 999px; padding: 5px 12px; display: inline-flex; align-items: center; gap: 6px; min-height: 30px }
+.bg summary::-webkit-details-marker { display: none }
+.bg summary::before { content: "+"; font-weight: 600; color: var(--accent) }
+.bg[open] summary::before { content: "\2212" }
+.bg summary:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px }
+.bg .panel { margin-top: 10px; padding: 14px 16px; background: var(--paper); border: 1px solid var(--rule); border-radius: 12px; display: flex; flex-direction: column; gap: 10px }
+.bg .panel p { font-size: 16.5px; line-height: 1.55; margin: 0 }
+.bg .panel .src { font-family: var(--ui); font-size: 12px; color: var(--muted); display: flex; flex-wrap: wrap; gap: 4px 10px; align-items: center }
+.bg .panel .src a { color: var(--accent); text-decoration: none }
+.bg .panel .src a::after { content: " ↗" }
+.tools { display: flex; flex-wrap: wrap; gap: 8px; align-items: flex-start }
+
+.empty { background: var(--paper); border: 1px solid var(--rule); border-radius: 14px; padding: 22px; display: flex; flex-direction: column; gap: 10px }
+.empty h2 { font-family: var(--display); font-size: 24px; margin: 0 }
+.empty p { margin: 0; color: var(--muted); font-size: 17px }
+</style>
+
+</head>
+<body>
+<div class="wrap">
+  <header class="mast">
+    <span class="kicker">Your morning briefing</span>
+    <h1>The Eight O'Clock</h1>
+    <span class="date" id="date">&nbsp;</span>
+    <span class="span" id="span">&nbsp;</span>
+  </header>
+
+  <main id="main" class="wrap" style="gap:32px">
+    <div class="empty" id="state">
+      <h2>Fetching this morning's edition</h2>
+      <p>One moment while the briefing loads.</p>
+    </div>
+  </main>
+
+  <footer class="archive" id="archive" hidden>
+    <h3>Earlier editions</h3>
+    <div class="days" id="days"></div>
+  </footer>
+  <p class="foot">Written each morning at 8:00 from BBC, The Economist, NRC, de Volkskrant, Reuters, the Financial Times and The New York Times. Each edition covers everything since the one before.</p>
+</div>
+
+<script>
+(function () {
+  const $ = (id) => document.getElementById(id);
+  const SECTION_NAMES = { world: "The world", europe: "Europe", netherlands: "The Netherlands" };
+  let editions = [];
+  let selected = null;
+  let gotData = false;
+
+  const fmtDate = (iso) => {
+    try { return new Date(iso + "T12:00:00").toLocaleDateString("en-GB", { weekday: "long", day: "numeric", month: "long", year: "numeric" }); }
+    catch (e) { return iso; }
+  };
+  const fmtShort = (iso) => {
+    try { return new Date(iso + "T12:00:00").toLocaleDateString("en-GB", { weekday: "short", day: "numeric", month: "short" }); }
+    catch (e) { return iso; }
+  };
+  const fmtStamp = (s) => {
+    try { return new Date(s).toLocaleString("en-GB", { weekday: "short", day: "numeric", month: "short", hour: "2-digit", minute: "2-digit", timeZone: "Europe/Amsterdam" }); }
+    catch (e) { return ""; }
+  };
+  const safeUrl = (u) => (typeof u === "string" && u.startsWith("https://")) ? u : null;
+  const el = (tag, cls, text) => { const n = document.createElement(tag); if (cls) n.className = cls; if (text != null) n.textContent = text; return n; };
+
+  function showState(title, body) {
+    const main = $("main"); main.replaceChildren();
+    const box = el("div", "empty"); box.append(el("h2", null, title), el("p", null, body));
+    main.append(box);
+  }
+
+  function render() {
+    const main = $("main");
+    if (!editions.length) {
+      $("date").textContent = " "; $("span").textContent = " ";
+      $("archive").hidden = true;
+      showState("Your first edition is on its way", "The first briefing appears here at 8:00 in the morning. Each one covers everything that happened since the last.");
+      return;
+    }
+    const ed = editions.find((e) => e.id === selected) || editions[0];
+    selected = ed.id;
+    const d = ed.data;
+    $("date").textContent = fmtDate(d.date || ed.id);
+    $("span").textContent = (d.coversFrom && d.coversTo) ? "Covers " + fmtStamp(d.coversFrom) + " to " + fmtStamp(d.coversTo) : " ";
+
+    main.replaceChildren();
+    if (typeof d.lede === "string" && d.lede) main.append(el("p", "lede", d.lede));
+
+    const sections = Array.isArray(d.sections) ? d.sections : [];
+    sections.forEach((s) => {
+      const items = Array.isArray(s.items) ? s.items : [];
+      if (!items.length) return;
+      const sec = el("section");
+      sec.append(el("h2", null, SECTION_NAMES[s.key] || String(s.title || s.key || "")));
+      items.forEach((it) => {
+        const art = el("article", "item");
+        const p = el("p");
+        if (it.headline) { p.append(el("span", "hl", String(it.headline) + " ")); }
+        p.append(document.createTextNode(String(it.summary || "")));
+        art.append(p);
+        const links = el("div", "links");
+        (Array.isArray(it.links) ? it.links : []).forEach((l) => {
+          const u = safeUrl(l && l.url); if (!u) return;
+          const a = el("a", null, String(l.source || "Read more"));
+          a.href = u; a.target = "_blank"; a.rel = "noopener";
+          links.append(a);
+        });
+        if (links.childNodes.length) art.append(links);
+        const bgd = it.background;
+        if (bgd && typeof bgd.text === "string" && bgd.text) {
+          const det = el("details", "bg");
+          det.append(el("summary", null, "Background"));
+          const panel = el("div", "panel");
+          panel.append(el("p", null, bgd.text));
+          const src = el("div", "src");
+          src.append(el("span", null, "Based on:"));
+          (Array.isArray(bgd.links) ? bgd.links : []).forEach((l) => {
+            const u = safeUrl(l && l.url); if (!u) return;
+            const a = el("a", null, String(l.source || "Source"));
+            a.href = u; a.target = "_blank"; a.rel = "noopener";
+            src.append(a);
+          });
+          if (src.childNodes.length > 1) panel.append(src);
+          det.append(panel);
+          art.append(det);
+        }
+        sec.append(art);
+      });
+      main.append(sec);
+    });
+
+    const days = $("days"); days.replaceChildren();
+    editions.slice(0, 30).forEach((e) => {
+      const b = el("button", null, fmtShort(e.data.date || e.id));
+      b.type = "button";
+      b.setAttribute("aria-current", e.id === selected ? "true" : "false");
+      b.addEventListener("click", () => { selected = e.id; render(); window.scrollTo({ top: 0, behavior: "smooth" }); });
+      days.append(b);
+    });
+    $("archive").hidden = editions.length < 2;
+  }
+
+  async function start() {
+    try {
+      const r = await fetch("editions/index.json", { cache: "no-cache" });
+      if (!r.ok) throw new Error(r.status);
+      const ids = (await r.json()).filter((x) => typeof x === "string" && /^\d{4}-\d{2}-\d{2}$/.test(x)).sort().reverse().slice(0, 30);
+      const docs = await Promise.all(ids.map((id) => fetch("editions/" + id + ".json", { cache: "no-cache" }).then((x) => x.ok ? x.json() : null).catch(() => null)));
+      editions = ids.map((id, i) => ({ id, data: docs[i] })).filter((e) => e.data);
+      gotData = true;
+      render();
+    } catch (e) {
+      showState("The briefing couldn't load", "Check your connection and reload the page.");
+    }
+  }
+  start();
+})();
+</script>
+</body>
+</html>
