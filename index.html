@@ -86,6 +86,14 @@ section h2::after { content: ""; flex: 1; height: 1px; background: var(--rule) }
 .bg .panel .src a::after { content: " ↗" }
 .tools { display: flex; flex-wrap: wrap; gap: 8px; align-items: flex-start }
 
+.ask { display: flex; flex-direction: column; gap: 12px; padding-top: 18px; border-top: 2px solid var(--ink) }
+.ask h3 { font-family: var(--ui); font-size: 12px; font-weight: 600; letter-spacing: .12em; text-transform: uppercase; color: var(--muted); margin: 0 }
+.ask input { width: 100%; font-family: var(--ui); font-size: 16px; padding: 10px 12px; border: 1px solid var(--rule); border-radius: 10px; background: var(--paper); color: var(--ink) }
+.ask input:focus-visible { outline: 2px solid var(--accent); outline-offset: 1px }
+.results { display: flex; flex-direction: column }
+.results .count { font-family: var(--ui); font-size: 13px; color: var(--muted); margin: 0 0 4px }
+.results .when { font-family: var(--ui); font-size: 12px; color: var(--muted); letter-spacing: .04em }
+
 .empty { background: var(--paper); border: 1px solid var(--rule); border-radius: 14px; padding: 22px; display: flex; flex-direction: column; gap: 10px }
 .empty h2 { font-family: var(--display); font-size: 24px; margin: 0 }
 .empty p { margin: 0; color: var(--muted); font-size: 17px }
@@ -108,6 +116,12 @@ section h2::after { content: ""; flex: 1; height: 1px; background: var(--rule) }
     </div>
   </main>
 
+  <section class="ask" id="ask" hidden>
+    <h3>Search earlier news</h3>
+    <input id="q" type="search" autocomplete="off" placeholder="Search all editions, e.g. Sudan" aria-label="Search earlier news">
+    <div class="results" id="results"></div>
+  </section>
+
   <footer class="archive" id="archive" hidden>
     <h3>Earlier editions</h3>
     <div class="days" id="days"></div>
@@ -118,7 +132,8 @@ section h2::after { content: ""; flex: 1; height: 1px; background: var(--rule) }
 <script>
 (function () {
   const $ = (id) => document.getElementById(id);
-  const SECTION_NAMES = { world: "The world", europe: "Europe", netherlands: "The Netherlands" };
+  const SECTION_NAMES = { world: "The world", europe: "Europe", globalsouth: "Global South", netherlands: "The Netherlands" };
+  const SECTION_ORDER = ["world", "europe", "globalsouth", "netherlands"];
   let editions = [];
   let selected = null;
   let gotData = false;
@@ -161,7 +176,7 @@ section h2::after { content: ""; flex: 1; height: 1px; background: var(--rule) }
     main.replaceChildren();
     if (typeof d.lede === "string" && d.lede) main.append(el("p", "lede", d.lede));
 
-    const sections = Array.isArray(d.sections) ? d.sections : [];
+    const sections = (Array.isArray(d.sections) ? d.sections.slice() : []).sort((a, b) => { const ia = SECTION_ORDER.indexOf(a && a.key), ib = SECTION_ORDER.indexOf(b && b.key); return (ia < 0 ? 99 : ia) - (ib < 0 ? 99 : ib); });
     sections.forEach((s) => {
       const items = Array.isArray(s.items) ? s.items : [];
       if (!items.length) return;
@@ -215,15 +230,47 @@ section h2::after { content: ""; flex: 1; height: 1px; background: var(--rule) }
     $("archive").hidden = editions.length < 2;
   }
 
+
+  function setupSearch() {
+    $("ask").hidden = false;
+    const input = $("q"), out = $("results");
+    let t;
+    input.addEventListener("input", () => { clearTimeout(t); t = setTimeout(run, 200); });
+    function run() {
+      const q = input.value.trim().toLowerCase();
+      out.replaceChildren();
+      if (q.length < 2) return;
+      const words = q.split(/\s+/).filter(Boolean);
+      const hits = [];
+      editions.forEach((e) => (Array.isArray(e.data.sections) ? e.data.sections : []).forEach((s) => (Array.isArray(s.items) ? s.items : []).forEach((it) => {
+        const bg = it.background && it.background.text ? it.background.text : "";
+        const txt = (it.headline + " " + it.summary + " " + bg).toLowerCase();
+        if (words.every((w) => txt.includes(w))) hits.push({ date: e.data.date || e.id, it });
+      })));
+      out.append(el("p", "count", hits.length ? hits.length + (hits.length === 1 ? " story" : " stories") : "No stories found"));
+      hits.slice(0, 40).forEach(({ date, it }) => {
+        const art = el("article", "item");
+        art.append(el("span", "when", fmtShort(date)));
+        const p = el("p"); p.append(el("span", "hl", String(it.headline || "") + " ")); p.append(document.createTextNode(String(it.summary || "")));
+        art.append(p);
+        const links = el("div", "links");
+        (Array.isArray(it.links) ? it.links : []).forEach((l) => { const u = safeUrl(l && l.url); if (!u) return; const a = el("a", null, String(l.source || "Read more")); a.href = u; a.target = "_blank"; a.rel = "noopener"; links.append(a); });
+        if (links.childNodes.length) art.append(links);
+        out.append(art);
+      });
+    }
+  }
+
   async function start() {
     try {
       const r = await fetch("editions/index.json", { cache: "no-cache" });
       if (!r.ok) throw new Error(r.status);
-      const ids = (await r.json()).filter((x) => typeof x === "string" && /^\d{4}-\d{2}-\d{2}$/.test(x)).sort().reverse().slice(0, 30);
+      const ids = (await r.json()).filter((x) => typeof x === "string" && /^\d{4}-\d{2}-\d{2}$/.test(x)).sort().reverse().slice(0, 365);
       const docs = await Promise.all(ids.map((id) => fetch("editions/" + id + ".json", { cache: "no-cache" }).then((x) => x.ok ? x.json() : null).catch(() => null)));
       editions = ids.map((id, i) => ({ id, data: docs[i] })).filter((e) => e.data);
       gotData = true;
       render();
+      setupSearch();
     } catch (e) {
       showState("The briefing couldn't load", "Check your connection and reload the page.");
     }
