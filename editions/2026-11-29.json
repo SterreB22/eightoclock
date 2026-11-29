@@ -1,0 +1,284 @@
+{
+ "date": "2026-11-29",
+ "coversFrom": "2026-11-28T12:45:00+01:00",
+ "coversTo": "2026-11-29T08:00:00+01:00",
+ "generatedAt": "2026-11-29T06:42:16+00:00",
+ "lede": "Benjamin Netanyahu offered his rival Gadi Eisenkot the first turn as Israel's prime minister in a unity government. Spain votes today in an election that could bring the far right into government.",
+ "sections": [
+  {
+   "key": "world",
+   "items": [
+    {
+     "headline": "Israel.",
+     "summary": "Benjamin Netanyahu offered Gadi Eisenkot, the opposition leader trying to oust him, the first turn as prime minister in a rotating national unity government. The two were due to meet on Sunday morning. Eisenkot has until 6 December to form a government.",
+     "links": [
+      {
+       "source": "BBC",
+       "url": "https://www.bbc.co.uk/news/articles/cmd7122nrnygo"
+      },
+      {
+       "source": "The New York Times",
+       "url": "https://www.nytimes.com/2026/11/28/world/middleeast/israel-netanyahu-eisenkot-unity-government.html"
+      },
+      {
+       "source": "Financial Times",
+       "url": "https://www.ft.com/content/26da81df-9d4c-48d4-b72b-081090948649"
+      }
+     ],
+     "background": {
+      "text": "Israel held a bitterly contested election in October. Netanyahu's bloc won 53 seats and Eisenkot's centrist Yashar party and three other Jewish opposition parties won 48, both short of a majority in the 120-seat Knesset. Two Arab-led alliances won an unprecedented 19 seats, but all but one of the Jewish parties pledged not to govern with them. President Isaac Herzog gave Eisenkot 28 days to form a government. No Israeli party has ever won an outright majority, and between 2019 and 2022 the country held five elections.",
+      "links": [
+       {
+        "source": "BBC",
+        "url": "https://www.bbc.co.uk/news/articles/cmd7122nrnygo"
+       }
+      ]
+     }
+    },
+    {
+     "headline": "Taiwan.",
+     "summary": "In local elections the opposition Kuomintang, which favours closer ties with China, held Taipei: Chiang Wan-an won nearly 54% against Puma Shen of the ruling DPP, whom Beijing had called a danger to stability. The DPP won in several KMT strongholds, including Taichung. China warned against 'secessionist' forces and said reunification was inevitable.",
+     "links": [
+      {
+       "source": "BBC",
+       "url": "https://www.bbc.co.uk/news/articles/c58j4mw1ndwyo"
+      },
+      {
+       "source": "The New York Times",
+       "url": "https://www.nytimes.com/2026/11/28/world/asia/taiwan-election-taipei-china.html"
+      },
+      {
+       "source": "Financial Times",
+       "url": "https://www.ft.com/content/bba71644-9506-4927-860a-407e9fe9e542"
+      }
+     ],
+     "background": {
+      "text": "China claims Taiwan as its territory and routinely encircles the island with fighter jets and warships. The Chinese Communist Party refuses to engage with the DPP, which it views as separatist. Local elections do not change policy towards China, but are seen as a gauge of party support before the presidential election due in early 2028. President Lai Ching-te of the DPP is widely expected to seek a second term.",
+      "links": [
+       {
+        "source": "BBC",
+        "url": "https://www.bbc.co.uk/news/articles/c58j4mw1ndwyo"
+       }
+      ]
+     }
+    },
+    {
+     "headline": "Falklands.",
+     "summary": "The International Tribunal for the Law of the Sea rejected, by 18 votes to 3, Argentina's bid to halt the Sea Lion oil project near the islands, saying it was the wrong court to rule on sovereignty. Drilling can start next year. President Javier Milei said the decision was 'not the final word', and Argentina said five people involved in the venture would face sanctions.",
+     "links": [
+      {
+       "source": "BBC",
+       "url": "https://www.bbc.co.uk/news/articles/c84gnq3qq9rno"
+      },
+      {
+       "source": "NRC",
+       "url": "https://www.nrc.nl/nieuws/2026/11/28/brits-israelisch-consortium-mag-naar-olie-boren-bij-falkland-eilanden-ondanks-argentijnse-bezwaren-a4942513"
+      },
+      {
+       "source": "The New York Times",
+       "url": "https://www.nytimes.com/article/falkland-islands-trump-uk-argentina-malvinas.html"
+      }
+     ],
+     "background": {
+      "text": "The Falklands are a British overseas territory that Argentina claims. The two countries fought a 74-day war over the islands in 1982 after Argentine forces landed there; 255 British military personnel, three islanders and 649 Argentine military personnel died. In a 2013 referendum 99.8% of islanders voted to remain British. The Sea Lion field, about 130 miles from the islands, holds an estimated 1.7 billion barrels of oil and is to be developed by Britain's Rockhopper Exploration and Israel's Navitas Petroleum.",
+      "links": [
+       {
+        "source": "BBC",
+        "url": "https://www.bbc.co.uk/news/articles/c84gnq3qq9rno"
+       }
+      ]
+     }
+    },
+    {
+     "headline": "Myanmar.",
+     "summary": "Military air strikes killed at least 21 people at a wedding in Moe Bye village in southern Shan state on Saturday, rescuers said. On Thursday at least 20 civilians, including students, young monks and teachers, were killed when a strike hit a school in Magway region, according to the exiled National Unity Government. The military has not commented.",
+     "links": [
+      {
+       "source": "BBC",
+       "url": "https://www.bbc.co.uk/news/articles/cm752q30q5leo"
+      }
+     ],
+     "background": {
+      "text": "Myanmar's military seized power in a coup in 2021, toppling the elected civilian government led by Aung San Suu Kyi and starting a long civil war. Since then military air strikes have hit the country almost daily. Ethnic armies such as the Arakan Army, which controls the Rakhine town of Mrauk-U, also hit on Saturday, are fighting the regime. A week before these strikes, the International Court of Justice found Myanmar guilty of genocide against its Rohingya minority, the first time an international court has found a state guilty of genocide.",
+      "links": [
+       {
+        "source": "BBC",
+        "url": "https://www.bbc.co.uk/news/articles/cm752q30q5leo"
+       }
+      ]
+     }
+    },
+    {
+     "headline": "Philippines.",
+     "summary": "The trial of Rodrigo Duterte, the former president, opens at the International Criminal Court in The Hague on Monday. He is charged with crimes against humanity, including three counts of murder and attempted murder, over his war on drugs. He denies the charges.",
+     "links": [
+      {
+       "source": "BBC",
+       "url": "https://www.bbc.co.uk/news/articles/cqlym41jnezgo"
+      },
+      {
+       "source": "BBC",
+       "url": "https://www.bbc.co.uk/news/articles/cmn4k73qp7pgo"
+      }
+     ],
+     "background": {
+      "text": "Duterte was president from 2016 to 2022 and openly encouraged police to shoot suspected drug users and dealers; a truth commission has so far listed 8,320 killings, and some rights groups put the toll as high as 30,000. The charges cover 2011 to 2019, from his time as mayor of Davao into his presidency. He withdrew the Philippines from the ICC in 2019, but the court says it keeps jurisdiction over earlier crimes. He was flown to The Hague in March 2025, by which time his family's alliance with President Ferdinand Marcos Jr had broken down. He is the first Asian leader to be tried at the ICC.",
+      "links": [
+       {
+        "source": "BBC",
+        "url": "https://www.bbc.co.uk/news/articles/cmn4k73qp7pgo"
+       },
+       {
+        "source": "BBC",
+        "url": "https://www.bbc.co.uk/news/articles/cqlym41jnezgo"
+       }
+      ]
+     }
+    },
+    {
+     "headline": "Australia.",
+     "summary": "Labor was wiped out in the Victorian state election, putting pressure on the prime minister, Anthony Albanese. The 36-year-old Liberal leader Jess Wilson becomes the country's first 'millennial' premier.",
+     "links": [
+      {
+       "source": "Financial Times",
+       "url": "https://www.ft.com/content/a8910dd0-d765-4038-bce2-abc997571eee"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "europe",
+   "items": [
+    {
+     "headline": "Spain.",
+     "summary": "Spaniards vote today in a snap general election. The conservative People's Party leads most polls and could form a government with the hard-right Vox, which would make Vox the first far-right party in government in Spain's democratic era. Pedro Sánchez, Socialist prime minister for eight years, faces a strong challenge.",
+     "links": [
+      {
+       "source": "The New York Times",
+       "url": "https://www.nytimes.com/2026/11/29/world/europe/spain-election-what-to-know.html"
+      },
+      {
+       "source": "Financial Times",
+       "url": "https://www.ft.com/content/f795cbde-b564-4956-a537-cbef747bd0e8"
+      },
+      {
+       "source": "BBC",
+       "url": "https://www.bbc.co.uk/news/articles/cq5y1212y4pwo"
+      }
+     ],
+     "background": {
+      "text": "After the 2023 election Sánchez stayed in power with the support of separatist parties, including Junts, in exchange for an amnesty for Catalans facing legal action over the failed 2017 independence bid. In this parliament he has been unable to pass a single budget. He has been hit by corruption cases: his former associate José Luis Ábalos was jailed for 24 years, and his wife, Begoña Gómez, is due to stand trial for influence peddling, which she denies. The PP and Vox already govern together in four of Spain's 17 regions.",
+      "links": [
+       {
+        "source": "BBC",
+        "url": "https://www.bbc.co.uk/news/articles/cq5y1212y4pwo"
+       }
+      ]
+     }
+    },
+    {
+     "headline": "Ukraine.",
+     "summary": "Russian bombing of Ukraine's steel plants has halted production for the first time in the country's post-Soviet history, raising fears of 'zombie cities'. Volodymyr Zelensky issued a decree restricting how media report on Russian attacks. Russia, meanwhile, wants to make sharing images of Ukrainian drone strikes illegal, with jail terms of up to five years.",
+     "links": [
+      {
+       "source": "Financial Times",
+       "url": "https://www.ft.com/content/f58be509-0b9a-48b2-abc3-afe88b876c6a"
+      },
+      {
+       "source": "de Volkskrant",
+       "url": "https://www.volkskrant.nl/buitenland/zelensky-legt-media-per-decreet-beperkingen-op-in-verslag-over-russische-aanvallen~b34eb585/"
+      },
+      {
+       "source": "de Volkskrant",
+       "url": "https://www.volkskrant.nl/buitenland/rusland-wil-het-delen-van-beelden-van-oekraiense-droneaanvallen-illegaal-maken-celstraffen-tot-5-jaar~b088d406/"
+      }
+     ]
+    },
+    {
+     "headline": "EU budget.",
+     "summary": "Brussels is considering delaying repayment of the debt taken on for the EU's Covid-19 recovery fund to help secure a deal on the bloc's budget.",
+     "links": [
+      {
+       "source": "Financial Times",
+       "url": "https://www.ft.com/content/5900e59b-afa1-48cd-8f60-8ce8d805ab3a"
+      }
+     ]
+    },
+    {
+     "headline": "France.",
+     "summary": "Police targeted an aide to Marine Le Pen in an investigation into judicial leaks; Le Pen denied involvement in allegations that her party received confidential government information. David Lisnard, the right-wing mayor of Cannes, has surged in polls for the presidential race with promises of radical spending cuts.",
+     "links": [
+      {
+       "source": "Financial Times",
+       "url": "https://www.ft.com/content/6c0b80ea-9923-4684-bd69-dfbd37acaed3"
+      },
+      {
+       "source": "Financial Times",
+       "url": "https://www.ft.com/content/7f3900c2-bce6-495e-a6c4-e1133a3c46e9"
+      }
+     ]
+    },
+    {
+     "headline": "Albania.",
+     "summary": "Thirty-five people were injured in an anti-government protest in Tirana, the capital.",
+     "links": [
+      {
+       "source": "de Volkskrant",
+       "url": "https://www.volkskrant.nl/buitenland/vijfendertig-gewonden-tijdens-protest-tegen-regering-in-albanese-hoofdstad-tirana~b724006e/"
+      },
+      {
+       "source": "The New York Times",
+       "url": "https://www.nytimes.com/2026/10/17/world/europe/albania-protests-what-to-know.html"
+      }
+     ],
+     "background": {
+      "text": "For months an anti-government 'Flamingo' movement has called on Prime Minister Edi Rama, in his fourth term, to resign. It began over a luxury tourism project on the Adriatic coast linked to Jared Kushner, President Trump's son-in-law. In October student demonstrations over education costs and the cost of living turned violent, spreading to several cities. Anger has grown over corruption allegations against ministers and senior officials. Albania is seen as one of the top candidates for EU membership.",
+      "links": [
+       {
+        "source": "BBC",
+        "url": "https://www.bbc.co.uk/news/articles/cqdjv90d1jpko"
+       },
+       {
+        "source": "The New York Times",
+        "url": "https://www.nytimes.com/2026/10/17/world/europe/albania-protests-what-to-know.html"
+       }
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "key": "netherlands",
+   "items": [
+    {
+     "headline": "VVD.",
+     "summary": "Dilan Yesilgöz stays on as leader of the VVD despite open calls in the party for her to step down. At the party congress in Den Bosch she admitted mistakes and promised to listen better, but the divisions in the party remain.",
+     "links": [
+      {
+       "source": "NRC",
+       "url": "https://www.nrc.nl/nieuws/2026/11/28/yesilgoz-blijft-aan-als-politiek-leider-van-vvd-ik-kan-helemaal-niet-beloven-dat-nooit-meer-iets-mis-zal-gaan-a4942510"
+      },
+      {
+       "source": "NRC",
+       "url": "https://www.nrc.nl/nieuws/2026/11/28/yesilgoz-zwicht-niet-en-blijft-aan-als-vvd-leider-maar-de-kloof-in-de-partij-blijft-groeien-a4942515"
+      },
+      {
+       "source": "de Volkskrant",
+       "url": "https://www.volkskrant.nl/politiek/yesilgoz-door-als-vvd-leider-met-dezelfde-koers-die-ze-optimistischer-en-zachter-gaat-neerzetten~bcb4b833/"
+      }
+     ],
+     "background": {
+      "text": "Under Yesilgöz the VVD has moved to the right, and she ruled out Pro as a coalition partner, blocking a broad majority cabinet with D66 and CDA. The resulting minority cabinet of VVD, D66 and CDA has led to administrative chaos and internal tension, and almost fell. This week former party chair Christianne van der Wal said there was enormous discontent in the party, including over Yesilgöz combining the leadership with her posts as defence minister and deputy prime minister. The party is polling badly ahead of provincial elections in March.",
+      "links": [
+       {
+        "source": "NRC",
+        "url": "https://www.nrc.nl/nieuws/2026/11/28/yesilgoz-blijft-aan-als-politiek-leider-van-vvd-ik-kan-helemaal-niet-beloven-dat-nooit-meer-iets-mis-zal-gaan-a4942510"
+       }
+      ]
+     }
+    }
+   ]
+  }
+ ]
+}
