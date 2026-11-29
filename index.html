@@ -93,6 +93,18 @@ section h2::after { content: ""; flex: 1; height: 1px; background: var(--rule) }
 .results { display: flex; flex-direction: column }
 .results .count { font-family: var(--ui); font-size: 13px; color: var(--muted); margin: 0 0 4px }
 .results .when { font-family: var(--ui); font-size: 12px; color: var(--muted); letter-spacing: .04em }
+.ai form { display: flex; gap: 8px }
+.ai form input { flex: 1; min-width: 0 }
+.ai button { font-family: var(--ui); font-size: 15px; font-weight: 600; border: 0; border-radius: 10px; padding: 0 16px; min-height: 44px; background: var(--ink); color: var(--bg); cursor: pointer }
+.ai button:disabled { opacity: .5; cursor: default }
+.ai button:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px }
+.ai .hint { font-family: var(--ui); font-size: 13px; color: var(--muted); margin: 0 }
+.answer { display: flex; flex-direction: column; gap: 10px }
+.answer p { margin: 0 }
+.answer .note { font-family: var(--ui); font-size: 14px; color: var(--muted) }
+.answer .based { font-family: var(--ui); font-size: 12px; font-weight: 600; letter-spacing: .12em; text-transform: uppercase; color: var(--muted); margin-top: 6px }
+.answer .srcrow { display: flex; flex-direction: column; gap: 6px; padding-block: 8px; border-top: 1px solid var(--rule) }
+.answer .srcrow .t { font-family: var(--ui); font-size: 13px; color: var(--ink) }
 
 .empty { background: var(--paper); border: 1px solid var(--rule); border-radius: 14px; padding: 22px; display: flex; flex-direction: column; gap: 10px }
 .empty h2 { font-family: var(--display); font-size: 24px; margin: 0 }
@@ -115,6 +127,16 @@ section h2::after { content: ""; flex: 1; height: 1px; background: var(--rule) }
       <p>One moment while the briefing loads.</p>
     </div>
   </main>
+
+  <section class="ask ai" id="ai" hidden>
+    <h3>Ask about the news</h3>
+    <p class="hint">Ask about anything covered in earlier briefings, such as a conflict, an election or a long-running story.</p>
+    <form id="aiForm">
+      <input id="aiInput" type="text" maxlength="300" autocomplete="off" placeholder="What is happening in Sudan?" aria-label="Your question">
+      <button id="aiBtn" type="submit">Ask</button>
+    </form>
+    <div class="answer" id="aiAnswer" aria-live="polite"></div>
+  </section>
 
   <section class="ask" id="ask" hidden>
     <h3>Search earlier news</h3>
@@ -261,6 +283,59 @@ section h2::after { content: ""; flex: 1; height: 1px; background: var(--rule) }
     }
   }
 
+  async function setupAI() {
+    let base;
+    try {
+      const c = await fetch("ask.json", { cache: "no-cache" }).then((r) => r.ok ? r.json() : null);
+      base = c && typeof c.url === "string" && /^https:\/\/[a-z0-9.-]+\.workers\.dev$/.test(c.url) ? c.url : null;
+      if (!base) return;
+      const st = await fetch(base + "/status").then((r) => r.ok ? r.json() : null);
+      if (!st || !st.open) return;
+    } catch (e) { return; }
+    $("ai").hidden = false;
+    const form = $("aiForm"), input = $("aiInput"), btn = $("aiBtn"), out = $("aiAnswer");
+    const MSG = {
+      visitor_limit: "You've reached today's limit of questions. Try again tomorrow, or use the search below.",
+      monthly_limit: "Questions are paused for the rest of this month. You can still use the search below.",
+      closed: "Questions are paused for now. You can still use the search below.",
+      refused: "This question can't be answered here. Try asking it another way.",
+    };
+    form.addEventListener("submit", async (ev) => {
+      ev.preventDefault();
+      const q = input.value.trim();
+      if (q.length < 3) return;
+      btn.disabled = true;
+      out.replaceChildren(el("p", "note", "Looking through earlier editions…"));
+      try {
+        const r = await fetch(base + "/ask", { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify({ question: q }) });
+        const d = await r.json().catch(() => ({}));
+        out.replaceChildren();
+        if (d.error || !Array.isArray(d.answer)) {
+          out.append(el("p", "note", MSG[d.error] || "Something went wrong. Please try again in a moment."));
+          if (d.error === "monthly_limit" || d.error === "closed") form.hidden = true;
+          return;
+        }
+        d.answer.forEach((t) => out.append(el("p", null, String(t))));
+        const src = Array.isArray(d.sources) ? d.sources : [];
+        if (src.length) {
+          out.append(el("p", "based", "Based on"));
+          src.forEach((s) => {
+            const row = el("div", "srcrow");
+            row.append(el("span", "t", fmtShort(s.date) + " · " + String(s.headline || "")));
+            const links = el("div", "links");
+            (Array.isArray(s.links) ? s.links : []).forEach((l) => { const u = safeUrl(l && l.url); if (!u) return; const a = el("a", null, String(l.source || "Read more")); a.href = u; a.target = "_blank"; a.rel = "noopener"; links.append(a); });
+            if (links.childNodes.length) row.append(links);
+            out.append(row);
+          });
+        }
+      } catch (e) {
+        out.replaceChildren(el("p", "note", "Something went wrong. Please try again in a moment."));
+      } finally {
+        btn.disabled = false;
+      }
+    });
+  }
+
   async function start() {
     try {
       const r = await fetch("editions/index.json", { cache: "no-cache" });
@@ -271,6 +346,7 @@ section h2::after { content: ""; flex: 1; height: 1px; background: var(--rule) }
       gotData = true;
       render();
       setupSearch();
+      setupAI();
     } catch (e) {
       showState("The briefing couldn't load", "Check your connection and reload the page.");
     }

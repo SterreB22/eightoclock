@@ -1,0 +1,18 @@
+name = "eightoclock-ask"
+main = "src/index.js"
+compatibility_date = "2026-11-01"
+compatibility_flags = ["nodejs_compat"]
+
+[vars]
+# Which Claude model answers questions (fast and low-cost).
+MODEL = "claude-haiku-5-5"
+# Hard monthly spending cap in US dollars (2.00 USD is a little under 2 euros).
+MONTHLY_CAP_USD = "2.00"
+# Questions per visitor per day.
+PER_VISITOR_DAILY = "5"
+SITE_ORIGIN = "https://eightoclock.nl"
+
+# The KV namespace id is filled in by the deploy workflow.
+[[kv_namespaces]]
+binding = "SPEND"
+id = "KV_ID_PLACEHOLDER"

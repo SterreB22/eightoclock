@@ -1,0 +1,66 @@
+name: Deploy ask service
+
+on:
+  push:
+    branches: [main]
+    paths: ["worker/**", ".github/workflows/deploy-ask.yml"]
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency: deploy-ask
+
+jobs:
+  deploy:
+    runs-on: ubuntu-latest
+    env:
+      CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+      CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
+    steps:
+      - name: Check setup
+        id: ready
+        run: |
+          if [ -n "$CLOUDFLARE_API_TOKEN" ] && [ -n "$CLOUDFLARE_ACCOUNT_ID" ]; then echo "ok=true" >> "$GITHUB_OUTPUT"; else echo "Secrets not added yet, skipping."; fi
+      - uses: actions/checkout@v4
+        if: steps.ready.outputs.ok == 'true'
+      - uses: actions/setup-node@v4
+        if: steps.ready.outputs.ok == 'true'
+        with:
+          node-version: 22
+      - name: Install
+        if: steps.ready.outputs.ok == 'true'
+        working-directory: worker
+        run: npm install --no-audit --no-fund
+      - name: Find or create the spending counter
+        if: steps.ready.outputs.ok == 'true'
+        working-directory: worker
+        run: |
+          id=$(npx wrangler kv namespace list | node -e 'let s="";process.stdin.on("data",d=>s+=d).on("end",()=>{const j=JSON.parse(s.slice(s.indexOf("[")));const n=j.find(x=>x.title==="eightoclock-spend");console.log(n?n.id:"")})')
+          if [ -z "$id" ]; then
+            npx wrangler kv namespace create eightoclock-spend
+            id=$(npx wrangler kv namespace list | node -e 'let s="";process.stdin.on("data",d=>s+=d).on("end",()=>{const j=JSON.parse(s.slice(s.indexOf("[")));console.log(j.find(x=>x.title==="eightoclock-spend").id)})')
+          fi
+          sed -i "s/KV_ID_PLACEHOLDER/$id/" wrangler.toml
+      - name: Deploy
+        if: steps.ready.outputs.ok == 'true'
+        working-directory: worker
+        env:
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+        run: |
+          npx wrangler deploy | tee deploy.log
+          printf '%s' "$ANTHROPIC_API_KEY" | npx wrangler secret put ANTHROPIC_API_KEY
+          url=$(grep -oE 'https://[a-z0-9.-]+\.workers\.dev' deploy.log | head -1)
+          echo "Service URL: $url"
+          printf '{"url":"%s"}\n' "$url" > ../ask.json
+      - name: Tell the website where the service is
+        if: steps.ready.outputs.ok == 'true'
+        run: |
+          if ! git diff --quiet -- ask.json 2>/dev/null || [ -z "$(git ls-files ask.json)" ]; then
+            git config user.name "github-actions[bot]"
+            git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+            git add ask.json
+            git commit -m "Update ask service address"
+            git pull --rebase
+            git push
+          fi
