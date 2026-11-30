@@ -1,0 +1,295 @@
+{
+ "date": "2026-11-30",
+ "coversFrom": "2026-11-29T08:00:00+01:00",
+ "coversTo": "2026-11-30T08:00:00+01:00",
+ "generatedAt": "2026-11-30T06:43:13+00:00",
+ "lede": "Spain's conservative People's Party won a snap election and, together with the far-right Vox, commands a majority in parliament, ending Pedro Sánchez's eight years in power. In Israel, talks on a unity government between Benjamin Netanyahu and Gadi Eisenkot ended with no further meetings planned.",
+ "sections": [
+  {
+   "key": "world",
+   "items": [
+    {
+     "headline": "Israel.",
+     "summary": "Talks between Benjamin Netanyahu, the caretaker prime minister, and Gadi Eisenkot, the opposition leader, on a national unity government ended without a deal, and Hebrew media reported that no further meetings are planned. Mr Eisenkot is instead pressing on with talks among the parties in his own bloc; his deadline to form a government expires on 6 December.",
+     "links": [
+      {
+       "source": "BBC",
+       "url": "https://www.bbc.co.uk/news/articles/c862pnqlx73wo"
+      },
+      {
+       "source": "The New York Times",
+       "url": "https://www.nytimes.com/2026/11/29/world/middleeast/unity-government-talks-netanyahu-eisenkot.html"
+      },
+      {
+       "source": "NRC",
+       "url": "https://www.nrc.nl/nieuws/2026/11/29/dit-kan-de-week-zijn-waarin-netanyahu-wordt-onttroond-a4942537"
+      }
+     ],
+     "background": {
+      "text": "Israel held an election on 27 October. Mr Netanyahu's bloc won 53 seats and Mr Eisenkot's four-party bloc won 48, leaving both short of a majority in the 120-seat Knesset. Two Arab-led alliances won an unprecedented 19 seats, but all but one of the Jewish parties pledged not to work with them, and difficulties with the ultra-Orthodox parties have also hampered coalition talks. President Isaac Herzog gave Mr Eisenkot 28 days to form a government. On Saturday Mr Netanyahu offered a rotating premiership in which Mr Eisenkot would serve first; Mr Netanyahu has governed for 19 years in total since 1996.",
+      "links": [
+       {
+        "source": "BBC",
+        "url": "https://www.bbc.co.uk/news/articles/c862pnqlx73wo"
+       },
+       {
+        "source": "NRC",
+        "url": "https://www.nrc.nl/nieuws/2026/11/29/dit-kan-de-week-zijn-waarin-netanyahu-wordt-onttroond-a4942537"
+       }
+      ]
+     }
+    },
+    {
+     "headline": "Yemen and Saudi Arabia.",
+     "summary": "The Houthis said they had attacked the port of Jeddah, gas facilities and other targets in Saudi Arabia; there was no Saudi confirmation. The Saudi-led coalition said it had struck Houthi sites at the Yemeni port of Ras Isa and intercepted three cruise missiles. Pakistan has sent troops to help defend Saudi Arabia, which has sought support from several allies.",
+     "links": [
+      {
+       "source": "BBC",
+       "url": "https://www.bbc.co.uk/news/articles/cmx2rd4glgy0o"
+      },
+      {
+       "source": "The New York Times",
+       "url": "https://www.nytimes.com/2026/11/29/world/middleeast/pakistan-defending-saudi-arabia-houthis.html"
+      },
+      {
+       "source": "Financial Times",
+       "url": "https://www.ft.com/content/704f876a-6a9e-4ddd-9f5c-c50d78eaa7eb"
+      }
+     ],
+     "background": {
+      "text": "The Iran-backed Houthis have fought a years-long war against Yemen's internationally recognised government, which is backed by a Saudi-led coalition. A surprise offensive begun two months earlier ended in mid-November with the Houthis capturing territory around the Bab al-Mandab strait at the southern end of the Red Sea, as government forces withdrew to defend Aden. That contributed to a surge in oil prices, because Saudi Arabia had relied on the Red Sea for oil exports since the US and Israel's war with Iran effectively closed the Strait of Hormuz. Since then, Houthi attacks on Aden have drawn hundreds of Saudi air strikes, and the Houthis have fired hundreds of drones and missiles at Saudi cities and infrastructure. The UN estimates that nearly 330,000 people have been displaced.",
+      "links": [
+       {
+        "source": "BBC",
+        "url": "https://www.bbc.co.uk/news/articles/cmx2rd4glgy0o"
+       },
+       {
+        "source": "The New York Times",
+        "url": "https://www.nytimes.com/2026/11/29/world/middleeast/pakistan-defending-saudi-arabia-houthis.html"
+       }
+      ]
+     }
+    },
+    {
+     "headline": "North Korea.",
+     "summary": "Kim Jong Un will visit China at the invitation of Xi Jinping, state media in both countries said. South Korea's spy agency expects him to travel by train and return to Pyongyang on Thursday. It would be his second meeting with Mr Xi this year, weeks before Mr Xi meets Donald Trump at the G20 summit in Florida.",
+     "links": [
+      {
+       "source": "BBC",
+       "url": "https://www.bbc.co.uk/news/articles/c6zjrp3lk84zo"
+      },
+      {
+       "source": "The New York Times",
+       "url": "https://www.nytimes.com/2026/11/29/world/asia/kim-jong-un-north-korea-china-visit.html"
+      }
+     ],
+     "background": {
+      "text": "Mr Trump has sought North Korea's complete denuclearisation since his first term, with little success; talks with Mr Kim in Hanoi collapsed in February 2019. Since then North Korea has expanded its nuclear programme and developed more sophisticated missiles. Last week state media showed Mr Kim inspecting atomic warheads and quoted him calling the country's nuclear status an \"irreversible reality\". Mr Kim has rejected offers to meet Mr Trump, and efforts to arrange a meeting at the recent Asia-Pacific summit in Shenzhen did not succeed.",
+      "links": [
+       {
+        "source": "BBC",
+        "url": "https://www.bbc.co.uk/news/articles/c6zjrp3lk84zo"
+       },
+       {
+        "source": "The New York Times",
+        "url": "https://www.nytimes.com/2026/11/29/world/asia/kim-jong-un-north-korea-china-visit.html"
+       }
+      ]
+     }
+    },
+    {
+     "headline": "Gaza.",
+     "summary": "Israel said it would let the first soldiers of an international force into Gaza, though details remain unclear.",
+     "links": [
+      {
+       "source": "de Volkskrant",
+       "url": "https://www.volkskrant.nl/buitenland/israel-zegt-eerste-militairen-van-internationale-troepenmacht-toe-te-laten-in-gaza-maar-details-nog-onduidelijk~b7968ae6/"
+      }
+     ]
+    },
+    {
+     "headline": "Nvidia.",
+     "summary": "Jensen Huang, the reinstated boss of the AI chipmaker, appears before the US Congress on Tuesday in a closed-door hearing. Lawmakers are expected to focus on his relationship with the former head of Megaspeed, a Singapore-based Nvidia customer, who is alleged to have spied for China; China denies espionage claims. Nvidia, US officials and the FBI are conducting three separate investigations.",
+     "links": [
+      {
+       "source": "BBC",
+       "url": "https://www.bbc.co.uk/news/articles/c6174w90yr4eo"
+      }
+     ]
+    },
+    {
+     "headline": "Gold.",
+     "summary": "The gold industry called for a crackdown on a $90bn illicit trade, citing money laundering, sanctions evasion, the financing of conflicts and fraud. Illegal mining, booming to meet record demand, has turned mines into incubators of deadly diseases, including tuberculosis among miners in Madagascar.",
+     "links": [
+      {
+       "source": "Financial Times",
+       "url": "https://www.ft.com/content/3acfa994-06b6-48e8-89c1-d8986c321ed0"
+      },
+      {
+       "source": "The New York Times",
+       "url": "https://www.nytimes.com/2026/11/29/world/asia/gold-prices-mining-disease-tuberculosis-malaria-ebola.html"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "europe",
+   "items": [
+    {
+     "headline": "Spain.",
+     "summary": "Alberto Núñez Feijóo's conservative People's Party won the snap election with about 133 of 350 seats; with the anti-immigration Vox, which rose from 33 to 52 seats, it has a majority of about 185. Pedro Sánchez's Socialists fell to 115 seats and he conceded after eight years in power. Turnout was just short of 80%.",
+     "links": [
+      {
+       "source": "BBC",
+       "url": "https://www.bbc.co.uk/news/articles/cmly52nyq0ldo"
+      },
+      {
+       "source": "NRC",
+       "url": "https://www.nrc.nl/nieuws/2026/11/29/na-acht-jaar-valt-het-doek-voor-de-spaanse-premier-sanchez-de-conservatieve-pp-wordt-de-grootste-en-kan-regeren-met-radicaal-rechts-a4942533"
+      },
+      {
+       "source": "The New York Times",
+       "url": "https://www.nytimes.com/2026/11/29/world/europe/spain-election-sanchez-vox-feijoo.html"
+      }
+     ],
+     "background": {
+      "text": "Mr Sánchez called the early election in October, hoping to mobilise voters over the housing crisis; the campaign was also shaken by a deadly high-speed rail accident, Spain's second this year. In 2023 the PP also came first but lacked allies, and Mr Sánchez stayed in power through a coalition with left-wing parties and the support of the Catalan party Junts. The PP and Vox already govern together in four regions, although Vox walked out of its regional coalitions in 2024 in a row over housing unaccompanied migrant minors. If Vox joins the government it will be the first time a far-right party has held power in Spain since the end of Franco's dictatorship in 1975. Vox wants \"national priority\" for Spanish citizens in welfare and the \"remigration\" of some foreigners.",
+      "links": [
+       {
+        "source": "BBC",
+        "url": "https://www.bbc.co.uk/news/articles/cmly52nyq0ldo"
+       },
+       {
+        "source": "BBC",
+        "url": "https://www.bbc.co.uk/news/articles/cwp9d7yn5rygo"
+       },
+       {
+        "source": "NRC",
+        "url": "https://www.nrc.nl/nieuws/2026/11/29/na-acht-jaar-valt-het-doek-voor-de-spaanse-premier-sanchez-de-conservatieve-pp-wordt-de-grootste-en-kan-regeren-met-radicaal-rechts-a4942533"
+       }
+      ]
+     }
+    },
+    {
+     "headline": "Switzerland.",
+     "summary": "Voters approved, by 54.3% to 45.7%, easing the country's strict arms-export rules, allowing sales to 36 Western countries even when they are at war. Ukraine will not benefit: exports there remain prohibited under neutrality laws.",
+     "links": [
+      {
+       "source": "BBC",
+       "url": "https://www.bbc.co.uk/news/articles/cm93r0zgwnreo"
+      }
+     ],
+     "background": {
+      "text": "Switzerland has not exported arms to countries involved in armed conflicts and has required buyers to seek permission before passing Swiss weapons on. Parliament voted in 2025 to ease these rules after Russia's invasion of Ukraine in 2022, as Swiss arms exports plummeted and European buyers turned elsewhere. Left-wing parties and NGOs forced a referendum, arguing that the change endangered Swiss neutrality. The 36 countries include all EU and EFTA members except Liechtenstein, plus the US, the UK, Japan, Canada, Australia, New Zealand and Argentina.",
+      "links": [
+       {
+        "source": "BBC",
+        "url": "https://www.bbc.co.uk/news/articles/cm93r0zgwnreo"
+       }
+      ]
+     }
+    },
+    {
+     "headline": "Greece.",
+     "summary": "About 2,000 migrants arrived on Crete in small boats from North Africa over the weekend, the most difficult influx of the year, said the migration minister. Two bodies were found near the island of Gavdos. More than 40,000 migrants have reached Greece this year, more than in all of 2025, according to the UN.",
+     "links": [
+      {
+       "source": "BBC",
+       "url": "https://www.bbc.co.uk/news/articles/c60rk0kgxklzo"
+      }
+     ]
+    },
+    {
+     "headline": "Ukraine.",
+     "summary": "Kyiv will bar journalists from reporting details of Russian strikes on critical infrastructure, raising concerns about press freedom. Russia said it had attacked a Philip Morris factory in Kharkiv.",
+     "links": [
+      {
+       "source": "The New York Times",
+       "url": "https://www.nytimes.com/2026/11/29/world/europe/ukraine-press-freedom.html"
+      },
+      {
+       "source": "de Volkskrant",
+       "url": "https://www.volkskrant.nl/buitenland/rusland-claimt-aanval-op-philip-morris-fabriek-in-charkiv~b34eb585/"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "globalsouth",
+   "items": [
+    {
+     "headline": "Philippines.",
+     "summary": "The trial of Rodrigo Duterte, the former president, for crimes against humanity opens today at the International Criminal Court in The Hague. He is the first Asian leader to be tried there. He faces charges of murder and attempted murder over his war on drugs, which he denies.",
+     "links": [
+      {
+       "source": "BBC",
+       "url": "https://www.bbc.co.uk/news/articles/cmn4k73qp7pgo"
+      },
+      {
+       "source": "NRC",
+       "url": "https://www.nrc.nl/nieuws/2026/11/29/het-internationaal-strafhof-moet-zich-bewijzen-in-zaak-duterte-a4942271"
+      },
+      {
+       "source": "Financial Times",
+       "url": "https://www.ft.com/content/ac5e1550-e8e2-4057-9f5d-8f6035c5fc02"
+      }
+     ],
+     "background": {
+      "text": "Mr Duterte was president from 2016 to 2022 and openly encouraged police to shoot suspected drug dealers and users; his government put the death toll at just over 6,000, while rights groups believe 20,000 to 30,000 people may have been killed. The charges cover 2011 to 2019, spanning his time as mayor of Davao and the first half of his presidency. After his alliance with his successor, Ferdinand Marcos Jr, collapsed, he was arrested and flown to The Hague in March 2025. The Philippines has left the court, but he can be tried because it was a member at the time of the drug war. The case is a test for the ICC, which faces US sanctions and the withdrawal of 7 of its 125 member states.",
+      "links": [
+       {
+        "source": "BBC",
+        "url": "https://www.bbc.co.uk/news/articles/cmn4k73qp7pgo"
+       },
+       {
+        "source": "NRC",
+        "url": "https://www.nrc.nl/nieuws/2026/11/29/het-internationaal-strafhof-moet-zich-bewijzen-in-zaak-duterte-a4942271"
+       }
+      ]
+     }
+    },
+    {
+     "headline": "DR Congo.",
+     "summary": "Congo's foreign minister welcomed a tougher American line on Rwanda as fighting rages in the east, saying Washington is finally holding Paul Kagame, Rwanda's president, to account for \"predatory policies\" in her country.",
+     "links": [
+      {
+       "source": "Financial Times",
+       "url": "https://www.ft.com/content/1d4e89d2-f092-4881-a5a9-f1e3a58c6a9b"
+      }
+     ],
+     "background": {
+      "text": "Fighting in eastern Congo has continued since early 2025, when the M23 rebel group seized the cities of Goma and Bukavu. Congo accuses Rwanda of backing M23 and plundering minerals; Rwanda denies backing the rebels and cites the FDLR, a militia linked to the perpetrators of the 1994 genocide, as a threat. The Congolese and Rwandan presidents signed the US-brokered Washington Accords in December 2025, but fighting went on. In October 2026 the US imposed sanctions on Rwanda's defence ministry, saying it had directed thousands of troops to fight alongside M23, after earlier sanctions on Rwanda's army, commanders and a gold refinery.",
+      "links": [
+       {
+        "source": "BBC",
+        "url": "https://www.bbc.co.uk/news/articles/cm87zw51qw0jo"
+       }
+      ]
+     }
+    },
+    {
+     "headline": "Horn of Africa.",
+     "summary": "El Niño threatens famine in the region, where climate, conflict and callousness are pushing it towards disaster.",
+     "links": [
+      {
+       "source": "The Economist",
+       "url": "https://www.economist.com/middle-east-and-africa/2026/11/29/why-el-nino-spells-famine-for-the-horn-of-africa"
+      }
+     ]
+    },
+    {
+     "headline": "India.",
+     "summary": "Parliament will consider a plan by Narendra Modi's government to expand the lower house from 543 to 850 seats and guarantee one-third of them to women. Old rivalries and resentments are flaring over the proposal.",
+     "links": [
+      {
+       "source": "The New York Times",
+       "url": "https://www.nytimes.com/2026/11/29/world/asia/india-parliament-session-seats-bill-modi.html"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}
