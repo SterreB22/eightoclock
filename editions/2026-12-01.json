@@ -1,0 +1,376 @@
+{
+ "date": "2026-12-01",
+ "coversFrom": "2026-11-30T08:00:00+01:00",
+ "coversTo": "2026-12-01T08:00:00+01:00",
+ "generatedAt": "2026-12-01T06:42:39+00:00",
+ "lede": "Spain's right began moving towards a coalition as Pedro Sánchez quit as Socialist leader, and Sweden's parliament returned Ulf Kristersson as prime minister at the head of a centre-right minority government. America warned its firms of heightened risks in doing business in China.",
+ "sections": [
+  {
+   "key": "world",
+   "items": [
+    {
+     "headline": "Gaza.",
+     "summary": "Donald Trump convened his Board of Peace as his aides voiced growing frustration over delays to his Gaza peace plan and pressed Binyamin Netanyahu to move ahead with the truce. The interim head of Unrwa, the UN agency for Palestinians, told the BBC that Israel's planned pilot of an international stabilisation force could work if done properly, and criticised continuing Israeli limits on aid.",
+     "links": [
+      {
+       "source": "The New York Times",
+       "url": "https://www.nytimes.com/2026/11/30/world/middleeast/gaza-board-of-peace-trump.html"
+      },
+      {
+       "source": "BBC",
+       "url": "https://www.bbc.co.uk/news/articles/cm2l5pxvw0xlo"
+      },
+      {
+       "source": "NRC",
+       "url": "https://www.nrc.nl/nieuws/2026/11/30/wat-gaat-de-internationale-troepenmacht-in-gaza-doen-en-negen-andere-vragen-a4942580"
+      }
+     ],
+     "background": {
+      "text": "The International Stabilisation Force was a key pillar of the Trump-led deal to halt the Gaza war, reached last year, and was authorised by the UN Security Council a year ago; until now Israel had refused to let foreign troops into Gaza. Israel says it agreed to the pilot on condition that the force focuses on disarming Hamas, while the Board of Peace says it is also about transition and recovery. Hamas still governs part of the strip, there has been no reconstruction, and many Gazans live in tents; about 1.3m people live in tents and makeshift shelters, according to UN figures. Israel has banned Unrwa's work in Israel and occupied East Jerusalem, accusing it of involvement in the 7 October 2023 attack, which the agency strongly refutes. Israel is also in political flux: Gadi Eisenkot is trying to form a coalition after last month's election and has said he would work more with the Board of Peace.",
+      "links": [
+       {
+        "source": "NRC",
+        "url": "https://www.nrc.nl/nieuws/2026/11/30/wat-gaat-de-internationale-troepenmacht-in-gaza-doen-en-negen-andere-vragen-a4942580"
+       },
+       {
+        "source": "BBC",
+        "url": "https://www.bbc.co.uk/news/articles/cm2l5pxvw0xlo"
+       }
+      ]
+     }
+    },
+    {
+     "headline": "America and China.",
+     "summary": "The Trump administration issued a rare advisory warning American firms of heightened risks in doing business in China, citing six new Chinese State Council decrees and Beijing's use of its dominance in rare earths as economic leverage. The same day China announced export controls on humanoid and other robots with possible military uses, from 29 December.",
+     "links": [
+      {
+       "source": "BBC",
+       "url": "https://www.bbc.co.uk/news/articles/cm8x012rged9o"
+      }
+     ],
+     "background": {
+      "text": "The advisory, from the State and Homeland Security departments and the US Trade Representative, says China's new rules expand its power to penalise companies for complying with US law, interfere with efforts to diversify supply chains and restrict transfers of technology and capital. It comes weeks before Donald Trump is due to host Xi Jinping at the G20 summit in Miami. Washington announced new tariffs on China last week. Nvidia's boss, Jensen Huang, is due to face questions from US lawmakers on Tuesday over his relationship with an alleged Chinese spy.",
+      "links": [
+       {
+        "source": "BBC",
+        "url": "https://www.bbc.co.uk/news/articles/cm8x012rged9o"
+       }
+      ]
+     }
+    },
+    {
+     "headline": "Syria.",
+     "summary": "Lebanon arrested Bassam al-Hassan, a former senior adviser to Bashar al-Assad who oversaw Syria's chemical-weapons programme, on a French warrant circulated by Interpol over chemical attacks in 2013. A senior Lebanese official said he would be extradited to France.",
+     "links": [
+      {
+       "source": "BBC",
+       "url": "https://www.bbc.co.uk/news/articles/cmly74nvjglzo"
+      },
+      {
+       "source": "The New York Times",
+       "url": "https://www.nytimes.com/2026/11/30/world/middleeast/bassam-al-hassan-arrested-syria-lebanon.html"
+      }
+     ],
+     "background": {
+      "text": "Hassan fled Syria after the Assad regime collapsed in 2024; Assad himself fled to Russia. An investigation by the BBC and NPR found Hassan had been harboured in Lebanon under an arrangement involving the FBI and other US and Lebanese authorities, because he was willing to give information about the abduction of the American journalist Austin Tice in Syria in 2012. The BBC found that Tice's abduction was a planned operation with Hassan in the chain of command. A lawyer for Syrian plaintiffs in France called it the first arrest of a high-ranking Assad official targeted by a French warrant.",
+      "links": [
+       {
+        "source": "BBC",
+        "url": "https://www.bbc.co.uk/news/articles/cmly74nvjglzo"
+       }
+      ]
+     }
+    },
+    {
+     "headline": "Artificial intelligence.",
+     "summary": "OpenAI has struggled to complete a funding round even after scaling back its price tag and target, and investor doubts are growing over its valuation and cash needs, the FT reported. The world's biggest miners have lost $500bn in value as the AI boom fades, with the MSCI metals and mining index down by more than a quarter since August. AI chip demand pushed South Korea's annual exports past $1trn for the first time.",
+     "links": [
+      {
+       "source": "Financial Times",
+       "url": "https://www.ft.com/content/8426bab7-6a3a-474b-a900-e9cfc3a79b26"
+      },
+      {
+       "source": "Financial Times",
+       "url": "https://www.ft.com/content/88753f9b-75e1-4c0f-8950-257f9863c194"
+      },
+      {
+       "source": "Financial Times",
+       "url": "https://www.ft.com/content/bf82d588-e242-433a-a6cd-bad504bd8eb8"
+      }
+     ]
+    },
+    {
+     "headline": "Canada.",
+     "summary": "The Canadian government warned it could suspend some online services after hackers, apparently using AI-enabled tools, spent several weeks compromising government services and websites.",
+     "links": [
+      {
+       "source": "The New York Times",
+       "url": "https://www.nytimes.com/2026/12/01/world/canada/canada-government-ai-cyberattack.html"
+      }
+     ]
+    },
+    {
+     "headline": "North Korea.",
+     "summary": "Kim Jong Un is travelling to China by bulletproof train for a state visit at Xi Jinping's invitation, shortly before Mr Xi's next meeting with Donald Trump. Mr Kim has rejected offers to meet Mr Trump.",
+     "links": [
+      {
+       "source": "The New York Times",
+       "url": "https://www.nytimes.com/2026/11/30/world/asia/kim-jong-un-train-north-korea-china.html"
+      },
+      {
+       "source": "The New York Times",
+       "url": "https://www.nytimes.com/2026/11/29/world/asia/kim-jong-un-north-korea-china-visit.html"
+      },
+      {
+       "source": "NRC",
+       "url": "https://www.nrc.nl/nieuws/2026/11/30/kim-jong-un-gaat-op-staatsbezoek-bij-xi-jinping-en-voedt-geruchten-over-ontmoeting-met-trump-a4942632"
+      }
+     ],
+     "background": {
+      "text": "Xi Jinping paid a state visit to North Korea in June, and the two countries have markedly strengthened their cooled ties over the past year. In October Kim made a day trip to the Chinese city of Dandong, linked to North Korea's Sinuiju by a bridge over the Yalu river. North Korea remains heavily dependent on Beijing, and Mr Xi can gain leverage by acting as a conduit between Mr Kim and Mr Trump.",
+      "links": [
+       {
+        "source": "NRC",
+        "url": "https://www.nrc.nl/nieuws/2026/11/30/kim-jong-un-gaat-op-staatsbezoek-bij-xi-jinping-en-voedt-geruchten-over-ontmoeting-met-trump-a4942632"
+       },
+       {
+        "source": "The New York Times",
+        "url": "https://www.nytimes.com/2026/11/30/world/asia/north-korea-kim-jong-un-china-summit.html"
+       }
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "key": "europe",
+   "items": [
+    {
+     "headline": "Spain.",
+     "summary": "Pedro Sánchez resigned as leader of the Socialist Party after Sunday's election defeat. Alberto Núñez Feijóo's People's Party and the far-right Vox, which together won more than 48.6% of the vote, are expected to start coalition talks. Vox's leader, Santiago Abascal, listed deregulation, migration changes, tax cuts and \"reclaiming Ceuta\" among his demands.",
+     "links": [
+      {
+       "source": "BBC",
+       "url": "https://www.bbc.co.uk/news/articles/cmly52nyq0ldo"
+      },
+      {
+       "source": "The New York Times",
+       "url": "https://www.nytimes.com/2026/11/30/world/europe/spain-election-results-vox-feijoo.html"
+      }
+     ],
+     "background": {
+      "text": "Sánchez had governed Spain for eight years and was the most prominent of only a handful of left-wing leaders in power in Europe. With Vox and a small centre-right ally in Navarra, the right is heading for a 10-seat majority in parliament, opening the door to Vox sharing power for the first time. Vox was founded in 2013 by disaffected members of the People's Party. A coalition still has to be agreed, and it will take some time before Feijóo can become prime minister. Several key EU states vote over the next year, including France, where Marine Le Pen is favourite in next spring's presidential election.",
+      "links": [
+       {
+        "source": "BBC",
+        "url": "https://www.bbc.co.uk/news/articles/cmly52nyq0ldo"
+       },
+       {
+        "source": "NRC",
+        "url": "https://www.nrc.nl/nieuws/2026/11/30/geen-partij-boekte-grotere-zetelwinst-bij-de-spaanse-verkiezingen-dan-vox-dat-voor-het-eerst-dicht-bij-regeringsdeelname-is-a4942597"
+       }
+      ]
+     }
+    },
+    {
+     "headline": "Sweden.",
+     "summary": "Parliament voted Ulf Kristersson back in as prime minister after two months of deadlock following September's election. He will lead a four-party centre-right minority government, again relying on the support of the anti-immigration Sweden Democrats, even though centre-left parties won more votes.",
+     "links": [
+      {
+       "source": "NRC",
+       "url": "https://www.nrc.nl/nieuws/2026/11/30/de-meeste-zweden-stemden-tegen-voortzetting-van-een-rechtse-regering-die-komt-er-nu-toch-a4942622"
+      },
+      {
+       "source": "The New York Times",
+       "url": "https://www.nytimes.com/2026/11/30/world/europe/sweden-election-ulf-kristersson.html"
+      }
+     ],
+     "background": {
+      "text": "Magdalena Andersson's Social Democrats came first in September, though with their worst result in a century, and a centre-left government was expected. Sweden allows four attempts to form a government before a new election; after two failures Andersson handed over to Kristersson of the Moderates. The pivotal Centre Party had wanted a red-green government but would not give the Left Party a role; when the Left Party declined to act as a support party, the Centre Party turned to Kristersson. His minority cabinet of Moderates, Liberals, Centre Party and Christian Democrats will need the Sweden Democrats, who dropped their demand for ministerial posts, to pass policy.",
+      "links": [
+       {
+        "source": "NRC",
+        "url": "https://www.nrc.nl/nieuws/2026/11/30/de-meeste-zweden-stemden-tegen-voortzetting-van-een-rechtse-regering-die-komt-er-nu-toch-a4942622"
+       }
+      ]
+     }
+    },
+    {
+     "headline": "France.",
+     "summary": "A Paris appeals court upheld Nicolas Sarkozy's conviction and five-year sentence for criminal association over attempts to obtain Libyan money for his 2007 campaign, calling the offence unprecedented in the Fifth Republic. The former president will not return to prison for now, as he is appealing to France's highest court.",
+     "links": [
+      {
+       "source": "BBC",
+       "url": "https://www.bbc.co.uk/news/articles/cmp3vxqnk3p4o"
+      },
+      {
+       "source": "The New York Times",
+       "url": "https://www.nytimes.com/2026/11/30/world/europe/sarkozy-paris-conviction-libya.html"
+      }
+     ],
+     "background": {
+      "text": "Sarkozy, president from 2007 to 2012, was first convicted last year and served 20 days in prison before his appeal, becoming the first former French head of state since Philippe Pétain to serve prison time. Prosecutors argued there was a conspiracy to raise funds from Muammar Gaddafi; the defence said there was no evidence any money reached the campaign. The appeals court cleared him of corruption because he enjoyed presidential immunity at the time. He has been convicted in two other cases, and he and his wife Carla Bruni-Sarkozy face trial next year over the retraction of a key witness's testimony.",
+      "links": [
+       {
+        "source": "BBC",
+        "url": "https://www.bbc.co.uk/news/articles/cmp3vxqnk3p4o"
+       }
+      ]
+     }
+    },
+    {
+     "headline": "Estonia.",
+     "summary": "Estonia closed its road and pedestrian border crossings with Russia for at least six months, citing national security. Russia accused it of erecting a new Iron Curtain and promised political and diplomatic retaliation.",
+     "links": [
+      {
+       "source": "BBC",
+       "url": "https://www.bbc.co.uk/news/articles/ck0531v1551yo"
+      }
+     ],
+     "background": {
+      "text": "Estonia's interior minister said the border would reopen if Russia ended its war in Ukraine and its aggressive actions against European countries. The immediate trigger was an attempted arson attack on the defence company Threod Systems on 14 November, after which eight residents of Latvia were detained. Since Russia's full-scale invasion of Ukraine in 2022, Estonia had stopped issuing tourist visas to Russians and tightened entry, and since 2024 the crossing at Narva could only be used on foot. Ethnic Russians make up nearly a fifth of Estonia's population.",
+      "links": [
+       {
+        "source": "BBC",
+        "url": "https://www.bbc.co.uk/news/articles/ck0531v1551yo"
+       }
+      ]
+     }
+    },
+    {
+     "headline": "European Union.",
+     "summary": "An independent EU committee concluded that Europe of Sovereign Nations, a far-right European political party whose members include Germany's AfD and the Dutch Forum voor Democratie, \"clearly and seriously\" violated EU values. The finding lets the authority for European political parties strip it of its status and funding.",
+     "links": [
+      {
+       "source": "NRC",
+       "url": "https://www.nrc.nl/nieuws/2026/11/30/racistische-berichten-op-sociale-media-van-fvd-politici-kunnen-einde-betekenen-voor-europese-politieke-partij-esn-a4942662"
+      }
+     ],
+     "background": {
+      "text": "European political parties are alliances of national parties and are separate from the groups in the European Parliament; ESN's parliamentary group would keep its funding. The investigation, backed by a majority of the European Parliament last summer, examined 37 incidents and singled out social-media posts by the Forum voor Democratie and a Polish member party as the worst breaches. Since the end of 2025 European parties have been obliged to ensure their national members do not undermine EU values. The European Council or Parliament has three months to object to any decision.",
+      "links": [
+       {
+        "source": "NRC",
+        "url": "https://www.nrc.nl/nieuws/2026/11/30/racistische-berichten-op-sociale-media-van-fvd-politici-kunnen-einde-betekenen-voor-europese-politieke-partij-esn-a4942662"
+       }
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "key": "globalsouth",
+   "items": [
+    {
+     "headline": "Philippines.",
+     "summary": "Rodrigo Duterte, the former president, pleaded not guilty to all charges as his trial for crimes against humanity opened at the International Criminal Court in The Hague. Prosecutors said he had \"used police and hitmen\" to kill suspected drug dealers and users.",
+     "links": [
+      {
+       "source": "BBC",
+       "url": "https://www.bbc.co.uk/news/articles/ckjre0jn2y9zo"
+      },
+      {
+       "source": "NRC",
+       "url": "https://www.nrc.nl/nieuws/2026/11/30/van-achter-glas-kijken-nabestaanden-toe-op-eerste-dag-van-proces-tegen-duterte-bij-icc-hij-vertoonde-geen-enkele-emotie-a4942253"
+      }
+     ],
+     "background": {
+      "text": "Duterte, 81, faces charges covering 49 incidents involving 76 murders and two attempted murders between 2011 and 2019, during his time as mayor of Davao and as president from 2016 to 2022. As president he openly encouraged police to shoot suspected drug dealers and users; rights groups believe as many as 30,000 people may have been killed in the campaign. He is the first Asian leader tried by the ICC and, if convicted, would be the first former head of state or government convicted there. His defence is expected to argue his words were tough-talking rhetoric not meant literally, and he remains popular at home.",
+      "links": [
+       {
+        "source": "BBC",
+        "url": "https://www.bbc.co.uk/news/articles/ckjre0jn2y9zo"
+       }
+      ]
+     }
+    },
+    {
+     "headline": "Senegal.",
+     "summary": "President Bassirou Diomaye Faye threatened to dissolve parliament, which he may do from 2 December, amid a dispute over the budget and a mounting debt crisis. Senegal's proposed $2.2bn IMF programme is still awaiting approval.",
+     "links": [
+      {
+       "source": "BBC",
+       "url": "https://www.bbc.co.uk/news/articles/ckge3rzjv0wvo"
+      }
+     ],
+     "background": {
+      "text": "Faye dismissed his former mentor Ousmane Sonko as prime minister in May; Sonko's Pastef party holds a commanding majority in parliament, where he is now speaker. Lawmakers have rejected several budget plans for 2026 and 2027, and earlier this month Faye signed a decree letting changes to the 2026 supplementary budget take effect anyway; parliament condemned the move by 128 votes to nine. The revised budget, which cuts spending and changes how foreign debt is repaid, is central to securing the IMF deal.",
+      "links": [
+       {
+        "source": "BBC",
+        "url": "https://www.bbc.co.uk/news/articles/ckge3rzjv0wvo"
+       }
+      ]
+     }
+    },
+    {
+     "headline": "Ghana.",
+     "summary": "The central bank temporarily limited withdrawals from banks and mobile-money wallets after cyber-attacks on financial firms disrupted digital payments for days. It said no customer money had been tampered with; the authorities blame \"agent swarm\" attacks using multiple AI agents.",
+     "links": [
+      {
+       "source": "BBC",
+       "url": "https://www.bbc.co.uk/news/articles/ckj05e7gzq6go"
+      }
+     ]
+    },
+    {
+     "headline": "China.",
+     "summary": "The toppling of Shanghai's Communist Party chief is the latest in a series of purges under Xi Jinping that are unnerving officials, The Economist reports.",
+     "links": [
+      {
+       "source": "The Economist",
+       "url": "https://www.economist.com/china/2026/11/30/xi-jinpings-purges-unnerve-officials-and-puzzle-everyone-else"
+      }
+     ]
+    },
+    {
+     "headline": "Guatemala.",
+     "summary": "The interior minister sacked 144 police officers, including senior officers, citing national security. It follows the murder in October of a prominent former anti-corruption prosecutor, after which the police chief was dismissed.",
+     "links": [
+      {
+       "source": "BBC",
+       "url": "https://www.bbc.co.uk/news/articles/cq4gnp537yrjo"
+      }
+     ],
+     "background": {
+      "text": "Juan Francisco Solórzano Foppa, a former prosecutor who investigated high-profile corruption cases, was shot dead at a sports centre on 17 October. Police detained two brothers, who were released after allegations that officers had planted a weapon on them; seven police officers were then detained. The attorney-general has blamed the Barrio 18 gang, which the US and Guatemala's Congress have designated a terrorist organisation.",
+      "links": [
+       {
+        "source": "BBC",
+        "url": "https://www.bbc.co.uk/news/articles/cq4gnp537yrjo"
+       }
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "key": "netherlands",
+   "items": [
+    {
+     "headline": "ASML.",
+     "summary": "A US bill, the MATCH Act, which could largely block ASML's exports to China, may be voted on in Congress as soon as next week. EU trade ministers met on Monday to discuss countermeasures; the trade minister, Sjoerd Sjoerdsma, said the Netherlands is doing everything to stop it.",
+     "links": [
+      {
+       "source": "NRC",
+       "url": "https://www.nrc.nl/nieuws/2026/11/30/amerikaanse-wet-die-asml-export-naar-china-sterk-beperkt-dreigt-door-te-gaan-nederland-en-eu-zinnen-op-tegenmaatregelen-a4942593"
+      },
+      {
+       "source": "de Volkskrant",
+       "url": "https://www.volkskrant.nl/politiek/vs-bereid-tot-dialoog-over-match-act-sjoerdsma-niet-optimistisch~b8e73045/"
+      }
+     ],
+     "background": {
+      "text": "The MATCH Act would let Washington restrict exports of products containing American components, however small, to slow China in the AI race. China accounts for about 20% of ASML's sales in 2026; ASML already does not sell its most advanced EUV machines there, and the bill could also bar it from servicing machines already delivered. The bill has bipartisan support and is part of the US defence budget, which Congress has not rejected since 1962. ASML and its Dutch suppliers are expected to account for 2.2% of Dutch GDP in 2026, and France has pledged support for countermeasures.",
+      "links": [
+       {
+        "source": "NRC",
+        "url": "https://www.nrc.nl/nieuws/2026/11/30/amerikaanse-wet-die-asml-export-naar-china-sterk-beperkt-dreigt-door-te-gaan-nederland-en-eu-zinnen-op-tegenmaatregelen-a4942593"
+       }
+      ]
+     }
+    }
+   ]
+  }
+ ]
+}
