@@ -1,0 +1,400 @@
+{
+ "date": "2026-12-02",
+ "coversFrom": "2026-12-01T08:00:00+01:00",
+ "coversTo": "2026-12-02T08:00:00+01:00",
+ "generatedAt": "2026-12-02T07:42:03+01:00",
+ "lede": "Warren Buffett, one of the most successful investors of all time, died at 96. In Israel Gadi Eisenkot struck a coalition deal that would end Binyamin Netanyahu's long rule, while Russia killed five people in a daytime attack on Kyiv.",
+ "sections": [
+  {
+   "key": "world",
+   "items": [
+    {
+     "headline": "Warren Buffett.",
+     "summary": "Warren Buffett, the investor who built Berkshire Hathaway into a vast business empire from Omaha, Nebraska, has died at the age of 96. Berkshire said he \"passed away peacefully\". Known as \"the Sage of Omaha\", he pledged in 2006 to give away 99% of his fortune.",
+     "links": [
+      {
+       "source": "BBC",
+       "url": "https://www.bbc.co.uk/news/articles/cjqqwk5j03ko"
+      },
+      {
+       "source": "Financial Times",
+       "url": "https://www.ft.com/content/f46c6435-365c-41e3-866e-84f205931184"
+      }
+     ],
+     "background": {
+      "text": "Buffett bought his first shares at 11 and became one of the most successful investors of all time by focusing on long-term \"value investing\" rather than rapid trading, which he called speculation. He retired in 2026, worth $144.6bn according to Forbes. In 2010 he launched the Giving Pledge with Bill Gates, asking fellow billionaires to give away half their wealth, and he gave much of his own money to the Bill and Melinda Gates Foundation.",
+      "links": [
+       {
+        "source": "BBC",
+        "url": "https://www.bbc.co.uk/news/articles/cjqqwk5j03ko"
+       }
+      ]
+     }
+    },
+    {
+     "headline": "Israel.",
+     "summary": "Gadi Eisenkot, a former army chief, said he had struck coalition agreements with parties opposed to Binyamin Netanyahu, putting him on course to become prime minister within days. His four-party minority government would hold 48 of the Knesset's 120 seats, with outside support from three other parties.",
+     "links": [
+      {
+       "source": "The New York Times",
+       "url": "https://www.nytimes.com/2026/12/01/world/middleeast/eisenkot-coalition-forming-new-government.html"
+      },
+      {
+       "source": "NRC",
+       "url": "https://www.nrc.nl/nieuws/2026/12/01/eisenkot-heeft-zijn-coalitie-rond-en-staat-op-het-punt-netanyahu-op-te-volgen-als-premier-wat-gaat-hij-doen-en-met-welke-partners-a4942770"
+      }
+     ],
+     "background": {
+      "text": "Mr Netanyahu has held power for 19 years over three spells; his camp has 46 seats. Mr Eisenkot's centre-right party, Yashar, was founded in September last year and he rose steadily in the polls as an alternative to Mr Netanyahu. His partners include the Beyachad alliance of Naftali Bennett and Yair Lapid, who are to become finance and foreign ministers, Yair Golan's left-wing party and Avigdor Lieberman's party. Like Mr Netanyahu, Mr Eisenkot opposes a Palestinian state, but he stresses the rule of law and wants an independent inquiry into the Hamas attack of 7 October 2023.",
+      "links": [
+       {
+        "source": "NRC",
+        "url": "https://www.nrc.nl/nieuws/2026/12/01/eisenkot-heeft-zijn-coalitie-rond-en-staat-op-het-punt-netanyahu-op-te-volgen-als-premier-wat-gaat-hij-doen-en-met-welke-partners-a4942770"
+       }
+      ]
+     }
+    },
+    {
+     "headline": "Nvidia.",
+     "summary": "Jensen Huang, Nvidia's boss, was questioned behind closed doors by members of Congress for nearly 12 hours over an alleged Chinese spy, Alice Huang, with whom he had an affair. He said he did not believe he gave her sensitive information; Republican committee chairmen called him evasive. Separately, corporate filings show nearly 400 servers with restricted Nvidia chips ended up at Chinese companies tied to Alice Huang and her family.",
+     "links": [
+      {
+       "source": "BBC",
+       "url": "https://www.bbc.co.uk/news/articles/ckjrej1x8zdno"
+      },
+      {
+       "source": "The New York Times",
+       "url": "https://www.nytimes.com/2026/12/01/business/nvidia-china-ai-chips.html"
+      }
+     ],
+     "background": {
+      "text": "Alice Huang, who is not related to Jensen Huang, is a former executive at Megaspeed, an Nvidia customer based in Singapore, and is alleged to have worked with Chinese intelligence; China calls the allegations \"groundless speculation\". Jensen Huang was briefly forced out of the company over extramarital affairs, before being reinstated after Donald Trump intervened. Lawmakers want to know whether restricted AI chips reached China; Mr Huang says Nvidia has not sold such chips to customers it believed were diverting them. He is due to testify publicly before a Senate panel on Thursday.",
+      "links": [
+       {
+        "source": "BBC",
+        "url": "https://www.bbc.co.uk/news/articles/ckjrej1x8zdno"
+       }
+      ]
+     }
+    },
+    {
+     "headline": "Lebanon.",
+     "summary": "UN investigators said there are reasonable grounds to believe Israel committed war crimes in its conflict with Hezbollah since March, including deliberately killing first responders and journalists. They said Hezbollah's attacks on civilians in northern Israel also amount to war crimes. Israel rejected the report as biased.",
+     "links": [
+      {
+       "source": "BBC",
+       "url": "https://www.bbc.co.uk/news/articles/cqj6l9z18rn5o"
+      },
+      {
+       "source": "The New York Times",
+       "url": "https://www.nytimes.com/2026/12/01/world/middleeast/israel-war-crimes-lebanon-un.html"
+      }
+     ],
+     "background": {
+      "text": "Lebanon was drawn into the war between Israel, America and Iran on 2 March, when Hezbollah fired rockets at Israel after a strike killed Iran's supreme leader. Israel responded with a bombing campaign and invaded much of southern Lebanon. Lebanon's health ministry says at least 4,390 people have been killed; Israel says 41 soldiers and several civilians died. A ceasefire took effect in June, but more than 300,000 people remain displaced. The UN findings are not legally binding but could be used by international prosecutors.",
+      "links": [
+       {
+        "source": "BBC",
+        "url": "https://www.bbc.co.uk/news/articles/cqj6l9z18rn5o"
+       }
+      ]
+     }
+    },
+    {
+     "headline": "North Korea and China.",
+     "summary": "Kim Jong Un and Xi Jinping agreed to deepen political and economic co-operation during the first state visit to China by a North Korean leader since 1982. Mr Xi pledged \"firm support\" for Mr Kim's leadership.",
+     "links": [
+      {
+       "source": "BBC",
+       "url": "https://www.bbc.co.uk/news/articles/c6j9myvpx1xvo"
+      },
+      {
+       "source": "The New York Times",
+       "url": "https://www.nytimes.com/2026/11/30/world/asia/north-korea-kim-jong-un-china-summit.html"
+      }
+     ],
+     "background": {
+      "text": "The visit returns one Mr Xi made to Pyongyang in June. It lets the two countries co-ordinate their message to Washington before Mr Xi meets Donald Trump in Florida later this month. Mr Trump wants to meet Mr Kim, but Mr Kim has expanded North Korea's nuclear programme and says talks are possible only if America drops its demand for denuclearisation. Observers say China is positioning itself as a go-between.",
+      "links": [
+       {
+        "source": "BBC",
+        "url": "https://www.bbc.co.uk/news/articles/c6j9myvpx1xvo"
+       }
+      ]
+     }
+    },
+    {
+     "headline": "China and America.",
+     "summary": "The Pentagon said China had recently tested a space-based weapon, calling it proof that China is developing capabilities that threaten American security; China said it opposes weapons in space. China also hit back at an American advisory warning firms of the risks of doing business there.",
+     "links": [
+      {
+       "source": "BBC",
+       "url": "https://www.bbc.co.uk/news/articles/cqzjr0mk9g1do"
+      },
+      {
+       "source": "Financial Times",
+       "url": "https://www.ft.com/content/24cfebc7-5635-4ccb-93e9-396f1298ecbb"
+      }
+     ]
+    },
+    {
+     "headline": "Climate.",
+     "summary": "Average global temperatures have been more than 2°C above pre-industrial levels for nearly two weeks, a streak with no modern precedent.",
+     "links": [
+      {
+       "source": "The New York Times",
+       "url": "https://www.nytimes.com/2026/12/01/climate/hot-november-days-2-degrees-celsius.html"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "europe",
+   "items": [
+    {
+     "headline": "Ukraine.",
+     "summary": "Russia launched a major daytime attack with 40 missiles and up to 100 drones, killing five people in Kyiv and injuring 54, and struck a key bridge over the Dnipro at Cherkasy. Volodymyr Zelensky said Russia was exploiting Ukraine's shortage of air-defence missiles.",
+     "links": [
+      {
+       "source": "BBC",
+       "url": "https://www.bbc.co.uk/news/articles/cxj0514zge6yo"
+      }
+     ],
+     "background": {
+      "text": "Since its full-scale invasion in 2022, Russia has increasingly targeted Ukrainian infrastructure, including power plants and bridges. The Cherkasy bridge is one of the largest crossings over the Dnipro, which cuts through the country; without it, drivers must detour to bridges more exposed to Russian strikes. Ukraine lacks enough missiles to counter Russian attacks, and its needs were discussed in Kyiv on Monday with an American delegation. Mr Zelensky has also restricted reporting on the effects of strikes on critical infrastructure.",
+      "links": [
+       {
+        "source": "BBC",
+        "url": "https://www.bbc.co.uk/news/articles/cxj0514zge6yo"
+       }
+      ]
+     }
+    },
+    {
+     "headline": "Poland and NATO.",
+     "summary": "Poland is to impose a no-fly zone along its borders with Ukraine and Belarus to make it easier to shoot down Russian missiles and drones. Mark Rutte, NATO's secretary-general, said there is no consensus among allies to down Russian missiles over Ukraine itself, as Warsaw wants.",
+     "links": [
+      {
+       "source": "NRC",
+       "url": "https://www.nrc.nl/nieuws/2026/12/01/pools-plan-voor-no-flyzone-moet-aanpak-russische-schendingen-versterken-maar-navo-acht-verbod-aan-oekraiense-zijde-te-riskant-a4942691"
+      },
+      {
+       "source": "de Volkskrant",
+       "url": "https://www.volkskrant.nl/buitenland/liveblog-hybride-oorlog-rusland-eu-navo~b08413ca/"
+      }
+     ],
+     "background": {
+      "text": "Russian missiles and drones have repeatedly entered Polish airspace; two weeks ago three Russian missiles came down in a Polish field. The zone will cover a 20km strip along the border up to 3km in altitude and should take effect by early January. Under current rules pilots must identify an object visually before acting, which cloud and short flight times make hard; a general flight ban removes that step. Some allies fear that shooting down Russian weapons over Ukraine could draw NATO into direct conflict with Russia.",
+      "links": [
+       {
+        "source": "NRC",
+        "url": "https://www.nrc.nl/nieuws/2026/12/01/pools-plan-voor-no-flyzone-moet-aanpak-russische-schendingen-versterken-maar-navo-acht-verbod-aan-oekraiense-zijde-te-riskant-a4942691"
+       }
+      ]
+     }
+    },
+    {
+     "headline": "Spain.",
+     "summary": "Alberto Núñez Feijóo, whose People's Party won Sunday's election with 132 seats, vowed to form a \"stable government\" but cannot reach a majority without the hard-right Vox, which won 52. Vox wants a Spaniards-first policy and \"remigration\".",
+     "links": [
+      {
+       "source": "BBC",
+       "url": "https://www.bbc.co.uk/news/articles/cm1ew48pzg1jo"
+      },
+      {
+       "source": "The New York Times",
+       "url": "https://www.nytimes.com/2026/12/01/world/europe/spain-vox-far-right.html"
+      }
+     ],
+     "background": {
+      "text": "The PP already governs with Vox in four Spanish regions, but the far right has not been part of a national government since Franco's death in 1975. Mr Feijóo wants tighter immigration policy but opposes putting Spaniards before foreigners, saying any deal must respect the constitution and EU treaties. The outgoing Socialist prime minister, Pedro Sánchez, in office since 2018, resigned as party leader and MP on Monday; his government had relied on deals with separatist parties.",
+      "links": [
+       {
+        "source": "BBC",
+        "url": "https://www.bbc.co.uk/news/articles/cm1ew48pzg1jo"
+       }
+      ]
+     }
+    },
+    {
+     "headline": "Carmaking.",
+     "summary": "Ford will stop making cars at its Cologne plant in June 2028, ending more than a century of car production in Germany and affecting some 2,300 jobs. It blamed high costs and cheaper Chinese competition.",
+     "links": [
+      {
+       "source": "BBC",
+       "url": "https://www.bbc.co.uk/news/articles/crly5z4ppvjko"
+      },
+      {
+       "source": "The New York Times",
+       "url": "https://www.nytimes.com/2026/12/01/business/ford-germany-automobiles-cologne.html"
+      }
+     ],
+     "background": {
+      "text": "Ford spent £1.5bn turning the Cologne factory into a plant for electric cars after ending the Fiesta in 2023, but a study prompted by persistent European losses concluded it could not be made profitable. Chinese brands such as BYD and Chery have gained market share in Europe rapidly over the past two years. Volkswagen closed its Dresden factory in late 2025, its first German plant closure in 88 years.",
+      "links": [
+       {
+        "source": "BBC",
+        "url": "https://www.bbc.co.uk/news/articles/crly5z4ppvjko"
+       }
+      ]
+     }
+    },
+    {
+     "headline": "Germany.",
+     "summary": "With the far-right AfD close to governing a German state for the first time, German intelligence officials are moving to make it harder for its leaders to obstruct investigations.",
+     "links": [
+      {
+       "source": "The New York Times",
+       "url": "https://www.nytimes.com/2026/12/02/world/europe/germany-afd-spy-secrets.html"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "globalsouth",
+   "items": [
+    {
+     "headline": "Mauritania.",
+     "summary": "At least 224 people died when a boat carrying 395 migrants from Senegal to Spain's Canary Islands capsized near Nouadhibou, a Senegalese official said. Only 171 survived.",
+     "links": [
+      {
+       "source": "BBC",
+       "url": "https://www.bbc.co.uk/news/articles/cqkg7d1z4yv1o"
+      },
+      {
+       "source": "The New York Times",
+       "url": "https://www.nytimes.com/2026/12/01/world/africa/migrants-capsized-mauritania-senegal.html"
+      },
+      {
+       "source": "NRC",
+       "url": "https://www.nrc.nl/nieuws/2026/12/01/meer-dan-tweehonderd-migranten-omgekomen-voor-de-kust-van-mauritanie-a4942761"
+      }
+     ],
+     "background": {
+      "text": "The Atlantic route to the Canary Islands has claimed hundreds of lives in a series of disasters. More than 8,200 migrants reached the islands in the first 12 days of November, about three times the total for November last year, according to the UN refugee agency. Many West Africans attempt the crossing to flee conflict, authoritarian rule or poverty; in Senegal, migration has surged amid economic crisis and high youth unemployment.",
+      "links": [
+       {
+        "source": "BBC",
+        "url": "https://www.bbc.co.uk/news/articles/cqkg7d1z4yv1o"
+       }
+      ]
+     }
+    },
+    {
+     "headline": "Congo.",
+     "summary": "Thousands of civilians fled into Burundi as rebels led by Joseph Kabila, a former president, reportedly seized two towns north of Uvira, near the Burundian border. It is the rebels' biggest advance since Mr Kabila became their leader in October.",
+     "links": [
+      {
+       "source": "BBC",
+       "url": "https://www.bbc.co.uk/news/articles/cwm2j720yjeko"
+      }
+     ],
+     "background": {
+      "text": "Rebels captured large parts of eastern Congo last year and run parallel administrations in North and South Kivu. The M23 movement, which Rwanda is accused of backing despite its denials, has been folded into Mr Kabila's new Front for the Refoundation of the Nation (FRN). M23 briefly took Uvira last December before withdrawing under American pressure, while America mediated a peace process between Rwanda and Congo that is now under strain. Congo's government has condemned a reported plan by Mr Kabila to set up a presidency in rebel-held areas.",
+      "links": [
+       {
+        "source": "BBC",
+        "url": "https://www.bbc.co.uk/news/articles/cwm2j720yjeko"
+       }
+      ]
+     }
+    },
+    {
+     "headline": "India.",
+     "summary": "The lower house passed bills, by 363 votes to 166, to enlarge it from 543 to up to 850 seats, redraw electoral boundaries and speed up reserving a third of seats for women. The bills go next to the upper house.",
+     "links": [
+      {
+       "source": "BBC",
+       "url": "https://www.bbc.co.uk/news/articles/cmd91k1k1x98o"
+      },
+      {
+       "source": "The New York Times",
+       "url": "https://www.nytimes.com/2026/12/01/world/asia/modi-india-parliament-womens-quota-delimitation.html"
+      }
+     ],
+     "background": {
+      "text": "The distribution of parliamentary seats among states has been frozen on the basis of the 1971 census. Southern states, which have slowed population growth more than northern ones, feared losing influence if seats were reallocated on new census data. The government's revised bill guarantees every state a 50% increase in seats, which won over parties such as Tamil Nadu's DMK after an earlier version was defeated in April. The opposition Congress party accuses Narendra Modi's BJP of planning to gerrymander constituency boundaries, which the government denies.",
+      "links": [
+       {
+        "source": "BBC",
+        "url": "https://www.bbc.co.uk/news/articles/cmd91k1k1x98o"
+       }
+      ]
+     }
+    },
+    {
+     "headline": "West Bank.",
+     "summary": "Israeli extremists set fire to two Palestinian churches, heavily damaging one in Taybeh, the West Bank's only entirely Christian village, and leaving graffiti reading \"religious war\". America's ambassador to Israel called the attackers \"Israeli terrorists\".",
+     "links": [
+      {
+       "source": "BBC",
+       "url": "https://www.bbc.co.uk/news/articles/cmn907005893o"
+      },
+      {
+       "source": "The New York Times",
+       "url": "https://www.nytimes.com/2026/12/01/world/middleeast/west-bank-settlers-violence.html"
+      }
+     ],
+     "background": {
+      "text": "The attacks come as settler violence has reached an all-time high. Residents of the villages say they have faced constant harassment and repeated attacks over the past three years, as new settler outposts and Israeli checkpoints were set up nearby. Palestinians and Israeli rights groups say very few settlers have been prosecuted. Israel's army says it is working with police to find those involved.",
+      "links": [
+       {
+        "source": "BBC",
+        "url": "https://www.bbc.co.uk/news/articles/cmn907005893o"
+       }
+      ]
+     }
+    },
+    {
+     "headline": "El Salvador.",
+     "summary": "A mass trial of more than 560 alleged members of the Barrio 18 gang began, on charges including homicide and extortion going back to 2012. UN experts say such trials undermine the presumption of innocence.",
+     "links": [
+      {
+       "source": "BBC",
+       "url": "https://www.bbc.co.uk/news/articles/cmn50lx161g2o"
+      }
+     ],
+     "background": {
+      "text": "A state of emergency suspending some constitutional rights has been in force since March 2022, as part of President Nayib Bukele's crackdown on gangs. Tens of thousands of suspected gang members have been arrested; rights groups say many detentions are arbitrary, while the government says the murder rate has fallen sharply. A mass trial of 485 alleged MS-13 leaders began in April and still awaits a verdict.",
+      "links": [
+       {
+        "source": "BBC",
+        "url": "https://www.bbc.co.uk/news/articles/cmn50lx161g2o"
+       }
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "key": "netherlands",
+   "items": [
+    {
+     "headline": "Asylum.",
+     "summary": "Provinces told the asylum minister, Bart van den Brink, that municipalities have pledged 90,000 places for asylum-seekers under the dispersal law, enough on paper to end the shortage. Utrecht, Overijssel and South Holland lag furthest behind; many of the centres have yet to be built.",
+     "links": [
+      {
+       "source": "NRC",
+       "url": "https://www.nrc.nl/nieuws/2026/12/01/spreidingswet-levert-genoeg-asielplekken-op-laten-provincies-zien-nu-moeten-ze-er-nog-komen-a4942439"
+      },
+      {
+       "source": "de Volkskrant",
+       "url": "https://www.volkskrant.nl/binnenland/op-papier-zijn-er-de-komende-jaren-genoeg-asielplekken-toch-schieten-vijf-provincies-tekort-hoe-kan-dat~b2247f5c/"
+      }
+     ],
+     "background": {
+      "text": "The dispersal law (spreidingswet) took effect in 2024 to share asylum-seekers more fairly across the country. The reception agency, COA, is still overcrowded, and the places must be available by 1 July 2027. Groningen, home to the Ter Apel registration centre, offers nearly double its required number. The minister has said he will force refusing municipalities to provide places if necessary, a power his predecessors declined to use.",
+      "links": [
+       {
+        "source": "NRC",
+        "url": "https://www.nrc.nl/nieuws/2026/12/01/spreidingswet-levert-genoeg-asielplekken-op-laten-provincies-zien-nu-moeten-ze-er-nog-komen-a4942439"
+       }
+      ]
+     }
+    }
+   ]
+  }
+ ]
+}
