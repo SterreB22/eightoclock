@@ -175,6 +175,17 @@ section h2::after { content: ""; flex: 1; height: 1px; background: var(--rule) }
   const safeUrl = (u) => (typeof u === "string" && u.startsWith("https://")) ? u : null;
   const el = (tag, cls, text) => { const n = document.createElement(tag); if (cls) n.className = cls; if (text != null) n.textContent = text; return n; };
 
+  const ARCHIVE_DAYS = 7;
+  function archiveCutoff() {
+    // ISO date of the oldest day that still gets a button, counted in Amsterdam time.
+    let today;
+    try { today = new Date().toLocaleDateString("en-CA", { timeZone: "Europe/Amsterdam" }); }
+    catch (e) { today = new Date().toISOString().slice(0, 10); }
+    const d = new Date(today + "T12:00:00Z");
+    d.setUTCDate(d.getUTCDate() - (ARCHIVE_DAYS - 1));
+    return d.toISOString().slice(0, 10);
+  }
+
   function showState(title, body) {
     const main = $("main"); main.replaceChildren();
     const box = el("div", "empty"); box.append(el("h2", null, title), el("p", null, body));
@@ -241,15 +252,17 @@ section h2::after { content: ""; flex: 1; height: 1px; background: var(--rule) }
       main.append(sec);
     });
 
+    // Only the last 7 days get a button (today in Amsterdam and the 6 days before), so the list never grows long.
     const days = $("days"); days.replaceChildren();
-    editions.slice(0, 30).forEach((e) => {
+    const recent = editions.filter((e, i) => i === 0 || e.id === selected || e.id >= archiveCutoff());
+    recent.forEach((e) => {
       const b = el("button", null, fmtShort(e.data.date || e.id));
       b.type = "button";
       b.setAttribute("aria-current", e.id === selected ? "true" : "false");
       b.addEventListener("click", () => { selected = e.id; render(); window.scrollTo({ top: 0, behavior: "smooth" }); });
       days.append(b);
     });
-    $("archive").hidden = editions.length < 2;
+    $("archive").hidden = recent.length < 2;
   }
 
 
