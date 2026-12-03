@@ -175,16 +175,7 @@ section h2::after { content: ""; flex: 1; height: 1px; background: var(--rule) }
   const safeUrl = (u) => (typeof u === "string" && u.startsWith("https://")) ? u : null;
   const el = (tag, cls, text) => { const n = document.createElement(tag); if (cls) n.className = cls; if (text != null) n.textContent = text; return n; };
 
-  const ARCHIVE_DAYS = 7;
-  function archiveCutoff() {
-    // ISO date of the oldest day that still gets a button, counted in Amsterdam time.
-    let today;
-    try { today = new Date().toLocaleDateString("en-CA", { timeZone: "Europe/Amsterdam" }); }
-    catch (e) { today = new Date().toISOString().slice(0, 10); }
-    const d = new Date(today + "T12:00:00Z");
-    d.setUTCDate(d.getUTCDate() - (ARCHIVE_DAYS - 1));
-    return d.toISOString().slice(0, 10);
-  }
+  const ARCHIVE_COUNT = 7;
 
   function showState(title, body) {
     const main = $("main"); main.replaceChildren();
@@ -252,9 +243,9 @@ section h2::after { content: ""; flex: 1; height: 1px; background: var(--rule) }
       main.append(sec);
     });
 
-    // Only the last 7 days get a button (today in Amsterdam and the 6 days before), so the list never grows long.
+    // Only the 7 most recent editions get a button, so the list never grows long.
     const days = $("days"); days.replaceChildren();
-    const recent = editions.filter((e, i) => i === 0 || e.id === selected || e.id >= archiveCutoff());
+    const recent = editions.slice(0, ARCHIVE_COUNT);
     recent.forEach((e) => {
       const b = el("button", null, fmtShort(e.data.date || e.id));
       b.type = "button";
