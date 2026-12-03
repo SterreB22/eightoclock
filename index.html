@@ -175,6 +175,8 @@ section h2::after { content: ""; flex: 1; height: 1px; background: var(--rule) }
   const safeUrl = (u) => (typeof u === "string" && u.startsWith("https://")) ? u : null;
   const el = (tag, cls, text) => { const n = document.createElement(tag); if (cls) n.className = cls; if (text != null) n.textContent = text; return n; };
 
+  const ARCHIVE_COUNT = 7;
+
   function showState(title, body) {
     const main = $("main"); main.replaceChildren();
     const box = el("div", "empty"); box.append(el("h2", null, title), el("p", null, body));
@@ -241,15 +243,17 @@ section h2::after { content: ""; flex: 1; height: 1px; background: var(--rule) }
       main.append(sec);
     });
 
+    // Only the 7 most recent editions get a button, so the list never grows long.
     const days = $("days"); days.replaceChildren();
-    editions.slice(0, 30).forEach((e) => {
+    const recent = editions.slice(0, ARCHIVE_COUNT);
+    recent.forEach((e) => {
       const b = el("button", null, fmtShort(e.data.date || e.id));
       b.type = "button";
       b.setAttribute("aria-current", e.id === selected ? "true" : "false");
       b.addEventListener("click", () => { selected = e.id; render(); window.scrollTo({ top: 0, behavior: "smooth" }); });
       days.append(b);
     });
-    $("archive").hidden = editions.length < 2;
+    $("archive").hidden = recent.length < 2;
   }
 
 

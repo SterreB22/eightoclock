@@ -4,6 +4,7 @@ A short daily news briefing, published each morning at 8:00 (Amsterdam time).
 
 - `index.html` is the site.
 - `editions/YYYY-MM-DD.json` holds one edition per day; `editions/index.json` lists them, newest first.
+- The "Earlier editions" buttons show only the 7 most recent editions, worked out by the page itself, so nothing needs cleaning up. Older editions stay in `editions/` and remain searchable.
 - Sources: BBC, The Economist, NRC, de Volkskrant, Reuters, Financial Times, The New York Times.
 
 ## Ask about the news
