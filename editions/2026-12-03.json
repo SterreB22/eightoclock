@@ -1,0 +1,342 @@
+{
+ "date": "2026-12-03",
+ "coversFrom": "2026-12-02T08:00:00+01:00",
+ "coversTo": "2026-12-03T08:00:00+01:00",
+ "generatedAt": "2026-12-03T06:43:29+00:00",
+ "lede": "Russian drone and missile strikes killed at least 25 people across Ukraine and damaged the German embassy in Kyiv, as America's secretary of state warned NATO that the war risks spreading. In Israel, Naftali Bennett's refusal to rely on Arab parties complicated Gadi Eisenkot's bid to unseat Binyamin Netanyahu.",
+ "sections": [
+  {
+   "key": "world",
+   "items": [
+    {
+     "headline": "NATO.",
+     "summary": "Marco Rubio, America's secretary of state, told a meeting of NATO foreign ministers in Brussels that Russia's war on Ukraine risks \"metastasising\" into other countries. He appeared to back a Polish idea of shooting down Russian missiles over Ukraine that head for NATO territory, but Mark Rutte, NATO's chief, said there was no consensus among members on it.",
+     "links": [
+      {
+       "source": "BBC",
+       "url": "https://www.bbc.co.uk/news/articles/cqe85n2mmkg3o"
+      },
+      {
+       "source": "NRC",
+       "url": "https://www.nrc.nl/nieuws/2026/12/02/rubio-waarschuwt-voor-onvoorstelbare-risicos-van-uitbreiding-van-poetins-oorlog-in-oekraine-a4942784"
+      }
+     ],
+     "background": {
+      "text": "Since Russia's full-scale invasion of Ukraine in 2022, drones launched by both Moscow and Kyiv have frequently strayed into neighbouring countries, triggering air-raid alerts and warnings of unintended escalation. Such incidents have increased in recent weeks: Russian missiles have landed in Poland, and Ukrainian drones have hit Russian tankers off the Libyan coast and in the Gulf of Finland. After three Russian cruise missiles crashed on Polish territory last week, Warsaw asked allies to consider shooting down Russian missiles over Ukrainian airspace if they were heading towards NATO territory. Lithuania supported the idea, while Germany's foreign minister said allies should defend every inch of allied territory, \"not more and not less\".",
+      "links": [
+       {
+        "source": "BBC",
+        "url": "https://www.bbc.co.uk/news/articles/cqe85n2mmkg3o"
+       }
+      ]
+     }
+    },
+    {
+     "headline": "Israel.",
+     "summary": "Naftali Bennett, a right-wing former prime minister, ruled out backing a minority government that relies on the Joint List, the main alliance of Arab-led parties, a day after striking a coalition deal with Gadi Eisenkot. That complicates Mr Eisenkot's bid to oust Binyamin Netanyahu; Israel's president has given him until Sunday to form a government.",
+     "links": [
+      {
+       "source": "Al Jazeera",
+       "url": "https://www.aljazeera.com/news/2026/12/3/israels-bennett-rejects-an-eisenkot-government-backed-by-arab-led-parties"
+      },
+      {
+       "source": "The New York Times",
+       "url": "https://www.nytimes.com/2026/12/02/world/middleeast/israel-ultra-orthodox-party-netanyahu-eisenkot.html"
+      },
+      {
+       "source": "de Volkskrant",
+       "url": "https://www.volkskrant.nl/buitenland/wat-krijgen-de-arabische-partijen-in-israel-voor-hun-steun-aan-eisenkot~bef2b82f/"
+      }
+     ],
+     "background": {
+      "text": "Israel's election on 27 October left neither Mr Eisenkot and his allies nor Mr Netanyahu and his partners with a clear path to power. Mr Eisenkot's \"Change Bloc\" controls 48 of the Knesset's 120 seats, short of the 61 needed for a majority, while Mr Netanyahu and his partners control 46; Arab-led parties hold 19 seats and the ultra-Orthodox United Torah Judaism (UTJ) seven. Mr Eisenkot had hoped to win a confidence vote, which needs only a simple majority, if the Arab-led parties and UTJ at least abstained. He now needs deals with both UTJ and the Arab-led Ra'am party; UTJ wants a law exempting ultra-Orthodox seminary students from military service, which Mr Bennett strongly opposes.",
+      "links": [
+       {
+        "source": "Al Jazeera",
+        "url": "https://www.aljazeera.com/news/2026/12/3/israels-bennett-rejects-an-eisenkot-government-backed-by-arab-led-parties"
+       }
+      ]
+     }
+    },
+    {
+     "headline": "Saudi Arabia.",
+     "summary": "Debris from a Houthi cruise missile intercepted over Riyadh hit an office tower and wounded four people, two Saudis and two Egyptians, Saudi authorities said. The Saudi-led coalition also said it had shot down another cruise missile, a ballistic missile and three drones on Wednesday.",
+     "links": [
+      {
+       "source": "Al Jazeera",
+       "url": "https://www.aljazeera.com/news/2026/12/3/four-hurt-in-saudi-arabia-as-debris-from-houthi-missile-hits-riyadh-tower"
+      },
+      {
+       "source": "de Volkskrant",
+       "url": "https://www.volkskrant.nl/buitenland/vier-mensen-gewond-door-brokstukken-neergeschoten-raket-riyad~bf49a3cc/"
+      }
+     ],
+     "background": {
+      "text": "The attack is the latest in a Houthi campaign against Saudi Arabia since Yemen's civil war reignited in July, amid regional turmoil set off by America's and Israel's war on Iran. Saudi Arabia backs Yemen's internationally recognised government, which is trying to win back territory the Iran-aligned Houthis seized in an offensive launched in September. The Houthis control much of western Yemen, including the capital, Sanaa, and have fired on Saudi airports, oil facilities and office buildings in recent months, killing and wounding dozens.",
+      "links": [
+       {
+        "source": "Al Jazeera",
+        "url": "https://www.aljazeera.com/news/2026/12/3/four-hurt-in-saudi-arabia-as-debris-from-houthi-missile-hits-riyadh-tower"
+       }
+      ]
+     }
+    },
+    {
+     "headline": "Nvidia.",
+     "summary": "Republicans who questioned Jensen Huang, Nvidia's boss, for nearly 12 hours about his affair with an alleged Chinese spy said he was evasive; Nvidia's shares fell about 3.6% on Wednesday. John Moolenaar, a congressman, also criticised testimony by Nvidia's top lawyer, Tim Teter. Mr Huang is due to testify publicly before the Senate.",
+     "links": [
+      {
+       "source": "BBC",
+       "url": "https://www.bbc.co.uk/news/articles/ckjrej1x8zdno"
+      },
+      {
+       "source": "Financial Times",
+       "url": "https://www.ft.com/content/cb35c556-53fa-435b-84d5-47ec585088a0"
+      },
+      {
+       "source": "Financial Times",
+       "url": "https://www.ft.com/content/ebfa26cc-fae7-4c5e-9068-ae3e974aded4"
+      }
+     ]
+    },
+    {
+     "headline": "The Arctic.",
+     "summary": "The Pentagon is considering a new Arctic strategy that would pressure Canada, Britain and other NATO members to spend more on security in the region, according to a draft seen by the BBC. The plan, meant to counter Russian and Chinese influence, is in the final stages of review and is due to be published before the end of the year.",
+     "links": [
+      {
+       "source": "BBC",
+       "url": "https://www.bbc.co.uk/news/articles/c6y80j3yexgyo"
+      }
+     ],
+     "background": {
+      "text": "The draft would replace the Arctic security policy put in place under Joe Biden, which focused on co-operating with NATO allies on military and economic challenges in a region being reshaped by climate change. It calls for a more adversarial approach, with security demands for Greenland and other areas delivered in blunt terms. Since Donald Trump returned to the White House, allies have chafed at his \"America First\" agenda, and his interest in Greenland has highlighted the Arctic's growing importance. Previous versions of the strategy were released in 2013, 2016, 2019 and 2024.",
+      "links": [
+       {
+        "source": "BBC",
+        "url": "https://www.bbc.co.uk/news/articles/c6y80j3yexgyo"
+       }
+      ]
+     }
+    },
+    {
+     "headline": "America.",
+     "summary": "The Supreme Court heard arguments in a case challenging state and local bans on assault-style rifles such as the AR-15. The Trump administration's solicitor-general argued for striking the laws down.",
+     "links": [
+      {
+       "source": "BBC",
+       "url": "https://www.bbc.co.uk/news/articles/c3174x15x75wo"
+      }
+     ],
+     "background": {
+      "text": "Eleven American states and the District of Columbia ban AR-15-style semi-automatic rifles, which tens of millions of Americans own. The justices have never before heard oral argument on whether a particular class of arm, assault weapons, is protected by the constitution. Gun-rights challengers argue there is no history of banning arms typically used by law-abiding citizens; several liberal justices noted that such rifles have been the weapon of choice in many mass shootings, including at schools in Texas and Connecticut.",
+      "links": [
+       {
+        "source": "BBC",
+        "url": "https://www.bbc.co.uk/news/articles/c3174x15x75wo"
+       }
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "key": "europe",
+   "items": [
+    {
+     "headline": "Ukraine.",
+     "summary": "Russian drone and missile strikes killed at least 25 people across Ukraine, including at least ten in Kyiv and six at the main bus terminal in Kharkiv, officials said. The German embassy and the National Opera House in Kyiv were damaged; an 80-year-old member of the opera's orchestra was among the dead. Volodymyr Zelensky called it \"deliberate, brazen and vile Russian terror\".",
+     "links": [
+      {
+       "source": "BBC",
+       "url": "https://www.bbc.co.uk/news/articles/cx7v2m90p87qo"
+      },
+      {
+       "source": "The New York Times",
+       "url": "https://www.nytimes.com/2026/12/02/world/europe/kyiv-russian-strikes-civilians.html"
+      },
+      {
+       "source": "Financial Times",
+       "url": "https://www.ft.com/content/da9dfe61-705c-400f-8105-eea82e8f4a9c"
+      }
+     ],
+     "background": {
+      "text": "Vladimir Putin launched a full-scale invasion of Ukraine in February 2022 and has so far rejected all ceasefire proposals by Kyiv and its European allies. Strikes have recently reached the very centre of Kyiv, an area long considered relatively safe. More than 90 people were injured across the country in the latest attacks, about 50 of them in Kyiv, according to Ukrainian officials.",
+      "links": [
+       {
+        "source": "BBC",
+        "url": "https://www.bbc.co.uk/news/articles/cx7v2m90p87qo"
+       },
+       {
+        "source": "The New York Times",
+        "url": "https://www.nytimes.com/video/world/europe/100000011320902/the-aftermath-of-a-strike-in-central-kyiv.html"
+       }
+      ]
+     }
+    },
+    {
+     "headline": "Shadow fleet.",
+     "summary": "The EU's naval force boarded a flagless tanker, the Soufia 1, in the Arabian Sea, suspected of belonging to Russia's \"shadow fleet\" of sanctions-dodging ships; the EU says it was the first such operation in the region. Shipping data analysed by BBC Verify show the ship has also carried Iranian crude.",
+     "links": [
+      {
+       "source": "BBC",
+       "url": "https://www.bbc.co.uk/news/articles/ckvg2j1ze5xzo"
+      }
+     ],
+     "background": {
+      "text": "Western countries and NATO accuse Russia of using a shadow fleet of tankers to evade sanctions on its oil exports imposed after the full-scale invasion of Ukraine in 2022. Such ships fly false flags, spoof tracking signals, falsify manifests and transfer cargo at sea to hide its origin, according to the Royal United Services Institute. The Soufia 1 is sanctioned by Britain, America and the EU; since January 2021 it has carried nearly 3m barrels of Iranian crude and 2.2m barrels of Russian crude, according to TankerTrackers.com data analysed by the BBC.",
+      "links": [
+       {
+        "source": "BBC",
+        "url": "https://www.bbc.co.uk/news/articles/ckvg2j1ze5xzo"
+       }
+      ]
+     }
+    },
+    {
+     "headline": "Britain and Russia.",
+     "summary": "Britain announced 17 new sanctions against Russia's war effort, becoming the first NATO country to target Rassvet, a satellite system it calls \"Russia's answer\" to Starlink. Five companies developing the system are among those sanctioned.",
+     "links": [
+      {
+       "source": "BBC",
+       "url": "https://www.bbc.co.uk/news/articles/cq2d9z7z4j81o"
+      }
+     ]
+    },
+    {
+     "headline": "Norway.",
+     "summary": "The governing Labour Party declined to renew Jørgen Watne Frydnes as chair of the Nobel Peace Prize committee, the first time in the prize's 125-year history that a chair has been removed this way. It nominated Sturla Johan Stålsett, a theologian, to take over from 2027; defenders of the prize fear for its independence.",
+     "links": [
+      {
+       "source": "BBC",
+       "url": "https://www.bbc.co.uk/news/articles/cw987n7qrqnyo"
+      },
+      {
+       "source": "The New York Times",
+       "url": "https://www.nytimes.com/2026/12/02/world/europe/norway-nobel-committee.html"
+      }
+     ],
+     "background": {
+      "text": "Norway's parliament appoints the five members of the Nobel committee, usually in a routine process; members serve six-year terms and can be re-elected once. Mr Frydnes joined the committee in 2020 and became its youngest chair, at 39, in 2024. He had faced criticism over his earlier role as head of the Utøya organisation, which neared bankruptcy while he was in charge. The committee has also faced strong criticism from Donald Trump and the Chinese government.",
+      "links": [
+       {
+        "source": "BBC",
+        "url": "https://www.bbc.co.uk/news/articles/cw987n7qrqnyo"
+       }
+      ]
+     }
+    },
+    {
+     "headline": "Spain.",
+     "summary": "Police asked to investigate Pedro Sánchez, the caretaker prime minister, the first time he has faced direct allegations himself after years of graft accusations against his allies. His office declined to comment.",
+     "links": [
+      {
+       "source": "The New York Times",
+       "url": "https://www.nytimes.com/2026/12/02/world/europe/sanchez-spain-investigation.html"
+      }
+     ],
+     "background": {
+      "text": "Mr Sánchez's Socialists lost Spain's general election in late November to Alberto Núñez Feijóo's conservative People's Party, and he announced his resignation as party leader. Together with the far-right Vox, the right won more than 48.6% of the vote and is heading for a majority in parliament, though the two parties must still agree on a coalition before Mr Feijóo can become prime minister.",
+      "links": [
+       {
+        "source": "BBC",
+        "url": "https://www.bbc.co.uk/news/articles/cmly52nyq0ldo"
+       }
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "key": "globalsouth",
+   "items": [
+    {
+     "headline": "Nepal.",
+     "summary": "Nepal declared 3,915 people missing since August's floods dead, raising the death toll to 5,366 and making it one of the country's deadliest natural disasters. Of the newly confirmed dead, 623 were foreigners from 19 countries.",
+     "links": [
+      {
+       "source": "BBC",
+       "url": "https://www.bbc.co.uk/news/articles/crvg2xldnkk8o"
+      }
+     ],
+     "background": {
+      "text": "The floods tore through the Nepal-Tibet border area in August; scientists say they were caused by the collapse of a rock wall and glacier ice near the peak of Langtang Lirung in the Himalayas. Visitors from Britain, India, Australia and America were among those caught up. Families of the missing had struggled to get death certificates, leaving them unable to transfer property, settle inheritances or claim bereavement payments. Chinese authorities say 43 people died and 519 are still missing on their side.",
+      "links": [
+       {
+        "source": "BBC",
+        "url": "https://www.bbc.co.uk/news/articles/crvg2xldnkk8o"
+       }
+      ]
+     }
+    },
+    {
+     "headline": "Lebanon.",
+     "summary": "Supporters of Hezbollah blocked roads and clashed with police in Beirut after the government stepped up its efforts to disarm the Iranian-backed militia.",
+     "links": [
+      {
+       "source": "The New York Times",
+       "url": "https://www.nytimes.com/2026/12/02/world/middleeast/lebanon-hezbollah-beirut-protests.html"
+      }
+     ]
+    },
+    {
+     "headline": "Sudan.",
+     "summary": "The United Arab Emirates quit an international group trying to end Sudan's war. The move could strengthen a bid by a former top Emirati diplomat to become the next UN secretary-general.",
+     "links": [
+      {
+       "source": "The New York Times",
+       "url": "https://www.nytimes.com/2026/12/02/world/africa/uae-sudan-war-mediating-saudi.html"
+      }
+     ]
+    },
+    {
+     "headline": "Papua New Guinea.",
+     "summary": "Parliament voted 81 to 25 against recognising the result of Bougainville's 2019 referendum, in which almost 98% of voters backed independence. The resource-rich archipelago remains an autonomous region for now.",
+     "links": [
+      {
+       "source": "NRC",
+       "url": "https://www.nrc.nl/nieuws/2026/12/02/papoea-nieuw-guinea-verwerpt-onafhankelijkheid-voor-autonome-regio-bougainville-maar-die-grondstoffenrijke-archipel-geeft-de-strijd-niet-op-a4942867"
+      }
+     ],
+     "background": {
+      "text": "The Panguna mine on Bougainville's main island, one of the world's largest copper, gold and silver mines, triggered a war of independence between 1988 and 1998 that cost 15,000 to 20,000 lives. A peace deal gave the islands autonomy within Papua New Guinea and promised their roughly 370,000 people a referendum on their future, but the result needed the national parliament's approval. Opponents feared that other regions would also seek to break away, and questioned whether an independent Bougainville would be economically viable.",
+      "links": [
+       {
+        "source": "NRC",
+        "url": "https://www.nrc.nl/nieuws/2026/12/02/papoea-nieuw-guinea-verwerpt-onafhankelijkheid-voor-autonome-regio-bougainville-maar-die-grondstoffenrijke-archipel-geeft-de-strijd-niet-op-a4942867"
+       }
+      ]
+     }
+    },
+    {
+     "headline": "Central African Republic.",
+     "summary": "Several people were injured when fire broke out in a building in Bangui housing about 30 migrants deported there from America under a Trump administration programme that sends people to countries they are not from. Some residents jumped from windows to escape.",
+     "links": [
+      {
+       "source": "BBC",
+       "url": "https://www.bbc.co.uk/news/articles/cme8766k31l5o"
+      },
+      {
+       "source": "The New York Times",
+       "url": "https://www.nytimes.com/2026/12/02/us/politics/central-african-republic-migrant-fire.html"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "netherlands",
+   "items": [
+    {
+     "headline": "Cyber-security.",
+     "summary": "The Court of Audit (Algemene Rekenkamer) said key government registers, such as the birth register, the income register covering 13m citizens and the driving-licence register, are insufficiently protected against disruption and misuse, putting millions of people at risk. Not one of the organisations it examined met all the security requirements.",
+     "links": [
+      {
+       "source": "NRC",
+       "url": "https://www.nrc.nl/nieuws/2026/12/02/rekenkamer-miljoenen-nederlanders-dreigen-in-problemen-te-komen-door-slechte-cyberveiligheid-overheid-a4942634"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}
