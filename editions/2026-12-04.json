@@ -1,0 +1,385 @@
+{
+ "date": "2026-12-04",
+ "coversFrom": "2026-12-03T08:00:00+01:00",
+ "coversTo": "2026-12-04T08:00:00+01:00",
+ "generatedAt": "2026-12-04T06:42:20+00:00",
+ "lede": "Russia kept up its daytime assault on Kyiv, killing at least five people at a shopping centre, as Germany promised more air defences. Nvidia's Jensen Huang told US senators he believes the firm's chips were smuggled into China, and Venezuela's Edmundo González came home from exile.",
+ "sections": [
+  {
+   "key": "world",
+   "items": [
+    {
+     "headline": "Israel.",
+     "summary": "Naftali Bennett ruled out joining a government that relies on the Joint List, the biggest Arab-Israeli party, threatening Gadi Eisenkot's bid to replace Binyamin Netanyahu. Within hours all six MPs Mr Bennett brought into the Beyachad party rebuked him and said they would negotiate with Mr Eisenkot on their own. Mr Eisenkot could now try for a 47-seat coalition that would need to win a confidence vote by simple majority, or ask for a 14-day extension of a mandate that runs until Sunday.",
+     "links": [
+      {
+       "source": "BBC",
+       "url": "https://www.bbc.co.uk/news/articles/cxr5g723j55ro"
+      },
+      {
+       "source": "The New York Times",
+       "url": "https://www.nytimes.com/2026/12/03/world/middleeast/israel-eisenkot-bennett.html"
+      }
+     ],
+     "background": {
+      "text": "October's general election left neither side with a clear path to power. Mr Eisenkot's Change bloc won fewer seats than Mr Netanyahu's Likud and its assumed ultra-Orthodox and far-right allies, who together took 53 of the Knesset's 120 seats. Two Arab-led parties, the United Arab List and the Joint List, won an unprecedented 19 seats and recommended Mr Eisenkot to the president, prioritising the replacement of Mr Netanyahu. Mr Bennett campaigned on ending ultra-Orthodox draft evasion and argues a minority government backed by Arab and ultra-Orthodox parties would quickly collapse; Mr Netanyahu, still caretaker prime minister, called a protest against any coalition relying on Arab parties.",
+      "links": [
+       {
+        "source": "BBC",
+        "url": "https://www.bbc.co.uk/news/articles/cxr5g723j55ro"
+       }
+      ]
+     }
+    },
+    {
+     "headline": "Saudi Arabia and Syria.",
+     "summary": "Four Syrian military officers, including the head of the navy, Maj Gen Mohammed al-Saud, were killed at a naval base in Saudi Arabia during a joint exercise. Syria's defence ministry spoke of an \"accidental error\", but Syrian officials told Reuters a Houthi strike killed them. The Houthis said they had attacked Riyadh's main airport, an oil-pipeline pumping station, a power plant and two Saudi military camps.",
+     "links": [
+      {
+       "source": "BBC",
+       "url": "https://www.bbc.co.uk/news/articles/cmwy8161dg59o"
+      },
+      {
+       "source": "The New York Times",
+       "url": "https://www.nytimes.com/2026/12/03/world/middleeast/syria-officers-killed-saudi-arabia.html"
+      }
+     ],
+     "background": {
+      "text": "Yemen's civil war began in 2014, when the Houthis ousted the internationally recognised government from Sanaa; a Saudi-led coalition intervened the next year. A four-year informal ceasefire began to unravel in July, when the Iran-backed Houthis declared a \"maritime embargo\" on Saudi Arabia and began firing missiles and drones at Saudi airports, oil facilities and tankers. The conflict escalated in September when the Houthis seized part of Yemen's south-western Red Sea coast. Syria signed a defence co-operation agreement with Saudi Arabia in early November and has been considering whether to send thousands of troops to help the kingdom.",
+      "links": [
+       {
+        "source": "BBC",
+        "url": "https://www.bbc.co.uk/news/articles/cmwy8161dg59o"
+       }
+      ]
+     }
+    },
+    {
+     "headline": "Nvidia.",
+     "summary": "Jensen Huang, Nvidia's boss, told a Senate hearing he believes the firm's AI chips were smuggled into China, though by customers rather than the company. He acknowledged an affair with Alice Huang, whom US officials link to Chinese intelligence, but denied sharing sensitive information. Donald Trump told the New York Times he still supported Mr Huang but could \"very easily change my mind\".",
+     "links": [
+      {
+       "source": "BBC",
+       "url": "https://www.bbc.co.uk/news/articles/cmrrgn7k29wdo"
+      },
+      {
+       "source": "Financial Times",
+       "url": "https://www.ft.com/content/1a0de6c1-1796-4b4a-b803-87d56a705c49"
+      },
+      {
+       "source": "de Volkskrant",
+       "url": "https://www.volkskrant.nl/buitenland/zelfs-trump-kan-jensen-huang-in-de-senaat-niet-behoeden-voor-een-bloedbad-ik-geloof-geen-woord-van-wat-u-zegt~b7222127/"
+      }
+     ],
+     "background": {
+      "text": "Mr Huang stepped down as chief executive when his affairs came to light, but Nvidia's board reinstated him 11 days later at Mr Trump's urging. Alice Huang is linked to Megaspeed, the biggest buyer of Nvidia chips in South-East Asia, which US authorities have been investigating since 2024 on suspicion of helping ship advanced Nvidia chips to China. Nvidia put Megaspeed on its \"no-ship list\" in June 2025, yet Mr Huang was still in a relationship with Alice Huang in early 2026. He did not report the relationship to the government despite having held a federal security clearance.",
+      "links": [
+       {
+        "source": "BBC",
+        "url": "https://www.bbc.co.uk/news/articles/cmrrgn7k29wdo"
+       }
+      ]
+     }
+    },
+    {
+     "headline": "El Niño.",
+     "summary": "The World Meteorological Organization declared this year's El Niño the strongest since records began in 1950. November's average temperature was about 2.05C above pre-industrial levels, according to BBC analysis of provisional Copernicus data, the first month to exceed 2C; the previous record was 1.78C in December 2023.",
+     "links": [
+      {
+       "source": "BBC",
+       "url": "https://www.bbc.co.uk/news/articles/cklyexwdev96o"
+      },
+      {
+       "source": "The New York Times",
+       "url": "https://www.nytimes.com/2026/12/03/climate/just-how-hot-could-it-get.html"
+      }
+     ],
+     "background": {
+      "text": "El Niño is a natural phenomenon that occurs every two to seven years and typically lasts about 12 months, when a change in wind patterns lets warmer water spread across the tropical Pacific and release extra heat into the atmosphere. Most of the extra warmth, however, comes from greenhouse gases released mainly by burning fossil fuels; long-term warming is estimated at roughly 1.4C. Nearly 200 countries have pledged to keep warming \"well below\" 2C, but those targets are usually read as 20-year averages, so one month above 2C does not mean they have been broken. Scientists warn more records may follow, as this El Niño may still be weeks from its peak and is expected to last well into 2027.",
+      "links": [
+       {
+        "source": "BBC",
+        "url": "https://www.bbc.co.uk/news/articles/cklyexwdev96o"
+       }
+      ]
+     }
+    },
+    {
+     "headline": "Encryption.",
+     "summary": "Eight big tech firms, including OpenAI, Anthropic, Microsoft and Google, called for stronger encryption standards after America's National Security Agency warned that undisclosed discoveries by leading AI companies could pose \"a significant threat\" to encryption. The NSA said the findings posed no \"immediate and widespread threat\"; the companies have not said what was found.",
+     "links": [
+      {
+       "source": "BBC",
+       "url": "https://www.bbc.co.uk/news/articles/cm9w9xrkqk5no"
+      },
+      {
+       "source": "NRC",
+       "url": "https://www.nrc.nl/nieuws/2026/12/03/geheime-dienst-vs-versleuteling-informatie-op-internet-loopt-gevaar-a4942952"
+      }
+     ],
+     "background": {
+      "text": "Encryption keeps data such as bank transfers and private messages safe. It has long been known that future quantum computers could break the systems now in use, and there are concerns that advances in AI could speed up the discovery of weaknesses. The NSA has been advising organisations to move over several years to \"post-quantum cryptography\", methods designed to withstand such attacks. Britain's National Cyber Security Centre gives organisations until 2031 to complete the most urgent migrations.",
+      "links": [
+       {
+        "source": "BBC",
+        "url": "https://www.bbc.co.uk/news/articles/cm9w9xrkqk5no"
+       }
+      ]
+     }
+    },
+    {
+     "headline": "Canada.",
+     "summary": "Mark Carney, the prime minister, said Canada would miss its 2030 climate target of cutting emissions by up to 45% below 2005 levels; they are on track to fall by about 25%. The same day his government narrowly passed Bill C-39, which would fast-track major projects such as pipelines, through the House of Commons; it now goes to the Senate.",
+     "links": [
+      {
+       "source": "BBC",
+       "url": "https://www.bbc.co.uk/news/articles/cmdx1jkl51wlo"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "europe",
+   "items": [
+    {
+     "headline": "Ukraine.",
+     "summary": "At least five people were killed when a Russian strike hit a shopping centre in Kyiv's Obolon district, a day after 25 died across Ukraine; Kyiv declared a day of mourning for Friday. Germany summoned Russia's ambassador over damage to its embassy, and Boris Pistorius, its defence minister, said Berlin would send more IRIS-T air-defence missiles this winter.",
+     "links": [
+      {
+       "source": "BBC",
+       "url": "https://www.bbc.co.uk/news/articles/ck879rx3ywxxo"
+      },
+      {
+       "source": "de Volkskrant",
+       "url": "https://www.volkskrant.nl/buitenland/duitsland-levert-meer-luchtverdediging-aan-oekraine-vanwege-toename-aantal-russische-aanvallen~b1338fef6/"
+      },
+      {
+       "source": "The Economist",
+       "url": "https://www.economist.com/europe/2026/12/03/russia-strikes-ukraines-cities-because-of-front-line-failures"
+      }
+     ],
+     "background": {
+      "text": "Vladimir Putin launched the full-scale invasion of Ukraine in February 2022 and has rejected all ceasefire proposals by Kyiv and its European allies. Russia is now carrying out deadly daytime attacks, and the volume of fast jet-powered drones and missiles has overwhelmed Kyiv's air defences, with residents sheltering in metro stations. The Obolon district has been hit three days in a row; the shopping-centre strike came minutes after an all-clear. Several embassies have been affected, including the British ambassador's residence.",
+      "links": [
+       {
+        "source": "BBC",
+        "url": "https://www.bbc.co.uk/news/articles/ck879rx3ywxxo"
+       }
+      ]
+     }
+    },
+    {
+     "headline": "Russia, Britain and France.",
+     "summary": "The Kremlin reacted angrily to a purported transcript of a call between Britain's prime minister, Andy Burnham, and France's president, Emmanuel Macron, which both countries dismissed as fake. Russia's foreign ministry summoned the British and French ambassadors, and Dmitry Peskov, the Kremlin's spokesman, claimed it showed they were \"planning a nuclear war\".",
+     "links": [
+      {
+       "source": "BBC",
+       "url": "https://www.bbc.co.uk/news/articles/c6kgvyl8405jo"
+      },
+      {
+       "source": "The New York Times",
+       "url": "https://www.nytimes.com/2026/12/03/world/europe/russia-france-britain-disinformation.html"
+      }
+     ],
+     "background": {
+      "text": "The text first appeared in Japanese on an online publishing platform on 1 December, posted by an account with no publishing history, and was then picked up by Russian pro-war Telegram channels. It has the two leaders discussing prolonging the war in Ukraine; the Kremlin claims it shows they want to \"tear away\" Crimea and Kaliningrad from Russia, though nothing suggests either country harbours such ambitions. Britain and France are among Ukraine's closest allies and lead a \"Coalition of the Willing\" preparing to defend a future peace deal; European leaders have been pushing for a place in negotiations to end the war.",
+      "links": [
+       {
+        "source": "BBC",
+        "url": "https://www.bbc.co.uk/news/articles/c6kgvyl8405jo"
+       }
+      ]
+     }
+    },
+    {
+     "headline": "Serbia.",
+     "summary": "KLM will scrap all flights between Schiphol and Belgrade from the end of March because it cannot refuel there under American sanctions on NIS, Serbia's only supplier of jet fuel, in which Russia's Gazprom holds a majority stake. Ryanair has already stopped flying to Serbia this winter over fuel problems.",
+     "links": [
+      {
+       "source": "NRC",
+       "url": "https://www.nrc.nl/nieuws/2026/12/03/klm-stopt-met-vluchten-op-belgrado-waar-bijtanken-niet-kan-vanwege-sancties-tegen-rusland-a4942937"
+      }
+     ],
+     "background": {
+      "text": "Serbia does not take part in Western sanctions against Russia over the war in Ukraine. Since last year America has sanctioned parties doing business with NIS, which runs Serbia's only oil refinery, so airlines are wary of refuelling there. KLM had been carrying fuel for the return trip, which made the plane heavier and raised costs to the point where the route was no longer profitable.",
+      "links": [
+       {
+        "source": "NRC",
+        "url": "https://www.nrc.nl/nieuws/2026/12/03/klm-stopt-met-vluchten-op-belgrado-waar-bijtanken-niet-kan-vanwege-sancties-tegen-rusland-a4942937"
+       }
+      ]
+     }
+    },
+    {
+     "headline": "The Vatican.",
+     "summary": "A Vatican report warned that members of Catholic religious orders, having vowed obedience and often being financially dependent, are particularly vulnerable to abuse by their superiors.",
+     "links": [
+      {
+       "source": "The New York Times",
+       "url": "https://www.nytimes.com/2026/12/03/world/europe/vatican-abuse-clerical-orders.html"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "netherlands",
+   "items": [
+    {
+     "headline": "Asylum.",
+     "summary": "The Hague district court ruled that abolishing the penalty payments (dwangsommen) that judges could impose on the immigration service, IND, for late asylum decisions breaches European rules. The Senate approved the abolition in October; national policy changes only if the ruling is upheld on appeal.",
+     "links": [
+      {
+       "source": "NRC",
+       "url": "https://www.nrc.nl/nieuws/2026/12/03/rechter-zet-streep-door-afschaffing-ind-dwangsom-voor-late-asielbeslissingen-a4942981"
+      }
+     ],
+     "background": {
+      "text": "The IND should in principle decide on an asylum application within six months, but waiting times have risen sharply: the average wait is now 15 months and the backlog is 44,000 cases. The IND paid €79m in penalty payments to asylum-seekers in 2025 and €112m up to September this year. It argued the payments mainly created extra work and cost without speeding up decisions. The court said asylum-seekers are entitled under European rules to a means of pressing the government for a decision, which abolition took away.",
+      "links": [
+       {
+        "source": "NRC",
+        "url": "https://www.nrc.nl/nieuws/2026/12/03/rechter-zet-streep-door-afschaffing-ind-dwangsom-voor-late-asielbeslissingen-a4942981"
+       }
+      ]
+     }
+    },
+    {
+     "headline": "Road safety.",
+     "summary": "The cabinet presented a tougher road-safety plan after 759 deaths and 8,500 serious injuries last year: it may lower the drink-drive limit from 0.5 to 0.2 promille, will target repeat offenders and wants to promote cycling helmets. It also set a minimum age of 14 for riding a fatbike.",
+     "links": [
+      {
+       "source": "NRC",
+       "url": "https://www.nrc.nl/nieuws/2026/12/03/minder-alcohol-meer-helmen-kabinet-wil-het-stijgende-aantal-verkeersdoden-tegengaan-a4942938"
+      },
+      {
+       "source": "de Volkskrant",
+       "url": "https://www.volkskrant.nl/politiek/kabinet-zet-minimumleeftijd-voor-fatbike-op-14-jaar~b4934f1c/"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "globalsouth",
+   "items": [
+    {
+     "headline": "India.",
+     "summary": "The upper house of parliament passed, by 177 votes to 65, bills to expand the lower house from 543 to up to 850 seats, redraw constituency boundaries and fast-track reserving a third of seats for women; at least 14 state legislatures must now ratify them. Separately, the Reserve Bank of India raised interest rates by half a percentage point.",
+     "links": [
+      {
+       "source": "BBC",
+       "url": "https://www.bbc.co.uk/news/articles/c6d91e88kv40o"
+      },
+      {
+       "source": "The Times of India",
+       "url": "https://timesofindia.indiatimes.com/india/rajya-sabha-okays-bigger-lok-sabha-by-73-majority/articleshow/136436469.cms"
+      },
+      {
+       "source": "Financial Times",
+       "url": "https://www.ft.com/content/95fa1e73-acfe-4cb2-aafd-48bea2a665a8"
+      }
+     ],
+     "background": {
+      "text": "The government says expanding parliament and redrawing boundaries (delimitation) are needed to reflect India's growing population; boundaries have been redrawn only four times. Opposition parties including Congress allege that Narendra Modi's BJP rushed the reform to redraw boundaries in its favour before the 2029 general election and weaken the influence of minorities, especially Muslims, which the BJP denies. A similar constitutional amendment failed to win two-thirds support in the lower house in April. This time some opposition MPs broke ranks, exposing divisions ahead of state elections next year.",
+      "links": [
+       {
+        "source": "BBC",
+        "url": "https://www.bbc.co.uk/news/articles/c6d91e88kv40o"
+       }
+      ]
+     }
+    },
+    {
+     "headline": "Venezuela.",
+     "summary": "Edmundo González, seen by many as the rightful winner of the 2024 presidential election, returned home after two years in exile in Spain. He was greeted at the airport by crowds chanting \"elections now\" and by his ally María Corina Machado, who returned in October.",
+     "links": [
+      {
+       "source": "BBC",
+       "url": "https://www.bbc.co.uk/news/articles/c3702117kdj5o"
+      },
+      {
+       "source": "The New York Times",
+       "url": "https://www.nytimes.com/2026/12/03/world/americas/edmundo-gonzalez-venezuela-return.html"
+      },
+      {
+       "source": "NRC",
+       "url": "https://www.nrc.nl/nieuws/2026/12/04/voormalig-presidentskandidaat-edmundo-gonzalez-na-ruim-twee-jaar-ballingschap-terug-in-venezuela-a4943009"
+      }
+     ],
+     "background": {
+      "text": "Nicolás Maduro claimed victory in the 2024 election, but America, the European Parliament and many Latin American countries recognised Mr González as the winner; he fled after an arrest warrant was issued. Maduro was forcibly removed from power by American troops in January and is in jail in New York with his wife, Cilia Flores, facing charges including narco-terrorism, which they deny. Venezuela is run by an interim government led by Delcy Rodríguez, Maduro's former vice-president. Last month the National Assembly speaker said a law barring opposition figures from public office would be repealed, and Ms Machado is calling for elections next year.",
+      "links": [
+       {
+        "source": "BBC",
+        "url": "https://www.bbc.co.uk/news/articles/c3702117kdj5o"
+       }
+      ]
+     }
+    },
+    {
+     "headline": "Ethiopia.",
+     "summary": "Lawmakers approved constitutional changes creating an executive presidency, paving the way for Abiy Ahmed, prime minister since 2018, to become president. Parliament will appoint the holder, who would be sworn in next April for a six-year term and could stand for re-election once.",
+     "links": [
+      {
+       "source": "BBC",
+       "url": "https://www.bbc.co.uk/news/articles/cwkgrj32pmm1o"
+      }
+     ],
+     "background": {
+      "text": "Mr Abiy's Prosperity Party won a landslide in June elections marred by conflict, accusations of repression and little opposition participation. A \"national dialogue\" of 4,000 delegates then backed combining the offices of prime minister and the currently ceremonial president. Eleven regional councils approved the change; the exception was Tigray, where fighting between federal forces and the Tigray People's Liberation Front resumed in late September. Supporters say the new role could unify the country; critics say it lets Mr Abiy consolidate power.",
+      "links": [
+       {
+        "source": "BBC",
+        "url": "https://www.bbc.co.uk/news/articles/cwkgrj32pmm1o"
+       }
+      ]
+     }
+    },
+    {
+     "headline": "Senegal.",
+     "summary": "More than 100 people are feared dead after an overcrowded boat carrying migrants from Bargny, near Dakar, ran aground off Mauritania after ten days at sea; a local official said 224 of the 395 on board were believed to have died. A record 15,754 migrants reached Spain's Canary Islands from West Africa in November.",
+     "links": [
+      {
+       "source": "BBC",
+       "url": "https://www.bbc.co.uk/news/articles/c63egdj4p3wqo"
+      }
+     ],
+     "background": {
+      "text": "The International Organization for Migration said those on board ran out of food and water within days and many died of dehydration and drowning. Unemployment, economic hardship and declining fish stocks are pushing young Senegalese towards Europe, and the number attempting the crossing has risen sharply in recent weeks. Senegal's prime minister promised tougher action against people-smugglers, more naval coastal surveillance and a youth jobs programme; the surge in arrivals in the Canaries has prompted the authorities to declare a migration emergency.",
+      "links": [
+       {
+        "source": "BBC",
+        "url": "https://www.bbc.co.uk/news/articles/c63egdj4p3wqo"
+       }
+      ]
+     }
+    },
+    {
+     "headline": "Gaza.",
+     "summary": "A five-year-old boy drowned and more than 4,900 families were displaced as heavy rain flooded 67 camps and other sites, the second such flooding in a month. De Volkskrant reported that the stabilisation force in Gaza will deploy its first 500 troops in the coming months.",
+     "links": [
+      {
+       "source": "BBC",
+       "url": "https://www.bbc.co.uk/news/articles/ckx28y0zd5ero"
+      },
+      {
+       "source": "de Volkskrant",
+       "url": "https://www.volkskrant.nl/buitenland/stabilisatiemacht-in-gaza-zet-komende-maanden-eerste-500-manschappen-in~bf49a3cc/"
+      }
+     ],
+     "background": {
+      "text": "Most of Gaza's 2.1 million people remain displaced, and 65% live in tents or makeshift shelters. Last month the UN said about 40,000 families' shelters were damaged by the winter's first heavy rain. The UN's humanitarian office says its supplies can support only about 1,500 families, and a shortage of heavy machinery, spare parts and engine oil is hampering efforts to clear floodwater; aid groups are calling for more winter supplies to be let in.",
+      "links": [
+       {
+        "source": "BBC",
+        "url": "https://www.bbc.co.uk/news/articles/ckx28y0zd5ero"
+       }
+      ]
+     }
+    }
+   ]
+  }
+ ]
+}
