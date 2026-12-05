@@ -1,0 +1,373 @@
+{
+ "date": "2026-12-05",
+ "coversFrom": "2026-12-04T08:00:00+01:00",
+ "coversTo": "2026-12-05T08:00:00+01:00",
+ "generatedAt": "2026-12-05T06:42:51+00:00",
+ "lede": "An American F-16 went down in the Strait of Hormuz, reportedly hit by a missile; its pilot was rescued. Nvidia delayed its quarterly report and its shares fell by nearly 8% after transcripts showed Jensen Huang saying \"I do not recall\" 138 times to Congress, and America unexpectedly lost 6,000 jobs in November.",
+ "sections": [
+  {
+   "key": "world",
+   "items": [
+    {
+     "headline": "Iran.",
+     "summary": "An American F-16 fighter jet went down in the Strait of Hormuz; its pilot ejected near the coast of Oman and was rescued by a US drone boat. Central Command said the cause is under investigation, though a US official told CBS the jet is believed to have been hit by a surface-to-air missile. Iran's top security official said its seven conditions for reopening the strait were non-negotiable, and Yemen's Houthis targeted Riyadh for a third night running.",
+     "links": [
+      {
+       "source": "BBC",
+       "url": "https://www.bbc.co.uk/news/articles/ck868y92xjy6o"
+      },
+      {
+       "source": "Financial Times",
+       "url": "https://www.ft.com/content/c03044cf-133c-4e95-a887-a314462cd148"
+      },
+      {
+       "source": "Al Jazeera",
+       "url": "https://www.aljazeera.com/news/liveblog/2026/12/5/iran-war-live-yemens-houthis-target-riyadh-for-third-consecutive-night"
+      }
+     ],
+     "background": {
+      "text": "The war began on 28 February, when America and Israel launched a joint attack on Iran. A preliminary deal to end it and reopen the Strait of Hormuz was reached in June but fell apart within weeks, after Iranian attacks on shipping resumed and America reinstated a naval blockade of Iranian ports. Talks on a proposal to reopen the strait if America met seven Iranian conditions, reportedly including lifting the blockade and releasing frozen Iranian assets, appear to have stalled. Over the nine months of conflict more than 80 American aircraft, including drones, have been lost or damaged, but only a few were fighter jets.",
+      "links": [
+       {
+        "source": "BBC",
+        "url": "https://www.bbc.co.uk/news/articles/ck868y92xjy6o"
+       }
+      ]
+     }
+    },
+    {
+     "headline": "Nvidia.",
+     "summary": "A transcript of a closed-door congressional hearing showed Jensen Huang, Nvidia's boss, saying \"I do not recall\" 138 times and \"I do not know\" 122 times; the committee chairmen accused him of \"willful blindness\" on national security. Nvidia said it would file its quarterly report late because of its board's investigation into Mr Huang's affair with Alice Huang and possible export-control breaches. Its shares closed nearly 8% lower, while Donald Trump defended Mr Huang and called for the hearings to end.",
+     "links": [
+      {
+       "source": "BBC",
+       "url": "https://www.bbc.co.uk/news/articles/c3zxv7r15wpno"
+      },
+      {
+       "source": "BBC",
+       "url": "https://www.bbc.co.uk/news/articles/cqgm340l8x41o"
+      },
+      {
+       "source": "Financial Times",
+       "url": "https://www.ft.com/content/5b6c122b-1b13-4d06-8f4e-b43705b68803"
+      }
+     ],
+     "background": {
+      "text": "Since 2022 America has banned the most advanced computer chips from being sent to China, fearing they could aid Beijing's military and technological capabilities. Mr Huang has admitted an affair with Alice Huang, a suspected Chinese intelligence asset who worked at Megaspeed, a company being investigated for sending Nvidia chips to China despite the restrictions. Lawmakers from both parties have pressed him this week at a televised Senate hearing and a closed-door House hearing; he says some chips were smuggled to China but blames customers, not Nvidia. He is due before the House Intelligence Committee next week.",
+      "links": [
+       {
+        "source": "BBC",
+        "url": "https://www.bbc.co.uk/news/articles/c3zxv7r15wpno"
+       },
+       {
+        "source": "BBC",
+        "url": "https://www.bbc.co.uk/news/articles/cqgm340l8x41o"
+       }
+      ]
+     }
+    },
+    {
+     "headline": "America's economy.",
+     "summary": "The economy unexpectedly shed 6,000 jobs in November, against forecasts of 90,000 new ones, though unemployment fell from 4.1% to 4%; job gains for September and October were revised down by 78,000. Markets fell on worries about AI, with the Nasdaq down 2.4%, and bitcoin dropped below $50,000.",
+     "links": [
+      {
+       "source": "BBC",
+       "url": "https://www.bbc.co.uk/news/articles/c5y4jgzp8n3mo"
+      },
+      {
+       "source": "Financial Times",
+       "url": "https://www.ft.com/content/6d88cf08-9b7b-419e-b8f9-dab49c6552ba"
+      },
+      {
+       "source": "Financial Times",
+       "url": "https://www.ft.com/content/3e510b20-6ac5-4051-878b-f6c85515e5ac"
+      }
+     ],
+     "background": {
+      "text": "The Federal Reserve holds its final meeting of the year next week and is widely expected to raise interest rates, having held them steady last month despite high inflation. Inflation is 3.7%, while average hourly earnings rose by 3% over the past 12 months, so pay is not keeping pace with prices. Analysts said the weak jobs data complicate the picture and may give some Fed members pause.",
+      "links": [
+       {
+        "source": "BBC",
+        "url": "https://www.bbc.co.uk/news/articles/c5y4jgzp8n3mo"
+       }
+      ]
+     }
+    },
+    {
+     "headline": "Cyber-security.",
+     "summary": "American officials said recent intrusions into systems used by the CIA, the FBI and the Agriculture Department appear likely to be the work of China-affiliated hackers aided by AI, the New York Times reported. The Financial Times reported that reviews found AI labs, including Anthropic and OpenAI, lack sufficient protection against sophisticated state hackers trying to steal model weights.",
+     "links": [
+      {
+       "source": "The New York Times",
+       "url": "https://www.nytimes.com/2026/12/04/us/politics/ai-china-computer-security.html"
+      },
+      {
+       "source": "Financial Times",
+       "url": "https://www.ft.com/content/a44619d4-8c3f-4443-8c36-592be4814df3"
+      }
+     ]
+    },
+    {
+     "headline": "Cuba.",
+     "summary": "A small plane dropped leaflets calling for free elections and free speech over Havana's Capitolio building; President Miguel Díaz-Canel called it \"a clear counterrevolutionary provocation\". The New York Times reported that a Canadian pilot was behind it; America's State Department denied involvement.",
+     "links": [
+      {
+       "source": "BBC",
+       "url": "https://www.bbc.co.uk/news/articles/cm894q94xy08o"
+      },
+      {
+       "source": "The New York Times",
+       "url": "https://www.nytimes.com/2026/12/04/world/americas/cuba-government-overthrow-leaflets-havana.html"
+      }
+     ],
+     "background": {
+      "text": "Relations between America and Cuba are at a historic low. The Trump administration imposed a near-total fuel blockade on the island after American troops forcibly removed Nicolás Maduro, Cuba's closest socialist ally, from power in Venezuela in January. The flight recalled February 1996, when Cuban MiG jets shot down two civilian planes of a Miami-based anti-Castro group that had dropped leaflets over Havana; four men were killed, and Raúl Castro, the former president, was indicted for murder over it earlier this year.",
+      "links": [
+       {
+        "source": "BBC",
+        "url": "https://www.bbc.co.uk/news/articles/cm894q94xy08o"
+       }
+      ]
+     }
+    },
+    {
+     "headline": "John Bolton.",
+     "summary": "Donald Trump's former national security adviser was sentenced to six months in prison for unlawfully retaining classified information, on top of an agreed $2.25m fine. Prosecutors had asked for five years.",
+     "links": [
+      {
+       "source": "BBC",
+       "url": "https://www.bbc.co.uk/news/articles/cwvg2ryy4np3o"
+      },
+      {
+       "source": "Financial Times",
+       "url": "https://www.ft.com/content/6fd7b7de-ee44-46da-959e-6ba98f758aa0"
+      }
+     ],
+     "background": {
+      "text": "Mr Bolton served as national security adviser in Mr Trump's first term until he was fired in 2019, and later became a critic. He was accused of sending diary-style notes of his time in the White House, containing top-secret information, to his wife and daughter through non-government accounts, which Iran-linked actors later hacked. He pleaded guilty in June under a deal with prosecutors and told the court he deeply regretted his actions.",
+      "links": [
+       {
+        "source": "BBC",
+        "url": "https://www.bbc.co.uk/news/articles/cwvg2ryy4np3o"
+       }
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "key": "europe",
+   "items": [
+    {
+     "headline": "Russia.",
+     "summary": "Five people were killed in an explosion at Russia's nuclear-weapons research centre in Sarov, about 370km south-east of Moscow. The centre said a powder charge self-detonated at a non-nuclear site, said the blast was not linked to a drone attack, and officials said there was no threat to people or the environment.",
+     "links": [
+      {
+       "source": "BBC",
+       "url": "https://www.bbc.co.uk/news/articles/c8zx9325q13eo"
+      },
+      {
+       "source": "The New York Times",
+       "url": "https://www.nytimes.com/2026/12/04/world/europe/russia-sarov-nuclear.html"
+      }
+     ],
+     "background": {
+      "text": "Sarov is considered the birthplace of the Soviet atomic bomb, and the centre belongs to the All-Russian Scientific Research Institute of Experimental Physics (VNIIEF), part of the state nuclear corporation Rosatom. It is a closed town with restricted access, so information is limited to official statements. The wider region had come under Ukrainian attack overnight. The UN nuclear watchdog, the IAEA, said Russia had informed it of the incident.",
+      "links": [
+       {
+        "source": "BBC",
+        "url": "https://www.bbc.co.uk/news/articles/c8zx9325q13eo"
+       }
+      ]
+     }
+    },
+    {
+     "headline": "Britain, France and Russia.",
+     "summary": "Britain and France jointly called Russia's claims about a leaked call between Andy Burnham and Emmanuel Macron \"a new low for the Kremlin\" and a \"crude attempt at disinformation\", after Moscow summoned both ambassadors. They urged Russia to stop its \"blatant stalling tactics\" over peace in Ukraine; the European Commission called the claims straight out of \"Russia's propaganda textbook\".",
+     "links": [
+      {
+       "source": "BBC",
+       "url": "https://www.bbc.co.uk/news/articles/ck987p066nllo"
+      },
+      {
+       "source": "The New York Times",
+       "url": "https://www.nytimes.com/2026/12/04/world/europe/russia-macron-burnham-disinformation.html"
+      }
+     ],
+     "background": {
+      "text": "The purported transcript first appeared in Japanese on the publishing platform Medium, posted by an account with no previous history, which has since been suspended. It claimed the two leaders agreed on 16 October that Ukraine should fight on until 2029 and that Russia should lose Kaliningrad and Crimea; there is no record of a call that day. Pro-war bloggers spread it, Russian television picked it up and the Kremlin says it has no doubts about its authenticity, arguing it makes Europe's role in any peace talks \"very difficult\".",
+      "links": [
+       {
+        "source": "BBC",
+        "url": "https://www.bbc.co.uk/news/articles/ck987p066nllo"
+       }
+      ]
+     }
+    },
+    {
+     "headline": "Christine Lagarde.",
+     "summary": "The World Economic Forum, which runs the annual Davos meeting, named the outgoing president of the European Central Bank as its new chair from March 2027. She succeeds Klaus Schwab, the forum's founder.",
+     "links": [
+      {
+       "source": "NRC",
+       "url": "https://www.nrc.nl/nieuws/2026/12/04/ecb-president-christine-lagarde-benoemd-tot-nieuwe-voorzitter-world-economic-forum-a4943079"
+      },
+      {
+       "source": "The New York Times",
+       "url": "https://www.nytimes.com/2026/12/04/business/christine-lagarde-world-economic-forum-davos.html"
+      }
+     ],
+     "background": {
+      "text": "Ms Lagarde announced in late October that she would step down early from the ECB in February. Mr Schwab left the WEF in April last year, after more than 50 years at its head, when he became the subject of an inquiry into financial misconduct. Ms Lagarde has sat on the forum's board for years; she was previously France's finance minister and head of the IMF.",
+      "links": [
+       {
+        "source": "NRC",
+        "url": "https://www.nrc.nl/nieuws/2026/12/04/ecb-president-christine-lagarde-benoemd-tot-nieuwe-voorzitter-world-economic-forum-a4943079"
+       }
+      ]
+     }
+    },
+    {
+     "headline": "Ireland.",
+     "summary": "The team excavating the site of a former mother-and-baby home in Tuam, County Galway, recovered the remains of another 21 infants in coffins, bringing the total found since July 2025 to 130.",
+     "links": [
+      {
+       "source": "BBC",
+       "url": "https://www.bbc.co.uk/news/articles/c6jrezve7yw5o"
+      }
+     ],
+     "background": {
+      "text": "The institution for unmarried mothers and their children was open from 1925 to 1961; it was owned by Galway County Council and run by the Bon Secours Sisters. It drew international attention in 2014, when a local researcher, Catherine Corless, found death certificates for 796 children and babies but no burial records. The Irish government commissioned the excavation, and relatives are being asked to give DNA samples to help identify the children. The order has apologised for burials it called \"disrespectful and unacceptable\".",
+      "links": [
+       {
+        "source": "BBC",
+        "url": "https://www.bbc.co.uk/news/articles/c6jrezve7yw5o"
+       }
+      ]
+     }
+    },
+    {
+     "headline": "The Black Sea.",
+     "summary": "Russia and Ukraine both had good harvests, but attacks on shipping are choking their food exports as commercial ships stay away from what the New York Times calls the world's deadliest waterway.",
+     "links": [
+      {
+       "source": "The New York Times",
+       "url": "https://www.nytimes.com/2026/12/04/world/europe/russia-ukraine-grain-black-sea.html"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "netherlands",
+   "items": [
+    {
+     "headline": "Box 3.",
+     "summary": "The Central Planning Bureau (CPB) said it cannot yet certify the budgetary effects of the government's revised plan for taxing wealth in box 3 because the finance ministry supplied incomplete information too late. The Senate must vote on it by the week of 15 December for it to take effect in time; the ministry sent the missing data on Thursday.",
+     "links": [
+      {
+       "source": "NRC",
+       "url": "https://www.nrc.nl/nieuws/2026/12/04/cpb-kan-effecten-box-3-plan-niet-doorrekenen-door-gebrekkige-informatie-van-financien-a4943035"
+      }
+     ],
+     "background": {
+      "text": "The revision essentially extends a tax on actual capital gains to new kinds of assets such as shares and bonds; the finance ministry says it will cost €20bn in revenue up to 2040 compared with earlier plans, only part of which Eelco Heinen, the finance minister, has covered. The plan helped trigger a cabinet crisis that the coalition barely survived, and has passed the lower house with the support of the coalition and several smaller parties. The Council of State urged a delay of at least two years because of expected problems at the tax office and banks; the government chose one. Since 2017 a tax bill has gone to parliament without CPB certification only once before.",
+      "links": [
+       {
+        "source": "NRC",
+        "url": "https://www.nrc.nl/nieuws/2026/12/04/cpb-kan-effecten-box-3-plan-niet-doorrekenen-door-gebrekkige-informatie-van-financien-a4943035"
+       }
+      ]
+     }
+    },
+    {
+     "headline": "Islamic State.",
+     "summary": "The Hague district court sentenced Ayham A., a 41-year-old Syrian living in Arkel, to 12 years in prison for a leading role in Islamic State's security service in southern Damascus. Prosecutors had demanded 17.5 years.",
+     "links": [
+      {
+       "source": "NRC",
+       "url": "https://www.nrc.nl/nieuws/2026/12/04/syrier-uit-arkel-veroordeeld-tot-12-jaar-cel-voor-leidinggevende-functie-binnen-veiligheidsdienst-van-islamitische-staat-a4943057"
+      }
+     ],
+     "background": {
+      "text": "The man applied for asylum in the Netherlands at Ter Apel in 2019 and was arrested in 2023. Around 2020 witnesses gave incriminating statements to a Syrian human-rights organisation; using witnesses, documents and FBI footage, prosecutors showed he led IS's security service at the Yarmouk refugee camp between 2013 and 2018. The judges said that service was feared even more than IS itself; it was not proven that he personally took part in executions. The court took two years off a 14-year sentence because the investigation had taken so long.",
+      "links": [
+       {
+        "source": "NRC",
+        "url": "https://www.nrc.nl/nieuws/2026/12/04/syrier-uit-arkel-veroordeeld-tot-12-jaar-cel-voor-leidinggevende-functie-binnen-veiligheidsdienst-van-islamitische-staat-a4943057"
+       }
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "key": "globalsouth",
+   "items": [
+    {
+     "headline": "Pakistan.",
+     "summary": "Insurgents attacked a vast mining project in Balochistan province and took hostages, the authorities said; security services launched a rescue operation.",
+     "links": [
+      {
+       "source": "The New York Times",
+       "url": "https://www.nytimes.com/2026/12/04/world/asia/insurgents-pakistan-balochistan-attack-mine.html"
+      }
+     ]
+    },
+    {
+     "headline": "Indonesia.",
+     "summary": "Police said at least 62 people, more than 50 of them civilians, have been killed in unrest in the Papua region, almost 40 of them in Wamena. Protests began on Tuesday after rumours that Papuan students had been killed on Sulawesi while commemorating Papua's 1961 independence declaration, which Indonesia never recognised. Separately, the president's allegation of a vast conspiracy against him, including a wiretap, has fuelled a febrile mood in Jakarta, the FT reported.",
+     "links": [
+      {
+       "source": "BBC",
+       "url": "https://www.bbc.co.uk/news/videos/c6930vzq79l3o"
+      },
+      {
+       "source": "Financial Times",
+       "url": "https://www.ft.com/content/266e9e90-5b04-42f7-bc0b-34858ab56b83"
+      }
+     ]
+    },
+    {
+     "headline": "China.",
+     "summary": "At least 26 people died after a lorry caught fire in the Jikeng tunnel near Fuding in Fujian province; most were passengers on a bus behind it. State media said the driver detached his burning trailer and drove off, and that a lorry driver has been detained.",
+     "links": [
+      {
+       "source": "BBC",
+       "url": "https://www.bbc.co.uk/news/articles/cmg46g5657e6o"
+      }
+     ]
+    },
+    {
+     "headline": "South Africa.",
+     "summary": "The country's biggest cities elected mayors after weeks of talks following last month's local elections, with ActionSA's Herman Mashaba and Nasiphi Moya chosen in Gauteng's biggest cities and the African National Congress back in power despite a poor showing. The Democratic Alliance won the most votes in Gauteng but was locked out of power in Johannesburg and Pretoria.",
+     "links": [
+      {
+       "source": "BBC",
+       "url": "https://www.bbc.co.uk/news/articles/c893rn6153qdo"
+      }
+     ],
+     "background": {
+      "text": "The ANC and the pro-business DA have governed South Africa together at national level since 2024. The DA failed to find coalition partners in Gauteng's cities despite topping the vote, raising questions about whether the two parties can keep governing together. Johannesburg has been described as \"effectively bankrupt\" and was flagged by the auditor-general, while poor basic services such as rubbish collection, water and electricity are a common complaint in South Africa's cities.",
+      "links": [
+       {
+        "source": "BBC",
+        "url": "https://www.bbc.co.uk/news/articles/c893rn6153qdo"
+       }
+      ]
+     }
+    },
+    {
+     "headline": "Sudan and the UN.",
+     "summary": "Britain is blocking the bid of Lana Nusseibeh, an Emirati diplomat, to lead the United Nations over the United Arab Emirates' role in Sudan's war, testing relations with a powerful Gulf ally, the New York Times reported.",
+     "links": [
+      {
+       "source": "The New York Times",
+       "url": "https://www.nytimes.com/2026/12/05/world/africa/sudan-emirates-rsf-un-lana-nusseibeh.html"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}
