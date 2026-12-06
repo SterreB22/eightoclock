@@ -1,0 +1,313 @@
+{
+ "date": "2026-12-06",
+ "coversFrom": "2026-12-05T08:00:00+01:00",
+ "coversTo": "2026-12-06T08:00:00+01:00",
+ "generatedAt": "2026-12-06T06:42:26+00:00",
+ "lede": "Iran said five oil tankers were hit by explosions and fires in the Strait of Hormuz as attacks on shipping off the UAE continued. In Israel, Gadi Eisenkot faces a Sunday-night deadline to form a government, and America's military carried out its first execution since 1961.",
+ "sections": [
+  {
+   "key": "world",
+   "items": [
+    {
+     "headline": "Iran.",
+     "summary": "Iran's Revolutionary Guards said five oil tankers they accused of illicitly transporting crude through \"unauthorised\" routes were struck by explosions and fires in the Strait of Hormuz; Britain's maritime agency reported several attacks on tankers off the United Arab Emirates on Friday and Saturday. American officials are investigating whether the F-16 lost in the strait on Friday was downed by friendly fire. The foreign ministers of Saudi Arabia, Iran, Turkey, Qatar, Egypt and Pakistan met in Doha and called for more diplomacy to de-escalate.",
+     "links": [
+      {
+       "source": "BBC",
+       "url": "https://www.bbc.co.uk/news/articles/ck868y92xjy6o"
+      },
+      {
+       "source": "Al Jazeera",
+       "url": "https://www.aljazeera.com/news/2026/12/5/five-oil-tankers-catch-fire-in-strait-of-hormuz-irgc-navy-says"
+      },
+      {
+       "source": "Al Jazeera",
+       "url": "https://www.aljazeera.com/news/liveblog/2026/12/6/iran-war-live-irgc-says-5-ships-on-fire-hezbollah-protests-in-beirut"
+      }
+     ],
+     "background": {
+      "text": "The war began on 28 February, when America and Israel launched a joint attack on Iran. A preliminary deal to end it and reopen the Strait of Hormuz was reached in June but fell apart within weeks after Iranian attacks on shipping resumed. Qatar's foreign-ministry spokesman said Gulf states are \"smack in the middle of a conflict\" that threatens shipping, energy and food security. Iran's foreign minister, Abbas Araghchi, said neither force nor sanctions could resolve the conflict and that negotiations were the only way forward, while warning that the American military build-up could lead to further hostilities.",
+      "links": [
+       {
+        "source": "BBC",
+        "url": "https://www.bbc.co.uk/news/articles/ck868y92xjy6o"
+       },
+       {
+        "source": "Al Jazeera",
+        "url": "https://www.aljazeera.com/news/2026/12/5/five-oil-tankers-catch-fire-in-strait-of-hormuz-irgc-navy-says"
+       }
+      ]
+     }
+    },
+    {
+     "headline": "Israel.",
+     "summary": "Gadi Eisenkot faces a deadline of Sunday night to tell the president he has formed a government. Six lawmakers left Naftali Bennett's party for Mr Eisenkot's Yashar, drawing it level with Benjamin Netanyahu's Likud at 27 seats, and ultra-Orthodox leaders met to weigh his offer on exemptions from military service.",
+     "links": [
+      {
+       "source": "Al Jazeera",
+       "url": "https://www.aljazeera.com/news/2026/12/6/israeli-ultra-orthodox-leaders-discuss-eisenkots-coalition-proposal"
+      },
+      {
+       "source": "de Volkskrant",
+       "url": "https://www.volkskrant.nl/buitenland/zes-israelische-parlementsleden-stappen-over-naar-partij-eisenkot~bf49a3cc/"
+      }
+     ],
+     "background": {
+      "text": "Mr Eisenkot's four-party \"Change Bloc\" controls 47 of the Knesset's 120 seats, short of the 61 needed for a majority. He is seeking support from United Torah Judaism, with seven seats, and the Arab-led Ra'am party, with eight; to win over the ultra-Orthodox his team has discussed freezing arrests of draft evaders and granting retroactive exemptions to men aged 26 and over, though he campaigned on universal service. If he falls short he has promised a minority \"national emergency government\", which abstentions could carry, but Mr Bennett has ruled out backing a minority government that relies on Palestinian parties. Once he notifies the president, he has a week to win a confidence vote; Mr Netanyahu is caretaker prime minister.",
+      "links": [
+       {
+        "source": "Al Jazeera",
+        "url": "https://www.aljazeera.com/news/2026/12/6/israeli-ultra-orthodox-leaders-discuss-eisenkots-coalition-proposal"
+       }
+      ]
+     }
+    },
+    {
+     "headline": "Fort Hood.",
+     "summary": "An American military firing squad executed Nidal Hasan, a former army psychiatrist who shot dead 13 unarmed military personnel at the Texas base in 2009. It was the first execution by the American armed forces since 1961; Donald Trump called it \"an act of justice\".",
+     "links": [
+      {
+       "source": "BBC",
+       "url": "https://www.bbc.co.uk/news/articles/cv8e0507432jo"
+      },
+      {
+       "source": "Financial Times",
+       "url": "https://www.ft.com/content/fe164c14-9148-4130-9ea6-9719554296f6"
+      }
+     ],
+     "background": {
+      "text": "Hasan also injured more than 30 people in the 2009 attack and was left paralysed from the chest down after being shot during it. His execution was the subject of a years-long legal battle that nearly reached the Supreme Court this week, where his lawyers unsuccessfully sought a postponement. The Trump administration had said it would livestream the execution, but the president cancelled the plan after widespread criticism. It was carried out on the base, witnessed by 55 victims and family members and two journalists chosen by the defence secretary, Pete Hegseth.",
+      "links": [
+       {
+        "source": "BBC",
+        "url": "https://www.bbc.co.uk/news/articles/cv8e0507432jo"
+       }
+      ]
+     }
+    },
+    {
+     "headline": "China.",
+     "summary": "China has tested a space-based weapon, an American official told the New York Times. Military experts said the test is a warning that space may rapidly become weaponised and that America must invest to protect an advantage it has long held.",
+     "links": [
+      {
+       "source": "The New York Times",
+       "url": "https://www.nytimes.com/2026/12/05/us/politics/china-tested-space-based-weapon.html"
+      }
+     ]
+    },
+    {
+     "headline": "Markets.",
+     "summary": "Bitcoin fell below $42,000 on fears that AI could crack its security, the Financial Times reported. The dollar has reached its strongest level against a basket of peers since March 2025, after a surge of nearly 10%.",
+     "links": [
+      {
+       "source": "Financial Times",
+       "url": "https://www.ft.com/content/3e510b20-6ac5-4051-878b-f6c85515e5ac"
+      },
+      {
+       "source": "Financial Times",
+       "url": "https://www.ft.com/content/207ea02a-e716-417e-b04a-4e5a3d66e094"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "europe",
+   "items": [
+    {
+     "headline": "Britain's spies.",
+     "summary": "The head of MI6 warned that global conflicts are merging, making them harder to end, and singled out Russia and Iran as the most acute threats to peace. She said Britain and its allies should prepare for Moscow to intensify its use of AI for \"cognitive warfare\" to sow division.",
+     "links": [
+      {
+       "source": "The New York Times",
+       "url": "https://www.nytimes.com/2026/12/05/world/europe/mi6-chief-russia-iran-conflicts.html"
+      },
+      {
+       "source": "Financial Times",
+       "url": "https://www.ft.com/content/36fc68fb-4170-4901-a3bd-0bdb3a97143a"
+      }
+     ]
+    },
+    {
+     "headline": "Ukraine.",
+     "summary": "American intelligence believes Vladimir Putin will consider ending the war in Ukraine only in the spring, de Volkskrant reported.",
+     "links": [
+      {
+       "source": "de Volkskrant",
+       "url": "https://www.volkskrant.nl/buitenland/geheime-dienst-vs-poetin-overweegt-pas-in-voorjaar-einde-oorlog-in-oekraine~b1338fef6/"
+      }
+     ]
+    },
+    {
+     "headline": "France and Italy.",
+     "summary": "Le Pen, the far-right frontrunner in France's presidential race, is to meet Italy's prime minister in a surprise rapprochement as the two seek common ground amid a rising conservative tide in Europe, the FT reported.",
+     "links": [
+      {
+       "source": "Financial Times",
+       "url": "https://www.ft.com/content/382ba688-d94d-43c1-8c42-871618a28b8f"
+      }
+     ]
+    },
+    {
+     "headline": "Germany.",
+     "summary": "Workers at Mercedes agreed to longer hours to avoid the closure of German plants; the carmaker will invest €7bn in its vehicle-assembly and component facilities.",
+     "links": [
+      {
+       "source": "Financial Times",
+       "url": "https://www.ft.com/content/3472604a-9cec-4ad8-88f4-2fc7cb02e45a"
+      }
+     ]
+    },
+    {
+     "headline": "Greece.",
+     "summary": "Greece took its tax portal offline for nearly three hours on Saturday as it responded to a cyber-attack on the government's core digital systems. Officials have not said who was behind it; there is no indication so far that sensitive personal data were exposed.",
+     "links": [
+      {
+       "source": "BBC",
+       "url": "https://www.bbc.co.uk/news/articles/c615ex72kw9ko"
+      }
+     ],
+     "background": {
+      "text": "Greece's digital-governance ministry said on Friday that its systems had been targeted; the attack was detected on Thursday or Friday, but the hackers reportedly got in a few days earlier. Greek media reported that authorities were investigating a possible link to North Korea, though several outlets said officials had dismissed this for lack of evidence. The tax portal holds a large volume of sensitive data and is connected to other state services. Cyber-attacks on government institutions have become more common as AI makes it easier to find and exploit weaknesses, and a Greek researcher described them as increasingly part of hybrid warfare.",
+      "links": [
+       {
+        "source": "BBC",
+        "url": "https://www.bbc.co.uk/news/articles/c615ex72kw9ko"
+       }
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "key": "netherlands",
+   "items": [
+    {
+     "headline": "'t Harde fire.",
+     "summary": "The defence ministry admitted making a \"wrong judgement\" by not classifying as fire-hazardous the explosives exercise that set off a 500-hectare wildfire on the army range at 't Harde in April. Omroep Gelderland had found that drought readings were so high that the ministry's own protocol pointed to cancelling it; the rules have since been tightened.",
+     "links": [
+      {
+       "source": "NRC",
+       "url": "https://www.nrc.nl/nieuws/2026/12/05/defensie-had-reden-om-oefening-die-tot-grote-natuurbrand-leidde-bij-t-harde-te-schrappen-a4943095"
+      }
+     ],
+     "background": {
+      "text": "The fire started in late April on a military firing range on the Veluwe during an exercise with explosives; the Royal Marechaussee concluded that red-hot particles were probably flung out of a blast pit. Firefighters from France, Germany and Belgium helped, because several wildfires were burning in the Netherlands at the time, and putting it out took days. The ministry uses a dryness indicator, the M8 value, above 75 of which the risk of wildfire is very high; in the days before the fire it was consistently above 75, peaking at 118. The ministry says a high value does not automatically mean an exercise is cancelled and that the protocols were followed but proved inadequate.",
+      "links": [
+       {
+        "source": "NRC",
+        "url": "https://www.nrc.nl/nieuws/2026/12/05/defensie-had-reden-om-oefening-die-tot-grote-natuurbrand-leidde-bij-t-harde-te-schrappen-a4943095"
+       }
+      ]
+     }
+    },
+    {
+     "headline": "Margriet de Moor.",
+     "summary": "The novelist Margriet de Moor died on Friday evening aged 85. She wrote 11 novels and won the AKO Literatuurprijs in 1992 for her first, \"Eerst grijs dan wit dan blauw\".",
+     "links": [
+      {
+       "source": "NRC",
+       "url": "https://www.nrc.nl/nieuws/2026/12/05/als-iets-het-zeer-gevarieerde-oeuvre-van-margriet-de-moor-bijeenhoudt-dan-is-het-de-kunst-a4933808"
+      },
+      {
+       "source": "de Volkskrant",
+       "url": "https://www.volkskrant.nl/boeken/margriet-de-moor-1941-2026-vertegenwoordigde-een-unieke-sensitieve-stem-in-de-literatuur~b55f6611/"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "globalsouth",
+   "items": [
+    {
+     "headline": "Pakistan.",
+     "summary": "Eight people, including an Australian and two South Africans, were killed in a militant attack on the Reko Diq copper and gold mine in Balochistan; seven attackers died in a rescue operation. The Balochistan Liberation Front claimed responsibility, Pakistan accused India of sponsoring it, which Delhi denied, and Barrick, the mine's co-owner, suspended operations.",
+     "links": [
+      {
+       "source": "BBC",
+       "url": "https://www.bbc.co.uk/news/articles/cm782xw1dw56o"
+      },
+      {
+       "source": "The New York Times",
+       "url": "https://www.nytimes.com/2026/12/04/world/asia/insurgents-pakistan-balochistan-attack-mine.html"
+      },
+      {
+       "source": "Financial Times",
+       "url": "https://www.ft.com/content/2d32b66d-ec05-412c-a666-484a6e927b98"
+      }
+     ],
+     "background": {
+      "text": "Balochistan, in western Pakistan near the borders with Iran and Afghanistan, is prone to separatist violence. The Balochistan Liberation Army, the largest armed separatist group and banned as a terrorist group in Pakistan, Britain and America, and other rebel groups have waged a decades-long insurgency, often attacking police stations, railways and highways. Exploitation of the province's resources has been a major catalyst: many Baloch accuse the national government of profiting from them while neglecting the region's development. Reko Diq, co-owned by Barrick and the Pakistani government, is one of the largest underdeveloped copper and gold sites.",
+      "links": [
+       {
+        "source": "BBC",
+        "url": "https://www.bbc.co.uk/news/articles/cm782xw1dw56o"
+       }
+      ]
+     }
+    },
+    {
+     "headline": "Lebanon.",
+     "summary": "Naim Qassem, Hezbollah's leader, said the group was launching an indefinite political campaign to defend its existence but did not want to confront the army or start a civil war. It followed four days of protests in Beirut by Hezbollah supporters, in which more than 80 soldiers and security personnel were injured in clashes.",
+     "links": [
+      {
+       "source": "BBC",
+       "url": "https://www.bbc.co.uk/news/articles/cklyezl0e366o"
+      },
+      {
+       "source": "The New York Times",
+       "url": "https://www.nytimes.com/2026/12/05/world/middleeast/hezbollah-qassem-lebanon-protests.html"
+      },
+      {
+       "source": "Al Jazeera",
+       "url": "https://www.aljazeera.com/video/newsfeed/2026/12/6/aje-onl-nf_grenade-injures-lebanese-security-forces-hezbollah-051226"
+      }
+     ],
+     "background": {
+      "text": "The protests were triggered by the government's decision to send 13 people to trial for smuggling explosives. Lebanon's government banned Hezbollah from military activity in March, shortly after the group fired at Israel two days into the US-Israeli war with Iran, prompting Israeli air strikes and renewed ground assaults in southern Lebanon. A US-brokered ceasefire has sharply reduced hostilities, but Israel occupies a strip of southern Lebanon and has conditioned its withdrawal on Hezbollah's disarmament. The authorities have vowed to disarm the group, which refuses to give up its weapons.",
+      "links": [
+       {
+        "source": "BBC",
+        "url": "https://www.bbc.co.uk/news/articles/cklyezl0e366o"
+       }
+      ]
+     }
+    },
+    {
+     "headline": "India.",
+     "summary": "After Parliament passed a constitutional amendment linked to the redrawing of constituencies and reserved seats for women, the bill went to state legislatures, at least 14 of which must ratify it before it goes to the president. Bihar plans to ratify it on Monday and Assam's cabinet has approved it.",
+     "links": [
+      {
+       "source": "The Times of India",
+       "url": "https://timesofindia.indiatimes.com/india/delimitation-bills-next-hurdle-14-states-must-ratify-it-before-it-reaches-president/articleshow/136491904.cms"
+      },
+      {
+       "source": "The Times of India",
+       "url": "https://timesofindia.indiatimes.com/india/states-scramble-to-be-first-to-ratify-delimitation-women-quota-bill/articleshow/136488985.cms"
+      }
+     ],
+     "background": {
+      "text": "The Constitution (132nd Amendment) Bill is part of a three-bill package on delimitation and women's reservation; the Lok Sabha passed it on 1 December and the Rajya Sabha on 3 December. Under Article 368 it needs ratification by at least half of India's 28 states. The BJP-led alliance governs 20 states, more than enough, but each legislature must pass its own resolution. The other two bills in the package need only the president's assent.",
+      "links": [
+       {
+        "source": "The Times of India",
+        "url": "https://timesofindia.indiatimes.com/india/delimitation-bills-next-hurdle-14-states-must-ratify-it-before-it-reaches-president/articleshow/136491904.cms"
+       }
+      ]
+     }
+    },
+    {
+     "headline": "Venezuela.",
+     "summary": "Government supporters pelted the motorcade of Ms Machado, the formerly exiled opposition leader, with stones and threw projectiles inside a church as she pushes for elections, the Financial Times reported.",
+     "links": [
+      {
+       "source": "Financial Times",
+       "url": "https://www.ft.com/content/3dd918ca-96f1-411c-82fb-02266c68574c"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}
