@@ -1,0 +1,393 @@
+{
+ "date": "2026-12-08",
+ "coversFrom": "2026-12-07T08:00:00+01:00",
+ "coversTo": "2026-12-08T08:00:00+01:00",
+ "generatedAt": "2026-12-08T06:42:34+00:00",
+ "lede": "The Pentagon has drafted plans to halt support for Ukraine and pull some troops out of Europe if America's government shuts down on Friday. In Germany, the AfD could win its first state premiership today in Saxony-Anhalt.",
+ "sections": [
+  {
+   "key": "world",
+   "items": [
+    {
+     "headline": "America.",
+     "summary": "Pete Hegseth, the defence secretary, has drafted a directive to suspend \"all activities in support of Ukraine\" by US European Command and begin redeploying some American troops from Europe if the federal government shuts down. Funding runs out on Friday; Donald Trump threatened on Truth Social to move troops from Asia, Europe and Africa and stop foreign aid, including to Ukraine, if Democrats \"force a Shutdown\".",
+     "links": [
+      {
+       "source": "BBC",
+       "url": "https://www.bbc.co.uk/news/articles/cmn503dlkgezo"
+      },
+      {
+       "source": "Financial Times",
+       "url": "https://www.ft.com/content/b0d9f9c6-db6e-4fe2-9c12-2397f9d3859a"
+      }
+     ],
+     "background": {
+      "text": "Republicans control both chambers of Congress but need Democratic votes to pass a funding bill, and Democrats take control of Congress in January after sweeping the midterms. The deadline is 11 December; without a deal, federal agencies and programmes would shut at least temporarily, though active-duty troops would keep working. Mr Trump has presided over the three longest shutdowns in American history, including last year's 43-day shutdown. America reportedly has some 80,000 to 100,000 military personnel in Europe, and the administration has been trying to draw down troops there under a \"Nato 3.0\" vision. It is unclear whether a redeployment would breach agreements with other countries.",
+      "links": [
+       {
+        "source": "BBC",
+        "url": "https://www.bbc.co.uk/news/articles/cmn503dlkgezo"
+       }
+      ]
+     }
+    },
+    {
+     "headline": "Iran.",
+     "summary": "Donald Trump said Tehran has \"no oil\" and that America does not \"need to deal with Iran anymore\". Iran's foreign minister, Abbas Araghchi, called for a deal that \"ensures real peace\" and warned that his country is \"more prepared than ever to fight back hard\".",
+     "links": [
+      {
+       "source": "Al Jazeera",
+       "url": "https://www.aljazeera.com/news/liveblog/2026/12/8/iran-war-live-tehran-wants-real-peace-deal-missile-downed-over-riyadh"
+      }
+     ]
+    },
+    {
+     "headline": "Israel.",
+     "summary": "Gadi Eisenkot's minority \"emergency government\" must win a confidence vote in the Knesset within a week. His coalition of Yashar, Yisrael Beiteinu, the Democrats and Yesh Atid holds only 47 of 120 seats, so it will need outside support, probably in part from Arab-led parties; some members of the ultra-Orthodox United Torah Judaism have said they will vote against it.",
+     "links": [
+      {
+       "source": "BBC",
+       "url": "https://www.bbc.co.uk/news/articles/c6n839em4570o"
+      },
+      {
+       "source": "The New York Times",
+       "url": "https://www.nytimes.com/2026/12/07/world/middleeast/israel-eisenkot-netanyahu-government-knesset.html"
+      },
+      {
+       "source": "The Economist",
+       "url": "https://www.economist.com/middle-east-and-africa/2026/12/07/gadi-eisenkots-bid-to-form-israels-government-is-a-gamble"
+      }
+     ],
+     "background": {
+      "text": "Mr Eisenkot has spent the month since Israel's inconclusive election trying to build a government to replace Benjamin Netanyahu's coalition of right-wing nationalist, far-right and religious parties. His coalition spans the hawkish Avigdor Lieberman and the left-leaning Yair Golan, who wants a comprehensive peace agreement with the Palestinians. Naftali Bennett quit the coalition last week, but his party's members chose to stay with Mr Eisenkot. Mr Netanyahu has attacked reliance on Arab-led parties as a threat to national security and has pushed for a unity government with his Likud party. Some of Mr Eisenkot's supporters fear ultra-Orthodox demands could contradict his election promise to end their exemptions from military service.",
+      "links": [
+       {
+        "source": "BBC",
+        "url": "https://www.bbc.co.uk/news/articles/c6n839em4570o"
+       }
+      ]
+     }
+    },
+    {
+     "headline": "China.",
+     "summary": "China's exports jumped by a third despite pushback from the EU and America, the Financial Times reported. The paper also reported that Chinese smugglers are rerouting AI chips through Europe after an American crackdown on illegal trading through South-East Asia.",
+     "links": [
+      {
+       "source": "Financial Times",
+       "url": "https://www.ft.com/content/dbbc1e78-b791-4429-8cbd-2392ef296cce"
+      },
+      {
+       "source": "Financial Times",
+       "url": "https://www.ft.com/content/e743600e-c23c-4e10-960b-421d689f8fa0"
+      }
+     ]
+    },
+    {
+     "headline": "Business.",
+     "summary": "Tesla and SpaceX, both led by Elon Musk, ended merger talks after failing to agree terms, including valuation; Tesla's shares fell by 11.8%. Nvidia's shares fell by nearly 6% after it said its quarterly filing would be delayed by \"material weaknesses\" in internal controls linked to the affair of its boss, Jensen Huang, and other policy violations.",
+     "links": [
+      {
+       "source": "BBC",
+       "url": "https://www.bbc.co.uk/news/articles/cmq5v9qpz638o"
+      },
+      {
+       "source": "Financial Times",
+       "url": "https://www.ft.com/content/36fc136a-ca82-4311-8d62-460aac911a27"
+      },
+      {
+       "source": "BBC",
+       "url": "https://www.bbc.co.uk/news/articles/cmvg2ljp9lrdo"
+      }
+     ],
+     "background": {
+      "text": "Mr Musk said in October that the two firms had set up special committees to explore a tie-up, each company being worth more than $1 trillion; he no longer has a controlling stake in Tesla. Last week Mr Huang faced congressional questioning over his affair with Alice Huang, a former executive at the Singaporean data-centre firm Megaspeed with alleged connections to Chinese intelligence, and over what he knew about Nvidia chips being smuggled into China. Nvidia said it is also re-evaluating certain shipments of controlled products in Taiwan for compliance with American rules. Mr Huang returns to Capitol Hill on Thursday for a closed-door hearing with the House Intelligence Committee.",
+      "links": [
+       {
+        "source": "BBC",
+        "url": "https://www.bbc.co.uk/news/articles/cmq5v9qpz638o"
+       },
+       {
+        "source": "BBC",
+        "url": "https://www.bbc.co.uk/news/articles/cmvg2ljp9lrdo"
+       }
+      ]
+     }
+    },
+    {
+     "headline": "Australia.",
+     "summary": "Police in Sydney arrested a 40-year-old accountant accused of spying for China's Ministry of State Security, including hiring a private investigator to surveil Ted Hui, an exiled Hong Kong pro-democracy activist living in Adelaide. He is expected to be charged with foreign interference.",
+     "links": [
+      {
+       "source": "BBC",
+       "url": "https://www.bbc.co.uk/news/articles/c6qx5ln2prvno"
+      },
+      {
+       "source": "Financial Times",
+       "url": "https://www.ft.com/content/a13fc887-7967-4f2e-811c-d799fdd78d6e"
+      },
+      {
+       "source": "The New York Times",
+       "url": "https://www.nytimes.com/2026/12/07/world/asia/australia-china-spy-arrest.html"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "europe",
+   "items": [
+    {
+     "headline": "Germany.",
+     "summary": "Lawmakers in Saxony-Anhalt meet on Tuesday to elect a state premier, and the AfD's Ulrich Siegmund could become the party's first ever head of a state government. The AfD is three seats short of a majority, and other parties have struggled to unite behind a rival candidate.",
+     "links": [
+      {
+       "source": "BBC",
+       "url": "https://www.bbc.co.uk/news/articles/cj5y177legd0o"
+      },
+      {
+       "source": "The New York Times",
+       "url": "https://www.nytimes.com/2026/12/08/world/europe/germany-afd-saxony-anhalt.html"
+      },
+      {
+       "source": "de Volkskrant",
+       "url": "https://www.volkskrant.nl/buitenland/krijgt-saksen-anhalt-een-extremistische-premier-afd-er-ulrich-siegmund-heeft-de-beste-kaarten-in-politiek-pokerspel~b2817787/"
+      }
+     ],
+     "background": {
+      "text": "The AfD won nearly 44% of the vote in September's state election, giving it 39 of 83 seats; CDU, SPD, Die Linke and the Greens together also hold 39. The AfD needs at least three votes from other lawmakers in the first two rounds, which require an absolute majority; a third round needs only a simple majority. The key question is whether any members of Chancellor Friedrich Merz's CDU break the \"firewall\" against working with the far right in the secret ballot; the BSW, with five seats, is the only party openly willing to co-operate with the AfD. Domestic intelligence classes the AfD in Saxony-Anhalt as right-wing extremist, which the party calls a smear.",
+      "links": [
+       {
+        "source": "BBC",
+        "url": "https://www.bbc.co.uk/news/articles/cj5y177legd0o"
+       },
+       {
+        "source": "NRC",
+        "url": "https://www.nrc.nl/nieuws/2026/12/07/de-duitse-deelstaat-saksen-anhalt-heeft-vanaf-dinsdag-mogelijk-een-extreemrechtse-minister-president-en-regering-a4943169"
+       }
+      ]
+     }
+    },
+    {
+     "headline": "Ukraine.",
+     "summary": "Britain will deliver a new package of long-range Storm Shadow missiles to Ukraine next month, Andy Burnham, the prime minister, announced after talks with Volodymyr Zelensky in Downing Street. The Netherlands is giving Ukraine an extra 350m, de Volkskrant reported.",
+     "links": [
+      {
+       "source": "BBC",
+       "url": "https://www.bbc.co.uk/news/articles/cwm2m90e470zo"
+      },
+      {
+       "source": "de Volkskrant",
+       "url": "https://www.volkskrant.nl/buitenland/nederland-doneert-350-miljoen-extra-aan-oekraine~b6fb5c65/"
+      }
+     ],
+     "background": {
+      "text": "Britain has supplied Storm Shadow missiles to Ukraine since 2023, and they and the French version, Scalp, have been used to hit military targets inside Russia. In August Mr Burnham agreed to hand over blueprints for British-made Scalp components so that Ukraine can produce the weapon itself. The visit followed Mr Zelensky's warning that Russia would try to destroy Britain's financial system through hybrid attacks, and accusations by the head of MI6 that Moscow is behind sabotage, assassinations and cyber-attacks across Europe. Britain's defence secretary called the package a \"direct response to Putin's attempts to divide and deter Ukraine's allies\".",
+      "links": [
+       {
+        "source": "BBC",
+        "url": "https://www.bbc.co.uk/news/articles/cwm2m90e470zo"
+       }
+      ]
+     }
+    },
+    {
+     "headline": "Britain.",
+     "summary": "MPs backed, by 397 votes to 116, a bill letting ministers adopt swathes of EU law to deliver the prime minister's deals with the EU on food standards and carbon trading; the Conservatives called it a \"Trojan horse\". The government said its ban on social media for under-16s will take effect on 26 May.",
+     "links": [
+      {
+       "source": "BBC",
+       "url": "https://www.bbc.co.uk/news/articles/cm5y1l8zz77zo"
+      },
+      {
+       "source": "BBC",
+       "url": "https://www.bbc.co.uk/news/articles/ckn90qz0e4lyo"
+      }
+     ],
+     "background": {
+      "text": "The deals unveiled last month would realign Britain with EU food standards, to cut the red tape that has hampered food trade since Brexit, and relink it to the EU's carbon trading regime. The bill would let ministers incorporate new EU laws in these areas without a full vote each time. The Conservatives and Reform UK have vowed to overturn the law and the agreements if they win power. The social media ban is expected to cover platforms such as YouTube, X, Facebook, Instagram, Snapchat and TikTok, while messaging, music and educational apps are excluded.",
+      "links": [
+       {
+        "source": "BBC",
+        "url": "https://www.bbc.co.uk/news/articles/cm5y1l8zz77zo"
+       },
+       {
+        "source": "BBC",
+        "url": "https://www.bbc.co.uk/news/articles/ckn90qz0e4lyo"
+       }
+      ]
+     }
+    },
+    {
+     "headline": "Spain.",
+     "summary": "Alberto Núñez Feijóo, set to become prime minister, will inherit a slowing economy and a mountain of debt and will struggle to reconcile his and Vox's campaign pledges on immigration, tax cuts and pensions, the Financial Times reported.",
+     "links": [
+      {
+       "source": "Financial Times",
+       "url": "https://www.ft.com/content/4cdc9af6-df12-417f-abdc-12ebc7529382"
+      }
+     ]
+    },
+    {
+     "headline": "EU.",
+     "summary": "The EU is loosening merger rules for big companies so that they can compete with China and America, de Volkskrant reported. Europe's clothing industry faces a \"silent crisis\" as high American tariffs divert cheap Chinese goods to Europe, the industry group Euratex claims, according to the Financial Times.",
+     "links": [
+      {
+       "source": "de Volkskrant",
+       "url": "https://www.volkskrant.nl/economie/eu-versoepelt-fusieregels-voor-grote-bedrijven-om-te-kunnen-concurreren-met-china-en-de-vs~ba9d764d/"
+      },
+      {
+       "source": "Financial Times",
+       "url": "https://www.ft.com/content/6375f95a-718e-429b-a18d-7a5ad1667231"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "netherlands",
+   "items": [
+    {
+     "headline": "Party bans.",
+     "summary": "The Tweede Kamer debated the bill on political parties, which would allow a party to be banned if it seeks to \"undermine or abolish\" the democratic rule of law. An amendment from D66 and Pro would require parties to have members and be internally democratic; the PVV, which has no members apart from Geert Wilders and a supporting foundation, called it a \"political reckoning\", and it is unclear whether it has a majority.",
+     "links": [
+      {
+       "source": "NRC",
+       "url": "https://www.nrc.nl/nieuws/2026/12/07/fel-debat-in-tweede-kamer-over-wetsvoorstel-over-mogelijk-partijverbod-een-paardenmiddel-en-ultimum-remedium-a4943265"
+      },
+      {
+       "source": "de Volkskrant",
+       "url": "https://www.volkskrant.nl/politiek/tweede-kamer-kijkt-nog-erg-moeilijk-bij-verbod-en-ledenplicht-politieke-partijen~b29ac471/"
+      }
+     ],
+     "background": {
+      "text": "The bill was presented in 2019 by the Rutte III cabinet and also sets rules on party finances, such as disclosing donations. It became topical again last month after a Zembla documentary showed that some members of JFVD, the youth wing of Forum voor Democratie, were involved in far-right fight clubs; six members were expelled. FVD and the PVV call the bill a \"blank cheque\" for a party ban. All parties except the PVV support democratically organised parties, but most see a ban as a drastic step.",
+      "links": [
+       {
+        "source": "NRC",
+        "url": "https://www.nrc.nl/nieuws/2026/12/07/fel-debat-in-tweede-kamer-over-wetsvoorstel-over-mogelijk-partijverbod-een-paardenmiddel-en-ultimum-remedium-a4943265"
+       }
+      ]
+     }
+    },
+    {
+     "headline": "Mona Keijzer.",
+     "summary": "The former deputy prime minister launched a new social-conservative party, Vooruit CVN (Conservatief Vrij Nederland), which will contest the provincial elections in all twelve provinces in March. It promises affordable homes through deregulation, less migration and a smaller state.",
+     "links": [
+      {
+       "source": "NRC",
+       "url": "https://www.nrc.nl/nieuws/2026/12/07/een-partijnaam-en-bekende-rechtse-standpunten-heeft-mona-keijzer-nu-de-rest-is-nog-afwachten-a4943129"
+      },
+      {
+       "source": "de Volkskrant",
+       "url": "https://www.volkskrant.nl/politiek/met-vooruit-cvn-wil-keijzer-meedoen-aan-provinciale-statenverkiezingen~bb97bcb0/"
+      }
+     ],
+     "background": {
+      "text": "Ms Keijzer left BBB after Henk Vermeer succeeded Caroline van der Plas as parliamentary leader, a post she had expected for herself. Former BBB politicians Gijs Tuinman and Claudia van Zanten attended the launch. The provincial councillors elected in March choose the Eerste Kamer in May, but she has not yet named a lead candidate for the Senate. Five parties are already active to the right of the VVD.",
+      "links": [
+       {
+        "source": "NRC",
+        "url": "https://www.nrc.nl/nieuws/2026/12/07/een-partijnaam-en-bekende-rechtse-standpunten-heeft-mona-keijzer-nu-de-rest-is-nog-afwachten-a4943129"
+       }
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "key": "globalsouth",
+   "items": [
+    {
+     "headline": "Lebanon.",
+     "summary": "Hezbollah supporters burned tyres and blocked roads in central Beirut and the highway to the airport on a seventh day of protests against the government's moves to curb the group. More than 115 soldiers and police officers have been injured; the prime minister, Nawaf Salam, said the government will not back down.",
+     "links": [
+      {
+       "source": "Al Jazeera",
+       "url": "https://www.aljazeera.com/news/2026/12/7/hezbollah-supporters-block-roads-burn-tyres-as-protests-in-lebanon-persist"
+      }
+     ],
+     "background": {
+      "text": "The protests began after the cabinet referred a case involving seized explosives, which Hezbollah says were meant for use against Israeli forces in southern Lebanon, to the Judicial Council, the highest court for crimes against the state. The government banned Hezbollah's military activities in March, after the group fired missiles at Israel two days after America and Israel attacked Iran, drawing Lebanon into the regional war. Israeli forces occupy an estimated 6% of Lebanese territory and say they will not withdraw until Hezbollah disarms, as a US-backed framework agreement from June also demands. Hezbollah refuses to give up its weapons.",
+      "links": [
+       {
+        "source": "Al Jazeera",
+        "url": "https://www.aljazeera.com/news/2026/12/7/hezbollah-supporters-block-roads-burn-tyres-as-protests-in-lebanon-persist"
+       }
+      ]
+     }
+    },
+    {
+     "headline": "India.",
+     "summary": "Bihar, Assam, Manipur, Madhya Pradesh and Andhra Pradesh became the first states to ratify a constitutional amendment expanding legislative seats by 50% and reserving 33% of them for women. At least 14 state assemblies must approve it before it goes to the president.",
+     "links": [
+      {
+       "source": "The Times of India",
+       "url": "https://timesofindia.indiatimes.com/india/bihar-edges-out-assam-to-be-first-state-to-ratify-delimitation-bill/articleshow/136541305.cms"
+      }
+     ],
+     "background": {
+      "text": "Parliament passed the delimitation and women's reservation bills with a two-thirds majority. Opposition parties back reservation for women but challenge the seat expansion, saying it could disadvantage smaller states, particularly in the North-East. Asaduddin Owaisi's AIMIM abstained, arguing that redrawing constituencies could make it harder for Muslim candidates to win.",
+      "links": [
+       {
+        "source": "The Times of India",
+        "url": "https://timesofindia.indiatimes.com/india/bihar-edges-out-assam-to-be-first-state-to-ratify-delimitation-bill/articleshow/136541305.cms"
+       },
+       {
+        "source": "The Times of India",
+        "url": "https://timesofindia.indiatimes.com/india/razia-gundo-mein-phas-gayi-owaisi-explains-why-aimim-abstained-from-delimitation-vote/articleshow/136546653.cms"
+       }
+      ]
+     }
+    },
+    {
+     "headline": "Nigeria.",
+     "summary": "The World Health Organization declared Nigeria free of Ebola after a 42-day monitoring period with no further infections. Its only case was a Ugandan woman who arrived in Abuja in October and was evacuated to Switzerland.",
+     "links": [
+      {
+       "source": "BBC",
+       "url": "https://www.bbc.co.uk/news/articles/c8e39dwndrelo"
+      }
+     ],
+     "background": {
+      "text": "The case was linked to an outbreak of the Bundibugyo strain that began in Congo in May, and was the first linked case in West Africa. The outbreak has also affected Kenya and Uganda; Uganda has declared itself Ebola-free and Kenya is expected to by the end of December. Nigerian authorities traced 62 contacts, none of whom became infected. Nigeria's previous outbreak, in 2014, caused 20 cases and eight deaths.",
+      "links": [
+       {
+        "source": "BBC",
+        "url": "https://www.bbc.co.uk/news/articles/c8e39dwndrelo"
+       }
+      ]
+     }
+    },
+    {
+     "headline": "Senegal.",
+     "summary": "Hundreds marched in Dakar demanding easier access to EU visas, days after a boat carrying 395 migrants sank off Mauritania; 224 are believed to have died.",
+     "links": [
+      {
+       "source": "BBC",
+       "url": "https://www.bbc.co.uk/news/articles/crly59jz31y0o"
+      }
+     ],
+     "background": {
+      "text": "Protesters say repeated visa refusals leave people little choice but to risk dangerous sea routes to Europe. A short-stay Schengen visa costs $90, close to a month's minimum wage in Senegal, and is not refunded if the application fails. The EU's refusal rate for Senegalese applicants rose from 46.8% to 51.9% in 2025, while the overall rate fell slightly to 14.6%.",
+      "links": [
+       {
+        "source": "BBC",
+        "url": "https://www.bbc.co.uk/news/articles/crly59jz31y0o"
+       }
+      ]
+     }
+    },
+    {
+     "headline": "Venezuela.",
+     "summary": "An attack on striking miners came only days after the opposition leader was ambushed by government supporters at a Mass, testing claims of a new era in Venezuela, The New York Times reported.",
+     "links": [
+      {
+       "source": "The New York Times",
+       "url": "https://www.nytimes.com/2026/12/07/world/americas/venezuela-human-rights.html"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}
