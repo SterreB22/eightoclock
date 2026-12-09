@@ -1,0 +1,337 @@
+{
+ "date": "2026-12-09",
+ "coversFrom": "2026-12-08T08:00:00+01:00",
+ "coversTo": "2026-12-09T08:00:00+01:00",
+ "generatedAt": "2026-12-09T06:42:05+00:00",
+ "lede": "The far right has taken power in a German state for the first time since the second world war: the AfD's Ulrich Siegmund was elected premier of Saxony-Anhalt with help from at least five lawmakers outside his party. In Riyadh, a Houthi missile hit the Kingdom Tower, injuring 13 people.",
+ "sections": [
+  {
+   "key": "world",
+   "items": [
+    {
+     "headline": "Saudi Arabia.",
+     "summary": "Yemen's Houthis fired missiles at Riyadh, and one hit the Kingdom Tower, injuring seven Saudis and six foreign residents, according to Saudi authorities. The Houthis had called the tower a \"legitimate target\" and urged its evacuation the day before.",
+     "links": [
+      {
+       "source": "Al Jazeera",
+       "url": "https://www.aljazeera.com/news/2026/12/9/houthi-strike-on-riyadhs-kingdom-tower-injures-13-damages-site"
+      },
+      {
+       "source": "The New York Times",
+       "url": "https://www.nytimes.com/2026/12/08/world/middleeast/saudi-arabia-kingdom-tower-houthis.html"
+      },
+      {
+       "source": "Financial Times",
+       "url": "https://www.ft.com/content/298561c9-fad6-4261-b1d1-c019af1936fc"
+      }
+     ],
+     "background": {
+      "text": "Fighting between the Houthis and Yemen's Saudi-backed, internationally recognised government resumed over the summer, and Houthi attacks on high-profile sites in Riyadh have escalated since. A Houthi drone caused minor damage to the Faisaliah Tower on Sunday, and in November attacks targeted the Public Investment Fund tower and an Aramco building. The Saudi-led coalition said its air defences intercepted two ballistic missiles fired at Riyadh in the latest attack. The Kingdom Tower is the sixth-tallest tower in Saudi Arabia.",
+      "links": [
+       {
+        "source": "Al Jazeera",
+        "url": "https://www.aljazeera.com/news/2026/12/9/houthi-strike-on-riyadhs-kingdom-tower-injures-13-damages-site"
+       }
+      ]
+     }
+    },
+    {
+     "headline": "Iran.",
+     "summary": "America imposed new sanctions on a shipping network accused of helping Iran export hundreds of millions of dollars' worth of oil, targeting two tankers and people and firms in Europe, the Middle East and Asia. Scott Bessent, the treasury secretary, said the next 100 days of the campaign would be \"a reckoning\" and that Iran's GDP was expected to shrink by 25% in the year to March 2027.",
+     "links": [
+      {
+       "source": "Al Jazeera",
+       "url": "https://www.aljazeera.com/news/2026/12/9/an-economic-reckoning-us-treasurys-bessent-announces-new-iran-sanctions"
+      }
+     ],
+     "background": {
+      "text": "Since the American-Israeli war against Iran began in February, Tehran has blocked the Strait of Hormuz and America has responded with a naval blockade of Iranian ports. The sanctions are part of Operation Economic Outcast, launched in August to isolate Iran from the global financial system. This month the two sides have also exchanged fire in the strait. Critics argue that decades of sanctions have emboldened Iran's government while worsening humanitarian conditions.",
+      "links": [
+       {
+        "source": "Al Jazeera",
+        "url": "https://www.aljazeera.com/news/2026/12/9/an-economic-reckoning-us-treasurys-bessent-announces-new-iran-sanctions"
+       }
+      ]
+     }
+    },
+    {
+     "headline": "Israel.",
+     "summary": "Gadi Eisenkot is said to have reached a coalition deal with United Torah Judaism, an ultra-Orthodox party that wants religious students exempted from military service, The New York Times reported. A vote to form a new government replacing Binyamin Netanyahu's could come on Thursday.",
+     "links": [
+      {
+       "source": "The New York Times",
+       "url": "https://www.nytimes.com/2026/12/08/world/middleeast/eisenkot-coalition-deal-israel-ultra-orthodox-utj.html"
+      },
+      {
+       "source": "The New York Times",
+       "url": "https://www.nytimes.com/2026/12/08/world/middleeast/eisenkot-israel-ultra-orthodox-utj-military-draft.html"
+      }
+     ]
+    },
+    {
+     "headline": "America.",
+     "summary": "Natalie Harp, an aide to Donald Trump, emailed Federal Reserve officials to demand an interest-rate cut, the Financial Times reported. A Senate resolution to block a 30-year civilian nuclear deal with Saudi Arabia failed by 49 votes to 50. Alexandria Ocasio-Cortez said she will run in 2028 for the Senate seat of Chuck Schumer, who is retiring.",
+     "links": [
+      {
+       "source": "Financial Times",
+       "url": "https://www.ft.com/content/b7038898-3d17-49fd-a619-8093cab65a36"
+      },
+      {
+       "source": "Al Jazeera",
+       "url": "https://www.aljazeera.com/news/2026/12/8/senate-votes-on-us-iran-nuclear-deal"
+      },
+      {
+       "source": "BBC",
+       "url": "https://www.bbc.co.uk/news/articles/c6rmgpnrznwmo"
+      }
+     ]
+    },
+    {
+     "headline": "Nvidia.",
+     "summary": "American prosecutors charged a Chinese executive, Shuwei \"Sam\" Shao, with working for Megaspeed, a Singaporean firm, to divert \"massive quantities\" of Nvidia chips to China in breach of export controls. Two men linked to a US server maker were also charged; one of them awaits trial, while Mr Shao and the other remain fugitives.",
+     "links": [
+      {
+       "source": "BBC",
+       "url": "https://www.bbc.co.uk/news/articles/cm3wg2131z7yo"
+      },
+      {
+       "source": "The New York Times",
+       "url": "https://www.nytimes.com/2026/12/08/us/politics/megaspeed-nvidia-ai-chips-servers-china.html"
+      }
+     ],
+     "background": {
+      "text": "Megaspeed is at the centre of a scandal over Nvidia's boss, Jensen Huang, who had an affair with a Megaspeed executive suspected of being a Chinese intelligence asset. Megaspeed became an Nvidia customer in 2023 and bought billions of dollars' worth of its chips. Last week Mr Huang told Congress he did not believe Megaspeed had ever diverted Nvidia chips to China; prosecutors now describe it as a company that facilitates such diversion. Nvidia says it is co-operating with the investigation.",
+      "links": [
+       {
+        "source": "BBC",
+        "url": "https://www.bbc.co.uk/news/articles/cm3wg2131z7yo"
+       }
+      ]
+     }
+    },
+    {
+     "headline": "Artificial intelligence.",
+     "summary": "Brad Smith, Microsoft's president, told the BBC that the world is \"living on some borrowed time\" on AI safety and that unchecked AI could enable a cyber-attack on a city's water supply as soon as 2027. He called for governments to evaluate the most advanced models and for more controls on large data centres.",
+     "links": [
+      {
+       "source": "BBC",
+       "url": "https://www.bbc.co.uk/news/articles/c5vg2zxnz743o"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "europe",
+   "items": [
+    {
+     "headline": "Germany.",
+     "summary": "Lawmakers in Saxony-Anhalt elected the AfD's Ulrich Siegmund as state premier with 44 votes in a second round, the first time the far right has run a German regional government since the second world war. At least five members of other parties voted for him in the secret ballot. Chancellor Friedrich Merz called it a \"profound turning-point\".",
+     "links": [
+      {
+       "source": "BBC",
+       "url": "https://www.bbc.co.uk/news/articles/cj5y177legd0o"
+      },
+      {
+       "source": "NRC",
+       "url": "https://www.nrc.nl/nieuws/2026/12/08/afder-ulrich-siegmund-in-saksen-anhalt-verkozen-tot-eerste-extreemrechtse-deelstaatpremier-sinds-1945-a4943313"
+      },
+      {
+       "source": "The Economist",
+       "url": "https://www.economist.com/europe/2026/12/08/the-afd-is-turning-german-politics-upside-down"
+      }
+     ],
+     "background": {
+      "text": "The AfD won nearly 44% of the vote in September's state election, leaving it 39 seats in the 83-seat parliament, three short of a majority. Mainstream parties maintain a \"firewall\" (Brandmauer) against working with the far right, and the CDU's leadership had said members who voted for Mr Siegmund would be expelled; because the vote was secret, it is unclear whether the extra votes came from the CDU or the BSW, which has five seats and is open to an AfD government. German domestic intelligence classes the AfD in Saxony-Anhalt as extreme right. Founded as a eurosceptic party in 2013, the AfD now focuses on deporting migrants without settled status, ending support for Ukraine and resuming Russian gas imports.",
+      "links": [
+       {
+        "source": "BBC",
+        "url": "https://www.bbc.co.uk/news/articles/cj5y177legd0o"
+       },
+       {
+        "source": "NRC",
+        "url": "https://www.nrc.nl/nieuws/2026/12/08/afder-ulrich-siegmund-in-saksen-anhalt-verkozen-tot-eerste-extreemrechtse-deelstaatpremier-sinds-1945-a4943313"
+       }
+      ]
+     }
+    },
+    {
+     "headline": "France.",
+     "summary": "David Lisnard, the right-wing mayor of Cannes, has surged in the presidential race: an Ipsos poll put him level with Marine Le Pen at 50% in a run-off, and an Odoxa poll had him beating her by 53% to 47%. The first round is on 18 April.",
+     "links": [
+      {
+       "source": "BBC",
+       "url": "https://www.bbc.co.uk/news/articles/cr930x87qz7go"
+      }
+     ]
+    },
+    {
+     "headline": "Estonia.",
+     "summary": "Martin Herem, Estonia's defence minister, questioned whether NATO would be ready to fend off a Russian attack before 2030, warning that a ceasefire in Ukraine would give Russia time to rearm. \"There are no countries in Europe that could handle this for more than a week,\" he said.",
+     "links": [
+      {
+       "source": "BBC",
+       "url": "https://www.bbc.co.uk/news/articles/ckvg2zlnn99po"
+      }
+     ]
+    },
+    {
+     "headline": "Poland and China.",
+     "summary": "Donald Tusk, Poland's prime minister, told Chinese officials in Beijing that Russia poses a threat to all of Europe, joining other European leaders trying to change China's approach to the war in Ukraine and to trade.",
+     "links": [
+      {
+       "source": "The New York Times",
+       "url": "https://www.nytimes.com/2026/12/08/world/europe/tusk-poland-china-russia-ukraine.html"
+      }
+     ]
+    },
+    {
+     "headline": "Ukraine.",
+     "summary": "Unicef warned that the \"deadliest winter\" for Ukrainian children is on its way, de Volkskrant reported. The paper also reported that European support for Ukraine comes mainly from six big donor countries.",
+     "links": [
+      {
+       "source": "de Volkskrant",
+       "url": "https://www.volkskrant.nl/buitenland/unicef-dodelijkste-winter-voor-oekraiense-kinderen-op-komst~b6fb5c65/"
+      },
+      {
+       "source": "de Volkskrant",
+       "url": "https://www.volkskrant.nl/buitenland/europa-heeft-amper-door-hoe-dichtbij-de-oorlog-tegen-oekraine-is-steun-komt-vooral-van-zes-grote-donorlanden~bce5edd1/"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "netherlands",
+   "items": [
+    {
+     "headline": "Homelessness.",
+     "summary": "New counts by Hogeschool Utrecht and Stichting Kansfonds estimate that 77,000 to 86,000 people in the Netherlands are homeless or without a fixed address, more than twice what was thought; Statistics Netherlands put the number at about 33,000 in 2025. Only 8% sleep on the street; about two-thirds stay with friends or family, in care institutions or in sheds, cars and garages.",
+     "links": [
+      {
+       "source": "NRC",
+       "url": "https://www.nrc.nl/nieuws/2026/12/09/dak-en-thuisloosheid-komt-zeker-twee-keer-zoveel-voor-als-gedacht-tot-86-000-mensen-in-nederland-zonder-vast-woonadres-a4942944"
+      },
+      {
+       "source": "de Volkskrant",
+       "url": "https://www.volkskrant.nl/binnenland/aantal-dak-en-thuislozen-fors-hoger-aldus-nieuwe-telling~b58028e0d/"
+      }
+     ],
+     "background": {
+      "text": "A national action plan from 2022 aimed to end homelessness by 2030. The ETHOS counts began in 2023, and after four rounds 220 of the 342 municipalities have taken part, allowing a national estimate for the first time. Some 31% of those counted are women, almost every municipality is affected, and the researchers say the true number is probably higher because their estimate is a lower bound.",
+      "links": [
+       {
+        "source": "NRC",
+        "url": "https://www.nrc.nl/nieuws/2026/12/09/dak-en-thuisloosheid-komt-zeker-twee-keer-zoveel-voor-als-gedacht-tot-86-000-mensen-in-nederland-zonder-vast-woonadres-a4942944"
+       }
+      ]
+     }
+    },
+    {
+     "headline": "Budget.",
+     "summary": "The last of the so-called \"problem budgets\" has been agreed: Pro and Volt accepted its climate policy in exchange for home insulation, de Volkskrant reported.",
+     "links": [
+      {
+       "source": "de Volkskrant",
+       "url": "https://www.volkskrant.nl/politiek/laatste-probleembegroting-is-rond-pro-en-volt-akkoord-met-klimaatbeleid-in-ruil-voor-woningisolatie~b60a81cf/"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "globalsouth",
+   "items": [
+    {
+     "headline": "Pakistan and Afghanistan.",
+     "summary": "Pakistan and Afghanistan traded attacks, with dozens killed, after Islamabad blamed the Taliban for backing an assault on the Reko Diq copper and gold mine, the Financial Times reported.",
+     "links": [
+      {
+       "source": "Financial Times",
+       "url": "https://www.ft.com/content/6225a679-f7fe-4663-94a7-590cf7f396cc"
+      },
+      {
+       "source": "The New York Times",
+       "url": "https://www.nytimes.com/2026/12/08/world/asia/pakistan-attack-reko-diq-mine.html"
+      }
+     ],
+     "background": {
+      "text": "Militants attacked the Reko Diq mining project in Balochistan, which Barrick Mining Corporation co-owns with Pakistan's government, killing eight people, including an Australian and two South Africans; seven attackers were killed in a hostage rescue. The Balochistan Liberation Front, a separatist group, claimed the attack. Pakistan accused India's intelligence agency of masterminding it and of using Afghan territory against Pakistan; India called the claim baseless, and the Afghan Taliban said they would never allow their territory to be used against other countries.",
+      "links": [
+       {
+        "source": "BBC",
+        "url": "https://www.bbc.co.uk/news/articles/cm782xw1dw56o"
+       },
+       {
+        "source": "BBC",
+        "url": "https://www.bbc.co.uk/news/articles/c60rkxvdvp54o"
+       }
+      ]
+     }
+    },
+    {
+     "headline": "Kenya.",
+     "summary": "Kenya's High Court declared a $2.5bn five-year health deal with America unconstitutional, ruling that the government had breached public-participation and data-protection rules; the case centred on provisions for sharing citizens' health data.",
+     "links": [
+      {
+       "source": "BBC",
+       "url": "https://www.bbc.co.uk/news/articles/cmdx1p9z4n3ko"
+      },
+      {
+       "source": "The New York Times",
+       "url": "https://www.nytimes.com/2026/12/08/world/africa/kenya-court-health-deal-us.html"
+      }
+     ],
+     "background": {
+      "text": "Kenya signed the deal a year ago, becoming the first country to join Donald Trump's \"America First\" global health strategy after USAID was dismantled. America pledged $1.6bn over five years and Kenya committed to raising its own health spending by $850m. Civil-society groups challenged it, warning that US authorities could gain access to sensitive records such as patients' HIV status. By the end of October America had signed 36 such bilateral health deals, 25 of them with African countries; Ghana and Zimbabwe have resisted demands to share health data and pathogen samples.",
+      "links": [
+       {
+        "source": "BBC",
+        "url": "https://www.bbc.co.uk/news/articles/cmdx1p9z4n3ko"
+       }
+      ]
+     }
+    },
+    {
+     "headline": "Indonesia.",
+     "summary": "Thousands have been evacuated from a city in Papua after riots that killed at least 64 people and displaced more than 11,000, the region's worst violence in more than a decade.",
+     "links": [
+      {
+       "source": "BBC",
+       "url": "https://www.bbc.co.uk/news/articles/cmx2xl14p1kpo"
+      }
+     ],
+     "background": {
+      "text": "On 1 December an unidentified mob firebombed a dormitory of Papuan students in Kendari, on Sulawesi, after they had joined a rally marking the 65th anniversary of Papua's declaration of independence; two students died. A false voice note claiming that 18 Papuans had died spread on WhatsApp, and retaliatory riots followed in at least seven cities and regencies. Both indigenous Papuans and migrants from elsewhere in Indonesia were among the dead; Wamena was worst hit, with at least 38 killed.",
+      "links": [
+       {
+        "source": "BBC",
+        "url": "https://www.bbc.co.uk/news/articles/cmx2xl14p1kpo"
+       }
+      ]
+     }
+    },
+    {
+     "headline": "Gaza.",
+     "summary": "Gaza was hit by its heaviest storm so far, flooding some 100,000 tents, de Volkskrant reported.",
+     "links": [
+      {
+       "source": "de Volkskrant",
+       "url": "https://www.volkskrant.nl/buitenland/hevigste-noodweer-tot-nu-toe-in-gaza-honderdduizend-tenten-lopen-onder~bc5c37d5/"
+      }
+     ]
+    },
+    {
+     "headline": "Africa.",
+     "summary": "Monicah Juma, head of the UN drugs agency, told the Security Council that drug trafficking in Africa has grown 20-fold in a decade and is financing armed groups, notably in the Sahel. More than 74m Africans used drugs in 2024, but only 3.2% of those with drug-use disorders received treatment.",
+     "links": [
+      {
+       "source": "BBC",
+       "url": "https://www.bbc.co.uk/news/articles/cmkgdpk822yko"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}
