@@ -1,0 +1,385 @@
+{
+ "date": "2026-12-10",
+ "coversFrom": "2026-12-09T08:00:00+01:00",
+ "coversTo": "2026-12-10T08:00:00+01:00",
+ "generatedAt": "2026-12-10T06:42:34+00:00",
+ "lede": "Israel's parliament votes today on a government led by Gadi Eisenkot that would end Binyamin Netanyahu's rule, after he struck a deal with an ultra-Orthodox party. In America the Federal Reserve raised interest rates and signalled more to come, defying Donald Trump.",
+ "sections": [
+  {
+   "key": "world",
+   "items": [
+    {
+     "headline": "Israel.",
+     "summary": "Gadi Eisenkot signed a coalition deal with United Torah Judaism, an ultra-Orthodox party, giving his emerging minority government 54 of the Knesset's 120 seats against 46 for Binyamin Netanyahu's bloc. A confidence vote is scheduled for Thursday afternoon; to win it Mr Eisenkot needs the two Arab-led parties, with 19 seats, to abstain, as they have pledged to do. Mr Netanyahu urged his supporters to protest outside parliament.",
+     "links": [
+      {
+       "source": "BBC",
+       "url": "https://www.bbc.co.uk/news/articles/c54gn4yvp32jo"
+      },
+      {
+       "source": "The New York Times",
+       "url": "https://www.nytimes.com/2026/12/09/world/middleeast/eisenkot-vote-israel-government.html"
+      }
+     ],
+     "background": {
+      "text": "Israel's general election on 27 October was inconclusive: neither Mr Eisenkot's bloc nor Mr Netanyahu's won a majority, and President Isaac Herzog gave Mr Eisenkot, a former military chief of staff, the mandate to form a government. UTJ previously belonged to Mr Netanyahu's bloc and, like Shas, fiercely objects to changing the exemption from military service for ultra-Orthodox men in full-time religious study. According to Haaretz, as reported by the BBC, the coalition deals commit the new government to a state commission of inquiry into the security failures before the Hamas-led attack of 7 October 2023 and to a Basic Law on ultra-Orthodox conscription within three months. Mr Netanyahu has called the Arab-led parties \"supporters of terror\", an accusation they reject as racist.",
+      "links": [
+       {
+        "source": "BBC",
+        "url": "https://www.bbc.co.uk/news/articles/c54gn4yvp32jo"
+       }
+      ]
+     }
+    },
+    {
+     "headline": "Iran.",
+     "summary": "Tens of millions of Iranians observed a one-day national shutdown declared by the government to save gas and slow a surge in flu; government offices closed and schools and universities moved online. Iranian officials say attacks on gas facilities have cut production by about 15% from a year ago. Donald Trump said America is \"winning the war with Iran\" and cannot \"bring home the troops and quit\".",
+     "links": [
+      {
+       "source": "BBC",
+       "url": "https://www.bbc.co.uk/news/articles/cm04w2vdw7d0o"
+      },
+      {
+       "source": "The New York Times",
+       "url": "https://www.nytimes.com/2026/12/09/world/middleeast/iran-shutdown-flu-energy-holiday.html"
+      },
+      {
+       "source": "Al Jazeera",
+       "url": "https://www.aljazeera.com/news/liveblog/2026/12/10/iran-war-live-rubio-says-economic-pressure-against-iran-will-continue"
+      }
+     ],
+     "background": {
+      "text": "The war began on 28 February, when America and Israel launched a joint attack on Iran. In June America and Iran reached a preliminary agreement to end it and reopen the Strait of Hormuz, but the deal fell apart within weeks after Iranian attacks on shipping resumed and America reinstated a naval blockade of Iranian ports, which has also restricted access to vaccines and medicines. Iran has the world's second-largest proven reserves of natural gas but has struggled with shortages after years of sanctions, underinvestment and war. America's Treasury says its economic campaign, Operation Economic Outcast, is accelerating Iran's economic collapse.",
+      "links": [
+       {
+        "source": "BBC",
+        "url": "https://www.bbc.co.uk/news/articles/cm04w2vdw7d0o"
+       }
+      ]
+     }
+    },
+    {
+     "headline": "Federal Reserve.",
+     "summary": "America's central bank unanimously raised its main interest rate to a range of 4-4.25% and signalled two or three more increases, despite pressure from Donald Trump for cuts. The Fed's chair, Kevin Warsh, said several colleagues had received emails from the president calling for lower rates. Mr Trump said the Fed was \"doing everything possible to kill\" the economy.",
+     "links": [
+      {
+       "source": "BBC",
+       "url": "https://www.bbc.co.uk/news/articles/cxlylp5lg25vo"
+      },
+      {
+       "source": "de Volkskrant",
+       "url": "https://www.volkskrant.nl/economie/amerikaanse-centrale-bank-verhoogt-opnieuw-de-rente-ondanks-druk-van-president-trump~b8ae1e7e/"
+      }
+     ],
+     "background": {
+      "text": "American prices rose by 3.8% in the year to October, nearly double the Fed's 2% target. Mr Warsh says the economy is strong, with resilient consumer spending and close to full employment, and that lower inflation is needed to make the expansion last. In the Fed's latest projections eight committee members see rates rising as high as 4.75-5% next year and nine see a peak of 4.5-4.75%; only one pencilled in cuts. Mr Trump has repeatedly urged lower rates, arguing they would help the government pay down its debt; Mr Warsh says the Fed is independent but \"not isolated\".",
+      "links": [
+       {
+        "source": "BBC",
+        "url": "https://www.bbc.co.uk/news/articles/cxlylp5lg25vo"
+       }
+      ]
+     }
+    },
+    {
+     "headline": "America.",
+     "summary": "The House of Representatives has passed a narrow bill to keep the federal government funded until March, but the Senate is holding out for a sweeping funding deal and a shutdown looms, the Financial Times reported. De Volkskrant reported that a bill meant to prevent a shutdown failed in the Senate.",
+     "links": [
+      {
+       "source": "Financial Times",
+       "url": "https://www.ft.com/content/f16b0234-29bb-4843-ba09-9f56c5de5822"
+      },
+      {
+       "source": "de Volkskrant",
+       "url": "https://www.volkskrant.nl/buitenland/liveblog-politiek-vs-trump-amerika~be80fb9e/"
+      }
+     ]
+    },
+    {
+     "headline": "Nvidia.",
+     "summary": "In a delayed filing, Nvidia said Jensen Huang, reinstated as chief executive, will take a salary of $1 and no bonuses until 2028, and that he forfeited $189m of share awards when he quit. The chipmaker disclosed a grand-jury subpoena about Megaspeed and said it is reviewing deliveries to a customer in Taiwan; fines for export-control breaches \"could be material\".",
+     "links": [
+      {
+       "source": "BBC",
+       "url": "https://www.bbc.co.uk/news/articles/cw62pd2vdv0go"
+      },
+      {
+       "source": "Financial Times",
+       "url": "https://www.ft.com/content/041d7b36-cafd-47fc-a019-d8868226479c"
+      },
+      {
+       "source": "NRC",
+       "url": "https://www.nrc.nl/nieuws/2026/12/10/nvidia-neemt-huang-zijn-salaris-af-en-waarschuwt-voor-aanzienlijke-boetes-over-mogelijke-smokkel-van-chips-naar-china-a4943442"
+      }
+     ],
+     "background": {
+      "text": "Mr Huang resigned after his extramarital affairs became public, one of them with an executive at Megaspeed, a Singapore-based firm, who is suspected of being a Chinese spy; he was later reinstated. Most of Nvidia's chips may not be sold to any entity in China, and American prosecutors this week said Megaspeed had worked to illegally divert Nvidia chips there. Nvidia says it received the subpoena in December 2025 and stopped selling to Megaspeed in October 2025 over compliance concerns. Mr Huang told lawmakers last week that he did not believe Megaspeed had ever diverted Nvidia chips to China.",
+      "links": [
+       {
+        "source": "BBC",
+        "url": "https://www.bbc.co.uk/news/articles/cw62pd2vdv0go"
+       }
+      ]
+     }
+    },
+    {
+     "headline": "Climate.",
+     "summary": "November was the warmest November on record worldwide and the first month in which global warming exceeded 2°C, according to the EU's Copernicus climate service. Sea temperatures also hit a record. North-western Europe, including the Netherlands, was a cold exception.",
+     "links": [
+      {
+       "source": "NRC",
+       "url": "https://www.nrc.nl/nieuws/2026/12/10/de-aarde-was-afgelopen-november-voor-het-eerst-meer-dan-2-graden-opgewarmd-a4943428"
+      },
+      {
+       "source": "de Volkskrant",
+       "url": "https://www.volkskrant.nl/wetenschap/klimaat-steeds-vaker-door-plafonds-parijs-november-2-05-graden-warmer~b6b1e501/"
+      }
+     ],
+     "background": {
+      "text": "One month above 2°C does not mean the climate has permanently warmed by that much: under the Paris agreement, warming is judged on a 20-year average. The record was boosted by El Niño, a periodic warming of the Pacific that causes extreme weather and is expected to peak in the coming weeks. Copernicus said El Niño is adding warmth to a climate already significantly warmed by human activity. The Netherlands had its coldest November since 1998, which a KNMI researcher linked to easterly winds associated with a break-up of the polar vortex.",
+      "links": [
+       {
+        "source": "NRC",
+        "url": "https://www.nrc.nl/nieuws/2026/12/10/de-aarde-was-afgelopen-november-voor-het-eerst-meer-dan-2-graden-opgewarmd-a4943428"
+       }
+      ]
+     }
+    },
+    {
+     "headline": "Australia.",
+     "summary": "A year after Australia barred under-16s from social media, its online-safety regulator found that more children were using platforms such as Instagram and TikTok six months into the ban than before it. TikTok became the first company fined under the law, A$364,000, for failing to hand over documents.",
+     "links": [
+      {
+       "source": "BBC",
+       "url": "https://www.bbc.co.uk/news/articles/c64gn0jqnp09o"
+      },
+      {
+       "source": "de Volkskrant",
+       "url": "https://www.volkskrant.nl/buitenland/tiktok-eerste-platform-dat-in-australie-wordt-beboet-omdat-te-jonge-kinderen-nog-toegang-hebben~b9ad8d20/"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "europe",
+   "items": [
+    {
+     "headline": "Germany.",
+     "summary": "Ulrich Siegmund's AfD government took office in Saxony-Anhalt, the first far-right administration in a German state since the second world war. Friedrich Merz was heavily criticised in the Bundestag amid allegations that members of his CDU had voted for Mr Siegmund; the chancellor \"categorically\" denied it and said any CDU member collaborating with the AfD had no place in the party.",
+     "links": [
+      {
+       "source": "BBC",
+       "url": "https://www.bbc.co.uk/news/articles/cw5y177rm3rlo"
+      },
+      {
+       "source": "NRC",
+       "url": "https://www.nrc.nl/nieuws/2026/12/09/in-duitsland-wordt-volop-gespeculeerd-over-de-extra-stemmen-voor-afder-siegmund-vooral-in-de-cdu-rommelt-het-a4943406"
+      },
+      {
+       "source": "The New York Times",
+       "url": "https://www.nytimes.com/2026/12/09/world/europe/germany-afd-far-right-saxony-anhalt.html"
+      }
+     ],
+     "background": {
+      "text": "The AfD won 39 seats in Saxony-Anhalt's election in September, three short of a majority, and Mr Siegmund was elected on Tuesday with the support of five other lawmakers whose identities are unknown because the ballot was secret. The result breaks Germany's post-war \"firewall\" under which mainstream parties refuse to co-operate with the far right, and gives a nationalist party control of the state's education, policing, culture and media. The AfD's federal leaders called it a historic day and said their goal is to govern nationally. Protests against AfD rule have been held in Magdeburg and other cities.",
+      "links": [
+       {
+        "source": "BBC",
+        "url": "https://www.bbc.co.uk/news/articles/cw5y177rm3rlo"
+       }
+      ]
+     }
+    },
+    {
+     "headline": "Ukraine.",
+     "summary": "America's secretary of state, Marco Rubio, called Volodymyr Zelensky \"ungrateful\" after the Ukrainian president said the Trump administration did not want Ukraine to win, and warned against assuming a quick end to the war. The Financial Times reported that Ukraine's defence in the ten years after a truce could cost up to $900bn, half that if it joined NATO.",
+     "links": [
+      {
+       "source": "BBC",
+       "url": "https://www.bbc.co.uk/news/articles/c68943jnvq82o"
+      },
+      {
+       "source": "Financial Times",
+       "url": "https://www.ft.com/content/f353300e-8a62-40d6-9402-aefcf9201a55"
+      }
+     ],
+     "background": {
+      "text": "Mr Zelensky told Politico that the Trump administration had the power to stop Russia's war but not the will, and that he had grown frustrated with diminishing American help. American envoys Steve Witkoff and Jared Kushner have spoken optimistically about progress, while Mr Rubio reportedly told NATO allies that Russia was not serious about a settlement. UN data show 3,305 civilians killed in Ukraine in 2026 up to November, 40% more than in 2025 and the most in any year since the full-scale invasion of 2022. Attacks continue on both sides: a Russian strike on a shopping centre in Chernihiv injured 16 people, and Russian officials said a Ukrainian attack on Taganrog killed at least eight.",
+      "links": [
+       {
+        "source": "BBC",
+        "url": "https://www.bbc.co.uk/news/articles/c68943jnvq82o"
+       }
+      ]
+     }
+    },
+    {
+     "headline": "European Union.",
+     "summary": "The European Commission proposed an \"emergency button\", called ReadyEU, that would let it respond quickly with tariffs and other trade restrictions to economic coercion by foreign partners, chiefly China, without member states first having to agree. The package also offers support to make supply chains of critical raw materials more robust.",
+     "links": [
+      {
+       "source": "NRC",
+       "url": "https://www.nrc.nl/nieuws/2026/12/09/met-een-noodknop-moet-europa-sneller-kunnen-terugslaan-tegen-buitenlandse-handelsdwang-a4943435"
+      }
+     ],
+     "background": {
+      "text": "Until now a small number of member states could often block European counter-measures, leaving the EU slow to respond to unfair trade practices or coercion, such as Donald Trump's threat in January of tariffs on countries taking part in a Danish mission to Greenland. Under the proposal, member states could stop the Commission's measures only with a qualified majority. The EU runs a trade deficit with China of about €1bn a day, which Brussels blames partly on state subsidies and a closed market; China rejects those charges. The idea came from a letter in October by Emmanuel Macron and Friedrich Merz, a notable shift for Germany, whose car industry is hit hard by Chinese competition.",
+      "links": [
+       {
+        "source": "NRC",
+        "url": "https://www.nrc.nl/nieuws/2026/12/09/met-een-noodknop-moet-europa-sneller-kunnen-terugslaan-tegen-buitenlandse-handelsdwang-a4943435"
+       }
+      ]
+     }
+    },
+    {
+     "headline": "Russia.",
+     "summary": "A Russian court sentenced an American, Henry Joseph Ramos, to ten and a half years in prison on a drug charge after his detention at a Moscow airport in March. Another court extended by three months the detention of Yuki Imai, a correspondent for Japan's Hokkaido Shimbun who was arrested in October and accused of espionage, which he denies.",
+     "links": [
+      {
+       "source": "The New York Times",
+       "url": "https://www.nytimes.com/2026/12/09/world/europe/russia-american-ramos-drug-charge-prison.html"
+      },
+      {
+       "source": "The New York Times",
+       "url": "https://www.nytimes.com/2026/12/10/world/asia/russia-japan-jailed-journalist.html"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "netherlands",
+   "items": [
+    {
+     "headline": "ASML.",
+     "summary": "Sjoerd Sjoerdsma, the trade minister, flew to Washington in a last-ditch attempt to stop the Match Act, an American law that would ban exports of chipmaking machines to China, including those made in Europe; he puts the chance of it passing at over 90%. The act has been included in the draft American defence budget. ASML sends one in five of the machines it exports to China.",
+     "links": [
+      {
+       "source": "NRC",
+       "url": "https://www.nrc.nl/nieuws/2026/12/09/minister-sjoerdsma-wil-op-kansloze-missie-in-washington-de-schade-van-de-match-act-voor-asml-beperken-a4943472"
+      },
+      {
+       "source": "de Volkskrant",
+       "url": "https://www.volkskrant.nl/buitenland/amerikaans-congres-neemt-match-act-op-in-defensiewet-ondanks-fel-verzet-nederland~bc8c67be/"
+      }
+     ],
+     "background": {
+      "text": "ASML is already bound by American-imposed export restrictions that allow only older machines to be sold to Chinese customers. The Match Act was presented in April and gained momentum in Congress after the scandal around Nvidia's boss, Jensen Huang, revealed that Nvidia's most advanced chips had ended up in China. The latest version would still let ASML service machines already sold to China, but the Dutch government wants the bill dropped entirely, arguing that America is claiming control over Dutch export policy. Mr Sjoerdsma cancelled a state visit to Qatar to make the trip and rejects criticism that the government acted too little and too late.",
+      "links": [
+       {
+        "source": "NRC",
+        "url": "https://www.nrc.nl/nieuws/2026/12/09/minister-sjoerdsma-wil-op-kansloze-missie-in-washington-de-schade-van-de-match-act-voor-asml-beperken-a4943472"
+       }
+      ]
+     }
+    },
+    {
+     "headline": "Budget.",
+     "summary": "The opposition parties Pro and Volt will back all the ministry budgets of the minority Jetten cabinet, giving it a majority in both houses of parliament, after a final deal on Wednesday under which the government adds €33m for AI over the rest of its term. The Tweede Kamer votes on the budgets on Thursday afternoon.",
+     "links": [
+      {
+       "source": "NRC",
+       "url": "https://www.nrc.nl/nieuws/2026/12/10/kabinet-heeft-steun-van-pro-en-volt-voor-alle-begrotingen-a4943453"
+      }
+     ],
+     "background": {
+      "text": "The minority cabinet has had to assemble majorities budget by budget. It earlier dropped cuts to the social safety net, winning support from Pro, Volt and the ChristenUnie for the social-affairs budget, and agreed €120m extra next year for home insulation to win their backing for the climate budget. Coalition party VVD voted against the tax plan because of a slightly higher tax on wealth agreed with Pro and Volt, a row that party leaders defused last month to avoid the cabinet's fall. The AI money will go to an AI safety institute, a government adviser, research and recruiting talent.",
+      "links": [
+       {
+        "source": "NRC",
+        "url": "https://www.nrc.nl/nieuws/2026/12/10/kabinet-heeft-steun-van-pro-en-volt-voor-alle-begrotingen-a4943453"
+       }
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "key": "globalsouth",
+   "items": [
+    {
+     "headline": "Yemen.",
+     "summary": "Yemen's internationally recognised government said 133 air strikes hit Houthi targets in Sanaa over 24 hours, including command centres, weapons depots and military factories, as Saudi Arabia stepped up raids across Houthi-held areas. The escalation follows Houthi missile attacks on landmarks in Riyadh.",
+     "links": [
+      {
+       "source": "Al Jazeera",
+       "url": "https://www.aljazeera.com/news/2026/12/10/air-strikes-intensify-on-sanaa-as-saudi-arabia-houthis-trade-harsher-blows"
+      }
+     ],
+     "background": {
+      "text": "Fighting inside Yemen pits the Saudi-backed government against the Iran-backed Houthis, who have been attacking targets across Saudi Arabia since the conflict flared up in July and have focused on landmarks in Riyadh since late November. A Houthi attack on Riyadh's Kingdom Tower damaged the building and wounded 13 people; the Houthis said it was retaliation for Saudi air strikes. A health centre near the front line in Taiz was destroyed, and the city remains under a Houthi siege that has choked off aid.",
+      "links": [
+       {
+        "source": "Al Jazeera",
+        "url": "https://www.aljazeera.com/news/2026/12/10/air-strikes-intensify-on-sanaa-as-saudi-arabia-houthis-trade-harsher-blows"
+       }
+      ]
+     }
+    },
+    {
+     "headline": "Lebanon.",
+     "summary": "Hezbollah supporters blocked roads and clashed overnight with riot police near the Grand Serail, the prime minister's headquarters in Beirut, as their standoff with the government entered its ninth day, raising fears of broader instability.",
+     "links": [
+      {
+       "source": "The New York Times",
+       "url": "https://www.nytimes.com/2026/12/09/world/middleeast/hezbollah-lebanon-protests-beirut.html"
+      },
+      {
+       "source": "Al Jazeera",
+       "url": "https://www.aljazeera.com/video/newsfeed/2026/12/10/aje-onl-nf_hezbollah-supporters-clash-with-riot-police-day-9-091226"
+      }
+     ]
+    },
+    {
+     "headline": "Nigeria.",
+     "summary": "Marco Rubio said Nigeria had asked America for help against armed groups accused of targeting Christians, and that America was willing to help where it could. The request follows attacks on at least 11 villages in Plateau State, where a local youth group says more than 80 bodies have been counted.",
+     "links": [
+      {
+       "source": "BBC",
+       "url": "https://www.bbc.co.uk/news/articles/ck3rgyxz9e3do"
+      }
+     ],
+     "background": {
+      "text": "Plateau State has seen repeated violence involving predominantly Christian farming communities and largely Muslim Fulani herders, fuelled by competition over land, water and grazing as well as ethnic and religious divisions; both Christians and Muslims have been victims. Amnesty International says more than 10,000 people were killed in attacks by armed groups across Nigeria in the two years to May 2025. On 25 December 2025 Donald Trump announced American strikes, co-ordinated with Nigeria, on Islamic State targets in the north-west and warned of more if attacks on Christians continued.",
+      "links": [
+       {
+        "source": "BBC",
+        "url": "https://www.bbc.co.uk/news/articles/ck3rgyxz9e3do"
+       }
+      ]
+     }
+    },
+    {
+     "headline": "Colombia.",
+     "summary": "President Abelardo de la Espriella said an explosives-laden drone had targeted his helicopter; it missed and killed a woman a few blocks from the landing pad. He called it a \"narco-terrorist\" attack and sent 300 troops to the southern city of Pasto.",
+     "links": [
+      {
+       "source": "The New York Times",
+       "url": "https://www.nytimes.com/2026/12/09/world/americas/colombia-president-espriella-drone-attack.html"
+      },
+      {
+       "source": "Financial Times",
+       "url": "https://www.ft.com/content/41608576-e635-452c-af15-b248725a7e26"
+      }
+     ]
+    },
+    {
+     "headline": "India.",
+     "summary": "Narendra Modi set off on a tour of the Czech Republic, Canada, America and Belgium from 10 to 17 December, focused on trade and including the G20 leaders' summit in Miami. It is the first visit by an Indian prime minister to the Czech Republic since its creation in 1993; India's envoy said he was \"99% sure\" of a trade deal with Canada.",
+     "links": [
+      {
+       "source": "The Times of India",
+       "url": "https://timesofindia.indiatimes.com/india/will-deepen-indias-strategic-economic-ties-pm-modi-kicks-off-four-nation-tour-covering-czech-republic-canada-us-belgium-whats-on-agenda/articleshow/136609438.cms"
+      },
+      {
+       "source": "The Times of India",
+       "url": "https://timesofindia.indiatimes.com/india/99-sure-of-canada-trade-deal-during-pm-visit-indian-envoy/articleshow/136606886.cms"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}
