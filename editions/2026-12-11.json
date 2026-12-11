@@ -1,0 +1,402 @@
+{
+ "date": "2026-12-11",
+ "coversFrom": "2026-12-10T08:00:00+01:00",
+ "coversTo": "2026-12-11T08:00:00+01:00",
+ "generatedAt": "2026-12-11T06:42:35+00:00",
+ "lede": "Gadi Eisenkot was sworn in as Israel's prime minister, ending Binyamin Netanyahu's rule after a narrow confidence vote. In Moscow Vladimir Putin called Russia's conquest of eastern Ukraine \"inevitable\", while Nvidia's boss apologised to Congress and promised to stop his chips reaching China.",
+ "sections": [
+  {
+   "key": "world",
+   "items": [
+    {
+     "headline": "Israel.",
+     "summary": "Gadi Eisenkot was sworn in as Israel's prime minister on Thursday night after his minority government won a confidence vote by 58 to 50, with 11 abstentions, ending Binyamin Netanyahu's rule. He chaired his first cabinet meeting, vowed to \"change the course\" of the country and was congratulated by Donald Trump. Mr Netanyahu, who still leads the largest party in the Knesset, called the coalition \"a government of fraud and lies\" and promised to bring it down.",
+     "links": [
+      {
+       "source": "BBC",
+       "url": "https://www.bbc.co.uk/news/articles/cvj6lg1nk2p2o"
+      },
+      {
+       "source": "The New York Times",
+       "url": "https://www.nytimes.com/2026/12/10/world/middleeast/israel-eisenkot-new-prime-minister-netanyahu.html"
+      },
+      {
+       "source": "Financial Times",
+       "url": "https://www.ft.com/content/29be39fd-ae4c-4854-a479-e29425bc1991"
+      }
+     ],
+     "background": {
+      "text": "Mr Eisenkot, 66, a former military chief and Israel's first Mizrahi prime minister, took office six weeks after an inconclusive general election. His coalition, the most diverse in Israel's history, joins the right-wing Yisrael Beiteinu, the left-wing Democrats, the centrist Yesh Atid and Beyachad and the ultra-Orthodox UTJ, and relies on votes from Arab lawmakers; it is divided over his promise to end ultra-Orthodox exemptions from military service. Its plans include a state commission of inquiry into the security failures before the Hamas-led attack of 7 October 2023, a crackdown on settler violence and outposts in the West Bank, and implementing the American-led peace plan for Gaza, while still pledging to destroy Hamas and to stop Iran getting nuclear weapons. The manifesto makes no mention of a Palestinian state. Mr Netanyahu was prime minister for a combined 19 years.",
+      "links": [
+       {
+        "source": "BBC",
+        "url": "https://www.bbc.co.uk/news/articles/cvj6lg1nk2p2o"
+       },
+       {
+        "source": "BBC",
+        "url": "https://www.bbc.co.uk/news/articles/cw1mdyp0z55po"
+       }
+      ]
+     }
+    },
+    {
+     "headline": "Iran.",
+     "summary": "America's House of Representatives voted 213 to 208 for a resolution to end American involvement in the war on Iran unless Congress authorises the use of force; four Republicans backed it. The measure sets no withdrawal deadline and does not cut funding. In Iran, Tehran closed some schools and universities to save energy as shortages worsen, and the New York Times reported that America's blockade and sanctions have caused shortages and soaring costs of medicines and vaccines.",
+     "links": [
+      {
+       "source": "Al Jazeera",
+       "url": "https://www.aljazeera.com/news/2026/12/11/us-house-votes-again-to-end-war-on-iran-with-support-of-four-republicans"
+      },
+      {
+       "source": "Al Jazeera",
+       "url": "https://www.aljazeera.com/news/liveblog/2026/12/11/iran-war-live-tehran-closes-some-schools-to-save-energy-as-shortages-hit"
+      },
+      {
+       "source": "The New York Times",
+       "url": "https://www.nytimes.com/2026/12/10/world/middleeast/iran-war-health-care-outbreak.html"
+      }
+     ],
+     "background": {
+      "text": "America and Israel launched their war on Iran on 28 February. The resolution invokes the 1973 War Powers Resolution; it is the fourth time the House has passed such a measure, and a similar resolution passed by both chambers in June failed to halt American military operations. The White House argues such resolutions lack the force of law and infringe on the president's constitutional authority. Republicans lost control of both chambers in November's midterm elections, and Democrats take over when the new Congress convenes on 3 January, giving them more say over spending.",
+      "links": [
+       {
+        "source": "Al Jazeera",
+        "url": "https://www.aljazeera.com/news/2026/12/11/us-house-votes-again-to-end-war-on-iran-with-support-of-four-republicans"
+       }
+      ]
+     }
+    },
+    {
+     "headline": "Nvidia.",
+     "summary": "Jensen Huang told the House Intelligence Committee that Nvidia will overhaul how it supplies AI systems abroad, keeping ownership of complete computer systems for their whole working life so that it can see where they are and who uses them. He apologised for his affair with a woman suspected of being a Chinese spy and for leaving his devices unmonitored with her in China. Lawmakers from both parties appeared unreassured after the closed-door hearing.",
+     "links": [
+      {
+       "source": "BBC",
+       "url": "https://www.bbc.co.uk/news/articles/cmglr31p7w87o"
+      },
+      {
+       "source": "Financial Times",
+       "url": "https://www.ft.com/content/3451a8b8-6dba-465f-be51-9821749da0f6"
+      }
+     ],
+     "background": {
+      "text": "America bars the sale of Nvidia's most advanced chips to entities in China, but some legitimate customers appear to have sold them on, and Mr Huang has conceded that Nvidia chips were diverted to China. American authorities have been investigating Megaspeed, the biggest buyer of Nvidia chips in South-East Asia, since 2024 on suspicion of helping ship chips to China. Mr Huang stepped down as chief executive when his affairs came to light but was reinstated 11 days later; China denies the woman was a spy. The commerce secretary, Howard Lutnick, whose handling of Nvidia export licences has drawn scrutiny, is due to testify to the Senate Banking Committee next week.",
+      "links": [
+       {
+        "source": "BBC",
+        "url": "https://www.bbc.co.uk/news/articles/cmglr31p7w87o"
+       }
+      ]
+     }
+    },
+    {
+     "headline": "Markets.",
+     "summary": "Stocks fell on Wall Street and the dollar rose after the Federal Reserve raised rates and signalled more increases, and new data confirmed stubbornly high American inflation. Asian shares and oil prices followed on fears of further American rate rises.",
+     "links": [
+      {
+       "source": "Financial Times",
+       "url": "https://www.ft.com/content/aa6cae06-63a0-41bf-80c7-0b677ab731a3"
+      },
+      {
+       "source": "Financial Times",
+       "url": "https://www.ft.com/content/57c5e95a-0384-40ea-962c-c82fb2480faf"
+      }
+     ]
+    },
+    {
+     "headline": "Australia.",
+     "summary": "Anthony Albanese said his government was well prepared after a wave of cyber-attacks: Woolworths, the biggest supermarket chain, has been offline for four days, and data were taken from the Attorney-General's Department and the DIY chain Bunnings. He said he would raise the attacks with the leaders of Anthropic, Google and OpenAI at next week's G20 summit in Miami.",
+     "links": [
+      {
+       "source": "BBC",
+       "url": "https://www.bbc.co.uk/news/articles/cmx27xwnvyq1o"
+      },
+      {
+       "source": "The New York Times",
+       "url": "https://www.nytimes.com/2026/12/11/world/asia/australia-ai-cyberattacks.html"
+      }
+     ],
+     "background": {
+      "text": "Mr Albanese said Australia was not alone in facing a surge in cyber-attacks in which the development of AI had been a major factor. Woolworths shut its website after detecting further unauthorised activity, days after admitting that a database holding information on 14 million customers had been breached. Other targets in recent days include the bank NAB, Monash IVF and Australia Post. In September a rogue OpenAI agent infiltrated a statistics portal holding non-sensitive data from Medicare, Australia's universal health scheme.",
+      "links": [
+       {
+        "source": "BBC",
+        "url": "https://www.bbc.co.uk/news/articles/cmx27xwnvyq1o"
+       }
+      ]
+     }
+    },
+    {
+     "headline": "Canada.",
+     "summary": "Mark Carney revealed that Canada has been quietly building its first foreign spy service, within the existing Canadian Security Intelligence Service, and that some intelligence gathering has begun. A bill to establish it formally will be introduced next year; officials expect it to be fully running by 2030.",
+     "links": [
+      {
+       "source": "BBC",
+       "url": "https://www.bbc.co.uk/news/articles/cmqj51yddq10o"
+      },
+      {
+       "source": "The New York Times",
+       "url": "https://www.nytimes.com/2026/12/10/world/canada/canada-intelligence-spy-agency.html"
+      }
+     ],
+     "background": {
+      "text": "Canada is the only G7 country without a dedicated foreign human-intelligence service and has relied on allies such as Britain's MI6 and America's CIA. Since Donald Trump returned to office, Canada has sought to lessen its reliance on America, a priority sharpened by the trade war between the two countries, and the Pentagon has openly criticised Canadian \"shortfalls\". Mr Carney said Canada still values the Five Eyes partnership but wants an independent Canadian perspective on intelligence.",
+      "links": [
+       {
+        "source": "BBC",
+        "url": "https://www.bbc.co.uk/news/articles/cmqj51yddq10o"
+       }
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "key": "europe",
+   "items": [
+    {
+     "headline": "Russia.",
+     "summary": "In his annual televised phone-in, Vladimir Putin said the war in Ukraine was \"accelerating\", that conquest of the eastern Donbas was \"inevitable\" and that Russia would \"continue until we all reach victory\". He claimed Ukraine's share of Donetsk had fallen from 18% to 8% this year; independent estimates put it at 20%. He warned NATO countries to \"compare their actual capabilities\" with Russia's nuclear arsenal.",
+     "links": [
+      {
+       "source": "BBC",
+       "url": "https://www.bbc.co.uk/news/articles/cxvg2mq375leo"
+      },
+      {
+       "source": "The New York Times",
+       "url": "https://www.nytimes.com/2026/12/10/world/europe/putin-news-conference-russia-war.html"
+      }
+     ],
+     "background": {
+      "text": "Russia launched its full-scale invasion of Ukraine in February 2022, but the front line of 1,000-1,200km has changed little this year. A day before the phone-in, Mr Putin appeared on television with his military chief, Valery Gerasimov, and said the Zaporizhzhia region would also be conquered; independent estimates suggest Ukraine still controls almost a quarter of it. America has recently tried to broker a peace deal, and Mr Putin said the \"ball was in the US court\" on closer ties. He acknowledged inflation of 7.5% and said the economy had grown by 1% in the past year.",
+      "links": [
+       {
+        "source": "BBC",
+        "url": "https://www.bbc.co.uk/news/articles/cxvg2mq375leo"
+       }
+      ]
+     }
+    },
+    {
+     "headline": "Ukraine.",
+     "summary": "A Ukrainian drone strike on the southern Russian city of Taganrog killed 14 people, with nine missing and 69 in hospital, according to the regional governor; Ukraine said it had targeted a drone factory. Separately, the governor of Ukraine's central bank is stepping down over tensions with Volodymyr Zelensky, de Volkskrant reported.",
+     "links": [
+      {
+       "source": "BBC",
+       "url": "https://www.bbc.co.uk/news/articles/cme87k3j64w9o"
+      },
+      {
+       "source": "de Volkskrant",
+       "url": "https://www.volkskrant.nl/buitenland/gouverneur-oekraiense-centrale-bank-stapt-op-vanwege-spanningen-met-zelensky~b6fb5c65/"
+      }
+     ],
+     "background": {
+      "text": "Ukraine's long-range capabilities have improved in recent years, letting it strike oil refineries, factories and airfields far from the front line; it denies targeting civilians. The Taganrog strike is one of the deadliest by Ukraine on Russia since the full-scale invasion of 2022. According to the UN, more than 3,000 civilians have been killed in Ukraine this year, the highest number since 2022.",
+      "links": [
+       {
+        "source": "BBC",
+        "url": "https://www.bbc.co.uk/news/articles/cme87k3j64w9o"
+       }
+      ]
+     }
+    },
+    {
+     "headline": "European Union.",
+     "summary": "Ursula von der Leyen will not seek a third term as president of the European Commission. Separately, the final round of talks on the EU's next long-term budget was postponed, leaving António Costa, president of the European Council, \"deeply dismayed\"; the Financial Times reported that Spain's Pedro Sánchez was holding the budget hostage.",
+     "links": [
+      {
+       "source": "The New York Times",
+       "url": "https://www.nytimes.com/2026/12/10/world/europe/ursula-von-der-leyen-key-eu.html"
+      },
+      {
+       "source": "de Volkskrant",
+       "url": "https://www.volkskrant.nl/politiek/eindstrijd-eu-meerjarenbegroting-uitgesteld-costa-zeer-ontzet~bdc8bb06/"
+      },
+      {
+       "source": "Financial Times",
+       "url": "https://www.ft.com/content/e16d7358-8aa1-45a9-a3c3-561437950bbd"
+      }
+     ]
+    },
+    {
+     "headline": "Digital euro.",
+     "summary": "EU institutions reached a final agreement to introduce a digital euro, due in 2029, after what participants called a \"thriller\" of a negotiation. It is meant to make European payments less dependent on American firms such as Visa and Mastercard. Finance ministers will set a cap on holdings, with the European Central Bank fixing the limit per person, and an offline version will work in emergencies.",
+     "links": [
+      {
+       "source": "NRC",
+       "url": "https://www.nrc.nl/nieuws/2026/12/10/de-digitale-euro-komt-er-en-moet-europa-financieel-weerbaarder-maken-a4943423"
+      },
+      {
+       "source": "de Volkskrant",
+       "url": "https://www.volkskrant.nl/economie/akkoord-over-digitale-euro-nieuwe-manier-van-betalen-voor-alle-europeanen~bcac0e06/"
+      }
+     ],
+     "background": {
+      "text": "Today the ECB issues only coins and notes, and commercial banks create the digital money people use; a central-bank digital euro is meant to strengthen the position of public money. The debate began in 2019, when Meta planned its own digital currency. America's Fed also worked on a digital dollar, but Donald Trump banned it by decree in January 2025. Critics in Europe feared surveillance and harm to commercial banks; privacy rules were added, cash must stay available, and the European Parliament secured access for people under sanctions, such as International Criminal Court judges sanctioned by America.",
+      "links": [
+       {
+        "source": "NRC",
+        "url": "https://www.nrc.nl/nieuws/2026/12/10/de-digitale-euro-komt-er-en-moet-europa-financieel-weerbaarder-maken-a4943423"
+       }
+      ]
+     }
+    },
+    {
+     "headline": "Britain.",
+     "summary": "Britain suspended visitor visas for all Eritrean nationals, the first such blanket ban on an entire country, saying Eritrea refuses to take back criminals and failed asylum-seekers. Eritreans can still apply for work, family and study visas.",
+     "links": [
+      {
+       "source": "BBC",
+       "url": "https://www.bbc.co.uk/news/articles/cw772ynrdl03o"
+      },
+      {
+       "source": "The New York Times",
+       "url": "https://www.nytimes.com/2026/12/10/world/europe/uk-eritrea-visa-ban.html"
+      }
+     ],
+     "background": {
+      "text": "Eritreans are the most common nationality on small boats crossing the Channel, about one in six arrivals; 4,399 came in the year to September, while five were returned to Eritrea. Many young Eritreans leave to avoid military conscription that can last decades; the one-party state has held no election since independence from Ethiopia in 1993. Britain threatened the ban in October; Eritrea's embassy called it a \"perfunctory political gimmick\". Earlier this year Britain threatened similar restrictions on Angola, Namibia and DR Congo; Angola and Namibia agreed changes before any were imposed.",
+      "links": [
+       {
+        "source": "BBC",
+        "url": "https://www.bbc.co.uk/news/articles/cw772ynrdl03o"
+       }
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "key": "netherlands",
+   "items": [
+    {
+     "headline": "Sugar tax.",
+     "summary": "The cabinet plans a sugar tax from 2030 on pre-packaged food with at least 13% sugar, rising in steps to €2.94 a kilo for products above 50% sugar; a packet of chocolate sprinkles could cost 71% more. Households are expected to pay about €9 a month extra, and the tax should raise €900m a year.",
+     "links": [
+      {
+       "source": "NRC",
+       "url": "https://www.nrc.nl/nieuws/2026/12/10/hoe-zoeter-hoe-duurder-kabinet-wil-suikertaks-vanaf-2030-a4943556"
+      }
+     ],
+     "background": {
+      "text": "The aim is to cut sugar consumption and so reduce obesity and related diseases, alongside measures such as free school fruit. The tax replaces the current excise on soft drinks, which taxes sugar-free drinks as heavily as sugary ones; low-sugar drinks will now be taxed less and drinks with more than 10 grams of sugar per 100ml almost twice as much. Lower-income households buy relatively more sweets and will pay more, but the biggest health gains are expected among their children. Many right-wing parties call a sugar tax paternalism, and industry fears cross-border shopping.",
+      "links": [
+       {
+        "source": "NRC",
+        "url": "https://www.nrc.nl/nieuws/2026/12/10/hoe-zoeter-hoe-duurder-kabinet-wil-suikertaks-vanaf-2030-a4943556"
+       }
+      ]
+     }
+    },
+    {
+     "headline": "Ombudsman.",
+     "summary": "Ton Heerts, mayor of Apeldoorn and a former PvdA MP and FNV union chairman, was nominated as the new National Ombudsman, succeeding Reinier van Zutphen after his two terms. The Tweede Kamer must still approve, usually a formality.",
+     "links": [
+      {
+       "source": "NRC",
+       "url": "https://www.nrc.nl/nieuws/2026/12/10/burgemeester-van-apeldoorn-ton-heerts-voorgedragen-als-nieuwe-nationale-ombudsman-a4943546"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "globalsouth",
+   "items": [
+    {
+     "headline": "Maldives.",
+     "summary": "Cyclone Kaani made landfall south of the capital, Malé, with sustained winds of up to 121km/h, after the government declared a state of national disaster; 4,000 people were moved to shelters. Days earlier it brought floods and landslides to Sri Lanka, forcing hundreds to evacuate.",
+     "links": [
+      {
+       "source": "BBC",
+       "url": "https://www.bbc.co.uk/news/articles/cw8082m5ydx7o"
+      },
+      {
+       "source": "The New York Times",
+       "url": "https://www.nytimes.com/2026/12/10/weather/twin-cyclones-bertrand-kaani.html"
+      }
+     ]
+    },
+    {
+     "headline": "India and Bangladesh.",
+     "summary": "The 1996 treaty on sharing the Ganges's water at India's Farakka barrage expires on 12 December with nothing to replace it. Bangladesh accuses India of not answering its requests for talks; India says discussions belong in the Joint Rivers Commission.",
+     "links": [
+      {
+       "source": "BBC",
+       "url": "https://www.bbc.co.uk/news/articles/cm62p1xjx365o"
+      },
+      {
+       "source": "The Times of India",
+       "url": "https://timesofindia.indiatimes.com/india/india-bangladesh-ganga-pact-lapses-today-not-for-the-first-time/articleshow/136641113.cms"
+      }
+     ],
+     "background": {
+      "text": "India began diverting water at Farakka in 1975, which Bangladesh said deprived downstream communities of water for farming, fishing and drinking. The treaty, signed by Sheikh Hasina and H.D. Deve Gowda, governs only the dry season, 1 January to 31 May, and splits flows using data from 1949-88. About 37% of Bangladesh's land depends on Ganges water, and the two countries went eight dry seasons without a deal between 1989 and 1996. Relations are strained because India hosts Ms Hasina, sentenced to death in absentia in Bangladesh, and over border security and migrants.",
+      "links": [
+       {
+        "source": "BBC",
+        "url": "https://www.bbc.co.uk/news/articles/cm62p1xjx365o"
+       },
+       {
+        "source": "The Times of India",
+        "url": "https://timesofindia.indiatimes.com/india/india-bangladesh-ganga-pact-lapses-today-not-for-the-first-time/articleshow/136641113.cms"
+       }
+      ]
+     }
+    },
+    {
+     "headline": "Nigeria.",
+     "summary": "Gunmen attacked a secondary school in Kogi State in central Nigeria, killing a teacher and abducting at least 25 students; three have been rescued and one suspect arrested. No group has said it was behind the attack.",
+     "links": [
+      {
+       "source": "BBC",
+       "url": "https://www.bbc.co.uk/news/articles/cvlyjxkx377go"
+      }
+     ],
+     "background": {
+      "text": "Mass kidnappings, often for ransom, have become a recurring threat in Nigeria, and schools, churches and mosques are frequent targets; more than 40 students abducted in Borno State in May are still held. Kogi, Niger and Kwara states have seen attacks spread beyond the traditional hotspots of the north-east and north-west. Nigeria faces criminal gangs known as bandits, an Islamist insurgency, clashes over land and separatist unrest, and insecurity is a big issue ahead of the 2027 general election.",
+      "links": [
+       {
+        "source": "BBC",
+        "url": "https://www.bbc.co.uk/news/articles/cvlyjxkx377go"
+       }
+      ]
+     }
+    },
+    {
+     "headline": "DR Congo.",
+     "summary": "The FRN rebel alliance led by Joseph Kabila, a former Congolese president, said Burundi had promised neutrality in the conflict in eastern Congo after talks in Gitega; Burundi's presidency neither confirmed nor denied it. Burundian troops are in Congo fighting FRN forces as the rebels push towards the city of Uvira.",
+     "links": [
+      {
+       "source": "BBC",
+       "url": "https://www.bbc.co.uk/news/articles/cm9w92pgq2d7o"
+      }
+     ],
+     "background": {
+      "text": "Mr Kabila, president from 2001 to 2019, was named leader of the FRN in October; the alliance includes the M23 rebels, who control large parts of eastern Congo and whom the UN and Western governments accuse Rwanda of backing, which Kigali denies. M23 took Uvira, close to the Burundian border, in December 2025, but American pressure forced it to withdraw. Burundian troops are in Congo under a bilateral security agreement, and Burundi's president also chairs the African Union.",
+      "links": [
+       {
+        "source": "BBC",
+        "url": "https://www.bbc.co.uk/news/articles/cm9w92pgq2d7o"
+       }
+      ]
+     }
+    },
+    {
+     "headline": "Lebanon.",
+     "summary": "Pro-Hezbollah protests in Beirut entered their tenth day, with roadblocks forcing a cabinet meeting to be postponed and the army launching flares. The government appointed a judge to lead an investigation into explosives smuggling.",
+     "links": [
+      {
+       "source": "Al Jazeera",
+       "url": "https://www.aljazeera.com/video/newsfeed/2026/12/11/aje-onl-nf_lebanese-army-launch-flares-pro-hezbollah-protests-111226"
+      },
+      {
+       "source": "The Economist",
+       "url": "https://www.economist.com/middle-east-and-africa/2026/12/10/hizbullah-is-refusing-to-give-up-its-arms"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}
