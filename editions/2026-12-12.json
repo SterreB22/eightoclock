@@ -1,0 +1,355 @@
+{
+ "date": "2026-12-12",
+ "coversFrom": "2026-12-11T08:00:00+01:00",
+ "coversTo": "2026-12-12T08:00:00+01:00",
+ "generatedAt": "2026-12-12T06:42:53+00:00",
+ "lede": "Russia and Ukraine backed American proposals for ceasefires over Christmas and the New Year, plus the war's biggest prisoner swap, on a day when Russian attacks killed 29 Ukrainians. In America a gunman wearing a swastika killed a man at a Milwaukee mosque, and Congress averted a government shutdown.",
+ "sections": [
+  {
+   "key": "world",
+   "items": [
+    {
+     "headline": "Ukraine.",
+     "summary": "Donald Trump said Vladimir Putin had agreed to two ceasefires, from 31 December to 2 January and from 6 to 8 January, the Orthodox Christmas period in Russia; a pause from 24 to 26 December is also being discussed. Volodymyr Zelensky said Ukraine supported the proposal but stopped short of confirming a deal. Mr Trump also announced a prisoner exchange that would return 1,702 prisoners to each country, which Mr Zelensky called \"the largest exchange in this war\".",
+     "links": [
+      {
+       "source": "BBC",
+       "url": "https://www.bbc.co.uk/news/articles/c6y80m73jd1go"
+      },
+      {
+       "source": "Financial Times",
+       "url": "https://www.ft.com/content/1f659276-6b8d-47a9-8eab-72d02a3b3b73"
+      },
+      {
+       "source": "The New York Times",
+       "url": "https://www.nytimes.com/2026/12/11/world/europe/trump-putin-russian-journalist-ceasefire.html"
+      }
+     ],
+     "background": {
+      "text": "Russia launched its full-scale invasion of Ukraine in February 2022, and the front line now runs for 1,000-1,200km. Mr Putin's adviser Yuri Ushakov said Mr Putin had suggested that the ceasefires apply \"along the entire line of contact\". The Orthodox Church of Ukraine, the country's largest, moved its Christmas from 7 January to 25 December three years ago, though many Ukrainians still celebrate on the old date or on both. Mr Zelensky said Ukraine \"would really like not to have to return to war\" after the ceasefire and called it a chance to negotiate a lasting peace.",
+      "links": [
+       {
+        "source": "BBC",
+        "url": "https://www.bbc.co.uk/news/articles/c6y80m73jd1go"
+       },
+       {
+        "source": "BBC",
+        "url": "https://www.bbc.co.uk/news/articles/cm782y0v445do"
+       }
+      ]
+     }
+    },
+    {
+     "headline": "America.",
+     "summary": "A 19-year-old gunman wearing body armour with a swastika on it shot dead one person and wounded another outside the Islamic Dawah Center, a mosque in Milwaukee, before being shot dead by an armed individual. Police called it a \"targeted attack on the Muslim community\"; the gunman livestreamed it. Separately, the Senate voted 82 to 14 for a funding bill that keeps most federal agencies running until 19 March, averting a government shutdown hours before the deadline.",
+     "links": [
+      {
+       "source": "BBC",
+       "url": "https://www.bbc.co.uk/news/articles/cq4gnd3v81dro"
+      },
+      {
+       "source": "BBC",
+       "url": "https://www.bbc.co.uk/news/articles/cwj0538ngd21o"
+      },
+      {
+       "source": "Financial Times",
+       "url": "https://www.ft.com/content/279cd337-c20c-4e8b-ba73-6fc95491b07c"
+      }
+     ],
+     "background": {
+      "text": "The funding bill, already passed by the House, goes to Donald Trump to sign. It does not restrict the war with Iran; Senate Democrats had tried to bar Pentagon money from being used for strikes on Iran. Senate Republicans had hoped for a larger \"mega bill\" with policy priorities such as a farm bill, but it failed a procedural vote on Thursday. When the funding runs out in March, Democrats will control both chambers of Congress and must negotiate a longer-term deal with the White House.",
+      "links": [
+       {
+        "source": "BBC",
+        "url": "https://www.bbc.co.uk/news/articles/cwj0538ngd21o"
+       }
+      ]
+     }
+    },
+    {
+     "headline": "Passport breach.",
+     "summary": "An American security researcher, Eaton Zveare, said he had exploited flaws in the immigration systems of Nigeria, Ethiopia, Ghana, Zambia, Fiji and Sri Lanka to reach the details of millions of people, and posted redacted passports appearing to belong to Prince Harry, Meghan, Tony Blair and Boris Johnson. He said he reached 830,000 passports and over 400,000 visa applications through Nigeria's system alone, including those of Narendra Modi. Nigeria confirmed a breach in 2025; Mr Zveare says the flaws are now fixed.",
+     "links": [
+      {
+       "source": "BBC",
+       "url": "https://www.bbc.co.uk/news/articles/c3n0lvylpgevo"
+      },
+      {
+       "source": "The New York Times",
+       "url": "https://www.nytimes.com/2026/12/11/world/africa/border-control-hack-passports-harry-meghan-bill-gates.html"
+      }
+     ]
+    },
+    {
+     "headline": "Oil.",
+     "summary": "Brent crude fell by as much as 7.1% to a four-month low on hopes of peace with Iran, after the ousting of Binyamin Netanyahu as Israel's prime minister and a House resolution to restrict American military involvement in the war. The drop helped Wall Street recover from a tech-led sell-off. De Volkskrant reported that a tanker in the Strait of Hormuz was hit by an unidentified projectile.",
+     "links": [
+      {
+       "source": "Financial Times",
+       "url": "https://www.ft.com/content/ae1d8740-dca7-4230-ab81-7c242f0e7018"
+      },
+      {
+       "source": "Financial Times",
+       "url": "https://www.ft.com/content/57c5e95a-0384-40ea-962c-c82fb2480faf"
+      },
+      {
+       "source": "de Volkskrant",
+       "url": "https://www.volkskrant.nl/buitenland/tanker-in-straat-van-hormuz-geraakt-door-onbekend-projectiel~b47f835a/"
+      }
+     ]
+    },
+    {
+     "headline": "Cuba.",
+     "summary": "The New York Times reported that the Trump administration has pressed at least six leaders of Cuba's communist regime to go into exile in Turkey, threatening a military invasion otherwise. Cuban leaders are refusing, doubting that America will carry out the threat.",
+     "links": [
+      {
+       "source": "The New York Times",
+       "url": "https://www.nytimes.com/2026/12/11/us/politics/trump-cuba-leaders-exile.html"
+      },
+      {
+       "source": "NRC",
+       "url": "https://www.nrc.nl/nieuws/2026/12/11/bluft-de-regering-trump-dat-ze-cuba-net-als-venezuela-kan-binnenvallen-in-havana-denkt-het-regime-van-wel-a4943624"
+      },
+      {
+       "source": "The New York Times",
+       "url": "https://www.nytimes.com/2026/12/11/world/americas/us-cuba-blockade.html"
+      }
+     ],
+     "background": {
+      "text": "America used the same approach with Venezuela: Nicolás Maduro was repeatedly offered exile in Turkey, refused, and was seized by American commandos on 3 January this year; he awaits trial in New York on drug-trafficking charges. After that, America tightened the economic squeeze on Cuba, cutting off its oil imports for nearly a year and worsening a humanitarian crisis. Those America wants to leave include President Miguel Díaz-Canel and Raúl Castro, who still wields great influence at 95. Cuban leaders reportedly judge that an invasion is beyond Washington politically and militarily, as America is tied up in the war with Iran and Democrats take control of Congress early next year.",
+      "links": [
+       {
+        "source": "NRC",
+        "url": "https://www.nrc.nl/nieuws/2026/12/11/bluft-de-regering-trump-dat-ze-cuba-net-als-venezuela-kan-binnenvallen-in-havana-denkt-het-regime-van-wel-a4943624"
+       },
+       {
+        "source": "The New York Times",
+        "url": "https://www.nytimes.com/2026/12/11/world/americas/us-cuba-blockade.html"
+       }
+      ]
+     }
+    },
+    {
+     "headline": "Japan.",
+     "summary": "Prime Minister Takaichi will lift Japan's defence spending to $411bn over five years, amid rising strains with China following the prime minister's remarks on Taiwan.",
+     "links": [
+      {
+       "source": "Financial Times",
+       "url": "https://www.ft.com/content/92967c79-d501-4175-9197-a966b58cfc65"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "europe",
+   "items": [
+    {
+     "headline": "Ukraine.",
+     "summary": "Russian attacks killed 29 people across Ukraine on Friday, officials said. A strike on a municipal bus crossing a bridge over the Dnipro in Zaporizhzhia killed 20, and a drone strike on a minibus in the same city killed five. In Kyiv a car bomb killed four people, including Brig Gen Serhiy Sirchenko and two other officers. Russia's military has not commented.",
+     "links": [
+      {
+       "source": "BBC",
+       "url": "https://www.bbc.co.uk/news/articles/cm782y0v445do"
+      },
+      {
+       "source": "The New York Times",
+       "url": "https://www.nytimes.com/2026/12/11/world/europe/car-bomb-kyiv-ukraine-war.html"
+      },
+      {
+       "source": "The Economist",
+       "url": "https://www.economist.com/europe/2026/12/11/vladimir-putins-conflict-moves-to-kyivs-streets"
+      }
+     ],
+     "background": {
+      "text": "The Kyiv bombing was the deadliest incident involving senior military figures in Ukraine for years; the last Ukrainian general killed in hostilities with Russia died in 2014. Sabotage has become a significant feature of the war: a soldier was wounded in a car bombing in Kyiv in January and an SBU colonel was shot dead there in July 2025. Last week Ukrainian and Polish authorities said they had uncovered a sabotage network preparing attacks on Ukrainian military personnel in Ukraine and elsewhere in Europe. Senior Russian officers have also been killed in bombings in Russia in recent years, though Ukraine rarely admits involvement.",
+      "links": [
+       {
+        "source": "BBC",
+        "url": "https://www.bbc.co.uk/news/articles/cm782y0v445do"
+       }
+      ]
+     }
+    },
+    {
+     "headline": "European Union.",
+     "summary": "Ambassadors of the member states agreed a 22nd package of sanctions against Russia, which bars Russian athletes from competing under their own flag at events in the EU and adds a visa ban for Russian military personnel, more curbs on energy firms and crypto platforms, and more shadow-fleet ships. Foreign ministers must formally approve it on Monday. Separately, talks on revising the EU's emissions trading system ended without agreement.",
+     "links": [
+      {
+       "source": "NRC",
+       "url": "https://www.nrc.nl/nieuws/2026/12/11/russische-sporters-onder-eigen-vlag-niet-langer-welkom-in-de-europese-unie-a4943655"
+      },
+      {
+       "source": "de Volkskrant",
+       "url": "https://www.volkskrant.nl/politiek/eu-akkoord-over-sancties-russische-atleten-niet-meer-welkom-op-europese-toernooien~ba224a35/"
+      },
+      {
+       "source": "de Volkskrant",
+       "url": "https://www.volkskrant.nl/buitenland/geen-akkoord-over-herziening-eu-emissiehandelssysteem~b76d2ca7/"
+      }
+     ]
+    },
+    {
+     "headline": "Germany.",
+     "summary": "Vice-Chancellor Klingbeil is stepping down as leader of the Social Democrats after only a year and a half, clearing the way for Schwesig, an east German, de Volkskrant reported.",
+     "links": [
+      {
+       "source": "de Volkskrant",
+       "url": "https://www.volkskrant.nl/buitenland/duitse-vicekanselier-klingbeil-stopt-na-1-5-jaar-alweer-als-partijleider-van-spd-maakt-weg-vrij-voor-oost-duitse-schwesig~b8b5272d/"
+      }
+     ]
+    },
+    {
+     "headline": "Poland.",
+     "summary": "To combat alcoholism, Poland has banned shops from selling alcohol after 10pm.",
+     "links": [
+      {
+       "source": "de Volkskrant",
+       "url": "https://www.volkskrant.nl/buitenland/polen-bindt-strijd-aan-met-alcoholisme-verkoop-van-alcohol-in-winkels-na-22-uur-s-avonds-verboden~b1d64b37/"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "netherlands",
+   "items": [
+    {
+     "headline": "Nuclear power.",
+     "summary": "The cabinet confirmed Terneuzen in Zeeland as its preferred site for two new nuclear power stations, or one if two do not fit on the electricity grid; small modular reactors remain a fallback. Eemshaven in Groningen has been dropped for now because of the legacy of gas extraction there. More clarity is promised in the spring.",
+     "links": [
+      {
+       "source": "NRC",
+       "url": "https://www.nrc.nl/nieuws/2026/12/11/kabinet-kiest-terneuzen-maar-of-daar-een-of-twee-kerncentrales-komen-is-nog-onduidelijk-a4943400"
+      },
+      {
+       "source": "de Volkskrant",
+       "url": "https://www.volkskrant.nl/politiek/kabinet-kiest-voor-kerncentrales-bij-terneuzen-met-tien-slagen-om-de-arm~b7d6c1b0/"
+      }
+     ],
+     "background": {
+      "text": "A study by the grid operator Tennet found earlier this year that fitting two reactors into Terneuzen's grid would be complicated: Zeeland would produce about twice as much electricity as it uses, risking overload. Balancing the grid would require attracting much more industry, such as data centres, or possibly switching off the Borssele plant and not connecting planned offshore wind farms to Zeeland's grid. The state secretary, Jo-Annes de Bat (CDA), said there must be demand for the power or cables to carry it away, and that two plants on one site bring economies of scale. The province hopes the plants will give the region an economic boost.",
+      "links": [
+       {
+        "source": "NRC",
+        "url": "https://www.nrc.nl/nieuws/2026/12/11/kabinet-kiest-terneuzen-maar-of-daar-een-of-twee-kerncentrales-komen-is-nog-onduidelijk-a4943400"
+       }
+      ]
+     }
+    },
+    {
+     "headline": "Defence.",
+     "summary": "The defence ministry suspended three employees, confirming a report in De Telegraaf about far-right activity. According to that paper, they are two brothers aged 19 and 22 who joined a \"remigration\" demonstration in Vienna in 2024, and a 24-year-old army non-commissioned officer said to have shared neo-Nazi content and calls for attacks.",
+     "links": [
+      {
+       "source": "NRC",
+       "url": "https://www.nrc.nl/nieuws/2026/12/11/ministerie-van-defensie-schorst-drie-medewerkers-om-extreemrechtse-uitingen-a4943595"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "globalsouth",
+   "items": [
+    {
+     "headline": "India and Canada.",
+     "summary": "Narendra Modi began his first official visit to Canada since 2015 with a diaspora rally at Toronto's Rogers Centre, where he credited Mark Carney with bringing \"new energy and new momentum\" to relations. The two leaders meet in Ottawa on Saturday to discuss an economic partnership agreement aimed at doubling trade to $70bn a year by 2030.",
+     "links": [
+      {
+       "source": "BBC",
+       "url": "https://www.bbc.co.uk/news/articles/cxq6e15l223vo"
+      },
+      {
+       "source": "The Times of India",
+       "url": "https://timesofindia.indiatimes.com/india/when-carney-speaks-the-world-listens-pm-modi-praises-canadian-counterpart-calls-him-visionary/articleshow/136670745.cms"
+      },
+      {
+       "source": "Financial Times",
+       "url": "https://www.ft.com/content/1b60cb27-6dfa-4dc9-91c6-536aa85788b1"
+      }
+     ],
+     "background": {
+      "text": "Relations froze for more than two years after allegations that Indian government agents were linked to the 2023 killing of a Sikh separatist leader in Canada; India denied it, both sides expelled diplomats and trade talks were suspended. Under Mr Carney ties have recovered quickly: he visited India in March, and Canadian officials now call India a \"trusted partner\". Both countries are signing trade deals to blunt the impact of Donald Trump's tariffs, and Canada is one of India's main uranium suppliers. A Canadian official says trade talks are in their \"last phases\", though polling suggests 65% of Canadians do not trust India.",
+      "links": [
+       {
+        "source": "BBC",
+        "url": "https://www.bbc.co.uk/news/articles/cxq6e15l223vo"
+       }
+      ]
+     }
+    },
+    {
+     "headline": "Yemen.",
+     "summary": "Two Houthi ballistic missiles aimed at Riyadh were intercepted as fighting in Yemen escalated and pressure on the besieged city of Taiz tightened. The Saudi-led coalition said it had held off Houthi assaults on several fronts; the Houthis accused it of hitting civilian areas in more than 100 air strikes.",
+     "links": [
+      {
+       "source": "Al Jazeera",
+       "url": "https://www.aljazeera.com/news/liveblog/2026/12/12/iran-war-live-houthi-missiles-target-riyadh-as-yemen-fighting-escalates"
+      }
+     ]
+    },
+    {
+     "headline": "Israel.",
+     "summary": "Israel's new defence minister said he would restore the army's power to hold extremist Jewish settlers in the West Bank in administrative detention. Binyamin Netanyahu, now in opposition, vowed to fight on.",
+     "links": [
+      {
+       "source": "The New York Times",
+       "url": "https://www.nytimes.com/2026/12/11/world/middleeast/israel-eisenkot-cabinet-meeting-netanyahu.html"
+      },
+      {
+       "source": "The New York Times",
+       "url": "https://www.nytimes.com/2026/12/12/world/middleeast/netanyahu-israel-new-government.html"
+      }
+     ]
+    },
+    {
+     "headline": "Eritrea.",
+     "summary": "Eritrea's government threatened \"reciprocal measures\" after Britain suspended visitor visas for its nationals, saying it would keep refusing forced returns. Inside the country, the BBC reported an intensified military call-up, with school dropouts and even men near 70 being taken and many young people hiding in the mountains.",
+     "links": [
+      {
+       "source": "BBC",
+       "url": "https://www.bbc.co.uk/news/articles/ck0evj8pw5j7o"
+      },
+      {
+       "source": "BBC",
+       "url": "https://www.bbc.co.uk/news/articles/cm894225d17zo"
+      }
+     ],
+     "background": {
+      "text": "Eritrea has held no election since independence from Ethiopia in 1993 and keeps the country on a permanent war footing: final-year students do six months of military training and then national service that can last for years, and reservists stay on call for up to 50 years. Thousands flee every year; Eritreans are the most common nationality on small boats reaching Britain, about one in six arrivals, but only five were returned to Eritrea in the year to September. The new mobilisation follows Eritrea's backing of forces fighting Ethiopia's government in Tigray, an uprising crushed last month; analysts think Eritrea fears Ethiopia wants to seize one of its Red Sea ports.",
+      "links": [
+       {
+        "source": "BBC",
+        "url": "https://www.bbc.co.uk/news/articles/cm894225d17zo"
+       },
+       {
+        "source": "BBC",
+        "url": "https://www.bbc.co.uk/news/articles/ck0evj8pw5j7o"
+       }
+      ]
+     }
+    },
+    {
+     "headline": "Angola.",
+     "summary": "The ruling MPLA chose the interior minister, Manuel Homem, 47, as its candidate for next year's presidential election. President João Lourenço, who is barred from a third term, was re-elected party leader and backed Mr Homem.",
+     "links": [
+      {
+       "source": "BBC",
+       "url": "https://www.bbc.co.uk/news/articles/ckz74550qge7o"
+      }
+     ],
+     "background": {
+      "text": "The MPLA has ruled Angola since independence from Portugal in 1975 and fought a civil war against Unita until 2002. Despite vast oil and mineral wealth, more than half of Angolans live on less than $4.20 a day, and the party faces growing criticism over poverty and unemployment. Its vote fell from 61% to 51.2% in the 2022 election, when Unita won 44%, its best result. Mr Lourenço succeeded José Eduardo dos Santos, who ruled for 38 years, in 2017 and launched an anti-corruption campaign that split him from the Dos Santos family.",
+      "links": [
+       {
+        "source": "BBC",
+        "url": "https://www.bbc.co.uk/news/articles/ckz74550qge7o"
+       }
+      ]
+     }
+    }
+   ]
+  }
+ ]
+}
