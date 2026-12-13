@@ -1,0 +1,315 @@
+{
+ "date": "2026-12-13",
+ "coversFrom": "2026-12-12T08:00:00+01:00",
+ "coversTo": "2026-12-13T08:00:00+01:00",
+ "generatedAt": "2026-12-13T06:55:00+00:00",
+ "lede": "A chain of explosions at a state-owned explosives factory near Belgrade killed at least 11 people and injured more than 1,700. Belgium's government fell when King Philippe accepted Bart De Wever's resignation after months of failed budget talks.",
+ "sections": [
+  {
+   "key": "world",
+   "items": [
+    {
+     "headline": "Serbia.",
+     "summary": "At least 11 people were killed and 1,772 injured when more than ten detonations ripped through the Prva Iskra explosives factory in Barič, south-west of Belgrade, early on Saturday. About 95% of the town's residents were evacuated and three days of national mourning were declared. The acting defence minister, Bratislav Gašić, said sabotage had not been ruled out.",
+     "links": [
+      {
+       "source": "BBC",
+       "url": "https://www.bbc.co.uk/news/articles/c6vg2xje8mz2o"
+      },
+      {
+       "source": "The New York Times",
+       "url": "https://www.nytimes.com/2026/12/12/world/europe/serbia-explosives-factory-disaster.html"
+      },
+      {
+       "source": "NRC",
+       "url": "https://www.nrc.nl/nieuws/2026/12/12/doden-en-zevenhonderd-gewonden-bij-ontploffingen-in-explosievenfabriek-in-servie-a4943670"
+      }
+     ],
+     "background": {
+      "text": "Prva Iskra, founded in 1938, is state-owned and makes explosives such as TNT and RDX used in artillery shells, mortar rounds and warheads. It has had deadly blasts before, in 1996 and 2006, and was badly damaged by NATO bombing in 1999. Its director said the first explosion was in a building where explosives were dried by an automated process; firefighters stopped the blaze from reaching Block B, which held several hundred tonnes of explosives. In recent months fires have hit weapons facilities in Italy, Germany, Bulgaria and Estonia, and some countries blamed Russian sabotage aimed at arms supplies to Ukraine, which Moscow denies. Serbia says it exports weapons to neither Ukraine nor Russia, though its former president acknowledged in 2024 that Serbian arms sold to other countries had ended up in Ukraine.",
+      "links": [
+       {
+        "source": "BBC",
+        "url": "https://www.bbc.co.uk/news/articles/c6jrevxpgnrgo"
+       },
+       {
+        "source": "BBC",
+        "url": "https://www.bbc.co.uk/news/articles/c6vg2xje8mz2o"
+       },
+       {
+        "source": "NRC",
+        "url": "https://www.nrc.nl/nieuws/2026/12/12/doden-en-zevenhonderd-gewonden-bij-ontploffingen-in-explosievenfabriek-in-servie-a4943670"
+       }
+      ]
+     }
+    },
+    {
+     "headline": "Ukraine.",
+     "summary": "In a tense 50-minute call, Donald Trump accused Volodymyr Zelensky of obstructing peace efforts and urged him to travel to Moscow for direct negotiations with Vladimir Putin, the Financial Times reported. The call came a day after both sides signalled support for American proposals for ceasefires over Christmas and the New Year.",
+     "links": [
+      {
+       "source": "Financial Times",
+       "url": "https://www.ft.com/content/2c8f0854-29f2-4970-a6c3-2870a58c8722"
+      }
+     ]
+    },
+    {
+     "headline": "Iran.",
+     "summary": "Iran expanded its attacks on Gulf oil exports: vessels were struck off Fujairah in the Gulf of Oman, prompting shipowners to rethink transhipment there. America's Treasury secretary, Scott Bessent, said the blockade of Iranian ports had \"effectively cut off\" Iran's oil exports to China, while a senior Iranian commander said Iran had replaced the air defences destroyed by American and Israeli attacks.",
+     "links": [
+      {
+       "source": "Financial Times",
+       "url": "https://www.ft.com/content/ed09fb88-32de-4cb7-b21b-5bcb855ac369"
+      },
+      {
+       "source": "Al Jazeera",
+       "url": "https://www.aljazeera.com/news/liveblog/2026/12/13/iran-war-live-tehran-says-air-defences-rebuilt-israel-kills-9-in-gaza"
+      }
+     ]
+    },
+    {
+     "headline": "Israel.",
+     "summary": "Thousands rallied in Tel Aviv for and against the new government of Gadi Eisenkot. Answering a call from Binyamin Netanyahu, now leader of the opposition, protesters blocked a highway and clashed with police, who arrested 24 people; the far-right former minister Itamar Ben-Gvir was hit by a water cannon, and there were chants of \"Death to Arabs\".",
+     "links": [
+      {
+       "source": "Al Jazeera",
+       "url": "https://www.aljazeera.com/news/2026/12/13/israelis-hold-rival-rallies-for-and-against-eisenkots-new-government"
+      },
+      {
+       "source": "The New York Times",
+       "url": "https://www.nytimes.com/2026/12/12/world/middleeast/tel-aviv-israel-protest-netanyahu.html"
+      }
+     ],
+     "background": {
+      "text": "Mr Netanyahu was ousted this week and now leads the opposition to Mr Eisenkot's fragile minority government, which needs outside support from members of Arab-led and other parties. The rally was held on Kaplan Street in Tel Aviv, scene in 2023 of some of Israel's largest protests against Mr Netanyahu's plan to weaken the independence of the judiciary. Mr Netanyahu did not attend the demonstration himself.",
+      "links": [
+       {
+        "source": "Al Jazeera",
+        "url": "https://www.aljazeera.com/news/2026/12/13/israelis-hold-rival-rallies-for-and-against-eisenkots-new-government"
+       }
+      ]
+     }
+    },
+    {
+     "headline": "India and Canada.",
+     "summary": "At the close of Narendra Modi's visit, Canada and India concluded a trade agreement that Mark Carney called \"historic\"; it will cut or remove tariffs on 95% of trade between the two countries. They also agreed to hold annual summits.",
+     "links": [
+      {
+       "source": "The New York Times",
+       "url": "https://www.nytimes.com/2026/12/12/world/canada/canada-india-trade-deal.html"
+      },
+      {
+       "source": "Financial Times",
+       "url": "https://www.ft.com/content/70e1687d-5dcb-4671-a2ed-1d74edb8ee49"
+      },
+      {
+       "source": "The Times of India",
+       "url": "https://timesofindia.indiatimes.com/india/foes-to-friends-how-india-and-canada-went-from-a-diplomatic-freeze-to-a-fresh-start/articleshow/136694207.cms"
+      }
+     ],
+     "background": {
+      "text": "Relations collapsed in 2023 after Canada said it was pursuing credible allegations linking Indian government agents to the killing of the Sikh separatist Hardeep Singh Nijjar in British Columbia; India called the charge absurd. Diplomats were expelled, visa services suspended and trade talks frozen; Canadian police later charged four Indian nationals over the killing. A change of government in Canada brought a gradual reset under Mr Carney, and Mr Modi's trip was his first bilateral visit to Canada in 11 years. Negotiations on the Comprehensive Economic Partnership Agreement had first begun in 2010.",
+      "links": [
+       {
+        "source": "The Times of India",
+        "url": "https://timesofindia.indiatimes.com/india/foes-to-friends-how-india-and-canada-went-from-a-diplomatic-freeze-to-a-fresh-start/articleshow/136694207.cms"
+       }
+      ]
+     }
+    },
+    {
+     "headline": "Russia.",
+     "summary": "A Kremlin-backed payments scheme, A7, laundered $10bn using the Tether stablecoin to help Russian businesses pay for imports despite western sanctions, the Financial Times reported.",
+     "links": [
+      {
+       "source": "Financial Times",
+       "url": "https://www.ft.com/content/524aa3d7-77c6-4ad4-b5ca-db953a6f5328"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "europe",
+   "items": [
+    {
+     "headline": "Belgium.",
+     "summary": "King Philippe accepted the resignation of Bart De Wever, whose five-party coalition had failed for months to agree a budget; he stays on as caretaker prime minister. A new coalition could be sought, or Belgium could face fresh elections.",
+     "links": [
+      {
+       "source": "BBC",
+       "url": "https://www.bbc.co.uk/news/articles/c9772g3v4ng6o"
+      },
+      {
+       "source": "NRC",
+       "url": "https://www.nrc.nl/nieuws/2026/12/12/belgische-premier-bart-de-wever-dient-opnieuw-zijn-ontslag-in-bij-de-koning-a4943672"
+      },
+      {
+       "source": "Financial Times",
+       "url": "https://www.ft.com/content/4831a656-c292-4b6c-a62f-19fd80bd7f30"
+      }
+     ],
+     "background": {
+      "text": "Mr De Wever, a Flemish conservative, sought €10bn in savings through an austerity budget. One coalition partner, the socialist Vooruit, refused to endorse the cuts, wanting higher taxes on the rich and smaller cuts to pensions and health care. A strike against the planned austerity a few weeks ago cancelled hundreds of flights, and the king refused an earlier resignation in November to give him more time to negotiate. Mr De Wever stood by the cuts, saying the spiralling of public debt had become untenable. Belgium holds the record for the longest period without an elected government in a peacetime democracy: 541 days in 2010-11.",
+      "links": [
+       {
+        "source": "BBC",
+        "url": "https://www.bbc.co.uk/news/articles/c9772g3v4ng6o"
+       }
+      ]
+     }
+    },
+    {
+     "headline": "Spain.",
+     "summary": "Carles Puigdemont, the former Catalan president, returned to Barcelona after nine years in self-imposed exile in Belgium and, addressing the regional parliament, renewed his call for independence.",
+     "links": [
+      {
+       "source": "BBC",
+       "url": "https://www.bbc.co.uk/news/articles/cjr4g9q5k1eko"
+      },
+      {
+       "source": "NRC",
+       "url": "https://www.nrc.nl/nieuws/2026/12/12/puigdemont-is-terug-in-catalonie-en-treft-daar-een-heel-ander-politiek-landschap-aan-a4943671"
+      }
+     ],
+     "background": {
+      "text": "Mr Puigdemont fled after his regional government held an independence referendum in 2017 in defiance of Madrid, after which direct rule was imposed on Catalonia. In October Spain's Supreme Court upheld the lifting of his arrest warrant, allowing him to return without fear of arrest. His party, Together for Catalonia, helped secure a second term for Pedro Sánchez in 2023 in exchange for an amnesty for those involved in the secession drive. But in last month's election the People's Party and the far-right Vox won a majority and have said they will repeal the amnesty. Catalonia is no longer governed by pro-independence parties, and polls suggest support for independence has declined.",
+      "links": [
+       {
+        "source": "BBC",
+        "url": "https://www.bbc.co.uk/news/articles/cjr4g9q5k1eko"
+       }
+      ]
+     }
+    },
+    {
+     "headline": "Germany.",
+     "summary": "Demonstrations against the Alternative für Deutschland were held in several German cities on Saturday, after the party's candidate became the first AfD premier of a German state, in Saxony-Anhalt.",
+     "links": [
+      {
+       "source": "NRC",
+       "url": "https://www.nrc.nl/nieuws/2026/12/12/de-politieke-situatie-maakt-het-minder-aantrekkelijk-voor-mij-om-te-blijven-zegt-de-indiase-student-die-werkt-op-de-kerstmarkt-in-maagdenburg-a4943675"
+      }
+     ]
+    },
+    {
+     "headline": "Kaliningrad.",
+     "summary": "The Kremlin announced a military build-up in Kaliningrad, its exclave on the Baltic, accusing Europe of plotting to annex it or cut it off; western officials say there are no such plans.",
+     "links": [
+      {
+       "source": "The New York Times",
+       "url": "https://www.nytimes.com/2026/12/12/world/europe/russia-kaliningrad-putin.html"
+      }
+     ],
+     "background": {
+      "text": "Kaliningrad borders Lithuania and Poland. In October Vladimir Putin said Russia would use all weapons at its disposal if it considered the exclave to be under direct attack, after Russia accused NATO of preparing to blockade it; NATO stressed that it is a defensive alliance and urged Moscow to stop its nuclear threats. Western countries, particularly Poland and the Baltic states, have faced a surge of hybrid-warfare incidents blamed on Russia.",
+      "links": [
+       {
+        "source": "BBC",
+        "url": "https://www.bbc.co.uk/news/articles/cqg7k7v499jjo"
+       }
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "key": "netherlands",
+   "items": [
+    {
+     "headline": "Railways.",
+     "summary": "Suspected sabotage hit a new train connection to Germany, de Volkskrant reported early on Sunday.",
+     "links": [
+      {
+       "source": "de Volkskrant",
+       "url": "https://www.volkskrant.nl/binnenland/vermoedelijke-sabotage-op-nieuwe-treinverbinding-naar-duitsland~b5134a14/"
+      }
+     ]
+    },
+    {
+     "headline": "Forum for Democracy.",
+     "summary": "The FvD left the European political party ESN in order to avoid a cut in subsidies and the party's dissolution, de Volkskrant reported.",
+     "links": [
+      {
+       "source": "de Volkskrant",
+       "url": "https://www.volkskrant.nl/politiek/fvd-stapt-uit-europese-politieke-partij-esn-om-subsidiestop-en-ontbinding-te-voorkomen~bfd7980c/"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "globalsouth",
+   "items": [
+    {
+     "headline": "Gaza.",
+     "summary": "Israeli strikes across Gaza on Gadi Eisenkot's first two full days as prime minister killed at least 15 people, rescuers said. Doctors at Nasser Hospital in Khan Younis delivered a baby from a mother killed in a strike that also killed her husband; the baby is in critical condition. Israel's army said it targeted \"military operatives\".",
+     "links": [
+      {
+       "source": "BBC",
+       "url": "https://www.bbc.co.uk/news/articles/c6y4jkvm2lkvo"
+      }
+     ],
+     "background": {
+      "text": "The war began with the Hamas-led attack on southern Israel on 7 October 2023, in which nearly 1,200 people were killed and 251 taken hostage. Since then more than 74,800 people have been killed in Israeli attacks in Gaza, including 1,736 since a ceasefire took effect in October last year, according to the Hamas-run health ministry, whose figures the UN considers reliable. Many Palestinians had hoped the change of Israeli leadership might improve the prospects for the ceasefire, but Mr Eisenkot has pledged to destroy Hamas as a military and governing power. Most of Gaza's 2.1 million people remain displaced, two-thirds of them in tents or makeshift shelters.",
+      "links": [
+       {
+        "source": "BBC",
+        "url": "https://www.bbc.co.uk/news/articles/c6y4jkvm2lkvo"
+       }
+      ]
+     }
+    },
+    {
+     "headline": "Yemen.",
+     "summary": "A strike on a prison in Yemen killed more than 50 people, the Houthis' health ministry said. The Houthis blamed Saudi Arabia; the attack came days after the Iran-backed group struck a major skyscraper in Riyadh.",
+     "links": [
+      {
+       "source": "The New York Times",
+       "url": "https://www.nytimes.com/2026/12/12/world/middleeast/yemen-prison-strike-fatalities.html"
+      }
+     ]
+    },
+    {
+     "headline": "Nigeria.",
+     "summary": "Gunmen attacked the convoy of the presidential candidate Atiku Abubakar in southern Nigeria; his party called it an \"assassination attempt\".",
+     "links": [
+      {
+       "source": "Financial Times",
+       "url": "https://www.ft.com/content/26fd3749-d068-4c38-be78-5c8fef95dcc6"
+      }
+     ],
+     "background": {
+      "text": "Nigeria holds a presidential election on 16 January. Mr Abubakar is running for the African Democratic Congress, and Peter Obi for the Nigeria Democratic Congress, against President Bola Tinubu of the ruling All Progressives Congress. In 2023 Mr Abubakar came second with about seven million votes and Mr Obi third with more than six million, together far more than Mr Tinubu's 8.7 million. Opposition parties are trying, so far without success, to agree on a single candidate to avoid splitting the vote again.",
+      "links": [
+       {
+        "source": "BBC",
+        "url": "https://www.bbc.co.uk/news/articles/cr4gn871pj57o"
+       }
+      ]
+     }
+    },
+    {
+     "headline": "India and Pakistan.",
+     "summary": "Security forces found a 150-metre cross-border tunnel in the Samba district of Jammu and Kashmir after the Border Security Force fired on suspected infiltrators along the international border with Pakistan on Saturday night.",
+     "links": [
+      {
+       "source": "The Times of India",
+       "url": "https://timesofindia.indiatimes.com/india/150-metre-cross-border-tunnel-detected-in-jks-samba-after-infiltration-bid/articleshow/136694480.cms"
+      }
+     ]
+    },
+    {
+     "headline": "China.",
+     "summary": "The BBC reported on Chinese graduates' struggle to find work in a slowing economy: among 16- to 24-year-olds, unemployment reached a record 18.9% in August last year under the revised measure that excludes full-time students.",
+     "links": [
+      {
+       "source": "BBC",
+       "url": "https://www.bbc.co.uk/news/articles/crwy4kgk9q32o"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}
