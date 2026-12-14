@@ -1,0 +1,332 @@
+{
+ "date": "2026-12-14",
+ "coversFrom": "2026-12-13T08:00:00+01:00",
+ "coversTo": "2026-12-14T08:00:00+01:00",
+ "generatedAt": "2026-12-14T06:55:00+00:00",
+ "lede": "G20 leaders gathered in Miami for a summit that Vladimir Putin will join by video, with Britain and the EU vowing to confront him rather than walk out. An earthquake in China's Gansu province killed at least 61 people.",
+ "sections": [
+  {
+   "key": "world",
+   "items": [
+    {
+     "headline": "G20.",
+     "summary": "Leaders gathered in Miami for a two-day G20 summit opening on Monday at Donald Trump's Doral golf resort; Vladimir Putin will join by video, the Kremlin said. Britain's prime minister, Andy Burnham, and the European Commission president, Ursula von der Leyen, said they would stay in the room and \"call out\" Russia's invasion of Ukraine rather than boycott. Xi Jinping warned the EU against \"de-Sinicising\" trade, in a rare acknowledgment of Beijing's trade \"imbalances\" with the bloc.",
+     "links": [
+      {
+       "source": "BBC",
+       "url": "https://www.bbc.co.uk/news/articles/cmwy0zje01glo"
+      },
+      {
+       "source": "Financial Times",
+       "url": "https://www.ft.com/content/9ff735be-caa6-4acd-90b6-89a7de33217e"
+      },
+      {
+       "source": "Financial Times",
+       "url": "https://www.ft.com/content/7d7e5e0d-dac2-463b-9b9c-aa9f3924976e"
+      }
+     ],
+     "background": {
+      "text": "The G20 is made up of 19 countries plus the EU and the African Union; together its members account for the vast majority of world output and trade and about two-thirds of the world's population. Mr Trump had invited Mr Putin to attend in person, but Moscow is sending its foreign minister, Sergei Lavrov; the Kremlin said remote participation was proposed by Mr Trump in a phone call on Friday. Ukraine's president, Volodymyr Zelensky, was not invited; Mr Trump said \"Russia is a member of the G20, Zelensky is not.\" Britain takes over the G20 presidency from America this week, and Mr Burnham said Mr Putin would not be welcome at next year's summit in Manchester.",
+      "links": [
+       {
+        "source": "BBC",
+        "url": "https://www.bbc.co.uk/news/articles/cmwy0zje01glo"
+       }
+      ]
+     }
+    },
+    {
+     "headline": "China.",
+     "summary": "A magnitude-5.8 earthquake struck Huining county in Gansu province early on Monday, killing at least 61 people and injuring 121, state media said. More than 6,300 houses were damaged and as many as 44 people were believed trapped, with snow and freezing temperatures hampering rescuers.",
+     "links": [
+      {
+       "source": "BBC",
+       "url": "https://www.bbc.co.uk/news/articles/c6p9d30727jro"
+      },
+      {
+       "source": "The New York Times",
+       "url": "https://www.nytimes.com/2026/12/14/world/asia/china-earthquake-gansu.html"
+      },
+      {
+       "source": "NRC",
+       "url": "https://www.nrc.nl/nieuws/2026/12/14/tientallen-doden-en-gewonden-bij-aardbeving-in-het-noordwesten-van-china-a4943722"
+      }
+     ]
+    },
+    {
+     "headline": "Israel.",
+     "summary": "Yair Lapid, the new foreign minister, called the suffering in Gaza a \"human tragedy\" and said ministers who advocated starving civilians would be fired, though he said a Palestinian state would not be established \"in the coming years\". Gadi Eisenkot, the new prime minister, said he would launch a state inquiry on Monday into the security failures around the attacks of 7 October 2023. Donald Trump is expected to host him in Florida next week; at least 19 people have been killed in Israeli strikes in Gaza since Mr Eisenkot took office.",
+     "links": [
+      {
+       "source": "BBC",
+       "url": "https://www.bbc.co.uk/news/articles/c6p9d3n7981ro"
+      },
+      {
+       "source": "BBC",
+       "url": "https://www.bbc.co.uk/news/articles/cqn7046m1k77o"
+      },
+      {
+       "source": "Al Jazeera",
+       "url": "https://www.aljazeera.com/news/2026/12/14/trump-to-host-israeli-prime-minister-gadi-eisenkot-at-mar-a-lago-next-week"
+      }
+     ],
+     "background": {
+      "text": "Mr Eisenkot, who led Israel's army from 2015 to 2019, won enough support from MPs last week to form a government, ousting Binyamin Netanyahu, the longest-serving prime minister in Israel's history. His minority coalition spans secular and ultra-Orthodox, left-leaning, centrist and right-wing parties. Mr Netanyahu had long prevented a state inquiry into the 7 October attacks, in which nearly 1,200 people were killed and 251 taken hostage. Since then more than 74,800 people have been killed in Israeli attacks in Gaza, including 1,773 since a ceasefire took effect in October last year, according to the Hamas-run health ministry, whose figures the UN considers reliable. Mr Eisenkot has said he is committed to the stalled US-led peace plan for Gaza.",
+      "links": [
+       {
+        "source": "BBC",
+        "url": "https://www.bbc.co.uk/news/articles/c6p9d3n7981ro"
+       },
+       {
+        "source": "BBC",
+        "url": "https://www.bbc.co.uk/news/articles/cqn7046m1k77o"
+       }
+      ]
+     }
+    },
+    {
+     "headline": "Iran.",
+     "summary": "Iran's Revolutionary Guards said they had struck a communications centre at Kuwait's Ali Al Salem airbase that guides American drones, the first known Iranian strike on Kuwait in weeks. The Guards also said America had launched an unsuccessful air strike on Iran's Hengam Island. Donald Trump said he would veto any defence bill restricting operations against Iran.",
+     "links": [
+      {
+       "source": "Al Jazeera",
+       "url": "https://www.aljazeera.com/news/2026/12/14/iran-claims-drone-attack-on-kuwaiti-airbase"
+      },
+      {
+       "source": "Al Jazeera",
+       "url": "https://www.aljazeera.com/news/liveblog/2026/12/14/iran-war-live-araghchi-urges-talks-houthis-fire-four-missiles-at-marib"
+      }
+     ],
+     "background": {
+      "text": "The conflict began on 28 February when America and Israel launched attacks on Iran, and has widened to Iranian strikes on Israel and on Gulf Arab states that host American bases. In November Iran stepped up attacks on Kuwait and Bahrain as it continued to assert control over the Strait of Hormuz. In late November two Italians were killed in a drone attack on Kuwait that Italy and Kuwait blamed on Iran; Tehran denied involvement.",
+      "links": [
+       {
+        "source": "Al Jazeera",
+        "url": "https://www.aljazeera.com/news/2026/12/14/iran-claims-drone-attack-on-kuwaiti-airbase"
+       }
+      ]
+     }
+    },
+    {
+     "headline": "Canada.",
+     "summary": "Paul Martin, Canada's prime minister from 2003 to 2006, died aged 88. As finance minister in the 1990s he eliminated the federal deficit; as prime minister he legalised same-sex marriage. Mark Carney said he left \"an extraordinary legacy of public service\".",
+     "links": [
+      {
+       "source": "BBC",
+       "url": "https://www.bbc.co.uk/news/articles/cwj3kdx61ln8o"
+      },
+      {
+       "source": "The New York Times",
+       "url": "https://www.nytimes.com/2026/12/13/obituaries/paul-martin-dead.html"
+      },
+      {
+       "source": "NRC",
+       "url": "https://www.nrc.nl/nieuws/2026/12/14/canadese-oud-premier-paul-martin-bracht-staatsschuld-onder-controle-en-stond-aan-de-wieg-van-de-g20-a4943723"
+      }
+     ]
+    },
+    {
+     "headline": "Australia.",
+     "summary": "Australia marked a year since the attack on a Hanukkah gathering at Sydney's Bondi Beach on 14 December 2025, its worst mass shooting in almost three decades. It killed 15 people; a 16th died of her injuries last month.",
+     "links": [
+      {
+       "source": "BBC",
+       "url": "https://www.bbc.co.uk/news/articles/c3dx1e4l99yno"
+      },
+      {
+       "source": "The New York Times",
+       "url": "https://www.nytimes.com/2026/12/13/world/australia/bondi-massacre-anniversary.html"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "europe",
+   "items": [
+    {
+     "headline": "Serbia.",
+     "summary": "The death toll from Saturday's explosions at the Prva Iskra explosives factory in Barič, near Belgrade, rose to 14; more than 1,700 were injured and over 6,000 residents remain displaced. The interim president, Aleksandar Čupić, said security had been tightened at all military and defence facilities; the cause is still unclear. An audit showed that Serbian arms makers had for years sold to Ukraine's army through intermediaries, the New York Times reported.",
+     "links": [
+      {
+       "source": "BBC",
+       "url": "https://www.bbc.co.uk/news/articles/cm4gn5dd5w29o"
+      },
+      {
+       "source": "The New York Times",
+       "url": "https://www.nytimes.com/2026/12/12/world/europe/serbia-arms-industry-ukraine-russia.html"
+      },
+      {
+       "source": "de Volkskrant",
+       "url": "https://www.volkskrant.nl/buitenland/servie-scherpt-beveiliging-militaire-faciliteiten-aan-slachtoffer-met-buitenlandse-nationaliteit-gevonden~be0bfea82/"
+      }
+     ],
+     "background": {
+      "text": "Prva Iskra, founded in 1938, is state-owned and makes explosives such as TNT and RDX used in artillery shells, mortar rounds and warheads. Its director said the first explosion was in a building where explosives were dried by an automated process, and may have sent equipment flying that set off further blasts. In recent months fires have hit weapons facilities in Italy, Germany, Bulgaria and Estonia, and some countries blamed Russian sabotage aimed at arms supplies to Ukraine, which Moscow denies. Serbia, long allied with Russia, says it exports weapons to neither Ukraine nor Russia.",
+      "links": [
+       {
+        "source": "BBC",
+        "url": "https://www.bbc.co.uk/news/articles/c6jrevxpgnrgo"
+       },
+       {
+        "source": "BBC",
+        "url": "https://www.bbc.co.uk/news/articles/cm4gn5dd5w29o"
+       },
+       {
+        "source": "The New York Times",
+        "url": "https://www.nytimes.com/2026/12/12/world/europe/serbia-arms-industry-ukraine-russia.html"
+       }
+      ]
+     }
+    },
+    {
+     "headline": "Russia.",
+     "summary": "Britain's military chief warned that Vladimir Putin is \"highly likely\" to intensify attacks on Ukraine and to escalate hybrid warfare against NATO countries. A declassified British intelligence assessment says the Kremlin will keep trying to undermine NATO support for Ukraine in the coming year.",
+     "links": [
+      {
+       "source": "Financial Times",
+       "url": "https://www.ft.com/content/030c23f5-0a5e-46db-85ee-fc7304444635"
+      },
+      {
+       "source": "The New York Times",
+       "url": "https://www.nytimes.com/2026/12/13/world/europe/russia-ukraine-uk-warning.html"
+      }
+     ]
+    },
+    {
+     "headline": "Belgium.",
+     "summary": "A day after King Philippe accepted Bart De Wever's resignation, his Flemish nationalist N-VA said it would not seek to dissolve parliament for early elections, leaving the door ajar for a relaunch of the five-party coalition, NRC reported.",
+     "links": [
+      {
+       "source": "NRC",
+       "url": "https://www.nrc.nl/nieuws/2026/12/13/belgische-politiek-zoekt-in-heel-dichte-mist-naar-een-uitweg-a4943695"
+      },
+      {
+       "source": "de Volkskrant",
+       "url": "https://www.volkskrant.nl/buitenland/belgische-regering-valt-ineens-praat-iedereen-over-doorstart~ba231a0c/"
+      }
+     ],
+     "background": {
+      "text": "Mr De Wever took office in February 2025 at the head of the so-called Arizona coalition of liberals, socialists, Christian democrats and Flemish nationalists. It had until the end of the year to agree a budget with €10bn of savings, but the socialist Vooruit refused to endorse the cuts, wanting higher taxes on the rich and smaller cuts to pensions and health care. Early elections require a majority in parliament to vote for its dissolution.",
+      "links": [
+       {
+        "source": "NRC",
+        "url": "https://www.nrc.nl/nieuws/2026/12/13/belgische-politiek-zoekt-in-heel-dichte-mist-naar-een-uitweg-a4943695"
+       },
+       {
+        "source": "BBC",
+        "url": "https://www.bbc.co.uk/news/articles/c9772g3v4ng6o"
+       }
+      ]
+     }
+    },
+    {
+     "headline": "Germany.",
+     "summary": "A FlixBus skidded off an icy motorway near Hagenow in snowbound northern Germany and overturned, killing two people and injuring about 20. Heavy snowfall caused dozens of accidents on German roads over the weekend.",
+     "links": [
+      {
+       "source": "NRC",
+       "url": "https://www.nrc.nl/nieuws/2026/12/13/minstens-twee-doden-en-negentien-gewonden-bij-busongeluk-in-besneeuwd-noord-duitsland-a4943694"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "netherlands",
+   "items": [
+    {
+     "headline": "Aad Kosto.",
+     "summary": "Aad Kosto, a Labour (PvdA) state secretary for justice who survived a bomb attack on his home in 1991, died on Sunday aged 88. The attack was claimed by the group RARA in protest at his tougher immigration policy; nobody was hurt and the perpetrators were never found.",
+     "links": [
+      {
+       "source": "NRC",
+       "url": "https://www.nrc.nl/nieuws/2026/12/13/als-vroege-kwartiermaker-van-een-strenger-vreemdelingenbeleid-overleefde-aad-kosto-een-bomaanslag-a4929590"
+      },
+      {
+       "source": "de Volkskrant",
+       "url": "https://www.volkskrant.nl/binnenland/oud-staatssecretaris-aad-kosto-overleden-overleefde-bomaanslag~bb949761/"
+      }
+     ]
+    },
+    {
+     "headline": "Gaza flotilla.",
+     "summary": "Seven Dutch participants in a flotilla to Gaza have filed a criminal complaint against Israel for kidnapping and torture, de Volkskrant reported.",
+     "links": [
+      {
+       "source": "de Volkskrant",
+       "url": "https://www.volkskrant.nl/politiek/zeven-nederlandse-opvarenden-gaza-vloot-doen-aangifte-tegen-israel-wegens-ontvoering-en-foltering~b9cee7e9/"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "globalsouth",
+   "items": [
+    {
+     "headline": "India.",
+     "summary": "An explosion at the Chinakuri No. 3 coal mine in West Bengal's Paschim Bardhaman district on Sunday evening left 48 workers trapped; of five rescued, two died. Police arrested two officials of the private company operating the mine on charges of negligence, and the air force and disaster-response teams joined the rescue.",
+     "links": [
+      {
+       "source": "The Times of India",
+       "url": "https://timesofindia.indiatimes.com/india/bengal-coal-mine-blast-over-50-workers-trapped-iaf-ndrf-join-rescue-operation-amid-toxic-gas-scare-top-developments/articleshow/136714590.cms"
+      }
+     ]
+    },
+    {
+     "headline": "Nigeria.",
+     "summary": "Nigeria was the world's second-deadliest country for armed conflict in 2026, after Ukraine, with more than 15,400 people killed, according to the conflict monitor ACLED. It recorded more than 30 attacks on candidates, their supporters and campaign events since campaigning for January's presidential election began in August.",
+     "links": [
+      {
+       "source": "BBC",
+       "url": "https://www.bbc.co.uk/news/articles/crvg2yvdxqx8o"
+      },
+      {
+       "source": "de Volkskrant",
+       "url": "https://www.volkskrant.nl/buitenland/nigerianen-het-vaakst-slachtoffer-van-politiek-geweld-vooral-in-het-noorden-van-het-land~bfc97de3/"
+      }
+     ],
+     "background": {
+      "text": "Nigeria faces jihadist insurgencies in the north-east, armed gangs in the north-west and clashes between farmers and herders in central regions; kidnapping for ransom is widespread. Borno state in the north-east remains the deadliest region. About 45% of Nigerians live within 5km of places where violent incidents have occurred, ACLED estimates. In February Donald Trump sent American troops to Nigeria to support counterterrorism operations, but ACLED says competition over land and resources also drives the violence. President Bola Tinubu is seeking a second term in the election.",
+      "links": [
+       {
+        "source": "BBC",
+        "url": "https://www.bbc.co.uk/news/articles/crvg2yvdxqx8o"
+       }
+      ]
+     }
+    },
+    {
+     "headline": "Zambia.",
+     "summary": "Critics accuse President Hakainde Hichilema, re-elected in August, of adopting the authoritarian tactics he once opposed: his main political rival is in prison on treason charges and an outspoken senior Catholic cleric faces prosecution, the BBC reported. His government rejects the charge.",
+     "links": [
+      {
+       "source": "BBC",
+       "url": "https://www.bbc.co.uk/news/articles/crz9dln5z720o"
+      }
+     ],
+     "background": {
+      "text": "Nine years ago Mr Hichilema was himself in prison on treason charges, and the Catholic Church defended him. He won power in 2021, on his sixth attempt, promising a \"New Dawn\" after the rule of the late Edgar Lungu. He abolished the death penalty, scrapped a law criminalising defamation of the president, restructured Zambia's external debt and introduced free schooling. But frustration over the cost of living and electricity shortages has grown, along with restrictions on political gatherings and free expression.",
+      "links": [
+       {
+        "source": "BBC",
+        "url": "https://www.bbc.co.uk/news/articles/crz9dln5z720o"
+       }
+      ]
+     }
+    },
+    {
+     "headline": "Somalia.",
+     "summary": "Somalia's national airline resumed flying after 35 years on the ground, part of wider efforts to rebuild the country's transport infrastructure.",
+     "links": [
+      {
+       "source": "BBC",
+       "url": "https://www.bbc.co.uk/news/articles/cq39gmrkx92do"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}
