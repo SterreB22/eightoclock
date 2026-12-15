@@ -1,0 +1,323 @@
+{
+ "date": "2026-12-15",
+ "coversFrom": "2026-12-14T08:00:00+01:00",
+ "coversTo": "2026-12-15T08:00:00+01:00",
+ "generatedAt": "2026-12-15T07:42:11+01:00",
+ "lede": "Vladimir Putin told the G20 in Miami by video that Russia had not invaded Ukraine, drawing sharp rebukes from European leaders, while Donald Trump signed trade deals with India and Vietnam. Iran said eight tankers had hit mines in the Strait of Hormuz.",
+ "sections": [
+  {
+   "key": "world",
+   "items": [
+    {
+     "headline": "G20.",
+     "summary": "Vladimir Putin addressed the G20 summit at Donald Trump's Doral resort in Miami by video link, denying that Russia had invaded Ukraine; the leaders of Britain, Germany, France, Italy, Canada, Australia and the EU criticised him sharply. Mr Trump said \"it takes two to tango\" and that Volodymyr Zelensky, who was not invited, must also work on ending the war. Mr Trump also said America was in talks to sell F-35 jets to Turkey after Recep Tayyip Erdoğan pledged to give up Russian S-400 missiles.",
+     "links": [
+      {
+       "source": "BBC",
+       "url": "https://www.bbc.co.uk/news/articles/c5y4jzjxy7wko"
+      },
+      {
+       "source": "Financial Times",
+       "url": "https://www.ft.com/content/a9ad3da2-286c-49b8-8b18-df141e93b50c"
+      },
+      {
+       "source": "Financial Times",
+       "url": "https://www.ft.com/content/83ff11d8-be45-4821-b7db-2ee32900dd04"
+      }
+     ],
+     "background": {
+      "text": "America is hosting this year's two-day G20 summit at Mr Trump's golf resort, and said it would return the group to its \"core mission\" of economic growth. Putin's remarks were the first time in years he had addressed so many leaders of countries he now sees as hostile; he questioned the legitimacy of Ukraine's government while saying Russia was ready to work towards a settlement. Ukraine is not a G20 member, though more than a dozen other non-members were represented. Tuesday is the final day of talks before the G20 presidency passes to Britain for next year.",
+      "links": [
+       {
+        "source": "BBC",
+        "url": "https://www.bbc.co.uk/news/articles/c5y4jzjxy7wko"
+       }
+      ]
+     }
+    },
+    {
+     "headline": "Iran.",
+     "summary": "Iran's armed forces said eight tankers had hit naval mines in the Strait of Hormuz over the past day, and the Qatar Gas Transport Company said one of its tankers was struck there by an \"unidentified object\". Iran's security chief, Mohsen Rezaei, threatened to attack \"any location\" used by America and Israel to strike the country. Saudi Arabia intercepted a Houthi missile near Riyadh after a heavy explosion was heard in the city.",
+     "links": [
+      {
+       "source": "Al Jazeera",
+       "url": "https://www.aljazeera.com/news/liveblog/2026/12/15/iran-war-live-rezaei-threatens-to-hit-any-location-used-for-us-attacks"
+      },
+      {
+       "source": "de Volkskrant",
+       "url": "https://www.volkskrant.nl/buitenland/zware-explosie-in-riyad-saoedi-arabie-onderschept-houthi-raket~b6440ed1/"
+      }
+     ]
+    },
+    {
+     "headline": "Israel.",
+     "summary": "Gadi Eisenkot's new cabinet unanimously approved a state commission of inquiry, the highest level, into the Hamas-led attack of 7 October 2023; Benjamin Netanyahu called it a \"whitewash\". Israel also struck what it called Hezbollah weapons sites in Lebanon's Bekaa Valley, reportedly the first strikes there approved by the new government. Morocco named its first ambassador to Israel, upgrading its liaison office to an embassy.",
+     "links": [
+      {
+       "source": "BBC",
+       "url": "https://www.bbc.co.uk/news/articles/cm930evq1nv1o"
+      },
+      {
+       "source": "Al Jazeera",
+       "url": "https://www.aljazeera.com/news/2026/12/15/israel-strikes-lebanon-in-first-attack-under-new-eisenkot-government"
+      },
+      {
+       "source": "BBC",
+       "url": "https://www.bbc.co.uk/news/articles/c820q7g14q55o"
+      }
+     ],
+     "background": {
+      "text": "About 1,200 people were killed and 251 taken hostage in the 7 October attack, the deadliest in Israel's history. An independent state inquiry was a core demand of most bereaved and hostage families and a key campaign promise of Mr Eisenkot's Change Bloc before October's election; Mr Netanyahu had opposed one, arguing it would be biased against him. The five-member commission will cover August 2014 to 26 January 2026, including the war in Gaza, and aims to give an interim report within a year. In Lebanon, fighting eased after June under a US-sponsored framework that included Hezbollah's disarmament, but the group has refused to give up its weapons, and Israeli troops still occupy a strip about 10km deep along the border.",
+      "links": [
+       {
+        "source": "BBC",
+        "url": "https://www.bbc.co.uk/news/articles/cm930evq1nv1o"
+       },
+       {
+        "source": "Al Jazeera",
+        "url": "https://www.aljazeera.com/news/2026/12/15/israel-strikes-lebanon-in-first-attack-under-new-eisenkot-government"
+       }
+      ]
+     }
+    },
+    {
+     "headline": "United Nations.",
+     "summary": "António Guterres gave his farewell address to the General Assembly, saying he leaves with a \"heavy heart\" as conflicts multiply and AI races ahead \"without adequate guardrails\". America's representative said the UN had \"proven ineffective\" under his leadership. The Security Council has held ten inconclusive votes on his successor; an 11th is planned for Wednesday.",
+     "links": [
+      {
+       "source": "BBC",
+       "url": "https://www.bbc.co.uk/news/articles/c615e85zzq7lo"
+      }
+     ],
+     "background": {
+      "text": "Mr Guterres has led the UN since 2017 and his term ends at the end of this month. His tenure saw new or escalated conflicts in Ukraine, Gaza, Lebanon, Iran, Sudan, Yemen and Myanmar. In January he warned that the UN could face financial collapse because members, above all America, were not paying dues; America is reportedly more than $4.2bn in arrears. Emirati diplomat Lana Nusseibeh is seen as a frontrunner to succeed him but faces opposition from Britain over the UAE's role in Sudan's civil war.",
+      "links": [
+       {
+        "source": "BBC",
+        "url": "https://www.bbc.co.uk/news/articles/c615e85zzq7lo"
+       }
+      ]
+     }
+    },
+    {
+     "headline": "America.",
+     "summary": "A federal judge dismissed the classified-leak case against James Comey, a former FBI director, ruling that the Justice Department had missed a ten-year deadline. Donald Trump called the ruling \"very unfair\" and said the case would be refiled.",
+     "links": [
+      {
+       "source": "BBC",
+       "url": "https://www.bbc.co.uk/news/articles/c893rvrl5n29o"
+      }
+     ],
+     "background": {
+      "text": "The case, brought in October, was the third time the Trump administration had sought criminal charges against Mr Comey, a long-time critic of the president. It concerned an alleged disclosure of classified information to the New York Times in October 2016. Prosecutors had used a \"criminal information\" as a placeholder to stop the statute of limitations running while they sought an indictment, an approach the judge called \"Frankenstein's-monster\". Mr Comey still faces federal charges in North Carolina over an Instagram post alleged to threaten the president.",
+      "links": [
+       {
+        "source": "BBC",
+        "url": "https://www.bbc.co.uk/news/articles/c893rvrl5n29o"
+       }
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "key": "europe",
+   "items": [
+    {
+     "headline": "Ukraine.",
+     "summary": "Russia's defence ministry confirmed ceasefires in Ukraine over Catholic Christmas, New Year and Orthodox Christmas: three 48-hour stretches on 24-25 December, 31 December-1 January and 6-7 January. Kyiv had already agreed. Volodymyr Zelensky complained that deliveries of American Patriot and Nasams interceptor missiles were being \"slow-walked\".",
+     "links": [
+      {
+       "source": "BBC",
+       "url": "https://www.bbc.co.uk/news/articles/ckq6e3jy6gv5o"
+      }
+     ],
+     "background": {
+      "text": "The truce proposal came from a phone call between Donald Trump and Vladimir Putin last week. Several temporary ceasefires have been announced since Russia's full-scale invasion in 2022, but few have held without reported violations. A shortage of interceptors leaves Ukraine exposed to Russian ballistic missiles, which have mainly targeted its energy grid, causing longer power cuts this winter. Mr Zelensky has said Ukraine should not return to war after the truce, but Mr Putin has shown no willingness to compromise.",
+      "links": [
+       {
+        "source": "BBC",
+        "url": "https://www.bbc.co.uk/news/articles/ckq6e3jy6gv5o"
+       }
+      ]
+     }
+    },
+    {
+     "headline": "Serbia.",
+     "summary": "Questions mounted over Saturday's blast at the Prva Iskra explosives factory in Barič, which killed 14 people and damaged or destroyed more than 2,000 buildings. The interim president, Aleksandar Čupić, said the Security Council had discussed whether intelligence officials received a warning beforehand. The plant was one of two major European facilities making chemicals for shells, mines and drones, deepening Europe's ammunition shortage.",
+     "links": [
+      {
+       "source": "BBC",
+       "url": "https://www.bbc.co.uk/news/articles/cm702ly4n49eo"
+      },
+      {
+       "source": "Financial Times",
+       "url": "https://www.ft.com/content/95e9dc76-f8d5-45ae-92b4-8e3656eda078"
+      },
+      {
+       "source": "The Economist",
+       "url": "https://www.economist.com/europe/2026/12/14/sabotage-or-no-the-explosion-in-serbia-is-all-about-russia"
+      }
+     ],
+     "background": {
+      "text": "Six weeks ago the Russia-friendly government of Aleksandar Vučić, in power for 14 years, was defeated by a student movement in a parliamentary election. A new prime minister has yet to take office, and members of the old administration remain caretakers in key posts. Authorities have not ruled out any cause, including sabotage, and have tightened security at military sites. Serbia applied to join the EU in 2009, but progress stalled under Mr Vučić over judicial independence and his warm ties with Vladimir Putin.",
+      "links": [
+       {
+        "source": "BBC",
+        "url": "https://www.bbc.co.uk/news/articles/cm702ly4n49eo"
+       }
+      ]
+     }
+    },
+    {
+     "headline": "Euro.",
+     "summary": "The European Central Bank unveiled the first major redesign of euro banknotes: birds and rivers on the front, buildings of EU institutions on the back. The design won an online vote of almost 10m people; the first notes are expected in the early 2030s.",
+     "links": [
+      {
+       "source": "BBC",
+       "url": "https://www.bbc.co.uk/news/articles/cxdd1v8p9844o"
+      },
+      {
+       "source": "The New York Times",
+       "url": "https://www.nytimes.com/2026/12/14/business/ecb-currency-euro.html"
+      }
+     ]
+    },
+    {
+     "headline": "EU and China.",
+     "summary": "Xi Jinping played down Europe's trade complaints as temporary difficulties, even as the EU's trade deficit with China tops $1bn a day. A second \"China shock\", from fries to cars, is biting into European industry; Dutch manufacturers complain of unfair Chinese competition.",
+     "links": [
+      {
+       "source": "The New York Times",
+       "url": "https://www.nytimes.com/2026/12/14/world/asia/china-europe-g20-trade-tensions-tariffs.html"
+      },
+      {
+       "source": "The New York Times",
+       "url": "https://www.nytimes.com/2026/12/14/world/europe/europe-china-shock-fries-coffins-cars.html"
+      },
+      {
+       "source": "NRC",
+       "url": "https://www.nrc.nl/nieuws/2026/12/15/blaast-china-de-europese-industrie-omver-a4943818"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "netherlands",
+   "items": [
+    {
+     "headline": "Dordrecht.",
+     "summary": "A 17-year-old boy was stabbed to death at the Da Vinci College, a vocational school in Dordrecht. Two 17-year-old suspects were arrested, one inside the school and one in Papendrecht. The mayor, Nanning Mol, said no tensions or earlier incidents were known at the school.",
+     "links": [
+      {
+       "source": "NRC",
+       "url": "https://www.nrc.nl/nieuws/2026/12/14/pas-later-begreep-ze-dat-een-van-de-aangehouden-leerlingen-een-klasgenoot-was-rustige-stille-jongen-a4943788"
+      },
+      {
+       "source": "de Volkskrant",
+       "url": "https://www.volkskrant.nl/binnenland/tiener-komt-om-bij-steekpartij-op-college-in-dordrecht-twee-17-jarige-verdachten-aangehouden~b7ec0e01/"
+      }
+     ]
+    },
+    {
+     "headline": "Schiphol.",
+     "summary": "The Hague appeal court began three days of hearings on whether the state violated the human rights of people living near Schiphol. The state argues that residents' interests were weighed but cannot outweigh Schiphol's role as a European hub; Schiphol, KLM and other airlines have joined the case.",
+     "links": [
+      {
+       "source": "NRC",
+       "url": "https://www.nrc.nl/nieuws/2026/12/14/zijn-omwonenden-sluitpost-in-het-schipholbeleid-nee-zegt-de-staat-maar-de-economische-belangen-wegen-zwaarder-a4943651"
+      }
+     ],
+     "background": {
+      "text": "In early 2024 the district court in The Hague ruled that residents' interests had been systematically subordinated to aviation, violating their human rights; the state appealed. For almost 15 years the government had tolerated Schiphol breaking its noise limits, letting flights grow from about 440,000 in 2008 to nearly half a million in 2019. In 2024 minister Barry Madlener weakened promised noise reductions under pressure from the aviation lobby, against civil servants' advice; the state says it acted under serious political and international pressure. The residents' foundation RBV says the promised noise reduction has not materialised.",
+      "links": [
+       {
+        "source": "NRC",
+        "url": "https://www.nrc.nl/nieuws/2026/12/14/zijn-omwonenden-sluitpost-in-het-schipholbeleid-nee-zegt-de-staat-maar-de-economische-belangen-wegen-zwaarder-a4943651"
+       }
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "key": "globalsouth",
+   "items": [
+    {
+     "headline": "India and Vietnam.",
+     "summary": "America signed interim trade deals with India and Vietnam at the G20. Donald Trump valued the Indian deal at \"at least $500 billion\"; Indian exports will face a 17% American tariff, and India says it keeps protection for dairy, meat, poultry and GM foods. Rahul Gandhi, the opposition leader, asked whether Narendra Modi had traded India's future \"for a photo-op\"; Vietnam agreed to drop tariffs on most American exports.",
+     "links": [
+      {
+       "source": "BBC",
+       "url": "https://www.bbc.co.uk/news/articles/cm62pex2d7q0o"
+      },
+      {
+       "source": "The Times of India",
+       "url": "https://timesofindia.indiatimes.com/india/trading-indias-future-for-a-photo-op-rahul-gandhi-poses-5-questions-on-us-trade-deal/articleshow/136745903.cms"
+      }
+     ],
+     "background": {
+      "text": "Mr Trump raised tariffs on Indian goods to 50% last year before cutting them to 18% as wider talks began; the two countries had been negotiating since February 2025. America's trade representative said the deal advances the goal of $500bn in annual bilateral trade by 2030. Congress has questioned its effect on farmers, data rules and India's commitments on Boeing jets and oil. Vietnam had faced a threatened 46% tariff and recorded a $178.3bn goods surplus with America in 2025; its deals include $19.2bn of purchases such as 20 Boeing aircraft.",
+      "links": [
+       {
+        "source": "BBC",
+        "url": "https://www.bbc.co.uk/news/articles/cm62pex2d7q0o"
+       },
+       {
+        "source": "The Times of India",
+        "url": "https://timesofindia.indiatimes.com/india/trading-indias-future-for-a-photo-op-rahul-gandhi-poses-5-questions-on-us-trade-deal/articleshow/136745903.cms"
+       },
+       {
+        "source": "The Times of India",
+        "url": "https://timesofindia.indiatimes.com/india/a-strong-message-piyush-goyal-slams-political-naysayers-after-india-us-trade-deal/articleshow/136744859.cms"
+       }
+      ]
+     }
+    },
+    {
+     "headline": "China.",
+     "summary": "China's economic activity faltered in November, with slowing industrial growth and a worsening investment slump, while consumers held back as government subsidies wore off. Ten-year bond yields fell to a record low of 1.5% as investors bet on deflation.",
+     "links": [
+      {
+       "source": "Financial Times",
+       "url": "https://www.ft.com/content/a3722faf-93b0-4776-8f44-1104a675df3d"
+      },
+      {
+       "source": "The New York Times",
+       "url": "https://www.nytimes.com/2026/12/14/business/china-retail-sales-slump.html"
+      },
+      {
+       "source": "Financial Times",
+       "url": "https://www.ft.com/content/9ec23ddf-39b0-4ed0-ae4c-31348ee693df"
+      }
+     ]
+    },
+    {
+     "headline": "Brazil.",
+     "summary": "Raoni Metuktire, a Kayapó chief who became a global symbol of the fight against Amazon deforestation, died aged 94. From the late 1980s he travelled the world, including on a tour with Sting, and in 2024 he received France's Legion of Honour.",
+     "links": [
+      {
+       "source": "NRC",
+       "url": "https://www.nrc.nl/nieuws/2026/12/15/braziliaanse-inheemse-leider-raoni-overleden-streed-voor-de-amazone-a4943807"
+      },
+      {
+       "source": "The New York Times",
+       "url": "https://www.nytimes.com/2026/12/14/world/americas/raoni-metuktire-dead.html"
+      }
+     ]
+    },
+    {
+     "headline": "Japan.",
+     "summary": "A Tokyo court sentenced Yuki Watanabe to death for directing the \"Luffy\" robberies on elderly people from an immigration detention centre in the Philippines, including a 2023 raid in which a 90-year-old woman was beaten to death. Local media said it was believed to be the first death sentence for a robbery causing a single death.",
+     "links": [
+      {
+       "source": "BBC",
+       "url": "https://www.bbc.co.uk/news/articles/cqx2xzx1lx9ro"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}
