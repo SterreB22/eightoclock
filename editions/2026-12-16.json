@@ -1,0 +1,427 @@
+{
+  "date": "2026-12-16",
+  "coversFrom": "2026-12-15T08:00:00+01:00",
+  "coversTo": "2026-12-16T08:00:00+01:00",
+  "generatedAt": "2026-12-16T07:43:19+01:00",
+  "lede": "Donald Trump closed a fractious G20 summit saying Vladimir Putin wants a deal on Ukraine and Volodymyr Zelensky does not, after a leaders' declaration left out the war altogether. Russia and Ukraine began their biggest prisoner exchange of the war, even as a Russian missile strike killed at least seven people in Kyiv.",
+  "sections": [
+    {
+      "key": "world",
+      "items": [
+        {
+          "headline": "G20.",
+          "summary": "Donald Trump closed the G20 summit at his golf resort in Miami saying he believed Vladimir Putin wanted a deal to end the war in Ukraine but Volodymyr Zelensky did not. The White House published a 3,000-word leaders' declaration that made no mention of Ukraine or Russia's invasion; Emmanuel Macron said he regretted the omission. Photos of Marco Rubio and JD Vance with Russia's foreign minister, Sergei Lavrov, at a dinner at Mar-a-Lago drew wide criticism.",
+          "links": [
+            {
+              "source": "BBC",
+              "url": "https://www.bbc.co.uk/news/articles/cqkgr5yeze9po"
+            },
+            {
+              "source": "The Guardian",
+              "url": "https://www.theguardian.com/world/2026/dec/15/trump-g20-speeches"
+            },
+            {
+              "source": "Financial Times",
+              "url": "https://www.ft.com/content/a48e3ec1-2ed8-470f-9516-ae628b0fdf6c"
+            }
+          ],
+          "background": {
+            "text": "Ukraine dominated the two-day summit even though Kyiv was not represented; Mr Zelensky was not invited despite wanting to attend. Mr Putin addressed leaders by video, called for an end to sanctions and said the war was \"not an invasion\", prompting condemnation from European leaders. Mr Zelensky told Reuters he was willing to meet Mr Putin in a neutral country and would not seek re-election if that ended the war; his term was due to end in May 2024, but martial law has kept elections on hold. The G20 presidency now passes to Britain, which will host next year's summit in Manchester in November.",
+            "links": [
+              {
+                "source": "BBC",
+                "url": "https://www.bbc.co.uk/news/articles/cqkgr5yeze9po"
+              }
+            ]
+          }
+        },
+        {
+          "headline": "America and China.",
+          "summary": "Mr Trump and Xi Jinping met over a two-and-a-half-hour dinner at the close of the summit, their fourth meeting this year. Chinese state media said they discussed trade, Taiwan and increased sales of computer chips to China; Washington has not confirmed that account. Mr Trump said America's stance on AI \"guardrails\" depends on China's: \"If they're going to do guardrails, we're going to do guardrails.\"",
+          "links": [
+            {
+              "source": "BBC",
+              "url": "https://www.bbc.co.uk/news/articles/cqkgr5yeze9po"
+            },
+            {
+              "source": "The Guardian",
+              "url": "https://www.theguardian.com/world/2026/dec/16/trump-xi-g20-miami-ai-safety-guardrails-china"
+            },
+            {
+              "source": "de Volkskrant",
+              "url": "https://www.volkskrant.nl/buitenland/volgens-beijing-is-trump-bereid-om-meer-chips-te-exporteren-naar-china~bb2fbd20/"
+            }
+          ],
+          "background": {
+            "text": "After years of trade disputes, the two leaders agreed a trade truce following a punishing tariff war; it expires on 10 January, and observers expect it to be extended. Their rivalry now centres on advanced technology: America wants to stop China racing ahead in AI, and Beijing says new American export rules on high-end chips undermine their agreement. Allegations that advanced American chips were smuggled into China have increased pressure in Congress for tighter controls. China's leverage is its dominance of rare-earth processing, minerals essential for products from electric vehicles to fighter jets.",
+            "links": [
+              {
+                "source": "BBC",
+                "url": "https://www.bbc.co.uk/news/articles/c6y80zv435k3o"
+              },
+              {
+                "source": "BBC",
+                "url": "https://www.bbc.co.uk/news/articles/cqkgr5yeze9po"
+              }
+            ]
+          }
+        },
+        {
+          "headline": "Iran.",
+          "summary": "Iran's security chief, Mohsen Rezaei, said steps to \"break\" America's naval blockade were under way and that the armed forces had received orders to carry out the next steps on a \"predetermined\" timeline. The Revolutionary Guards accused America of pressuring tanker owners into \"accepting risks\" that Washington helped create. Iran, a major gas producer, faces severe energy shortages this winter as war compounds decades of policy missteps and underinvestment.",
+          "links": [
+            {
+              "source": "Al Jazeera",
+              "url": "https://www.aljazeera.com/news/liveblog/2026/12/16/iran-war-live-tehran-moves-to-break-the-blockade-as-orders-go-out"
+            },
+            {
+              "source": "The New York Times",
+              "url": "https://www.nytimes.com/2026/12/16/world/middleeast/iran-gas-economy-winter.html"
+            }
+          ],
+          "background": {
+            "text": "America first blockaded ships going to or from Iranian ports between 13 April and 18 June. The blockade and key American sanctions on Iranian oil were lifted under a ceasefire deal signed on 17 June. Donald Trump reimposed the blockade in July after a series of alleged Iranian attacks on commercial vessels in the Strait of Hormuz and days of tit-for-tat strikes, declaring the ceasefire \"over\".",
+            "links": [
+              {
+                "source": "BBC",
+                "url": "https://www.bbc.co.uk/news/articles/clyqwkegqk0o"
+              }
+            ]
+          }
+        },
+        {
+          "headline": "Israel.",
+          "summary": "Kaja Kallas, the EU's foreign-policy chief, became the first foreign dignitary to visit Israel since Gadi Eisenkot's government took office. The new foreign minister, Yair Lapid, promised to crack down on violent Jewish settlers in the West Bank and said Israel would reopen its embassy in Ireland and return an ambassador to Spain, though the government still backs settlement expansion.",
+          "links": [
+            {
+              "source": "BBC",
+              "url": "https://www.bbc.co.uk/news/articles/c3x29wgd4rewo"
+            },
+            {
+              "source": "The Guardian",
+              "url": "https://www.theguardian.com/world/2026/dec/15/new-israeli-foreign-minister-settler-violence-west-bank-shame"
+            }
+          ],
+          "background": {
+            "text": "Relations with Europe were strained by the war in Gaza and rising settler violence against Palestinians in the occupied West Bank. Under Benjamin Netanyahu, foreign minister Gideon Saar broke off contact with Ms Kallas, accusing her of privately comparing Israel to apartheid South Africa. The EU is Israel's largest trading partner. It now expects Israel to implement a peace plan for Gaza, return withheld tax revenues to the Palestinian Authority, and stop settler violence and the expansion of settlements, which are illegal under international law.",
+            "links": [
+              {
+                "source": "BBC",
+                "url": "https://www.bbc.co.uk/news/articles/c3x29wgd4rewo"
+              }
+            ]
+          }
+        },
+        {
+          "headline": "Haiti.",
+          "summary": "The UN's human-rights office recorded 297 people killed and 150 injured between 2 and 10 December in a security operation against gangs in Carrefour, near Port-au-Prince, and warned the true toll is probably much higher. Volker Türk, the UN rights chief, condemned the gangs but called for a prompt investigation into the conduct of the operation by Haitian police, private contractors and Salvadorean soldiers.",
+          "links": [
+            {
+              "source": "BBC",
+              "url": "https://www.bbc.co.uk/news/articles/cqly40gg0jglo"
+            },
+            {
+              "source": "The Guardian",
+              "url": "https://www.theguardian.com/world/2026/dec/15/security-operation-against-haitian-gangs-kills-hundreds-carrefour"
+            }
+          ],
+          "background": {
+            "text": "Haiti is the poorest country in the Americas and has been at the mercy of powerful gangs for years; those in Carrefour have largely been in charge there since 2024. Haitian forces have stepped up operations against gangs that control large areas of the country. El Salvador's president, Nayib Bukele, has deployed about 2,500 soldiers to Haiti on a mission to free four Salvadorean aviation technicians seized by gang members in an ambush in October.",
+            "links": [
+              {
+                "source": "BBC",
+                "url": "https://www.bbc.co.uk/news/articles/cqly40gg0jglo"
+              }
+            ]
+          }
+        },
+        {
+          "headline": "Technology.",
+          "summary": "Nvidia's share price has halved from its record high in October, wiping about $2.9trn off its market value amid concern about the AI-hardware trade and competition between America and China. Oracle said it would refund $13.3bn of pre-payments to customers after deals were abandoned when America tightened its export rules on AI chips.",
+          "links": [
+            {
+              "source": "Financial Times",
+              "url": "https://www.ft.com/content/99631668-7f06-4f27-bd8b-0abb12a5d867"
+            },
+            {
+              "source": "Financial Times",
+              "url": "https://www.ft.com/content/00e1b0e3-8b59-4d4b-8d4c-5c09c3a7ee01"
+            }
+          ]
+        },
+        {
+          "headline": "Cyber-attacks.",
+          "summary": "New Zealand's government, in its first-ever cyber-threat advisory, urged people to keep three days' worth of food, toilet paper and cash in case of a major attack; its central bank urged people to open a second account at a different bank. Britain's prime minister, Andy Burnham, warned that cyber-attacks could cut off access to bank accounts and that a catastrophic event could happen within weeks.",
+          "links": [
+            {
+              "source": "The Guardian",
+              "url": "https://www.theguardian.com/world/2026/dec/16/new-zealanders-advised-to-stockpile-essentials-amid-wave-of-cyber-attacks"
+            },
+            {
+              "source": "The Guardian",
+              "url": "https://www.theguardian.com/technology/2026/dec/16/cyber-attacks-uk-bank-accounts-andy-burnham-warning"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "europe",
+      "items": [
+        {
+          "headline": "Ukraine.",
+          "summary": "Russia and Ukraine began the largest prisoner exchange of the war in Belarus: 500 people on each side were swapped on Tuesday and more were due on Wednesday, for an expected total of more than 3,000. Volodymyr Zelensky said seriously ill and severely wounded people were among those freed. A Russian ballistic-missile attack on Kyiv the same day killed at least seven people.",
+          "links": [
+            {
+              "source": "BBC",
+              "url": "https://www.bbc.co.uk/news/articles/cm4gn138dl9wo"
+            },
+            {
+              "source": "The New York Times",
+              "url": "https://www.nytimes.com/2026/12/15/world/europe/ukraine-russia-pow-prisoner-exchange.html"
+            },
+            {
+              "source": "de Volkskrant",
+              "url": "https://www.volkskrant.nl/buitenland/rusland-doodt-minstens-zeven-mensen-in-kyiv-met-ballistische-raketaanval~bfd27ce1/"
+            }
+          ],
+          "background": {
+            "text": "Prisoner exchanges have been practically the only area of co-operation between Kyiv and Moscow since Russia's full-scale invasion in February 2022; Ukraine says this is the 78th. The swap was agreed at trilateral talks between Russia, Ukraine and America in Abu Dhabi last month, and Donald Trump confirmed it after a phone call with Vladimir Putin. Russia has also agreed to three two-day truces over Catholic Christmas, New Year and Orthodox Christmas, which Ukraine backs. The hope is that truces and exchanges will build trust towards ending the war.",
+            "links": [
+              {
+                "source": "BBC",
+                "url": "https://www.bbc.co.uk/news/articles/cm4gn138dl9wo"
+              }
+            ]
+          }
+        },
+        {
+          "headline": "Germany.",
+          "summary": "Ulrich Siegmund, the new Alternative for Germany (AfD) premier of Saxony-Anhalt, announced a \"co-ordination office for remigration\" in his first speech to the state parliament. His government also moved to pull the state out of Germany's public broadcasting system, which he called \"woke, anti-German and manipulative\".",
+          "links": [
+            {
+              "source": "BBC",
+              "url": "https://www.bbc.co.uk/news/articles/c64gn10x8v3go"
+            },
+            {
+              "source": "Financial Times",
+              "url": "https://www.ft.com/content/03b48fc7-873f-4b03-886c-a5555da04d9c"
+            },
+            {
+              "source": "de Volkskrant",
+              "url": "https://www.volkskrant.nl/buitenland/extreemrechtse-afd-regering-saksen-anhalt-zegt-deelname-aan-publieke-omroep-op~b21decfe/"
+            }
+          ],
+          "background": {
+            "text": "Mr Siegmund leads a minority government after several state delegates broke ranks last week to vote the AfD into office. The party's regional branch is classed by the domestic intelligence service as a confirmed right-wing extremist group. \"Remigration\" is widely seen as a euphemism for mass deportation of people with a migrant background; the AfD says it means deporting foreign criminals and people in Germany unlawfully. Immigration law is set federally, but Germany's 16 states hold administrative and enforcement powers.",
+            "links": [
+              {
+                "source": "BBC",
+                "url": "https://www.bbc.co.uk/news/articles/c64gn10x8v3go"
+              }
+            ]
+          }
+        },
+        {
+          "headline": "Space.",
+          "summary": "European Space Agency ministers voted to start planning an independent human spaceflight programme that could eventually send European astronauts to the Moon on European rockets. A final decision on the €10bn, ten-year plan is due in two years.",
+          "links": [
+            {
+              "source": "BBC",
+              "url": "https://www.bbc.co.uk/news/articles/cv0l3dzx1y0go"
+            },
+            {
+              "source": "The Guardian",
+              "url": "https://www.theguardian.com/science/2026/dec/15/europe-space-flight-independent-power-esa"
+            }
+          ],
+          "background": {
+            "text": "Europe currently depends on NASA and SpaceX for access to space, and several of its joint projects have been cancelled by its American counterparts, including a planned lunar space station. The resolution aims to give ESA \"autonomy\", starting with crew vehicles for low Earth orbit and a rocket able to launch heavy cargo. The money would have to come from member countries.",
+            "links": [
+              {
+                "source": "BBC",
+                "url": "https://www.bbc.co.uk/news/articles/cv0l3dzx1y0go"
+              }
+            ]
+          }
+        },
+        {
+          "headline": "Britain.",
+          "summary": "The government ordered an inquiry after the leak of a memo from Christian Turner, its ambassador in Washington, describing Donald Trump's \"friendship\" with Vladimir Putin as a \"blocker\" to peace. Andy Burnham insisted British policy on Russia was unchanged after Boris Johnson criticised him for saying Britain does not seek Russia's \"strategic defeat\".",
+          "links": [
+            {
+              "source": "The New York Times",
+              "url": "https://www.nytimes.com/2026/12/15/world/europe/uk-ambassador-trump-memo-leak.html"
+            },
+            {
+              "source": "BBC",
+              "url": "https://www.bbc.co.uk/news/articles/c6wy4rxn0141o"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "netherlands",
+      "items": [
+        {
+          "headline": "Wealth tax.",
+          "summary": "The Senate approved a new system for taxing savings and investments in \"box 3\". From 2029 most wealth there will be taxed on actual gains when investments are sold; assets not yet covered, such as crypto, will temporarily be taxed each year on their increase in value, even on paper.",
+          "links": [
+            {
+              "source": "NRC",
+              "url": "https://www.nrc.nl/nieuws/2026/12/15/senaat-akkoord-met-nieuwe-box-3-regels-vanaf-2029-valt-het-gros-van-het-vermogen-onder-een-winstbelasting-a4943880"
+            },
+            {
+              "source": "de Volkskrant",
+              "url": "https://www.volkskrant.nl/politiek/vermogenswinstbelasting-vanaf-2029-wat-verandert-er-dan-voor-u~b70b56b3/"
+            }
+          ],
+          "background": {
+            "text": "The debate on how to tax wealth has run for 15 years. The old system, based on assumed returns, became unworkable with low interest rates and was struck down by the Supreme Court in 2021; since then taxpayers can object if their real return was lower than assumed. The vote is a big win for the minority coalition of D66, VVD and CDA: the row over the wealth tax and the 2027 tax plan nearly caused a cabinet crisis. The law takes effect on 1 January 2029 and is to be replaced in 2030 by a definitive law, which the cabinet promises to present by Prinsjesdag 2027.",
+            "links": [
+              {
+                "source": "NRC",
+                "url": "https://www.nrc.nl/nieuws/2026/12/15/senaat-akkoord-met-nieuwe-box-3-regels-vanaf-2029-valt-het-gros-van-het-vermogen-onder-een-winstbelasting-a4943880"
+              }
+            ]
+          }
+        },
+        {
+          "headline": "Cyber operations.",
+          "summary": "The military intelligence service, MIVD, carries out offensive cyber operations against Russia together with six northern European countries under the codename \"Legoland\", de Volkskrant reported after the defence ministry's attempt to block parts of the story in court ended in a compromise. The ministry said the Netherlands is \"not conducting acts of war\" and is \"not in conflict\" with Russia.",
+          "links": [
+            {
+              "source": "de Volkskrant",
+              "url": "https://www.volkskrant.nl/buitenland/geheim-europees-inlichtingennetwerk-verstoort-russische-oorlogsmachine~b0cdbc70/"
+            },
+            {
+              "source": "NRC",
+              "url": "https://www.nrc.nl/nieuws/2026/12/15/nederland-voert-offensieve-cyberaanvallen-uit-op-rusland-a4943894"
+            }
+          ],
+          "background": {
+            "text": "Since 2022 the Netherlands has helped Ukraine defend against Russian cyber-attacks on vital infrastructure. Russia also uses cyber-attacks against Ukraine's armed forces, for example by hacking an app used by artillery units so that they could be tracked and shelled. The Netherlands itself is a target: in its 2024 annual report the MIVD said Russia had tried to sabotage a Dutch utility. What the Dutch operations involve exactly is not clear from the report.",
+            "links": [
+              {
+                "source": "NRC",
+                "url": "https://www.nrc.nl/nieuws/2026/12/15/nederland-voert-offensieve-cyberaanvallen-uit-op-rusland-a4943894"
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "key": "globalsouth",
+      "items": [
+        {
+          "headline": "India.",
+          "summary": "The death toll from Sunday's explosion at the Chinakuri No. 3 coal mine near Asansol, in West Bengal, rose to 18, with about 40 workers still trapped. Toxic gases, damaged ventilation and debris have hampered rescuers; the army has been deployed and relatives of missing miners clashed with police.",
+          "links": [
+            {
+              "source": "The Times of India",
+              "url": "https://timesofindia.indiatimes.com/india/bengal-coal-mine-blast-seven-bodies-recovered-remains-sent-for-identification/articleshow/136774413.cms"
+            },
+            {
+              "source": "The Guardian",
+              "url": "https://www.theguardian.com/world/2026/dec/15/india-coalmine-explosion-miners-trapped-chinakuri-mine"
+            }
+          ]
+        },
+        {
+          "headline": "Lebanon and Iraq.",
+          "summary": "More than two weeks of Hezbollah protests in Beirut, with roads blocked and clashes with security forces, have become the worst confrontation between the group and the Lebanese state in almost two decades. In Iraq the prime minister, Ali al-Zaidi, ordered three brigades linked to the Iran-backed Kataib Hezbollah to disband and hand over their weapons within 72 hours.",
+          "links": [
+            {
+              "source": "BBC",
+              "url": "https://www.bbc.co.uk/news/articles/c3rrgyz9gj4qo"
+            },
+            {
+              "source": "Al Jazeera",
+              "url": "https://www.aljazeera.com/news/2026/12/16/iraqi-pm-al-zaidi-orders-three-kataib-hezbollah-linked-brigades-to-disband"
+            }
+          ],
+          "background": {
+            "text": "The Lebanese protests began after the cabinet sent a case over explosives being smuggled to Hezbollah to a special security tribunal; 13 people, including Hezbollah members, have been charged. In March the government banned Hezbollah's military activities and demanded it surrender its weapons after it fired rockets into Israel at the start of the US-Israeli war on Iran, but it has not been able to enforce this; Hezbollah calls the moment \"existential\". In Iraq, Kataib Hezbollah is part of the Popular Mobilisation Forces, mostly Shia armed groups formed in 2014 to fight Islamic State; Mr al-Zaidi's order followed its refusal to leave its stronghold in Jurf al-Sakhar, south of Baghdad.",
+            "links": [
+              {
+                "source": "BBC",
+                "url": "https://www.bbc.co.uk/news/articles/c3rrgyz9gj4qo"
+              },
+              {
+                "source": "Al Jazeera",
+                "url": "https://www.aljazeera.com/news/2026/12/16/iraqi-pm-al-zaidi-orders-three-kataib-hezbollah-linked-brigades-to-disband"
+              }
+            ]
+          }
+        },
+        {
+          "headline": "Ghana.",
+          "summary": "Parliament passed, for a third time, one of Africa's toughest anti-LGBT bills. The bill, which now goes to President John Mahama, provides up to three years in prison for same-sex sexual activity and three to five years for those who fund or promote LGBT activities. Mr Mahama has pledged to sign it.",
+          "links": [
+            {
+              "source": "BBC",
+              "url": "https://www.bbc.co.uk/news/articles/c623jdlzrx2mo"
+            }
+          ],
+          "background": {
+            "text": "Gay sex between men is already punishable by up to three years in prison under a law dating from British colonial rule. The bill was first introduced in 2021 and passed in February 2024; a vote in May was reversed in November after discrepancies were found in the final text. Supporters say it protects Ghanaian culture and family values; human-rights groups call it discriminatory. The revised bill exempts lawyers, medical professionals and journalists acting in a professional capacity.",
+            "links": [
+              {
+                "source": "BBC",
+                "url": "https://www.bbc.co.uk/news/articles/c623jdlzrx2mo"
+              }
+            ]
+          }
+        },
+        {
+          "headline": "South Africa.",
+          "summary": "The Constitutional Court ruled that people accused of rape cannot escape conviction simply by claiming they believed the complainant had consented, and gave parliament two years to amend the law. It stressed that a lack of resistance or submission is not consent.",
+          "links": [
+            {
+              "source": "BBC",
+              "url": "https://www.bbc.co.uk/news/articles/ck792p1rv0xyo"
+            }
+          ],
+          "background": {
+            "text": "The case was brought after a man was acquitted of rape because prosecutors could not prove he knew the woman, who froze during the assault, had not consented. In 2024 the High Court in Pretoria declared parts of the 2007 Sexual Offences Act unconstitutional; the top court partly upheld that ruling. Nearly 600 women were murdered and almost 10,000 rapes reported in South Africa between July and September, according to police figures.",
+            "links": [
+              {
+                "source": "BBC",
+                "url": "https://www.bbc.co.uk/news/articles/ck792p1rv0xyo"
+              }
+            ]
+          }
+        },
+        {
+          "headline": "Venezuela.",
+          "summary": "The interim president, Delcy Rodríguez, pardoned more than 1,000 people charged over \"acts of violence and political destabilisation\"; the rights group Foro Penal said 141 political prisoners were released within hours. America's secretary of state, Marco Rubio, welcomed the move.",
+          "links": [
+            {
+              "source": "BBC",
+              "url": "https://www.bbc.co.uk/news/articles/cq5y1nxd2jkxo"
+            },
+            {
+              "source": "The Guardian",
+              "url": "https://www.theguardian.com/world/2026/dec/15/venezuela-political-prisoners-presidential-pardon"
+            },
+            {
+              "source": "The New York Times",
+              "url": "https://www.nytimes.com/2026/12/15/world/americas/venezuela-pardons-political-prisoners-delcy-rodriguez.html"
+            }
+          ],
+          "background": {
+            "text": "American forces seized Nicolás Maduro in a raid on Caracas on 3 January and took him to New York, where he faces drug-trafficking and torture charges, which he denies; hundreds of political prisoners have been freed since. Many detainees were arrested after the 2024 election, which loyalist officials awarded to Mr Maduro although opposition tallies suggested the opposition candidate had won. The release of political prisoners is a central demand of the opposition leader, María Corina Machado, who won the Nobel peace prize in 2025 and returned to Venezuela in October.",
+            "links": [
+              {
+                "source": "BBC",
+                "url": "https://www.bbc.co.uk/news/articles/cq5y1nxd2jkxo"
+              }
+            ]
+          }
+        }
+      ]
+    }
+  ]
+}
