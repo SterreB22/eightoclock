@@ -70,6 +70,13 @@ section h2::after { content: ""; flex: 1; height: 1px; background: var(--rule) }
 .archive button { font-family: var(--ui); font-size: 14px; font-variant-numeric: tabular-nums; border: 1px solid var(--rule); background: var(--paper); color: var(--ink);
   border-radius: 10px; padding: 8px 12px; white-space: nowrap; cursor: pointer; min-height: 40px }
 .archive button[aria-current="true"] { background: var(--ink); color: var(--bg); border-color: var(--ink) }
+.langbar { display: flex; flex-direction: column; align-items: flex-start; gap: 8px; padding-top: 18px; border-top: 2px solid var(--ink) }
+.langbar button { font-family: var(--ui); font-size: 15px; font-weight: 600; border: 1px solid var(--ink); background: var(--paper); color: var(--ink);
+  border-radius: 999px; padding: 8px 16px; min-height: 44px; cursor: pointer; display: inline-flex; align-items: center; gap: 8px }
+.langbar button::before { content: "NL"; font-size: 11px; letter-spacing: .08em; background: var(--ink); color: var(--bg); border-radius: 4px; padding: 2px 5px }
+.langbar button[data-to="en"]::before { content: "EN" }
+.langbar button:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px }
+.langbar .note { font-family: var(--ui); font-size: 13px; color: var(--muted); margin: 0 }
 .foot { font-family: var(--ui); font-size: 12px; color: var(--muted); line-height: 1.5 }
 
 .bg { margin: 0 }
@@ -115,7 +122,7 @@ section h2::after { content: ""; flex: 1; height: 1px; background: var(--rule) }
 <body>
 <div class="wrap">
   <header class="mast">
-    <span class="kicker">Your morning briefing</span>
+    <span class="kicker" id="kicker">Your morning briefing</span>
     <h1>The Eight O'Clock</h1>
     <span class="date" id="date">&nbsp;</span>
     <span class="span" id="span">&nbsp;</span>
@@ -145,10 +152,14 @@ section h2::after { content: ""; flex: 1; height: 1px; background: var(--rule) }
   </section>
 
   <footer class="archive" id="archive" hidden>
-    <h3>Earlier editions</h3>
+    <h3 id="archiveTitle">Earlier editions</h3>
     <div class="days" id="days"></div>
   </footer>
-  <p class="foot">Written each morning at 8:00 from BBC, The Economist, NRC, de Volkskrant, Reuters, the Financial Times, The New York Times and The Guardian, with Al Jazeera for the Middle East and The Times of India for India. Each edition covers everything since the one before.</p>
+  <div class="langbar" id="langbar" hidden>
+    <button id="langBtn" type="button" data-to="nl" lang="nl">Lees in het Nederlands</button>
+    <p class="note" id="langNote" hidden></p>
+  </div>
+  <p class="foot" id="foot">Written each morning at 8:00 from BBC, The Economist, NRC, de Volkskrant, Reuters, the Financial Times, The New York Times and The Guardian, with Al Jazeera for the Middle East and The Times of India for India. Each edition covers everything since the one before.</p>
 </div>
 
 <script>
@@ -159,17 +170,32 @@ section h2::after { content: ""; flex: 1; height: 1px; background: var(--rule) }
   let editions = [];
   let selected = null;
   let gotData = false;
+  let lang = "en";
+  try { if (localStorage.getItem("eoc-lang") === "nl") lang = "nl"; } catch (e) {}
+
+  // Dutch text lives next to the English: edition.nl.lede and item.nl.{headline, summary, background}.
+  // Older editions without it simply stay in English, with a short note.
+  const UI = {
+    en: { kicker: "Your morning briefing", covers: "Covers ", to: " to ", background: "Background", basedOn: "Based on:", earlier: "Earlier editions",
+      sections: { world: "The world", europe: "Europe", globalsouth: "Global South", netherlands: "The Netherlands" }, locale: "en-GB",
+      foot: "Written each morning at 8:00 from BBC, The Economist, NRC, de Volkskrant, Reuters, the Financial Times, The New York Times and The Guardian, with Al Jazeera for the Middle East and The Times of India for India. Each edition covers everything since the one before." },
+    nl: { kicker: "Je ochtendbriefing", covers: "Van ", to: " tot ", background: "Achtergrond", basedOn: "Gebaseerd op:", earlier: "Eerdere edities",
+      sections: { world: "De wereld", europe: "Europa", globalsouth: "Mondiale Zuiden", netherlands: "Nederland" }, locale: "nl-NL",
+      foot: "Elke ochtend om 8:00 geschreven op basis van BBC, The Economist, NRC, de Volkskrant, Reuters, de Financial Times, The New York Times en The Guardian, met Al Jazeera voor het Midden-Oosten en The Times of India voor India. Elke editie beslaat alles sinds de vorige. Vertaald uit het Engels." },
+  };
+  let curLocale = "en-GB";
+  const hasNl = (d) => !!(d && d.nl && typeof d.nl.lede === "string" && d.nl.lede);
 
   const fmtDate = (iso) => {
-    try { return new Date(iso + "T12:00:00").toLocaleDateString("en-GB", { weekday: "long", day: "numeric", month: "long", year: "numeric" }); }
+    try { return new Date(iso + "T12:00:00").toLocaleDateString(curLocale, { weekday: "long", day: "numeric", month: "long", year: "numeric" }); }
     catch (e) { return iso; }
   };
   const fmtShort = (iso) => {
-    try { return new Date(iso + "T12:00:00").toLocaleDateString("en-GB", { weekday: "short", day: "numeric", month: "short" }); }
+    try { return new Date(iso + "T12:00:00").toLocaleDateString(curLocale, { weekday: "short", day: "numeric", month: "short" }); }
     catch (e) { return iso; }
   };
   const fmtStamp = (s) => {
-    try { return new Date(s).toLocaleString("en-GB", { weekday: "short", day: "numeric", month: "short", hour: "2-digit", minute: "2-digit", timeZone: "Europe/Amsterdam" }); }
+    try { return new Date(s).toLocaleString(curLocale, { weekday: "short", day: "numeric", month: "short", hour: "2-digit", minute: "2-digit", timeZone: "Europe/Amsterdam" }); }
     catch (e) { return ""; }
   };
   const safeUrl = (u) => (typeof u === "string" && u.startsWith("https://")) ? u : null;
@@ -194,23 +220,41 @@ section h2::after { content: ""; flex: 1; height: 1px; background: var(--rule) }
     const ed = editions.find((e) => e.id === selected) || editions[0];
     selected = ed.id;
     const d = ed.data;
+    const nl = lang === "nl" && hasNl(d);
+    const T = UI[nl ? "nl" : "en"];
+    curLocale = T.locale;
+    const tr = (it) => (nl && it && it.nl && typeof it.nl === "object") ? it.nl : {};
+    document.documentElement.lang = nl ? "nl" : "en";
+    $("kicker").textContent = T.kicker;
+    $("archiveTitle").textContent = T.earlier;
+    $("foot").textContent = T.foot;
     $("date").textContent = fmtDate(d.date || ed.id);
-    $("span").textContent = (d.coversFrom && d.coversTo) ? "Covers " + fmtStamp(d.coversFrom) + " to " + fmtStamp(d.coversTo) : " ";
+    $("span").textContent = (d.coversFrom && d.coversTo) ? T.covers + fmtStamp(d.coversFrom) + T.to + fmtStamp(d.coversTo) : " ";
+    const btn = $("langBtn"), note = $("langNote");
+    btn.dataset.to = lang === "nl" ? "en" : "nl";
+    btn.lang = lang === "nl" ? "en" : "nl";
+    btn.textContent = lang === "nl" ? "Read in English" : "Lees in het Nederlands";
+    note.hidden = !(lang === "nl" && !nl);
+    note.textContent = "Deze editie is alleen in het Engels beschikbaar. Vertalingen zijn er vanaf 17 december 2026.";
+    $("langbar").hidden = false;
 
     main.replaceChildren();
-    if (typeof d.lede === "string" && d.lede) main.append(el("p", "lede", d.lede));
+    const lede = nl ? d.nl.lede : d.lede;
+    if (typeof lede === "string" && lede) main.append(el("p", "lede", lede));
 
     const sections = (Array.isArray(d.sections) ? d.sections.slice() : []).sort((a, b) => { const ia = SECTION_ORDER.indexOf(a && a.key), ib = SECTION_ORDER.indexOf(b && b.key); return (ia < 0 ? 99 : ia) - (ib < 0 ? 99 : ib); });
     sections.forEach((s) => {
       const items = Array.isArray(s.items) ? s.items : [];
       if (!items.length) return;
       const sec = el("section");
-      sec.append(el("h2", null, SECTION_NAMES[s.key] || String(s.title || s.key || "")));
+      sec.append(el("h2", null, T.sections[s.key] || String(s.title || s.key || "")));
       items.forEach((it) => {
         const art = el("article", "item");
         const p = el("p");
-        if (it.headline) { p.append(el("span", "hl", String(it.headline) + " ")); }
-        p.append(document.createTextNode(String(it.summary || "")));
+        const t = tr(it);
+        const headline = t.headline || it.headline, summary = t.summary || it.summary;
+        if (headline) { p.append(el("span", "hl", String(headline) + " ")); }
+        p.append(document.createTextNode(String(summary || "")));
         art.append(p);
         const links = el("div", "links");
         (Array.isArray(it.links) ? it.links : []).forEach((l) => {
@@ -223,11 +267,11 @@ section h2::after { content: ""; flex: 1; height: 1px; background: var(--rule) }
         const bgd = it.background;
         if (bgd && typeof bgd.text === "string" && bgd.text) {
           const det = el("details", "bg");
-          det.append(el("summary", null, "Background"));
+          det.append(el("summary", null, T.background));
           const panel = el("div", "panel");
-          panel.append(el("p", null, bgd.text));
+          panel.append(el("p", null, (typeof t.background === "string" && t.background) ? t.background : bgd.text));
           const src = el("div", "src");
-          src.append(el("span", null, "Based on:"));
+          src.append(el("span", null, T.basedOn));
           (Array.isArray(bgd.links) ? bgd.links : []).forEach((l) => {
             const u = safeUrl(l && l.url); if (!u) return;
             const a = el("a", null, String(l.source || "Source"));
@@ -355,6 +399,12 @@ section h2::after { content: ""; flex: 1; height: 1px; background: var(--rule) }
       showState("The briefing couldn't load", "Check your connection and reload the page.");
     }
   }
+  $("langBtn").addEventListener("click", () => {
+    lang = lang === "nl" ? "en" : "nl";
+    try { localStorage.setItem("eoc-lang", lang); } catch (e) {}
+    render();
+    window.scrollTo({ top: 0, behavior: "smooth" });
+  });
   start();
 })();
 </script>
