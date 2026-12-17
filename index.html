@@ -51,11 +51,11 @@ section h2 { font-family: var(--ui); font-size: 13px; font-weight: 600; letter-s
   margin: 0 0 4px; display: flex; align-items: center; gap: 10px }
 section h2::after { content: ""; flex: 1; height: 1px; background: var(--rule) }
 
-.jump { display: flex; flex-wrap: wrap; gap: 6px; margin-top: -14px }
-.jump a { font-family: var(--ui); font-size: 12px; font-weight: 500; letter-spacing: .02em; color: var(--muted); text-decoration: none;
-  border: 1px solid var(--rule); border-radius: 999px; padding: 4px 10px; display: inline-flex; align-items: center; gap: 4px; min-height: 28px }
-.jump a::after { content: "\2193"; font-size: 11px; opacity: .7 }
-.jump a:hover { color: var(--ink); border-color: var(--muted) }
+.jump { display: flex; flex-wrap: nowrap; gap: 4px; min-width: 0; max-width: 100%; margin-top: -14px; overflow-x: auto; scrollbar-width: none }
+.jump::-webkit-scrollbar { display: none }
+.jump a { flex: none; font-family: var(--ui); font-size: clamp(10px, 2.9vw, 11px); font-weight: 600; letter-spacing: .02em; color: var(--accent); text-decoration: none; white-space: nowrap;
+  border: 1px solid var(--accent-soft); border-radius: 999px; padding: 3px clamp(6px, 2vw, 8px); display: inline-flex; align-items: center; min-height: 24px }
+.jump a:hover { background: var(--accent-soft) }
 .jump a:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px }
 section[id^="sec-"] { scroll-margin-top: 16px }
 .item { padding-block: 14px; border-bottom: 1px solid var(--rule); display: flex; flex-direction: column; gap: 8px }
