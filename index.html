@@ -6,8 +6,7 @@
 <meta name="description" content="A short morning news briefing at 8:00: the world, Europe, the Global South and the Netherlands, from trusted news sources.">
 <meta name="apple-mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-title" content="Eight O'Clock">
-<meta name="theme-color" content="#f6f7f8" media="(prefers-color-scheme: light)">
-<meta name="theme-color" content="#0f1216" media="(prefers-color-scheme: dark)">
+<meta name="theme-color" content="#0f1216">
 <link rel="icon" href="icon.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="apple-touch-icon.png">
 <link rel="manifest" href="manifest.webmanifest">
@@ -17,21 +16,19 @@
 <style>
 /* Layout: one narrow reading column, like a folded morning sheet. Edition masthead, three sections, archive strip at the foot. */
 :root {
-  --bg: #f6f7f8;
-  --paper: #ffffff;
-  --ink: #15191f;
-  --muted: #5d6673;
-  --rule: #dde1e6;
-  --accent: #1f5e7a;
-  --accent-soft: #e3eef3;
+  /* One look everywhere: the dark navy palette, whatever the device's light/dark setting. */
+  --bg: #0f1216;
+  --paper: #161a20;
+  --ink: #e8ebef;
+  --muted: #9aa3ae;
+  --rule: #2a3038;
+  --accent: #7fb8d1;
+  --accent-soft: #1c2a32;
+  color-scheme: dark;
   --display: "Newsreader", "Iowan Old Style", Georgia, serif;
   --text: "Newsreader", "Iowan Old Style", Georgia, serif;
   --ui: "Instrument Sans", -apple-system, "Helvetica Neue", Arial, sans-serif;
 }
-@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) {
-  --bg: #0f1216; --paper: #161a20; --ink: #e8ebef; --muted: #9aa3ae; --rule: #2a3038; --accent: #7fb8d1; --accent-soft: #1c2a32; color-scheme: dark } }
-:root[data-theme="dark"] {
-  --bg: #0f1216; --paper: #161a20; --ink: #e8ebef; --muted: #9aa3ae; --rule: #2a3038; --accent: #7fb8d1; --accent-soft: #1c2a32; color-scheme: dark }
 
 * { box-sizing: border-box }
 html { padding-top: env(safe-area-inset-top, 0px); padding-bottom: env(safe-area-inset-bottom, 0px) }
@@ -54,6 +51,13 @@ section h2 { font-family: var(--ui); font-size: 13px; font-weight: 600; letter-s
   margin: 0 0 4px; display: flex; align-items: center; gap: 10px }
 section h2::after { content: ""; flex: 1; height: 1px; background: var(--rule) }
 
+.jump { display: flex; flex-wrap: wrap; gap: 6px; margin-top: -14px }
+.jump a { font-family: var(--ui); font-size: 12px; font-weight: 500; letter-spacing: .02em; color: var(--muted); text-decoration: none;
+  border: 1px solid var(--rule); border-radius: 999px; padding: 4px 10px; display: inline-flex; align-items: center; gap: 4px; min-height: 28px }
+.jump a::after { content: "\2193"; font-size: 11px; opacity: .7 }
+.jump a:hover { color: var(--ink); border-color: var(--muted) }
+.jump a:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px }
+section[id^="sec-"] { scroll-margin-top: 16px }
 .item { padding-block: 14px; border-bottom: 1px solid var(--rule); display: flex; flex-direction: column; gap: 8px }
 .item:last-child { border-bottom: 0 }
 .item p { margin: 0; text-wrap: pretty }
@@ -241,13 +245,24 @@ section h2::after { content: ""; flex: 1; height: 1px; background: var(--rule) }
     main.replaceChildren();
     const lede = nl ? d.nl.lede : d.lede;
     if (typeof lede === "string" && lede) main.append(el("p", "lede", lede));
+    const jump = el("nav", "jump");
+    jump.setAttribute("aria-label", nl ? "Ga naar rubriek" : "Jump to section");
+    main.append(jump);
 
     const sections = (Array.isArray(d.sections) ? d.sections.slice() : []).sort((a, b) => { const ia = SECTION_ORDER.indexOf(a && a.key), ib = SECTION_ORDER.indexOf(b && b.key); return (ia < 0 ? 99 : ia) - (ib < 0 ? 99 : ib); });
     sections.forEach((s) => {
       const items = Array.isArray(s.items) ? s.items : [];
       if (!items.length) return;
       const sec = el("section");
-      sec.append(el("h2", null, T.sections[s.key] || String(s.title || s.key || "")));
+      const name = T.sections[s.key] || String(s.title || s.key || "");
+      sec.append(el("h2", null, name));
+      if (s.key && /^[a-z]+$/.test(s.key)) {
+        sec.id = "sec-" + s.key;
+        const a = el("a", null, name);
+        a.href = "#" + sec.id;
+        a.addEventListener("click", (ev) => { ev.preventDefault(); sec.scrollIntoView({ behavior: "smooth", block: "start" }); });
+        jump.append(a);
+      }
       items.forEach((it) => {
         const art = el("article", "item");
         const p = el("p");
