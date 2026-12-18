@@ -378,13 +378,14 @@ section[id^="sec-"] { scroll-margin-top: 16px }
           if (d.error === "monthly_limit" || d.error === "closed") form.hidden = true;
           return;
         }
+        if (d.fromWeb) out.append(el("p", "note", "Earlier editions don't cover this, so this answer comes from recent articles by the briefing's own sources."));
         d.answer.forEach((t) => out.append(el("p", null, String(t))));
         const src = Array.isArray(d.sources) ? d.sources : [];
         if (src.length) {
           out.append(el("p", "based", "Based on"));
           src.forEach((s) => {
             const row = el("div", "srcrow");
-            row.append(el("span", "t", fmtShort(s.date) + " · " + String(s.headline || "")));
+            row.append(el("span", "t", (s.date ? fmtShort(s.date) + " · " : "") + String(s.headline || "")));
             const links = el("div", "links");
             (Array.isArray(s.links) ? s.links : []).forEach((l) => { const u = safeUrl(l && l.url); if (!u) return; const a = el("a", null, String(l.source || "Read more")); a.href = u; a.target = "_blank"; a.rel = "noopener"; links.append(a); });
             if (links.childNodes.length) row.append(links);
