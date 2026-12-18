@@ -1,0 +1,490 @@
+{
+  "date": "2026-12-18",
+  "coversFrom": "2026-12-17T08:00:00+01:00",
+  "coversTo": "2026-12-18T08:00:00+01:00",
+  "generatedAt": "2026-12-18T07:44:09+01:00",
+  "lede": "America's Congress overrode Donald Trump's veto of the Epstein files bill, the first override of his second term, while Iran struck at least eight oil tankers around the Strait of Hormuz in a single day, a record. In the Philippines the Senate removed Vice-President Sara Duterte from office.",
+  "nl": {
+    "lede": "Het Amerikaanse Congres heeft het veto van Donald Trump tegen de wet over de Epstein-dossiers verworpen, de eerste keer in zijn tweede termijn, terwijl Iran op één dag minstens acht olietankers rond de Straat van Hormuz aanviel, een record. In de Filipijnen zette de Senaat vicepresident Sara Duterte uit haar ambt."
+  },
+  "sections": [
+    {
+      "key": "world",
+      "items": [
+        {
+          "headline": "Epstein files.",
+          "summary": "Congress overrode Donald Trump's veto of a bill forcing the release of more files on the late sex offender Jeffrey Epstein, the first override of his second term; the House voted 415 to 5 and the Senate 98 to 1, enacting the bill into law less than a day after the veto. Mr Trump said he had \"nothing to hide\", while his attorney-general, Todd Blanche, signalled that parts of the law would be fought in court.",
+          "links": [
+            {
+              "source": "BBC",
+              "url": "https://www.bbc.co.uk/news/articles/cqj9mmre7v1mo"
+            },
+            {
+              "source": "NRC",
+              "url": "https://www.nrc.nl/nieuws/2026/12/17/epstein-affaire-dringt-trump-verder-in-het-defensief-congres-vernietigt-met-overmacht-zijn-veto-tegen-ruimere-vrijgave-van-documenten-a4944050"
+            },
+            {
+              "source": "de Volkskrant",
+              "url": "https://www.volkskrant.nl/buitenland/congres-draait-trumps-epstein-veto-terug-met-enorme-meerderheid~bf520a8a6/"
+            }
+          ],
+          "background": {
+            "text": "An earlier law, passed in 2025, required the justice department to publish much of the Epstein-related material held by the government; millions of documents were released, but many were withheld. The new law, the Epstein Files Transparency Act II, lets victims, members of Congress and individual states sue the department over documents they believe have been unlawfully withheld or redacted. Mr Trump vetoed it 20 minutes before a midnight deadline, arguing that it put victims' privacy at risk. Overriding a veto requires a two-thirds majority in both chambers. Shortly after it became law, survivors filed lawsuits, some seeking stronger privacy protections and one demanding the disclosure of documents not yet released.",
+            "links": [
+              {
+                "source": "BBC",
+                "url": "https://www.bbc.co.uk/news/articles/cqj9mmre7v1mo"
+              }
+            ]
+          },
+          "nl": {
+            "headline": "Epstein-dossiers.",
+            "summary": "Het Congres heeft het veto van Donald Trump verworpen tegen een wet die de vrijgave afdwingt van meer documenten over de overleden zedendelinquent Jeffrey Epstein, de eerste keer in zijn tweede termijn dat een veto wordt verworpen; het Huis van Afgevaardigden stemde met 415 tegen 5 en de Senaat met 98 tegen 1, waarmee de wet minder dan een dag na het veto van kracht werd. Trump zei \"niets te verbergen\" te hebben, terwijl zijn minister van Justitie, Todd Blanche, liet doorschemeren dat delen van de wet voor de rechter zullen worden aangevochten.",
+            "background": "Een eerdere wet uit 2025 verplichtte het ministerie van Justitie een groot deel van het Epstein-materiaal van de overheid te publiceren; er werden miljoenen documenten vrijgegeven, maar veel bleef achtergehouden. De nieuwe wet, de Epstein Files Transparency Act II, geeft slachtoffers, Congresleden en afzonderlijke staten het recht het ministerie aan te klagen over documenten die volgens hen onrechtmatig zijn achtergehouden of zwartgelakt. Trump sprak zijn veto uit twintig minuten voor een deadline om middernacht, met het argument dat de wet de privacy van slachtoffers in gevaar bracht. Voor het verwerpen van een veto is in beide Kamers een tweederdemeerderheid nodig. Kort nadat de wet van kracht werd, stapten overlevenden naar de rechter, deels om betere privacybescherming te eisen en in één geval om openbaarmaking van nog niet vrijgegeven documenten af te dwingen."
+          }
+        },
+        {
+          "headline": "Iran war.",
+          "summary": "Iran struck at least eight oil tankers across the Gulf in 24 hours, a record daily tally since the US-Israel war on Iran began, targeting vessels on the Omani side of the Strait of Hormuz in retaliation for the American blockade. Iran's president, Masoud Pezeshkian, urged citizens to back the government through a wartime energy crisis.",
+          "links": [
+            {
+              "source": "Al Jazeera",
+              "url": "https://www.aljazeera.com/news/liveblog/2026/12/18/iran-war-live-eight-oil-tankers-hit-in-hormuz-in-record-single-day-toll"
+            }
+          ],
+          "nl": {
+            "headline": "Oorlog met Iran.",
+            "summary": "Iran heeft binnen 24 uur minstens acht olietankers in de Golf aangevallen, een recordaantal op één dag sinds het begin van de Amerikaans-Israëlische oorlog tegen Iran. Het richtte zich op schepen aan de Omaanse kant van de Straat van Hormuz, als vergelding voor de Amerikaanse blokkade. De Iraanse president Masoud Pezeshkian riep burgers op de regering te steunen tijdens een energiecrisis in oorlogstijd."
+          }
+        },
+        {
+          "headline": "Gaza and the West Bank.",
+          "summary": "Egypt agreed with Donald Trump's Board of Peace and a US-backed Palestinian administration to train a new civilian police force for Gaza, part of plans to replace Hamas as the territory's governing authority; no deployment date was given. Separately, Israel's new government advanced plans for more than 3,000 settler homes in the occupied West Bank, condemned by Palestinians and Israeli peace groups; France called it a \"worrying signal\".",
+          "links": [
+            {
+              "source": "BBC",
+              "url": "https://www.bbc.co.uk/news/articles/ckg5rrpvl33go"
+            },
+            {
+              "source": "BBC",
+              "url": "https://www.bbc.co.uk/news/articles/c5gm3327y983o"
+            },
+            {
+              "source": "The New York Times",
+              "url": "https://www.nytimes.com/2026/12/17/world/middleeast/gaza-police-board-of-peace-israel.html"
+            }
+          ],
+          "background": {
+            "text": "Mr Trump launched the Board of Peace in January 2026 to lead Gaza's administration, security and rebuilding after the war that followed Hamas's attack on Israel in October 2023; Gaza's Hamas-run health ministry says more than 74,800 people have been killed there. In July Hamas said it had accepted a plan to disarm and hand governance to a Palestinian committee (the NCAG) and an international stabilisation force, but it ties disarmament to an Israeli withdrawal, while Israel says it will not withdraw until Hamas disarms. Gadi Eisenkot's government, sworn in a week ago, replaced Benjamin Netanyahu's, under which settlement building reached a historic high. Settlements are illegal under international law and widely seen as a major obstacle to peace.",
+            "links": [
+              {
+                "source": "BBC",
+                "url": "https://www.bbc.co.uk/news/articles/ckg5rrpvl33go"
+              },
+              {
+                "source": "BBC",
+                "url": "https://www.bbc.co.uk/news/articles/c5gm3327y983o"
+              }
+            ]
+          },
+          "nl": {
+            "headline": "Gaza en de Westelijke Jordaanoever.",
+            "summary": "Egypte is met de Board of Peace van Donald Trump en een door de VS gesteund Palestijns bestuur overeengekomen een nieuwe civiele politiemacht voor Gaza op te leiden, als onderdeel van plannen om Hamas als bestuurder van het gebied te vervangen; een datum voor inzet werd niet genoemd. Daarnaast bracht de nieuwe Israëlische regering plannen voor meer dan 3.000 woningen voor kolonisten op de bezette Westelijke Jordaanoever verder, wat werd veroordeeld door Palestijnen en Israëlische vredesgroepen; Frankrijk sprak van een \"zorgwekkend signaal\".",
+            "background": "Trump richtte de Board of Peace in januari 2026 op om het bestuur, de veiligheid en de wederopbouw van Gaza te leiden na de oorlog die volgde op de aanval van Hamas op Israël in oktober 2023; volgens het door Hamas geleide ministerie van Volksgezondheid in Gaza zijn daar meer dan 74.800 mensen gedood. In juli zei Hamas een plan te hebben aanvaard om te ontwapenen en het bestuur over te dragen aan een Palestijns comité (het NCAG) en een internationale stabilisatiemacht, maar het koppelt ontwapening aan een Israëlische terugtrekking, terwijl Israël zegt zich pas terug te trekken als Hamas ontwapent. De regering van Gadi Eisenkot, een week geleden beëdigd, volgde die van Benjamin Netanyahu op, onder wie de bouw van nederzettingen een historisch hoogtepunt bereikte. Nederzettingen zijn volgens het internationaal recht illegaal en worden algemeen gezien als een groot obstakel voor vrede."
+          }
+        },
+        {
+          "headline": "Interest rates.",
+          "summary": "The European Central Bank raised its interest rate to 2.75%, its third increase this year, as central banks battle high energy prices. The Bank of Japan raised rates to a 31-year high as Japanese inflation accelerated to its fastest pace in a year. The Bank of England, by contrast, voted 5-4 to hold its rate at 4%.",
+          "links": [
+            {
+              "source": "The New York Times",
+              "url": "https://www.nytimes.com/2026/12/17/business/european-central-bank-interest-rates.html"
+            },
+            {
+              "source": "Financial Times",
+              "url": "https://www.ft.com/content/d7637fa3-197f-4c83-9b13-5ce3d6488898"
+            },
+            {
+              "source": "BBC",
+              "url": "https://www.bbc.co.uk/news/articles/c6ly7lr2zzr1o"
+            }
+          ],
+          "nl": {
+            "headline": "Rentes.",
+            "summary": "De Europese Centrale Bank heeft haar rente verhoogd naar 2,75 procent, de derde verhoging dit jaar, nu centrale banken de strijd aangaan met hoge energieprijzen. De Bank of Japan verhoogde de rente naar het hoogste niveau in 31 jaar, nu de Japanse inflatie in het snelste tempo in een jaar oploopt. De Bank of England besloot daarentegen met 5 tegen 4 stemmen de rente op 4 procent te houden."
+          }
+        },
+        {
+          "headline": "Venezuela.",
+          "summary": "The International Criminal Court unsealed arrest warrants for two top Venezuelan security officials, its first public charges in Venezuela, accusing them of overseeing torture, rape and persecution. Both remain in government roles.",
+          "links": [
+            {
+              "source": "The New York Times",
+              "url": "https://www.nytimes.com/2026/12/17/world/americas/icc-arrest-warrants-venezuela.html"
+            }
+          ],
+          "nl": {
+            "headline": "Venezuela.",
+            "summary": "Het Internationaal Strafhof heeft arrestatiebevelen openbaar gemaakt tegen twee hoge Venezolaanse veiligheidsfunctionarissen, zijn eerste openbare aanklachten in Venezuela; zij worden beschuldigd van het leiden van marteling, verkrachting en vervolging. Beiden bekleden nog altijd een regeringsfunctie."
+          }
+        },
+        {
+          "headline": "Climate finance.",
+          "summary": "The UN's Fund for Responding to Loss and Damage approved its first payouts, nearly $84m for Armenia, Ivory Coast, Jamaica, Somalia and Vanuatu, chosen from among 119 countries that applied. Campaigners criticise the fund as slow and short of money.",
+          "links": [
+            {
+              "source": "BBC",
+              "url": "https://www.bbc.co.uk/news/articles/c699eeg377vgo"
+            }
+          ],
+          "background": {
+            "text": "The fund, set up under the UN climate convention in 2022, aims to offer redress to countries hit by climate damage they can no longer adapt to, from hurricanes and floods to sea-level rise and desertification. It has received more than 181 requests seeking a combined $3bn but has only around $350m to disburse. Poorer countries, which contribute less to global emissions, accuse richer ones of failing to live up to their promises, and campaigners criticise the fund as slow. Another round of approvals is due in March 2027.",
+            "links": [
+              {
+                "source": "BBC",
+                "url": "https://www.bbc.co.uk/news/articles/c699eeg377vgo"
+              }
+            ]
+          },
+          "nl": {
+            "headline": "Klimaatgeld.",
+            "summary": "Het VN-fonds voor klimaatschade (Fund for Responding to Loss and Damage) heeft zijn eerste uitkeringen goedgekeurd: bijna 84 miljoen dollar voor Armenië, Ivoorkust, Jamaica, Somalië en Vanuatu, gekozen uit 119 landen die een aanvraag deden. Campagnevoerders vinden het fonds traag en te krap bij kas.",
+            "background": "Het fonds, in 2022 opgericht onder het VN-klimaatverdrag, wil landen compenseren voor klimaatschade waaraan ze zich niet meer kunnen aanpassen, van orkanen en overstromingen tot zeespiegelstijging en woestijnvorming. Het heeft meer dan 181 aanvragen ontvangen voor in totaal 3 miljard dollar, maar heeft slechts ongeveer 350 miljoen dollar te verdelen. Armere landen, die minder bijdragen aan de wereldwijde uitstoot, verwijten rijkere landen hun beloften niet na te komen, en campagnevoerders vinden het fonds traag. Een volgende ronde goedkeuringen wordt in maart 2027 verwacht."
+          }
+        }
+      ]
+    },
+    {
+      "key": "europe",
+      "items": [
+        {
+          "headline": "Ukraine.",
+          "summary": "Volodymyr Zelensky called \"nonsense\" Donald Trump's claim at the G20 summit in Miami that Vladimir Putin wants a deal while Ukraine does not, saying the American president was \"taking Russia's side\". Meeting Ursula von der Leyen in Brussels, Mr Zelensky said he hoped for peace in 2027; she said Ukraine was taking \"step after step\" towards EU membership. Russian strikes on Zaporizhzhia killed one person and injured at least 20.",
+          "links": [
+            {
+              "source": "BBC",
+              "url": "https://www.bbc.co.uk/news/articles/ckj0552m0816o"
+            },
+            {
+              "source": "The New York Times",
+              "url": "https://www.nytimes.com/2026/12/17/world/europe/zelensky-trump-peace-talks.html"
+            },
+            {
+              "source": "NRC",
+              "url": "https://www.nrc.nl/nieuws/2026/12/17/na-de-amerikaanse-kater-krijgt-zelensky-een-warme-ontvangst-in-brussel-met-een-stap-richting-toetreding-a4944032"
+            }
+          ],
+          "background": {
+            "text": "Russia's full-scale invasion of Ukraine is now in its fifth year. Putin was invited to the G20 summit and addressed it by video link, while Ukraine, which is not a G20 member, was not represented; in his address Mr Putin denied that the war was an invasion. European leaders at the summit stressed that Russia was the aggressor, and this week the EU announced it would extend economic sanctions on Moscow. Russia and Ukraine also exchanged more than 2,000 prisoners of war this week, the largest swap of its kind since the war began.",
+            "links": [
+              {
+                "source": "BBC",
+                "url": "https://www.bbc.co.uk/news/articles/ckj0552m0816o"
+              }
+            ]
+          },
+          "nl": {
+            "headline": "Oekraïne.",
+            "summary": "Volodymyr Zelensky noemde de bewering van Donald Trump op de G20-top in Miami dat Vladimir Poetin een deal wil en Oekraïne niet \"onzin\", en zei dat de Amerikaanse president \"de kant van Rusland kiest\". Bij een ontmoeting met Ursula von der Leyen in Brussel zei Zelensky te hopen op vrede in 2027; zij zei dat Oekraïne \"stap voor stap\" richting EU-lidmaatschap gaat. Bij Russische aanvallen op Zaporizja kwam één persoon om en raakten minstens twintig mensen gewond.",
+            "background": "De grootschalige Russische invasie van Oekraïne is inmiddels in haar vijfde jaar. Poetin was uitgenodigd voor de G20-top en sprak die via een videoverbinding toe, terwijl Oekraïne, geen lid van de G20, niet vertegenwoordigd was; in zijn toespraak ontkende Poetin dat de oorlog een invasie is. Europese leiders op de top benadrukten dat Rusland de agressor is, en deze week kondigde de EU aan de economische sancties tegen Moskou te verlengen. Rusland en Oekraïne wisselden deze week ook meer dan 2.000 krijgsgevangenen uit, de grootste uitwisseling in zijn soort sinds het begin van de oorlog."
+          }
+        },
+        {
+          "headline": "Britain.",
+          "summary": "The prime minister, Andy Burnham, unveiled a 10-year plan, \"Hope for Britain\", promising to abolish the House of Lords and replace it with a smaller, indirectly elected senate of nations and regions. The plan also pledges an extra £20bn for council homes, paid for by cutting funding for carbon capture, and public or not-for-profit ownership of \"failed\" water companies in England. In an unusual move, Buckingham Palace said it was seeking assurances about safeguarding the upper chamber's strengths.",
+          "links": [
+            {
+              "source": "BBC",
+              "url": "https://www.bbc.co.uk/news/articles/c50mddrpy3j4o"
+            },
+            {
+              "source": "The New York Times",
+              "url": "https://www.nytimes.com/2026/12/17/world/europe/burnham-uk-abolish-house-of-lords.html"
+            }
+          ],
+          "background": {
+            "text": "Mr Burnham became prime minister in July without a leadership contest and promised to set out his vision before the end of the year. The House of Lords has 792 members, the vast majority appointed by party leaders. Labour politicians have talked for years about scrapping or reforming it, and Labour's 2024 manifesto promised a consultation on replacing it with an elected senate. The Lords Speaker warned that the plan \"sends a wrecking ball into our constitution\"; the Conservative leader, Kemi Badenoch, called the whole document a \"Christmas wish list\".",
+            "links": [
+              {
+                "source": "BBC",
+                "url": "https://www.bbc.co.uk/news/articles/c50mddrpy3j4o"
+              }
+            ]
+          },
+          "nl": {
+            "headline": "Groot-Brittannië.",
+            "summary": "Premier Andy Burnham presenteerde een tienjarenplan, \"Hope for Britain\", waarin hij belooft het Hogerhuis af te schaffen en te vervangen door een kleinere, indirect gekozen senaat van landsdelen en regio's. Het plan belooft ook 20 miljard pond extra voor sociale huurwoningen, te betalen door te snijden in de financiering van CO2-afvang, en publiek eigendom of eigendom zonder winstoogmerk van \"gefaalde\" waterbedrijven in Engeland. In een ongebruikelijke stap liet Buckingham Palace weten garanties te willen over het behoud van de sterke punten van het Hogerhuis.",
+            "background": "Burnham werd in juli premier zonder leiderschapsverkiezing en beloofde voor het einde van het jaar zijn visie te presenteren. Het Hogerhuis telt 792 leden, die grotendeels door partijleiders zijn benoemd. Labour-politici praten al jaren over afschaffing of hervorming ervan, en in het verkiezingsprogramma van Labour uit 2024 stond een consultatie over vervanging door een gekozen senaat. De voorzitter van het Hogerhuis waarschuwde dat het plan \"een sloopkogel door onze grondwet\" stuurt; Conservatieve leider Kemi Badenoch noemde het hele document een \"kerstverlanglijstje\"."
+          }
+        },
+        {
+          "headline": "Belgium.",
+          "summary": "The caretaker prime minister, Bart De Wever, told parliament that a path towards new elections \"is now unavoidable\", days after his government fell. He did not table the motion that would dissolve parliament, saying the best route was a revision of the constitution, \"the sooner the better\".",
+          "links": [
+            {
+              "source": "NRC",
+              "url": "https://www.nrc.nl/nieuws/2026/12/17/in-belgie-dringen-nieuwe-verkiezingen-zich-op-zegt-premier-de-wever-voorzichtig-na-regeringsval-a4944056"
+            },
+            {
+              "source": "de Volkskrant",
+              "url": "https://www.volkskrant.nl/buitenland/belgische-premier-de-wever-stuurt-aan-op-nieuwe-verkiezingen~bd0ae634/"
+            }
+          ],
+          "background": {
+            "text": "The coalition of De Wever's Flemish-nationalist N-VA, the French-speaking liberal MR, the Flemish socialists of Vooruit and the centrist CD&V and Les Engagés fell last Saturday after weeks of failing to agree a budget for the coming years; King Philippe then accepted the government's resignation. Politicians of N-VA and MR had floated restarting the coalition, possibly swapping Vooruit for the liberal opposition party Anders. In Belgium it is up to the prime minister to table a motion dissolving parliament. Before elections, governments customarily agree which constitutional articles may be amended, the route by which past state reforms shifted powers to the regions.",
+            "links": [
+              {
+                "source": "NRC",
+                "url": "https://www.nrc.nl/nieuws/2026/12/17/in-belgie-dringen-nieuwe-verkiezingen-zich-op-zegt-premier-de-wever-voorzichtig-na-regeringsval-a4944056"
+              }
+            ]
+          },
+          "nl": {
+            "headline": "België.",
+            "summary": "Demissionair premier Bart De Wever zei in het parlement dat een traject naar nieuwe verkiezingen \"zich nu eenmaal opdringt\", enkele dagen na de val van zijn regering. Hij diende niet de motie in die het parlement zou ontbinden, en zei dat de beste weg een herziening van de grondwet is, \"hoe sneller, hoe beter\".",
+            "background": "De coalitie van De Wevers Vlaams-nationalistische N-VA, het Franstalige liberale MR, de Vlaamse socialisten van Vooruit en de middenpartijen CD&V en Les Engagés viel afgelopen zaterdag nadat de partijen het wekenlang niet eens werden over de begroting voor de komende jaren; koning Filip aanvaardde daarop het ontslag van de regering. Politici van N-VA en MR opperden een doorstart van de coalitie, mogelijk met de liberale oppositiepartij Anders in plaats van Vooruit. In België is het aan de premier om een motie in te dienen die het parlement ontbindt. Voor verkiezingen spreekt de regering gewoonlijk af welke grondwetsartikelen mogen worden gewijzigd, de weg waarlangs eerdere staatshervormingen bevoegdheden naar de regio's verschoven."
+          }
+        },
+        {
+          "headline": "Spain.",
+          "summary": "Police entered the Madrid headquarters of the far-right Vox party after the European Public Prosecutor's Office said it was investigating possible fraud against the EU budget, misappropriation of public funds and forgery. The raid came as Vox negotiates on joining a government led by the conservative People's Party; Vox promised \"complete co-operation\".",
+          "links": [
+            {
+              "source": "BBC",
+              "url": "https://www.bbc.co.uk/news/articles/c6kgvvkj4q8vo"
+            },
+            {
+              "source": "de Volkskrant",
+              "url": "https://www.volkskrant.nl/buitenland/europees-om-doet-inval-in-partijkantoor-vox-om-verdenking-van-misbruik-europese-gelden~bbf37fd0/"
+            }
+          ],
+          "background": {
+            "text": "Vox came third in last month's general election, winning 52 of 350 seats, and is in talks to become the junior partner in a coalition with the People's Party. A day before the raid, the EU's chief prosecutor asked for the parliamentary immunity of Jorge Buxadé, head of Vox's delegation in the European Parliament, to be suspended. Spanish reports suggest investigators are examining whether EU funds were used to pay Vox staff who did not work for its six MEPs. The case recalls that of France's National Rally, whose leader Marine Le Pen was convicted of using EU parliamentary money for party workers.",
+            "links": [
+              {
+                "source": "BBC",
+                "url": "https://www.bbc.co.uk/news/articles/c6kgvvkj4q8vo"
+              }
+            ]
+          },
+          "nl": {
+            "headline": "Spanje.",
+            "summary": "De politie ging het hoofdkantoor van de radicaal-rechtse partij Vox in Madrid binnen nadat het Europees Openbaar Ministerie meldde onderzoek te doen naar mogelijke fraude met de EU-begroting, verduistering van publiek geld en valsheid in geschrifte. De inval kwam terwijl Vox onderhandelt over deelname aan een regering onder leiding van de conservatieve Partido Popular; Vox beloofde \"volledige medewerking\".",
+            "background": "Vox werd vorige maand derde bij de parlementsverkiezingen, met 52 van de 350 zetels, en praat over een rol als junior partner in een coalitie met de Partido Popular. Een dag voor de inval vroeg de Europese hoofdaanklager om opheffing van de parlementaire immuniteit van Jorge Buxadé, leider van de Vox-delegatie in het Europees Parlement. Volgens Spaanse media onderzoeken rechercheurs of EU-geld is gebruikt om Vox-medewerkers te betalen die niet voor de zes Europarlementariërs van de partij werkten. De zaak doet denken aan die van het Franse Rassemblement National, waarvan leider Marine Le Pen werd veroordeeld voor het gebruik van geld van het Europees Parlement voor partijmedewerkers."
+          }
+        },
+        {
+          "headline": "TikTok.",
+          "summary": "The European Commission fined TikTok €1.9bn, its biggest fine yet under its tech laws, and told it to disable \"addictive\" features such as infinite scroll, saying the app \"functions like a slot machine\". TikTok, which has 189m users in the EU, said it would appeal.",
+          "links": [
+            {
+              "source": "BBC",
+              "url": "https://www.bbc.co.uk/news/articles/cqe8770kw60go"
+            }
+          ],
+          "background": {
+            "text": "Under the EU's Digital Services Act, large online platforms must assess the risks their features pose to users' physical and mental wellbeing and take measures to deal with them, which can include changing the design of the service. The Commission found that features such as autoplay and highly personalised feeds reinforce compulsive use, and that TikTok's screen-time tools do not work. TikTok has until May 2027 to submit an action plan; the Commission also wants night-time curfews for young people and screen-time breaks.",
+            "links": [
+              {
+                "source": "BBC",
+                "url": "https://www.bbc.co.uk/news/articles/cqe8770kw60go"
+              }
+            ]
+          },
+          "nl": {
+            "headline": "TikTok.",
+            "summary": "De Europese Commissie heeft TikTok een boete van 1,9 miljard euro opgelegd, haar hoogste boete tot nu toe onder haar techwetten, en het bedrijf opgedragen \"verslavende\" functies zoals eindeloos scrollen uit te schakelen; volgens de Commissie \"werkt de app als een gokautomaat\". TikTok, met 189 miljoen gebruikers in de EU, gaat in beroep.",
+            "background": "Onder de Europese Digital Services Act moeten grote onlineplatforms de risico's van hun functies voor het lichamelijk en geestelijk welzijn van gebruikers beoordelen en daartegen maatregelen nemen, wat kan betekenen dat het ontwerp van de dienst moet veranderen. De Commissie stelde vast dat functies als automatisch afspelen en sterk gepersonaliseerde feeds dwangmatig gebruik versterken, en dat de schermtijdinstrumenten van TikTok niet werken. TikTok heeft tot mei 2027 om een actieplan in te dienen; de Commissie wil ook avondklokken voor jongeren en schermtijdpauzes."
+          }
+        }
+      ]
+    },
+    {
+      "key": "netherlands",
+      "items": [
+        {
+          "headline": "Nitrogen.",
+          "summary": "The lower house passed the first law of the government's nitrogen package after a 16-hour debate, with the support of Pro and Volt for the minority coalition. Instead of limits on how much nitrogen may settle on protected nature, it sets emission targets per sector: industry and transport must halve emissions by 2035 compared with 2019, and agriculture must cut them by 42 to 46%.",
+          "links": [
+            {
+              "source": "NRC",
+              "url": "https://www.nrc.nl/nieuws/2026/12/17/eerste-belangrijke-stikstofwet-heeft-ondanks-veel-politiek-gedoe-een-meerderheid-a4944048"
+            },
+            {
+              "source": "de Volkskrant",
+              "url": "https://www.volkskrant.nl/politiek/landbouwminister-van-essen-ziet-ruime-kamermeerderheid-instemmen-met-eerste-stikstofwet~b02a6bb5/"
+            }
+          ],
+          "background": {
+            "text": "The minority coalition of D66, VVD and CDA needed opposition votes; Pro said it would withdraw support if amendments weakening the law were adopted, and the coalition voted down an amendment to drop the 46% upper limit. Agriculture also gets an interim target of a 23 to 25% cut by 2030, which for farmers can mean reducing livestock. BBB, which led much of the criticism from the right, failed to postpone the debate until after the Christmas recess. In January 2027 the cabinet will add rules for areas around Natura 2000 sites, and in July it will introduce a threshold below which projects do not need a nature permit.",
+            "links": [
+              {
+                "source": "NRC",
+                "url": "https://www.nrc.nl/nieuws/2026/12/17/eerste-belangrijke-stikstofwet-heeft-ondanks-veel-politiek-gedoe-een-meerderheid-a4944048"
+              }
+            ]
+          },
+          "nl": {
+            "headline": "Stikstof.",
+            "summary": "De Tweede Kamer heeft na een debat van zestien uur de eerste wet uit het stikstofpakket van het kabinet aangenomen, met steun van Pro en Volt voor de minderheidscoalitie. In plaats van grenzen aan hoeveel stikstof op beschermde natuur mag neerslaan, legt de wet uitstootdoelen per sector vast: industrie en mobiliteit moeten hun uitstoot in 2035 halveren ten opzichte van 2019, en de landbouw moet 42 tot 46 procent minder uitstoten.",
+            "background": "De minderheidscoalitie van D66, VVD en CDA had stemmen uit de oppositie nodig; Pro dreigde zijn steun in te trekken als amendementen zouden worden aangenomen die de wet afzwakten, en de coalitie stemde een amendement weg om de bovengrens van 46 procent te schrappen. De landbouw krijgt ook een tussendoel van 23 tot 25 procent minder uitstoot in 2030, wat voor boeren kan betekenen dat zij hun veestapel moeten inkrimpen. BBB, dat veel van de kritiek vanuit rechts leidde, slaagde er niet in het debat uit te stellen tot na het kerstreces. In januari 2027 komt het kabinet met extra regels voor gebieden rond Natura 2000-gebieden, en in juli voert het een ondergrens in waaronder projecten geen natuurvergunning nodig hebben."
+          }
+        },
+        {
+          "headline": "Gaza patient.",
+          "summary": "A majority in the lower house rejected an SP motion urging the cabinet to allow the medical evacuation of Ghaith, a six-year-old heart patient from Gaza, for life-saving surgery in the Netherlands; the CDA said making an exception for one child was \"not proportional\" while dozens of children in Gaza await help. Minister Sjoerdsma (Foreign Trade and Development) prefers care in the region and wants to await an appeal hearing on 23 December.",
+          "links": [
+            {
+              "source": "NRC",
+              "url": "https://www.nrc.nl/nieuws/2026/12/17/zesjarige-hartpatient-uit-gaza-mag-niet-naar-nederland-voor-operatie-a4944083"
+            },
+            {
+              "source": "de Volkskrant",
+              "url": "https://www.volkskrant.nl/binnenland/tweede-kamer-minister-sjoerdsma-hoeft-6-jarige-hartpatient-uit-gaza-niet-te-helpen~b863075c/"
+            }
+          ],
+          "background": {
+            "text": "Ghaith, his parents and sister received a medical entry visa from the IND in September, private crowdfunding has covered the evacuation and operation, and a paediatric heart surgeon at UMC Utrecht is willing to operate. The only missing step is for the Dutch minister to pass the family's names to the EU's Emergency Response Coordination Centre, without which they cannot leave via Israel. In November 111 Palestinians, including Ghaith's parents, took the state to court, but the judge ruled that the decision was for politicians, not the courts. The cabinet has instead given €6m to the WHO to treat 250 sick and badly injured Gazan children in Jordan; of 648 Gazans treated in EU countries, 5 were in the Netherlands.",
+            "links": [
+              {
+                "source": "NRC",
+                "url": "https://www.nrc.nl/nieuws/2026/12/17/zesjarige-hartpatient-uit-gaza-mag-niet-naar-nederland-voor-operatie-a4944083"
+              }
+            ]
+          },
+          "nl": {
+            "headline": "Gazaanse patiënt.",
+            "summary": "Een Kamermeerderheid heeft een SP-motie verworpen die het kabinet opriep de medische evacuatie mogelijk te maken van Ghaith, een zesjarige hartpatiënt uit Gaza, voor een levensreddende operatie in Nederland; het CDA vond een uitzondering voor één kind \"niet proportioneel\" nu er nog tientallen kinderen in Gaza op hulp wachten. Minister Sjoerdsma (Buitenlandse Handel en Ontwikkelingssamenwerking) geeft de voorkeur aan zorg in de regio en wil een hoger beroep op 23 december afwachten.",
+            "background": "Ghaith, zijn ouders en zusje kregen in september een medisch inreisvisum van de IND, via crowdfunding is genoeg geld ingezameld voor de evacuatie en de operatie, en een kinderhartchirurg van het UMC Utrecht wil opereren. Het enige wat ontbreekt, is dat de Nederlandse minister de namen van het gezin doorgeeft aan het Emergency Response Coordination Centre van de EU; zonder die aanmelding kan het gezin niet via Israël vertrekken. In november spanden 111 Palestijnen, onder wie de ouders van Ghaith, een kort geding aan tegen de Staat, maar de rechter oordeelde dat de beslissing aan de politiek is en niet aan de rechtbank. Het kabinet gaf in plaats daarvan 6 miljoen euro aan de WHO om 250 zieke en zwaargewonde kinderen uit Gaza in Jordanië te behandelen; van de 648 Gazanen die in EU-landen zijn behandeld, werden er 5 in Nederland behandeld."
+          }
+        }
+      ]
+    },
+    {
+      "key": "globalsouth",
+      "items": [
+        {
+          "headline": "Philippines.",
+          "summary": "The Senate convicted Vice-President Sara Duterte of amassing unexplained wealth, removing her from office and banning her from public office; 15 of the 20 senators present voted guilty, meeting the two-thirds threshold. She is the first vice-president to be ousted after an impeachment trial, and there is no appeal. The verdict deals a serious blow to her plans to run for president in 2028, in which she was the clear frontrunner.",
+          "links": [
+            {
+              "source": "BBC",
+              "url": "https://www.bbc.co.uk/news/articles/ck9d77qdlw15o"
+            },
+            {
+              "source": "The New York Times",
+              "url": "https://www.nytimes.com/2026/12/17/world/asia/philippines-sara-duterte-vice-president-impeachment-vote.html"
+            },
+            {
+              "source": "Financial Times",
+              "url": "https://www.ft.com/content/65975ddb-d1e3-4793-b190-9b1b9c5dfd93"
+            }
+          ],
+          "background": {
+            "text": "Prosecutors said Ms Duterte, daughter of the former president Rodrigo Duterte, failed to fully declare her wealth as state workers must every year, misdeclaring her net worth by millions of pesos over four years. The trial, which ran from July, unfolded against the backdrop of a power struggle between her and President Ferdinand Marcos. Her father is the main accused in a crimes-against-humanity trial at the International Criminal Court. A vacant vice-presidency is usually filled by the president, who nominates a member of Congress, subject to confirmation by both chambers.",
+            "links": [
+              {
+                "source": "BBC",
+                "url": "https://www.bbc.co.uk/news/articles/ck9d77qdlw15o"
+              }
+            ]
+          },
+          "nl": {
+            "headline": "Filipijnen.",
+            "summary": "De Senaat heeft vicepresident Sara Duterte schuldig bevonden aan het vergaren van onverklaard vermogen, haar uit haar ambt gezet en haar uitgesloten van publieke functies; 15 van de 20 aanwezige senatoren stemden voor schuldig, genoeg voor de vereiste tweederdemeerderheid. Zij is de eerste vicepresident die na een afzettingsproces wordt verwijderd, en beroep is niet mogelijk. Het vonnis is een zware klap voor haar plannen om in 2028 president te worden, een race waarin zij duidelijk favoriet was.",
+            "background": "Volgens de aanklagers heeft Duterte, dochter van oud-president Rodrigo Duterte, haar vermogen niet volledig opgegeven, zoals overheidspersoneel jaarlijks moet doen, en gaf zij haar nettovermogen vier jaar lang miljoenen peso's verkeerd op. Het proces, dat sinds juli liep, speelde zich af tegen de achtergrond van een machtsstrijd tussen haar en president Ferdinand Marcos. Haar vader is de hoofdverdachte in een proces wegens misdaden tegen de menselijkheid bij het Internationaal Strafhof. Een vacature voor het vicepresidentschap wordt gewoonlijk vervuld door de president, die een Congreslid voordraagt dat door beide Kamers moet worden bevestigd."
+          }
+        },
+        {
+          "headline": "Congo.",
+          "summary": "Health officials are racing to stop Ebola travelling down the Congo River to Kinshasa, a city of 17m people, but their efforts are faltering. In the town of Bafwasende the response effectively collapsed after a nurse was killed and a new treatment centre was firebombed.",
+          "links": [
+            {
+              "source": "The New York Times",
+              "url": "https://www.nytimes.com/2026/12/17/world/africa/ebola-outbreak-congo-kinshasa.html"
+            },
+            {
+              "source": "The New York Times",
+              "url": "https://www.nytimes.com/video/world/africa/100000011263367/how-the-ebola-response-collapsed-in-this-congolese-town.html"
+            }
+          ],
+          "background": {
+            "text": "The outbreak, caused by the Bundibugyo species of the virus, began in May and is the deadliest in DR Congo's history; by early December the WHO counted more than 12,000 cases and more than 6,000 deaths, with cases also in Kenya, Uganda and Nigeria. More than 95% of cases have been in the east, where fighting between armed groups uproots tens of thousands of people and disrupts contact tracing, patient care and safe burials. The WHO's chief warned that if the violence did not stop, containment would become \"nearly impossible\". Médecins Sans Frontières has reported unpaid front-line workers and shortages of supplies.",
+            "links": [
+              {
+                "source": "BBC",
+                "url": "https://www.bbc.co.uk/news/articles/c69vw0vj8v13o"
+              }
+            ]
+          },
+          "nl": {
+            "headline": "Congo.",
+            "summary": "Gezondheidsfunctionarissen proberen te voorkomen dat ebola zich langs de Congo-rivier verspreidt naar Kinshasa, een stad van 17 miljoen inwoners, maar hun inspanningen schieten tekort. In het stadje Bafwasende stortte de bestrijding feitelijk in nadat een verpleegkundige was gedood en een nieuw behandelcentrum met brandbommen was aangevallen.",
+            "background": "De uitbraak, veroorzaakt door de Bundibugyo-variant van het virus, begon in mei en is de dodelijkste in de geschiedenis van DR Congo; begin december telde de WHO meer dan 12.000 besmettingen en meer dan 6.000 doden, met ook gevallen in Kenia, Oeganda en Nigeria. Meer dan 95 procent van de gevallen doet zich voor in het oosten, waar gevechten tussen gewapende groepen tienduizenden mensen op de vlucht drijven en contactonderzoek, patiëntenzorg en veilige begrafenissen verstoren. De WHO-chef waarschuwde dat inperking \"vrijwel onmogelijk\" wordt als het geweld niet stopt. Artsen zonder Grenzen meldde onbetaalde hulpverleners in de frontlinie en tekorten aan voorraden."
+          }
+        },
+        {
+          "headline": "Nigeria.",
+          "summary": "The national grid collapsed twice in two days, causing nationwide blackouts in a country of more than 240m people. The grid operator said supply had been restored to parts of Abuja, Lagos and other cities, and that it could not rule out sabotage.",
+          "links": [
+            {
+              "source": "BBC",
+              "url": "https://www.bbc.co.uk/news/articles/cqx2eegnde7zo"
+            },
+            {
+              "source": "The New York Times",
+              "url": "https://www.nytimes.com/2026/12/17/world/africa/nigeria-energy-blackouts.html"
+            }
+          ],
+          "background": {
+            "text": "Nigeria has long struggled with unreliable electricity; the grid also collapsed twice within four days in January 2026. The first outage this week began when four transmission lines tripped at once, cutting more than 838MW of generation. Many households and businesses depend on petrol and diesel generators, and demand for solar systems has doubled over the past year as people seek alternatives to the grid.",
+            "links": [
+              {
+                "source": "BBC",
+                "url": "https://www.bbc.co.uk/news/articles/cqx2eegnde7zo"
+              }
+            ]
+          },
+          "nl": {
+            "headline": "Nigeria.",
+            "summary": "Het nationale stroomnet is binnen twee dagen twee keer ingestort, met landelijke stroomuitval in een land van meer dan 240 miljoen inwoners. De netbeheerder zei dat de stroom in delen van Abuja, Lagos en andere steden is hersteld, en dat sabotage niet kan worden uitgesloten.",
+            "background": "Nigeria kampt al lang met een onbetrouwbare stroomvoorziening; ook in januari 2026 stortte het net binnen vier dagen twee keer in. De eerste storing deze week begon toen vier hoogspanningslijnen tegelijk uitvielen, waardoor meer dan 838 megawatt aan opwekking wegviel. Veel huishoudens en bedrijven zijn afhankelijk van generatoren op benzine en diesel, en de vraag naar zonnestroomsystemen is het afgelopen jaar verdubbeld nu mensen alternatieven voor het net zoeken."
+          }
+        },
+        {
+          "headline": "India.",
+          "summary": "The death toll from the blast at the Chinakuri No. 3 colliery near Asansol in West Bengal rose to 42 as rescuers found six more bodies; families protested over an alleged power cut at the site. Narendra Modi held a meeting on the disaster on returning from a four-nation tour.",
+          "links": [
+            {
+              "source": "The Times of India",
+              "url": "https://timesofindia.indiatimes.com/india/bengal-mine-disaster-unlisted-miners-secondary-blast-fears-delays-in-dna-testing-top-developments/articleshow/136837775.cms"
+            },
+            {
+              "source": "The Times of India",
+              "url": "https://timesofindia.indiatimes.com/india/retrieve-bodies-with-dignity-keep-families-updated-pm-modi-directs-agencies-at-meeting-on-bengal-mine-blast/articleshow/136839539.cms"
+            }
+          ],
+          "nl": {
+            "headline": "India.",
+            "summary": "Het dodental door de explosie in de Chinakuri No. 3-mijn bij Asansol in West-Bengalen is opgelopen tot 42, nu reddingswerkers nog zes lichamen hebben gevonden; families protesteerden tegen een vermeende stroomonderbreking op de locatie. Narendra Modi hield na terugkeer van een reis langs vier landen een overleg over de ramp."
+          }
+        },
+        {
+          "headline": "Peru.",
+          "summary": "At least 13 people were killed and four are missing after a mudslide engulfed houses in the Ascension district of Huancavelica, in the Andes, after heavy rain. Peru is under a state of emergency over rain and flooding linked to this year's El Niño, the strongest on record.",
+          "links": [
+            {
+              "source": "BBC",
+              "url": "https://www.bbc.co.uk/news/articles/cmz6qq8qlj59o"
+            }
+          ],
+          "nl": {
+            "headline": "Peru.",
+            "summary": "Bij een modderstroom die na hevige regenval huizen bedolf in het district Ascension in Huancavelica, in de Andes, zijn minstens dertien mensen omgekomen en worden er vier vermist. Peru verkeert in de noodtoestand vanwege regen en overstromingen die samenhangen met de El Niño van dit jaar, de sterkste ooit gemeten."
+          }
+        }
+      ]
+    }
+  ]
+}
