@@ -1,0 +1,418 @@
+{
+  "date": "2026-12-19",
+  "coversFrom": "2026-12-18T08:00:00+01:00",
+  "coversTo": "2026-12-19T08:00:00+01:00",
+  "generatedAt": "2026-12-19T07:43:46+01:00",
+  "lede": "Japan approved a record defence plan, calling China its \"greatest strategic challenge\". The UN agreed a year-long phased withdrawal of its peacekeepers from Lebanon, and Luigi Mangione was sentenced to more than 35 years in prison for killing a health-insurance boss.",
+  "nl": {
+    "lede": "Japan keurde een recordplan voor defensie goed en noemt China zijn „grootste strategische uitdaging”. De VN stemden in met een gefaseerde terugtrekking van de vredesmacht uit Libanon over een jaar, en Luigi Mangione kreeg ruim 35 jaar cel voor de moord op een topman van een zorgverzekeraar."
+  },
+  "sections": [
+    {
+      "key": "world",
+      "items": [
+        {
+          "headline": "Japan.",
+          "summary": "The government approved a record five-year defence plan worth ¥66.3trn ($410bn), 54% more than the current plan, which would lift total security spending to 3% of GDP by 2031. The plan calls China Japan's \"greatest strategic challenge\"; Beijing accused Tokyo of threatening regional peace and of seeking to revive militarism.",
+          "links": [
+            {
+              "source": "BBC",
+              "url": "https://www.bbc.co.uk/news/articles/c804w4evprzko"
+            },
+            {
+              "source": "The New York Times",
+              "url": "https://www.nytimes.com/2026/12/18/world/asia/japan-china-takaichi-military-defense.html"
+            },
+            {
+              "source": "de Volkskrant",
+              "url": "https://www.volkskrant.nl/buitenland/japan-voelt-zich-bedreigd-door-zijn-buurlanden-en-gaat-zich-in-hoog-tempo-bewapenen~bce6cf6d/"
+            }
+          ],
+          "background": {
+            "text": "Japan is in the midst of its biggest military build-up since the second world war, in response to growing threats from Russia, North Korea and China. Its postwar constitution restricts the use of military force to self-defence, though reforms in 2015 under the late prime minister Shinzo Abe broadened this to allow limited collective self-defence. Prime Minister Sanae Takaichi angered Beijing in November 2025 by saying a Chinese attack on Taiwan, about 70 miles from Japan's southernmost island, could count as an existential threat to Japan. The new plan also says the government will discuss acquiring nuclear-powered submarines, though Ms Takaichi said Japan's three non-nuclear principles were unchanged.",
+            "links": [
+              {
+                "source": "BBC",
+                "url": "https://www.bbc.co.uk/news/articles/c804w4evprzko"
+              }
+            ]
+          },
+          "nl": {
+            "headline": "Japan.",
+            "summary": "De regering keurde een recordplan voor defensie goed van 66,3 biljoen yen (410 miljard dollar) over vijf jaar, 54 procent meer dan het huidige plan, waarmee de totale veiligheidsuitgaven in 2031 op 3 procent van het bbp uitkomen. Het plan noemt China Japans „grootste strategische uitdaging”; Peking beschuldigde Tokio ervan de vrede in de regio te bedreigen en het militarisme nieuw leven in te willen blazen.",
+            "background": "Japan zit midden in zijn grootste militaire opbouw sinds de Tweede Wereldoorlog, als reactie op groeiende dreigingen van Rusland, Noord-Korea en China. De naoorlogse grondwet beperkt het gebruik van militair geweld tot zelfverdediging, al werd dat in 2015 onder wijlen premier Shinzo Abe verruimd tot beperkte collectieve zelfverdediging. Premier Sanae Takaichi wekte in november 2025 de woede van Peking door te zeggen dat een Chinese aanval op Taiwan, op zo'n 70 mijl van Japans zuidelijkste eiland, als een existentiële dreiging voor Japan kon gelden. Volgens het nieuwe plan gaat de regering ook praten over de aanschaf van nucleair aangedreven onderzeeërs, al zei Takaichi dat Japans drie niet-nucleaire principes ongewijzigd blijven."
+          }
+        },
+        {
+          "headline": "Korea.",
+          "summary": "Donald Trump said he plans to meet North Korea's leader, Kim Jong-un, \"sometime next year\". During a meeting with South Korea's president, he threatened to withdraw American troops if the South did not spend more on its own defence.",
+          "links": [
+            {
+              "source": "The New York Times",
+              "url": "https://www.nytimes.com/2026/12/18/us/politics/trump-north-south-korea-nuclear-troops.html"
+            }
+          ],
+          "nl": {
+            "headline": "Korea.",
+            "summary": "Donald Trump zei dat hij van plan is de Noord-Koreaanse leider Kim Jong-un „ergens volgend jaar” te ontmoeten. Tijdens een ontmoeting met de Zuid-Koreaanse president dreigde hij Amerikaanse troepen terug te trekken als het Zuiden niet meer uitgeeft aan zijn eigen defensie."
+          }
+        },
+        {
+          "headline": "Lebanon.",
+          "summary": "The UN Security Council adopted a French-drafted resolution letting its peacekeeping force, UNIFIL, withdraw in phases over a year after its mandate ends on December 31st, while still carrying out tasks such as de-mining. Hezbollah supporters have protested for more than two weeks, blocking streets in Beirut and clashing with security forces as the government takes a harder line on the group.",
+          "links": [
+            {
+              "source": "BBC",
+              "url": "https://www.bbc.co.uk/news/articles/c65y1yde4ke1o"
+            },
+            {
+              "source": "The New York Times",
+              "url": "https://www.nytimes.com/2026/12/18/world/middleeast/lebanon-hezbollah.html"
+            },
+            {
+              "source": "Al Jazeera",
+              "url": "https://www.aljazeera.com/video/newsfeed/2026/12/19/hezbollah-supporters-launch-fireworks-toward-govt-headquarters"
+            }
+          ],
+          "background": {
+            "text": "UNIFIL has been deployed in southern Lebanon since 1978, after Israel's invasion of the south, and has about 7,500 peacekeepers from 45 countries; last year the Security Council voted to end the force on December 31st. The border area is again under Israeli occupation after a new war with Hezbollah, the Iranian-backed Shia militia and political party, erupted in March; 60 mainly Shia villages have been destroyed and 200,000 people remain displaced. Israel makes any withdrawal conditional on Hezbollah's disarmament, which the Lebanese government has vowed to achieve, though President Joseph Aoun has ruled out doing so by force. Hezbollah's protests are against a judicial case involving the smuggling of explosives for the group.",
+            "links": [
+              {
+                "source": "BBC",
+                "url": "https://www.bbc.co.uk/news/articles/c65y1yde4ke1o"
+              }
+            ]
+          },
+          "nl": {
+            "headline": "Libanon.",
+            "summary": "De VN-Veiligheidsraad nam een door Frankrijk opgestelde resolutie aan waarmee de vredesmacht UNIFIL zich na het einde van haar mandaat op 31 december in fasen over een jaar kan terugtrekken en intussen taken als ontmijning kan blijven uitvoeren. Aanhangers van Hezbollah demonstreren al ruim twee weken, blokkeren straten in Beiroet en raken slaags met veiligheidstroepen nu de regering harder optreedt tegen de groep.",
+            "background": "UNIFIL is sinds 1978, na de Israëlische invasie van Zuid-Libanon, in het zuiden van het land gelegerd en telt zo'n 7.500 vredessoldaten uit 45 landen; vorig jaar besloot de Veiligheidsraad de missie op 31 december te beëindigen. Het grensgebied is opnieuw door Israël bezet nadat in maart een nieuwe oorlog uitbrak met Hezbollah, de door Iran gesteunde sjiitische militie en politieke partij; 60 vooral sjiitische dorpen zijn verwoest en 200.000 mensen zijn nog ontheemd. Israël maakt een terugtrekking afhankelijk van de ontwapening van Hezbollah, die de Libanese regering heeft beloofd, al sluit president Joseph Aoun ontwapening met geweld uit. De protesten van Hezbollah richten zich tegen een rechtszaak over de smokkel van explosieven voor de groep."
+          }
+        },
+        {
+          "headline": "Iran war.",
+          "summary": "Iran accused America of continuing to arm dissidents, saying its intelligence forces had seized nearly 500 smuggled weapons over the past month, according to state media. Donald Trump said he needs Congress to pass a defence bill that allows his administration to complete its war on Iran.",
+          "links": [
+            {
+              "source": "Al Jazeera",
+              "url": "https://www.aljazeera.com/news/liveblog/2026/12/19/iran-war-live-tehran-accuses-us-of-arming-dissidents-seizes-weapons"
+            }
+          ],
+          "nl": {
+            "headline": "Oorlog met Iran.",
+            "summary": "Iran beschuldigde Amerika ervan nog altijd dissidenten te bewapenen en zei dat zijn inlichtingendiensten de afgelopen maand bijna 500 gesmokkelde wapens in beslag hebben genomen, aldus staatsmedia. Donald Trump zei dat het Congres een defensiewet moet aannemen waarmee zijn regering haar oorlog tegen Iran kan afmaken."
+          }
+        },
+        {
+          "headline": "Mangione.",
+          "summary": "A federal judge in New York sentenced Luigi Mangione to more than 35 years in prison for stalking and killing Brian Thompson, the chief executive of UnitedHealthcare. Prosecutors and Thompson's family had sought life; his lawyers asked for 25 years. Mangione apologised in court but insisted America's health-care system needs reform; he still faces a state murder trial in February.",
+          "links": [
+            {
+              "source": "BBC",
+              "url": "https://www.bbc.co.uk/news/articles/ck1l00re22gyo"
+            },
+            {
+              "source": "Financial Times",
+              "url": "https://www.ft.com/content/d0759818-9e46-4a9e-9f31-a156aa89bf61"
+            },
+            {
+              "source": "NRC",
+              "url": "https://www.nrc.nl/nieuws/2026/12/18/rechter-veroordeelt-luigi-mangione-tot-ruim-35-jaar-cel-voor-moord-op-directeur-zorgverzekeraar-a4944164"
+            }
+          ],
+          "background": {
+            "text": "Brian Thompson was shot in the back on a Manhattan street in 2024, a killing that became a flashpoint in the American debate over rising health-care costs. Mangione, now 28, pleaded guilty to federal stalking charges in August. The federal sentence will run concurrently with any sentence in the separate state case, in which he faces charges including murder; Thompson's family said they hope that case brings a life sentence.",
+            "links": [
+              {
+                "source": "BBC",
+                "url": "https://www.bbc.co.uk/news/articles/ck1l00re22gyo"
+              }
+            ]
+          },
+          "nl": {
+            "headline": "Mangione.",
+            "summary": "Een federale rechter in New York veroordeelde Luigi Mangione tot ruim 35 jaar cel voor het stalken en doden van Brian Thompson, topman van zorgverzekeraar UnitedHealthcare. Aanklagers en de familie van Thompson hadden levenslang geëist; zijn advocaten vroegen 25 jaar. Mangione bood in de rechtszaal excuses aan, maar hield vol dat het Amerikaanse zorgstelsel hervormd moet worden; in februari staat hij nog terecht in een moordzaak van de staat New York.",
+            "background": "Brian Thompson werd in 2024 in een straat in Manhattan in de rug geschoten, een moord die een brandpunt werd in het Amerikaanse debat over de stijgende zorgkosten. Mangione, nu 28, bekende in augustus schuld aan federale stalkingaanklachten. De federale straf loopt gelijk op met een eventuele straf in de afzonderlijke zaak van de staat, waarin hij onder meer van moord wordt beschuldigd; de familie van Thompson hoopt dat die zaak levenslang oplevert."
+          }
+        },
+        {
+          "headline": "Australia.",
+          "summary": "A royal commission into last December's attack on a Hanukkah celebration at Bondi Beach in Sydney, which killed 16 people, found no intelligence failure but said a flawed process had allowed the gunmen to obtain firearms. It also found that antisemitism has risen sharply since October 7th 2023; Anthony Albanese, the prime minister, accepted its 74 recommendations \"in principle\".",
+          "links": [
+            {
+              "source": "The New York Times",
+              "url": "https://www.nytimes.com/2026/12/18/world/australia/bondi-beach-shooting-public-inquiry.html"
+            },
+            {
+              "source": "NRC",
+              "url": "https://www.nrc.nl/nieuws/2026/12/18/australisch-rapport-over-antisemitisme-aanslag-bondi-beach-was-niet-te-voorkomen-a4944122"
+            }
+          ],
+          "nl": {
+            "headline": "Australië.",
+            "summary": "Een onderzoekscommissie naar de aanslag van december vorig jaar op een Chanoekaviering op Bondi Beach in Sydney, waarbij zestien mensen omkwamen, stelde geen falen van de inlichtingendiensten vast, maar wel dat een gebrekkige procedure de schutters in staat stelde aan vuurwapens te komen. Ook concludeerde zij dat het antisemitisme sinds 7 oktober 2023 sterk is toegenomen; premier Anthony Albanese neemt de 74 aanbevelingen „in principe” over."
+          }
+        }
+      ]
+    },
+    {
+      "key": "europe",
+      "items": [
+        {
+          "headline": "Ukraine.",
+          "summary": "Ukraine attacked the Crimean Bridge with drones, Russian officials said, halting trains for a time; Russia's deputy prime minister said \"no critical damage\" was caused. A Turkish captain was reported missing after a drone attack on a ship in Romanian territorial waters. Separately, Ukraine's former army chief resigned as ambassador to Britain.",
+          "links": [
+            {
+              "source": "BBC",
+              "url": "https://www.bbc.co.uk/news/articles/cvglrr7804rro"
+            },
+            {
+              "source": "de Volkskrant",
+              "url": "https://www.volkskrant.nl/buitenland/live-turkse-kapitein-vermist-na-drone-aanval-op-schip-in-roemeense-territoriale-wateren~bfd27ce1/"
+            },
+            {
+              "source": "Financial Times",
+              "url": "https://www.ft.com/content/6b29389c-6b87-438e-8912-27717c443319"
+            }
+          ],
+          "background": {
+            "text": "The 19km bridge, opened by Vladimir Putin in 2018 four years after Russia annexed Crimea, is a vital route for moving Russian troops, fuel and weapons between Crimea and southern Ukraine. Ukraine damaged it in major attacks in 2022 and 2023, and last month destroyed a road section and one of its two arches. Since then Russia has relied more on a land route through occupied parts of the Donetsk and Zaporizhzhia regions. The latest strike came a week before three brief ceasefires between Russia and Ukraine are due to take effect over Christmas and New Year.",
+            "links": [
+              {
+                "source": "BBC",
+                "url": "https://www.bbc.co.uk/news/articles/cvglrr7804rro"
+              }
+            ]
+          },
+          "nl": {
+            "headline": "Oekraïne.",
+            "summary": "Oekraïne viel de Krimbrug aan met drones, zeiden Russische functionarissen, waardoor het treinverkeer tijdelijk stillag; volgens de Russische vicepremier ontstond „geen kritieke schade”. Een Turkse kapitein wordt vermist na een drone-aanval op een schip in Roemeense territoriale wateren. Los daarvan trad de voormalige legerleider van Oekraïne af als ambassadeur in Groot-Brittannië.",
+            "background": "De 19 kilometer lange brug, in 2018 geopend door Vladimir Poetin, vier jaar nadat Rusland de Krim had geannexeerd, is een vitale route voor het vervoer van Russische troepen, brandstof en wapens tussen de Krim en Zuid-Oekraïne. Oekraïne beschadigde de brug bij grote aanvallen in 2022 en 2023, en verwoestte vorige maand een deel van de weg en een van de twee bogen. Sindsdien leunt Rusland meer op een landroute door bezette delen van de regio's Donetsk en Zaporizja. De nieuwe aanval kwam een week voordat drie korte staakt-het-vurens tussen Rusland en Oekraïne rond Kerst en Oud en Nieuw ingaan."
+          }
+        },
+        {
+          "headline": "Germany.",
+          "summary": "The Bundesrat, the upper house representing the 16 states, voted to set up a federal-state commission to examine whether the far-right Alternative for Germany (AfD) could be banned; 12 states backed it and it must report by November 1st 2027. Separately, a new law gave intelligence agencies sweeping new powers, which critics say tramples on civil liberties.",
+          "links": [
+            {
+              "source": "BBC",
+              "url": "https://www.bbc.co.uk/news/articles/cm7022219kl4o"
+            },
+            {
+              "source": "The New York Times",
+              "url": "https://www.nytimes.com/2026/12/18/world/europe/germany-afd-far-right.html"
+            },
+            {
+              "source": "The New York Times",
+              "url": "https://www.nytimes.com/2026/12/18/world/europe/germany-new-intelligence-law.html"
+            }
+          ],
+          "background": {
+            "text": "The anti-immigrant, Russia-friendly AfD regularly tops national polls at about 28%, and this month formed a minority government in Saxony-Anhalt, led by Ulrich Siegmund, after winning 43.8% in a state election in September. Its branch there is classified by domestic intelligence as right-wing extremist. Only the Federal Constitutional Court can ban a party, and the bar is very high; parties have been banned only twice since the second world war, in 1952 and 1956. Chancellor Friedrich Merz has said he does not believe a ban would solve the problem.",
+            "links": [
+              {
+                "source": "BBC",
+                "url": "https://www.bbc.co.uk/news/articles/cm7022219kl4o"
+              }
+            ]
+          },
+          "nl": {
+            "headline": "Duitsland.",
+            "summary": "De Bondsraad, de kamer die de zestien deelstaten vertegenwoordigt, stemde voor een commissie van bond en deelstaten die moet onderzoeken of de extreemrechtse Alternative für Deutschland (AfD) verboden kan worden; twaalf deelstaten steunden het voorstel en de commissie moet uiterlijk 1 november 2027 rapporteren. Los daarvan kregen de inlichtingendiensten met een nieuwe wet vergaande nieuwe bevoegdheden, die volgens critici de burgerlijke vrijheden met voeten treden.",
+            "background": "De immigratievijandige, Ruslandvriendelijke AfD staat in landelijke peilingen geregeld bovenaan met zo'n 28 procent en vormde deze maand een minderheidsregering in Saksen-Anhalt, onder leiding van Ulrich Siegmund, na 43,8 procent bij deelstaatverkiezingen in september. De afdeling daar is door de binnenlandse inlichtingendienst aangemerkt als rechts-extremistisch. Alleen het Bundesverfassungsgericht kan een partij verbieden, en de lat ligt zeer hoog; sinds de Tweede Wereldoorlog zijn slechts twee keer partijen verboden, in 1952 en 1956. Bondskanselier Friedrich Merz zei niet te geloven dat een verbod het probleem oplost."
+          }
+        },
+        {
+          "headline": "France.",
+          "summary": "Sébastien Lecornu's minority government survived several no-confidence votes, securing passage of an election-year budget after agreeing to more generous state pensions. More protests were planned for Saturday.",
+          "links": [
+            {
+              "source": "The New York Times",
+              "url": "https://www.nytimes.com/2026/12/19/world/europe/france-budget-protests-crisis.html"
+            },
+            {
+              "source": "Financial Times",
+              "url": "https://www.ft.com/content/a27f4008-2ba1-46a5-b9ba-357cf8f35d94"
+            }
+          ],
+          "nl": {
+            "headline": "Frankrijk.",
+            "summary": "De minderheidsregering van Sébastien Lecornu overleefde meerdere moties van wantrouwen en kreeg zo een begroting voor het verkiezingsjaar aangenomen, nadat zij had ingestemd met ruimere staatspensioenen. Voor zaterdag stonden nieuwe protesten gepland."
+          }
+        },
+        {
+          "headline": "Migration.",
+          "summary": "At least 15 migrants, eight women and seven children, died when a dinghy hit rocks off the Italian island of Lampedusa; 32 people were rescued. Survivors said they had set off from Zuwara in Libya; at least 1,186 people have drowned or gone missing on that route this year, according to the International Organization for Migration.",
+          "links": [
+            {
+              "source": "BBC",
+              "url": "https://www.bbc.co.uk/news/articles/c9gklllyxd5xo"
+            },
+            {
+              "source": "de Volkskrant",
+              "url": "https://www.volkskrant.nl/buitenland/vijftien-vrouwen-en-kinderen-verdronken-voor-de-kust-van-lampedusa~bf095c35/"
+            }
+          ],
+          "nl": {
+            "headline": "Migratie.",
+            "summary": "Zeker vijftien migranten, acht vrouwen en zeven kinderen, kwamen om toen een rubberboot op de rotsen liep voor het Italiaanse eiland Lampedusa; 32 mensen werden gered. Volgens overlevenden waren ze vertrokken uit Zuwara in Libië; volgens de Internationale Organisatie voor Migratie zijn dit jaar op die route zeker 1.186 mensen verdronken of vermist geraakt."
+          }
+        },
+        {
+          "headline": "Art forgeries.",
+          "summary": "Prosecutors in Liège said 5,500 to 6,500 forged artworks had been seized in raids in Belgium and France in early December, including fakes of Picasso, Miró, Dalí, Monet, Chagall and Matisse. Experts found that almost all the works examined at a Picasso exhibition at the Château de Kerouzéré in Brittany were forgeries.",
+          "links": [
+            {
+              "source": "NRC",
+              "url": "https://www.nrc.nl/nieuws/2026/12/18/duizenden-vervalste-kunstwerken-in-beslag-genomen-in-belgie-en-frankrijk-justitie-onderzoekt-internationaal-netwerk-a4944148"
+            },
+            {
+              "source": "The New York Times",
+              "url": "https://www.nytimes.com/2026/12/18/arts/design/thousands-artworks-seized-suspected-forgeries.html"
+            },
+            {
+              "source": "de Volkskrant",
+              "url": "https://www.volkskrant.nl/buitenland/duizenden-valse-kunstwerken-in-beslag-genomen-in-belgie-nog-meer-onzekerheid-over-de-echtheid-van-kunstwerken~b04dd8d2/"
+            }
+          ],
+          "nl": {
+            "headline": "Kunstvervalsingen.",
+            "summary": "Het Openbaar Ministerie in Luik meldde dat bij invallen in België en Frankrijk begin december 5.500 tot 6.500 vervalste kunstwerken in beslag zijn genomen, onder meer vervalsingen van Picasso, Miró, Dalí, Monet, Chagall en Matisse. Deskundigen stelden vast dat vrijwel alle onderzochte werken op een Picasso-tentoonstelling in het Château de Kerouzéré in Bretagne vervalsingen waren."
+          }
+        }
+      ]
+    },
+    {
+      "key": "netherlands",
+      "items": [
+        {
+          "headline": "Shell climate case.",
+          "summary": "In an advisory opinion to the Supreme Court, its deputy procurator-general and an advocate-general said courts need not order Shell to cut its emissions by a specific percentage, so the court need not change the ruling of two years ago. But the advice backs Milieudefensie on key points: a court can impose a reduction percentage on a company, and firms like Shell have a duty of care. The Supreme Court's ruling is expected on July 16th.",
+          "links": [
+            {
+              "source": "NRC",
+              "url": "https://www.nrc.nl/nieuws/2026/12/18/shell-hoeft-uitstoot-niet-met-concreet-percentage-te-verlagen-toch-is-een-advies-aan-de-hoge-raad-ook-een-opsteker-voor-milieudefensie-a4944115"
+            }
+          ],
+          "background": {
+            "text": "Milieudefensie wants Shell to cut its emissions by 45% by 2030 compared with 2019, including emissions from others' use of its products. The legal battle has run for nearly seven years; after the Supreme Court rules, no further appeal is possible in the Netherlands. In the landmark Urgenda case of 2019, the Supreme Court found that a court can oblige the Dutch state to cut greenhouse-gas emissions; this case asks whether the same applies to a company, and is followed worldwide. Such advice is not binding but is often followed.",
+            "links": [
+              {
+                "source": "NRC",
+                "url": "https://www.nrc.nl/nieuws/2026/12/18/shell-hoeft-uitstoot-niet-met-concreet-percentage-te-verlagen-toch-is-een-advies-aan-de-hoge-raad-ook-een-opsteker-voor-milieudefensie-a4944115"
+              }
+            ]
+          },
+          "nl": {
+            "headline": "Klimaatzaak Shell.",
+            "summary": "In een advies aan de Hoge Raad stellen de plaatsvervangend procureur-generaal en een advocaat-generaal dat de rechter Shell niet hoeft te verplichten zijn uitstoot met een concreet percentage te verlagen, zodat de Hoge Raad de uitspraak van twee jaar geleden niet hoeft te veranderen. Toch krijgt Milieudefensie op belangrijke punten gelijk: een rechter kan een bedrijf een reductiepercentage opleggen, en bedrijven als Shell hebben een zorgplicht. De uitspraak van de Hoge Raad wordt op 16 juli verwacht.",
+            "background": "Milieudefensie wil Shell verplichten zijn uitstoot in 2030 met 45 procent te verminderen ten opzichte van 2019, inclusief de uitstoot door anderen bij het gebruik van zijn producten. De juridische strijd duurt al bijna zeven jaar; na de uitspraak van de Hoge Raad is verder procederen in Nederland niet meer mogelijk. In de baanbrekende Urgenda-zaak van 2019 bepaalde de Hoge Raad dat een rechter de Nederlandse staat kan verplichten de uitstoot van broeikasgassen te verminderen; deze zaak draait om de vraag of dat ook voor een bedrijf geldt en wordt wereldwijd gevolgd. Zo'n advies is niet bindend, maar wordt in de praktijk vaak gevolgd."
+          }
+        },
+        {
+          "headline": "Homelessness.",
+          "summary": "Amsterdam's winter shelter for rough sleepers is full despite more places than ever, the alderman responsible, Zita Pels, told the city council. The city is setting up a \"crisis team\" with the Amsterdam-Amstelland safety region to find extra beds, possibly in hotels or empty offices, and will tighten entry criteria, so more people may be turned away.",
+          "links": [
+            {
+              "source": "NRC",
+              "url": "https://www.nrc.nl/nieuws/2026/12/18/winteropvang-voor-buitenslapers-overvol-amsterdam-zet-crisisteam-in-voor-extra-plekken-en-gaat-meer-mensen-weigeren-aan-de-deur-a4944116"
+            },
+            {
+              "source": "de Volkskrant",
+              "url": "https://www.volkskrant.nl/binnenland/amsterdam-komt-met-crisisteam-vanwege-dramatisch-snelle-groei-daklozen~bfc4b8ad/"
+            }
+          ],
+          "nl": {
+            "headline": "Dakloosheid.",
+            "summary": "De Amsterdamse winteropvang voor buitenslapers zit vol, ondanks meer plekken dan ooit, schreef verantwoordelijk wethouder Zita Pels aan de gemeenteraad. De stad zet met de veiligheidsregio Amsterdam-Amstelland een „crisisteam” in dat extra slaapplaatsen zoekt, mogelijk in hotels of lege kantoren, en scherpt de toegangscriteria aan, waardoor meer mensen geweigerd kunnen worden."
+          }
+        }
+      ]
+    },
+    {
+      "key": "globalsouth",
+      "items": [
+        {
+          "headline": "Chile.",
+          "summary": "A court in Valparaíso sentenced seven former firefighters and forestry officials to between 20 and 38 years in prison for starting the fires that killed 138 people in February 2024, convicting them of arson resulting in death and of belonging to a criminal organisation. Two other defendants were acquitted; prosecutors had sought life sentences.",
+          "links": [
+            {
+              "source": "BBC",
+              "url": "https://www.bbc.co.uk/news/articles/cw7v2vep53yvo"
+            },
+            {
+              "source": "The New York Times",
+              "url": "https://www.nytimes.com/2026/12/18/world/americas/chile-wildfire-arson-firefighters.html"
+            }
+          ],
+          "background": {
+            "text": "The fires, Chile's deadliest, devastated the coastal cities of Viña del Mar and Valparaíso and nearby Quilpué, leaving more than 20,000 people homeless. Several fires were started at the same time and spread quickly in strong winds and high temperatures. Investigators said they believed some of the accused had started the fires to earn more overtime pay. They were the world's second-deadliest fires this century, after the 2009 bushfires in Australia's Victoria state.",
+            "links": [
+              {
+                "source": "BBC",
+                "url": "https://www.bbc.co.uk/news/articles/cw7v2vep53yvo"
+              }
+            ]
+          },
+          "nl": {
+            "headline": "Chili.",
+            "summary": "Een rechtbank in Valparaíso veroordeelde zeven voormalige brandweerlieden en bosbouwfunctionarissen tot celstraffen van 20 tot 38 jaar voor het aansteken van de branden waarbij in februari 2024 138 mensen omkwamen; zij werden schuldig bevonden aan brandstichting met dodelijke afloop en aan lidmaatschap van een criminele organisatie. Twee andere verdachten werden vrijgesproken; de aanklagers hadden levenslang geëist.",
+            "background": "De branden, de dodelijkste in de geschiedenis van Chili, verwoestten de kuststeden Viña del Mar en Valparaíso en het nabijgelegen Quilpué, en maakten ruim 20.000 mensen dakloos. Meerdere branden werden tegelijk aangestoken en verspreidden zich snel door harde wind en hoge temperaturen. Volgens onderzoekers staken sommige verdachten de branden aan om meer overuren te verdienen. Het waren de op één na dodelijkste branden ter wereld deze eeuw, na de bosbranden in de Australische staat Victoria in 2009."
+          }
+        },
+        {
+          "headline": "India.",
+          "summary": "Rescuers reached areas of the Chinakuri No. 3 coal mine in West Bengal where workers are feared trapped, a week after an explosion on December 13th; 42 bodies have been located, of which 34 have been recovered. Work was halted for 12 hours by a ventilation-fan failure, prompting protests by relatives of the missing.",
+          "links": [
+            {
+              "source": "The Times of India",
+              "url": "https://timesofindia.indiatimes.com/india/bengal-mine-tragedy-rescuers-reach-areas-where-workers-are-likely-trapped-34-of-42-bodies-brought-out-top-developments/articleshow/136868150.cms"
+            }
+          ],
+          "nl": {
+            "headline": "India.",
+            "summary": "Reddingswerkers bereikten delen van de kolenmijn Chinakuri No. 3 in West-Bengalen waar mogelijk mijnwerkers vastzitten, een week na een explosie op 13 december; er zijn 42 lichamen gevonden, van wie er 34 zijn geborgen. Het werk lag twaalf uur stil door een defecte ventilator, wat leidde tot protesten van familieleden van de vermisten."
+          }
+        },
+        {
+          "headline": "Philippines.",
+          "summary": "Sara Duterte, the former vice-president, said she had \"accepted\" her conviction by the Senate impeachment court and had not encouraged people to protest, adding that she had not decided on her political future.",
+          "links": [
+            {
+              "source": "BBC",
+              "url": "https://www.bbc.co.uk/news/articles/c6e9kkejj9gzo"
+            }
+          ],
+          "background": {
+            "text": "On Thursday the Senate impeachment court found Ms Duterte guilty of amassing unexplained wealth, removing her from office and barring her from public office for life. She had been widely seen as an early frontrunner to succeed her rival, President Ferdinand Marcos Jr, at the 2028 election, and political alliances are expected to shift with her out of the race.",
+            "links": [
+              {
+                "source": "BBC",
+                "url": "https://www.bbc.co.uk/news/articles/c6e9kkejj9gzo"
+              }
+            ]
+          },
+          "nl": {
+            "headline": "Filipijnen.",
+            "summary": "Sara Duterte, de voormalige vicepresident, zei dat ze haar veroordeling door het afzettingshof van de Senaat had „geaccepteerd” en mensen niet had aangemoedigd te protesteren; over haar politieke toekomst heeft ze nog niet besloten.",
+            "background": "Donderdag bevond het afzettingshof van de Senaat Duterte schuldig aan het vergaren van onverklaarbaar vermogen, waarmee ze uit haar ambt werd gezet en levenslang wordt uitgesloten van een openbaar ambt. Ze gold als vroege favoriet om haar rivaal, president Ferdinand Marcos jr., bij de verkiezingen van 2028 op te volgen; nu zij uit de race is, zullen politieke allianties naar verwachting verschuiven."
+          }
+        },
+        {
+          "headline": "Tanzania.",
+          "summary": "Eight people died after days of heavy rain and flooding in Dar es Salaam and the neighbouring Coast Region. Floodwater overtopped the Ruvu River Bridge on the highway from Dar es Salaam to Morogoro, forcing traffic to be suspended, and forecasters warned of more heavy rain in the coming days.",
+          "links": [
+            {
+              "source": "BBC",
+              "url": "https://www.bbc.co.uk/news/articles/ck053336011zo"
+            }
+          ],
+          "nl": {
+            "headline": "Tanzania.",
+            "summary": "Acht mensen kwamen om na dagenlange zware regen en overstromingen in Dar es Salaam en de naburige Kustregio. Het water stroomde over de Ruvu-brug op de snelweg van Dar es Salaam naar Morogoro, waardoor het verkeer werd stilgelegd, en meteorologen waarschuwen voor meer zware regen in de komende dagen."
+          }
+        }
+      ]
+    }
+  ]
+}
