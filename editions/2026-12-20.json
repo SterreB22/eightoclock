@@ -1,0 +1,408 @@
+{
+  "date": "2026-12-20",
+  "coversFrom": "2026-12-19T08:00:00+01:00",
+  "coversTo": "2026-12-20T08:00:00+01:00",
+  "generatedAt": "2026-12-20T06:44:03Z",
+  "lede": "Thousands rallied in Tel Aviv in the biggest protest yet against Israel's new government, called by the ousted Benjamin Netanyahu. American intelligence reportedly blames Russia for a deadly blast at a Serbian explosives factory, and Romania said Russian drones had attacked three cargo ships in its waters.",
+  "nl": {
+    "lede": "Duizenden mensen demonstreerden in Tel Aviv bij het grootste protest tot nu toe tegen de nieuwe Israëlische regering, op oproep van de afgezette Benjamin Netanyahu. Amerikaanse inlichtingendiensten houden Rusland naar verluidt verantwoordelijk voor een dodelijke explosie in een Servische explosievenfabriek, en Roemenië zei dat Russische drones drie vrachtschepen in zijn wateren hadden aangevallen."
+  },
+  "sections": [
+    {
+      "key": "world",
+      "items": [
+        {
+          "headline": "Israel.",
+          "summary": "Thousands of right-wing protesters rallied in Tel Aviv in the biggest protest yet against the new government of Gadi Eisenkot, after Benjamin Netanyahu, ousted in a Knesset vote last week, called for protests until it falls. Police used water cannon and tear gas; dozens of officers were injured and at least 20 people were arrested. Earlier, protesters trapped the Knesset speaker, Matan Kahana, in a building for around four hours, according to local media.",
+          "links": [
+            {
+              "source": "BBC",
+              "url": "https://www.bbc.co.uk/news/articles/cqp9d9l7lxr5o"
+            },
+            {
+              "source": "The New York Times",
+              "url": "https://www.nytimes.com/2026/12/19/world/middleeast/israel-protest-netanyahu-eisenkot.html"
+            },
+            {
+              "source": "Al Jazeera",
+              "url": "https://www.aljazeera.com/news/2026/12/20/thousands-join-israels-biggest-protest-yet-against-new-government"
+            }
+          ],
+          "background": {
+            "text": "Eisenkot, a 66-year-old former military chief, won parliamentary approval this month to form a minority government, ending Netanyahu's most recent tenure. His coalition, the most diverse in Israel's history, joins secular, ultra-Orthodox, left-leaning, centrist and right-wing parties and relies on the votes of Arab lawmakers. A historic turnout by Palestinian citizens of Israel in the election of October 27th helped remove Netanyahu, who argues the government lacks a \"Jewish majority\". Recent rallies have seen protesters assault Arab citizens, who make up about a fifth of the population. Donald Trump is due to host Eisenkot at Mar-a-Lago in Florida on Tuesday.",
+            "links": [
+              {
+                "source": "BBC",
+                "url": "https://www.bbc.co.uk/news/articles/c820q7g14q55o"
+              },
+              {
+                "source": "BBC",
+                "url": "https://www.bbc.co.uk/news/articles/cw1mdyp0z55po"
+              },
+              {
+                "source": "Al Jazeera",
+                "url": "https://www.aljazeera.com/news/2026/12/20/thousands-join-israels-biggest-protest-yet-against-new-government"
+              },
+              {
+                "source": "BBC",
+                "url": "https://www.bbc.co.uk/news/articles/cqp9d9l7lxr5o"
+              },
+              {
+                "source": "BBC",
+                "url": "https://www.bbc.co.uk/news/articles/cqy7r713k6m4o"
+              }
+            ]
+          },
+          "nl": {
+            "headline": "Israël.",
+            "summary": "Duizenden rechtse demonstranten kwamen in Tel Aviv bijeen voor het grootste protest tot nu toe tegen de nieuwe regering van Gadi Eisenkot, nadat Benjamin Netanyahu, vorige week bij een stemming in de Knesset afgezet, had opgeroepen te demonstreren tot de regering valt. De politie zette waterkanonnen en traangas in; tientallen agenten raakten gewond en ten minste 20 mensen werden gearresteerd. Eerder hielden demonstranten de voorzitter van de Knesset, Matan Kahana, volgens lokale media zo'n vier uur vast in een gebouw.",
+            "background": "Eisenkot, een 66-jarige voormalige legerchef, kreeg deze maand goedkeuring van het parlement om een minderheidsregering te vormen, waarmee de laatste ambtstermijn van Netanyahu ten einde kwam. Zijn coalitie, de meest diverse in de geschiedenis van Israël, verenigt seculiere, ultraorthodoxe, linkse, centristische en rechtse partijen en steunt op de stemmen van Arabische parlementariërs. Een historisch hoge opkomst van Palestijnse burgers van Israël bij de verkiezingen van 27 oktober hielp Netanyahu ten val te brengen; hij stelt dat de regering geen ‘Joodse meerderheid’ heeft. Bij recente demonstraties vielen betogers Arabische burgers aan, die ongeveer een vijfde van de bevolking uitmaken. Donald Trump ontvangt Eisenkot dinsdag in Mar-a-Lago in Florida."
+          }
+        },
+        {
+          "headline": "Iran war.",
+          "summary": "America's secretary of state, Marco Rubio, said Washington was no closer to ending the war on Iran, though oil flows through the Strait of Hormuz had been restored to a \"great extent\". Iran's top military commander warned of \"greater risk\" to American troops if fighting resumes, and Iranian security forces said four oil tankers had hit mines and caught fire in the strait. Shipowners are turning to Indian ports to transfer Middle East cargoes as Iranian strikes off the Emirati coast increase.",
+          "links": [
+            {
+              "source": "Al Jazeera",
+              "url": "https://www.aljazeera.com/news/liveblog/2026/12/20/iran-war-live-tehran-warns-us-of-greater-risks-if-fighting-resumes"
+            },
+            {
+              "source": "Financial Times",
+              "url": "https://www.ft.com/content/07ab6838-53b8-4cab-9712-bc8368fa07ff"
+            }
+          ],
+          "background": {
+            "text": "The Strait of Hormuz, through which around a fifth of the world's oil and gas usually flows, was effectively closed after war between America and Iran broke out in February. The two sides signed a memorandum of understanding in June, but in September Donald Trump rejected an Iranian proposal to reopen the strait. In Washington, lawmakers are deadlocked over a Democratic push to curtail Mr Trump's military action against Iran, which threatens to derail the annual defence bill for the first time in 65 years.",
+            "links": [
+              {
+                "source": "BBC",
+                "url": "https://www.bbc.co.uk/news/articles/cmvgyyw2jeego"
+              },
+              {
+                "source": "Financial Times",
+                "url": "https://www.ft.com/content/b008e5bd-df29-46ec-962d-5b5c22b5ca2b"
+              }
+            ]
+          },
+          "nl": {
+            "headline": "Oorlog met Iran.",
+            "summary": "De Amerikaanse minister van Buitenlandse Zaken, Marco Rubio, zei dat Washington niet dichter bij een einde van de oorlog tegen Iran is, al is de olietoevoer door de Straat van Hormuz ‘in grote mate’ hersteld. De hoogste militaire commandant van Iran waarschuwde voor een ‘groter risico’ voor Amerikaanse troepen als de gevechten worden hervat, en Iraanse veiligheidstroepen meldden dat vier olietankers op mijnen waren gelopen en in brand waren gevlogen in de zeestraat. Reders wijken uit naar Indiase havens om lading uit het Midden-Oosten over te slaan, nu Iraanse aanvallen voor de Emiraatse kust toenemen.",
+            "background": "De Straat van Hormuz, waardoor normaal zo'n vijfde van de wereldwijde olie en gas stroomt, was feitelijk gesloten nadat in februari oorlog uitbrak tussen Amerika en Iran. Beide partijen ondertekenden in juni een intentieverklaring, maar in september wees Donald Trump een Iraans voorstel af om de zeestraat te heropenen. In Washington zitten parlementariërs vast over een Democratisch voorstel om Trumps militaire optreden tegen Iran in te perken, wat de jaarlijkse defensiewet voor het eerst in 65 jaar dreigt te laten ontsporen."
+          }
+        },
+        {
+          "headline": "Arms sales.",
+          "summary": "The State Department said America would sell $7.8bn of weapons to four countries: Israel and, according to American media, the United Arab Emirates, El Salvador and Georgia. Two leading Democrats, Senator Jeanne Shaheen and Congressman Gregory Meeks, condemned what Ms Shaheen called a $6bn shipment to Israel, which the New York Times says includes 40,000 bombs of 2,000lb each.",
+          "links": [
+            {
+              "source": "BBC",
+              "url": "https://www.bbc.co.uk/news/articles/cqy7r713k6m4o"
+            }
+          ],
+          "background": {
+            "text": "The State Department must inform Congress of certain arms sales, which lets lawmakers place an informal hold on a deal. But the president can go ahead if he declares that an emergency requires an immediate sale. Blocking a transfer needs a veto-proof joint resolution passed by two-thirds of both the House and the Senate, and Congress has never blocked a proposed arms sale that way, according to the Congressional Research Service. Congress is about to break for the holidays, making legislative objections harder.",
+            "links": [
+              {
+                "source": "BBC",
+                "url": "https://www.bbc.co.uk/news/articles/cqy7r713k6m4o"
+              }
+            ]
+          },
+          "nl": {
+            "headline": "Wapenverkoop.",
+            "summary": "Het Amerikaanse ministerie van Buitenlandse Zaken zei dat Amerika voor 7,8 miljard dollar aan wapens verkoopt aan vier landen: Israël en, volgens Amerikaanse media, de Verenigde Arabische Emiraten, El Salvador en Georgië. Twee vooraanstaande Democraten, senator Jeanne Shaheen en Congreslid Gregory Meeks, veroordeelden wat Shaheen een wapenlevering van 6 miljard dollar aan Israël noemde, die volgens The New York Times 40.000 bommen van elk 2.000 pond omvat.",
+            "background": "Het ministerie van Buitenlandse Zaken moet het Congres informeren over bepaalde wapenverkopen, waardoor parlementariërs een deal informeel kunnen blokkeren. Maar de president kan doorzetten als hij verklaart dat een noodsituatie een onmiddellijke verkoop vereist. Om een levering tegen te houden is een vetobestendige gezamenlijke resolutie nodig die door twee derde van zowel het Huis van Afgevaardigden als de Senaat wordt aangenomen, en volgens de Congressional Research Service heeft het Congres nog nooit op die manier een voorgenomen wapenverkoop tegengehouden. Het Congres gaat bijna met kerstreces, wat bezwaren via wetgeving lastiger maakt."
+          }
+        },
+        {
+          "headline": "Somali refugees.",
+          "summary": "The State Department said thousands of Somali refugees in America who lack green cards could be deported because they \"present serious adverse foreign policy consequences\", after Marco Rubio issued an order on Friday. The White House said more than 4,440 Somali nationals are affected. Global Refuge, a refugee charity, called the move \"cruel\".",
+          "links": [
+            {
+              "source": "BBC",
+              "url": "https://www.bbc.co.uk/news/articles/c60qjqldx1kxo"
+            }
+          ],
+          "background": {
+            "text": "The order is the latest step in the Trump administration's crackdown on the Somali community in America. In January immigration agents stepped up raids in Minnesota, home to about 80,000 Somalis, and the administration has revoked Temporary Protected Status for Somali nationals. Federal law requires refugees to apply for a green card after a year in America, but Global Refuge says the immigration agency has largely frozen decisions on such applications from recently arrived refugees.",
+            "links": [
+              {
+                "source": "BBC",
+                "url": "https://www.bbc.co.uk/news/articles/c60qjqldx1kxo"
+              }
+            ]
+          },
+          "nl": {
+            "headline": "Somalische vluchtelingen.",
+            "summary": "Het Amerikaanse ministerie van Buitenlandse Zaken zei dat duizenden Somalische vluchtelingen in Amerika zonder green card kunnen worden uitgezet omdat zij ‘ernstige nadelige gevolgen voor het buitenlands beleid’ zouden hebben, nadat Marco Rubio vrijdag een bevel had uitgevaardigd. Volgens het Witte Huis gaat het om meer dan 4.440 Somaliërs. Vluchtelingenorganisatie Global Refuge noemde de maatregel ‘wreed’.",
+            "background": "Het bevel is de jongste stap in het harde optreden van de regering-Trump tegen de Somalische gemeenschap in Amerika. In januari voerden immigratieagenten hun invallen op in Minnesota, waar zo'n 80.000 Somaliërs wonen, en de regering heeft de tijdelijke beschermde status van Somaliërs ingetrokken. De federale wet verplicht vluchtelingen na een jaar in Amerika een green card aan te vragen, maar volgens Global Refuge heeft de immigratiedienst besluiten over zulke aanvragen van recent aangekomen vluchtelingen grotendeels bevroren."
+          }
+        },
+        {
+          "headline": "Australia.",
+          "summary": "The Department of Home Affairs, which is responsible for cyber-security, said a cyber-incident had hit \"a limited number of non-core online services\", the latest in a wave of attacks on Australian organisations. Woolworths, Kmart, Coles, Aldi, Australia Post and National Australia Bank have also been hit; Woolworths says its online services will not be restored until the new year.",
+          "links": [
+            {
+              "source": "BBC",
+              "url": "https://www.bbc.co.uk/news/articles/cqp8686d0k52o"
+            }
+          ],
+          "nl": {
+            "headline": "Australië.",
+            "summary": "Het ministerie van Binnenlandse Zaken, dat verantwoordelijk is voor cyberveiligheid, meldde dat een cyberincident ‘een beperkt aantal niet-essentiële onlinediensten’ trof, de jongste in een golf van aanvallen op Australische organisaties. Ook Woolworths, Kmart, Coles, Aldi, Australia Post en National Australia Bank werden getroffen; volgens Woolworths worden zijn onlinediensten pas in het nieuwe jaar hersteld."
+          }
+        },
+        {
+          "headline": "Canada.",
+          "summary": "Canada's Supreme Court ruled that random police traffic stops constitute racial discrimination, overturning a precedent of nearly four decades.",
+          "links": [
+            {
+              "source": "The New York Times",
+              "url": "https://www.nytimes.com/2026/12/19/world/canada/canada-supreme-court-traffic-stops-unconstitutional.html"
+            }
+          ],
+          "nl": {
+            "headline": "Canada.",
+            "summary": "Het Canadese Hooggerechtshof oordeelde dat willekeurige verkeerscontroles door de politie neerkomen op rassendiscriminatie, en verwierp daarmee een precedent van bijna veertig jaar oud."
+          }
+        }
+      ]
+    },
+    {
+      "key": "europe",
+      "items": [
+        {
+          "headline": "Romania.",
+          "summary": "President Nicușor Dan said there was \"no doubt\" that the drones which struck three cargo ships off Romania's coast on Friday were launched from Russian-occupied Crimea; the Turkish captain of one ship is reportedly missing. A Romanian F-16 later shot down a drone over the Black Sea. The EU's António Costa condemned the attacks.",
+          "links": [
+            {
+              "source": "BBC",
+              "url": "https://www.bbc.co.uk/news/articles/ck1wrwzzd1vxo"
+            }
+          ],
+          "background": {
+            "text": "Eighteen commercial ships have been struck in the region recently. Russia denies targeting merchant shipping in the sea corridor Ukraine needs to export grain and sunflower oil from its own and Romania's Danube ports. The Black Sea is reportedly now the world's deadliest shipping route: dozens of sailors have been killed there and in the Sea of Azov this year, against 24 confirmed deaths in the Strait of Hormuz. On Friday foreign ministers from eight countries, including Britain, France and Germany, called for an immediate ceasefire on grain shipping in the Black Sea; the Kremlin has previously rejected calls for a naval ceasefire.",
+            "links": [
+              {
+                "source": "BBC",
+                "url": "https://www.bbc.co.uk/news/articles/ck1wrwzzd1vxo"
+              }
+            ]
+          },
+          "nl": {
+            "headline": "Roemenië.",
+            "summary": "President Nicușor Dan zei dat er ‘geen twijfel’ over bestaat dat de drones die vrijdag drie vrachtschepen voor de Roemeense kust troffen, werden gelanceerd vanaf de door Rusland bezette Krim; de Turkse kapitein van een van de schepen wordt naar verluidt vermist. Later schoot een Roemeense F-16 een drone neer boven de Zwarte Zee. EU-president António Costa veroordeelde de aanvallen.",
+            "background": "Onlangs zijn in de regio achttien handelsschepen getroffen. Rusland ontkent koopvaardijschepen aan te vallen in de zeecorridor die Oekraïne nodig heeft om graan en zonnebloemolie uit te voeren vanuit zijn eigen havens en die van Roemenië aan de Donau. De Zwarte Zee is naar verluidt inmiddels de dodelijkste scheepvaartroute ter wereld: dit jaar kwamen daar en in de Zee van Azov tientallen zeelieden om, tegenover 24 bevestigde doden in de Straat van Hormuz. Vrijdag riepen ministers van Buitenlandse Zaken van acht landen, onder wie Groot-Brittannië, Frankrijk en Duitsland, op tot een onmiddellijk staakt-het-vuren voor de graanscheepvaart op de Zwarte Zee; het Kremlin heeft eerdere oproepen tot een staakt-het-vuren op zee afgewezen."
+          }
+        },
+        {
+          "headline": "Serbia.",
+          "summary": "American intelligence believes Russia's military intelligence agency, the GRU, was behind the explosion at the Prva Iskra factory near Belgrade, one of Europe's largest TNT producers, which killed 16 people and injured more than 1,700, the New York Times reported. Russia called this \"entirely groundless\". Serbia's interim president, Aleksandar Čupić, said the investigation would be internationalised.",
+          "links": [
+            {
+              "source": "The New York Times",
+              "url": "https://www.nytimes.com/2026/12/19/world/europe/serbia-factory-explosion-russia-spies-us.html"
+            },
+            {
+              "source": "BBC",
+              "url": "https://www.bbc.co.uk/news/articles/c8r4g4v691xgo"
+            }
+          ],
+          "background": {
+            "text": "The blast on December 12th devastated much of the town of Barič, about 30km south-west of Belgrade, leaving 6,000 people displaced. The New York Times also reported that Serbian factories have quietly been shipping weapons to European intermediaries for use in Ukraine; Russia's foreign ministry referred to Moscow's \"dissatisfaction\" over such diversions while denying involvement. If proven, Russian sabotage would amount to an attack on one of Moscow's traditional European allies. Serbia is in political transition after a student-led movement defeated former president Aleksandar Vucic's nationalist party in a snap election in October.",
+            "links": [
+              {
+                "source": "BBC",
+                "url": "https://www.bbc.co.uk/news/articles/c8r4g4v691xgo"
+              }
+            ]
+          },
+          "nl": {
+            "headline": "Servië.",
+            "summary": "De Amerikaanse inlichtingendiensten denken dat de Russische militaire inlichtingendienst GRU achter de explosie zat in de fabriek Prva Iskra bij Belgrado, een van de grootste TNT-producenten van Europa, waarbij 16 doden en meer dan 1.700 gewonden vielen, meldde The New York Times. Rusland noemde dat ‘volstrekt ongegrond’. De Servische interim-president, Aleksandar Čupić, zei dat het onderzoek internationaal wordt.",
+            "background": "De explosie op 12 december verwoestte een groot deel van het stadje Barič, zo'n 30 kilometer ten zuidwesten van Belgrado, en 6.000 mensen raakten ontheemd. The New York Times meldde ook dat Servische fabrieken in stilte wapens hebben verscheept naar Europese tussenpersonen voor gebruik in Oekraïne; het Russische ministerie van Buitenlandse Zaken verwees naar de ‘ontevredenheid’ van Moskou over zulke omleidingen, maar ontkende betrokkenheid. Als Russische sabotage wordt bewezen, zou dat neerkomen op een aanval op een van de traditionele Europese bondgenoten van Moskou. Servië zit in een politieke overgang nadat een door studenten geleide beweging in oktober bij vervroegde verkiezingen de nationalistische partij van oud-president Aleksandar Vučić versloeg."
+          }
+        },
+        {
+          "headline": "Ukraine.",
+          "summary": "Ukraine's security service, the SBU, said it had identified the suspect in the Kyiv car bombing of December 11th that killed Brigadier-General Serhiy Sirchenko, two other officers and their driver: a 66-year-old native of Russia who, it says, worked for Russian intelligence and fled abroad before the blast. The SBU said the officers had been lured into the car with invitations to a fictitious defence-industry forum.",
+          "links": [
+            {
+              "source": "BBC",
+              "url": "https://www.bbc.co.uk/news/articles/cm62p2r1109wo"
+            }
+          ],
+          "background": {
+            "text": "The SBU says the car was fitted with an audio monitoring device and a GSM module so that Russian intelligence could track it and detonate it remotely. The suspect, from Russia's Tomsk region, had lived in Myrnohrad in the Donetsk region; President Volodymyr Zelensky said earlier that he had fled first to Poland and then to Belarus. Earlier this month Ukrainian and Polish authorities said they had uncovered a sabotage network preparing attacks on Ukrainian military personnel in Ukraine and elsewhere in Europe.",
+            "links": [
+              {
+                "source": "BBC",
+                "url": "https://www.bbc.co.uk/news/articles/cm62p2r1109wo"
+              }
+            ]
+          },
+          "nl": {
+            "headline": "Oekraïne.",
+            "summary": "De Oekraïense veiligheidsdienst SBU zei de verdachte te hebben geïdentificeerd van de autobom in Kyiv op 11 december, waarbij brigadegeneraal Serhiy Sirchenko, twee andere officieren en hun chauffeur omkwamen: een 66-jarige geboren Rus die volgens de dienst voor de Russische inlichtingendiensten werkte en voor de explosie naar het buitenland vluchtte. Volgens de SBU werden de officieren met uitnodigingen voor een fictief forum over de defensie-industrie in de auto gelokt.",
+            "background": "Volgens de SBU was de auto uitgerust met afluisterapparatuur en een gsm-module, zodat de Russische inlichtingendienst hem kon volgen en op afstand tot ontploffing kon brengen. De verdachte, afkomstig uit de Russische regio Tomsk, woonde in Myrnohrad in de regio Donetsk; president Volodymyr Zelensky zei eerder dat hij eerst naar Polen en daarna naar Belarus was gevlucht. Eerder deze maand meldden Oekraïense en Poolse autoriteiten dat zij een sabotagenetwerk hadden opgerold dat aanslagen voorbereidde op Oekraïens militair personeel in Oekraïne en elders in Europa."
+          }
+        },
+        {
+          "headline": "Poland.",
+          "summary": "Polish authorities said Russia had paid teenagers to deface Polish war monuments with provocative graffiti, in an effort to drive a wedge between Poland and Ukraine.",
+          "links": [
+            {
+              "source": "The New York Times",
+              "url": "https://www.nytimes.com/2026/12/19/world/europe/poland-russia-ukraine-sabotage.html"
+            }
+          ],
+          "nl": {
+            "headline": "Polen.",
+            "summary": "De Poolse autoriteiten zeiden dat Rusland tieners heeft betaald om Poolse oorlogsmonumenten te bekladden met provocerende graffiti, in een poging een wig te drijven tussen Polen en Oekraïne."
+          }
+        }
+      ]
+    },
+    {
+      "key": "netherlands",
+      "items": [
+        {
+          "headline": "Gaza evacuations.",
+          "summary": "A majority of the Tweede Kamer voted on Thursday against a Socialist Party motion urging the cabinet to help sick Palestinian children with Dutch residence rights leave Gaza. The motion was prompted by Ghaith, a six-year-old who can have heart surgery at UMC Utrecht and has already been granted an entry permit, but who cannot reach the Dutch embassy in Jordan to collect his visa because of Israel's blockade of Gaza.",
+          "links": [
+            {
+              "source": "NRC",
+              "url": "https://www.nrc.nl/nieuws/2026/12/19/iedereen-wijst-naar-elkaar-in-dit-proces-onbegrip-over-verwerping-motie-voor-evacuatie-ghaith-6-a4944142"
+            }
+          ],
+          "background": {
+            "text": "Ghaith's family is among 111 Palestinians in Gaza who are allowed to come to the Netherlands, for instance because of a work contract, studies or family reunification. In a summary case at the end of November a judge ruled that the Dutch state is not obliged to provide consular assistance to help them leave Gaza, saying that decision is for politicians. The group's appeal will be heard on Wednesday December 23rd. Sjoerd Sjoerdsma (D66), the minister for foreign trade and development, called the motion premature and said he wanted to await the appeal.",
+            "links": [
+              {
+                "source": "NRC",
+                "url": "https://www.nrc.nl/nieuws/2026/12/19/iedereen-wijst-naar-elkaar-in-dit-proces-onbegrip-over-verwerping-motie-voor-evacuatie-ghaith-6-a4944142"
+              }
+            ]
+          },
+          "nl": {
+            "headline": "Evacuaties uit Gaza.",
+            "summary": "Een meerderheid van de Tweede Kamer stemde donderdag tegen een motie van de SP die het kabinet opriep zieke Palestijnse kinderen met verblijfsrecht in Nederland te helpen Gaza te verlaten. Aanleiding voor de motie was de zesjarige Ghaith, die in het UMC Utrecht aan zijn hart kan worden geopereerd en al een machtiging tot voorlopig verblijf heeft, maar door de Israëlische blokkade van Gaza de Nederlandse ambassade in Jordanië niet kan bereiken om zijn visum op te halen.",
+            "background": "De familie van Ghaith hoort bij 111 Palestijnen in Gaza die naar Nederland mogen komen, bijvoorbeeld vanwege een arbeidscontract, een studie of gezinshereniging. In een kort geding oordeelde de rechter eind november dat de Nederlandse staat niet verplicht is consulaire bijstand te verlenen om hen te helpen Gaza te verlaten; die beslissing is volgens de rechter aan de politiek. Het hoger beroep van de groep dient woensdag 23 december. Sjoerd Sjoerdsma (D66), minister van Buitenlandse Handel en Ontwikkelingssamenwerking, noemde de motie ‘ontijdig’ en zei het hoger beroep te willen afwachten."
+          }
+        },
+        {
+          "headline": "Marian Markelo.",
+          "summary": "Marian Markelo, a Winti priestess and campaigner for more attention to the Dutch history of slavery, has died, her sister told the broadcaster NOS. Since 2002 she had opened Keti Koti, the national commemoration of slavery in Amsterdam's Oosterpark, with a libation. Amsterdam's mayor, Femke Halsema, said she had made the city \"wiser, fairer and more equal\".",
+          "links": [
+            {
+              "source": "NRC",
+              "url": "https://www.nrc.nl/nieuws/2026/12/19/wintipriesteres-en-vooraanstaand-activist-marian-markelo-overleden-bracht-sinds-2002-plengoffer-tijdens-keti-koti-a4944189"
+            }
+          ],
+          "nl": {
+            "headline": "Marian Markelo.",
+            "summary": "Marian Markelo, wintipriesteres en pleitbezorger voor meer aandacht voor het Nederlandse slavernijverleden, is overleden, zei haar zus tegen de NOS. Sinds 2002 opende zij met een plengoffer Keti Koti, de nationale herdenking van het slavernijverleden in het Amsterdamse Oosterpark. Burgemeester Femke Halsema van Amsterdam zei dat zij de stad ‘wijzer, rechtvaardiger en gelijkwaardiger’ had gemaakt."
+          }
+        }
+      ]
+    },
+    {
+      "key": "globalsouth",
+      "items": [
+        {
+          "headline": "Jordan.",
+          "summary": "Jordan hanged nine men convicted in terrorism cases at Swaqa prison, its biggest mass execution since March 2017, when 15 people were executed. Three of them had been convicted over an attack on a Greek Orthodox church in Karak governorate on October 23rd, in which gunmen opened fire during a funeral, killing nine people.",
+          "links": [
+            {
+              "source": "NRC",
+              "url": "https://www.nrc.nl/nieuws/2026/12/20/jordanie-hangt-negen-mannen-op-in-terrorismezaken-a4944204"
+            },
+            {
+              "source": "Al Jazeera",
+              "url": "https://www.aljazeera.com/news/2026/12/20/jordan-to-execute-three-men-for-deadly-church-attack-state-media-say"
+            },
+            {
+              "source": "de Volkskrant",
+              "url": "https://www.volkskrant.nl/buitenland/negen-mensen-opgehangen-in-jordanie-wegens-terrorisme-grootste-golf-executies-in-tien-jaar~bfe320b3/"
+            }
+          ],
+          "background": {
+            "text": "The attack on the Christian minority was highly unusual for a relatively stable Arab country, and King Abdullah II promised the \"harshest penalties\". The three men, two brothers and their brother-in-law, fled after the attack, were arrested three days later and were sentenced to death in November. Among the six others executed were people involved in an attack on a historic castle in Karak ten years ago that killed ten people, including a Canadian tourist, for which Islamic State claimed responsibility. After the church attack, parliament reviewed amendments to the anti-terrorism law that would double minimum prison sentences.",
+            "links": [
+              {
+                "source": "NRC",
+                "url": "https://www.nrc.nl/nieuws/2026/12/20/jordanie-hangt-negen-mannen-op-in-terrorismezaken-a4944204"
+              },
+              {
+                "source": "Al Jazeera",
+                "url": "https://www.aljazeera.com/news/2026/12/20/jordan-to-execute-three-men-for-deadly-church-attack-state-media-say"
+              }
+            ]
+          },
+          "nl": {
+            "headline": "Jordanië.",
+            "summary": "Jordanië hing in de gevangenis van Swaqa negen mannen op die waren veroordeeld in terrorismezaken, de omvangrijkste executie sinds maart 2017, toen er vijftien mensen werden geëxecuteerd. Drie van hen waren veroordeeld voor een aanslag op een Grieks-orthodoxe kerk in het gouvernement Karak op 23 oktober, waarbij schutters tijdens een uitvaart het vuur openden en negen mensen doodden.",
+            "background": "De aanslag op de christelijke minderheid was zeer uitzonderlijk voor het relatief stabiele Arabische land, en koning Abdullah II beloofde de ‘zwaarste straffen’. De drie mannen, twee broers en hun zwager, vluchtten na de aanslag, werden drie dagen later gearresteerd en in november ter dood veroordeeld. Onder de zes andere geëxecuteerden waren betrokkenen bij een aanslag tien jaar geleden op een historisch kasteel in Karak, waarbij tien mensen omkwamen, onder wie een Canadese toerist; Islamitische Staat eiste die aanslag op. Na de kerkaanslag besprak het parlement wijzigingen van de antiterrorismewet die de minimale gevangenisstraffen zouden verdubbelen."
+          }
+        },
+        {
+          "headline": "India.",
+          "summary": "Miners told the New York Times they had warned their bosses for weeks about dangerous conditions before this month's explosion at a coal mine in West Bengal, India's deadliest mine blast in decades, which killed more than 40 people. The Times of India reported that 35 bodies had been recovered and that army divers had joined the final search.",
+          "links": [
+            {
+              "source": "The New York Times",
+              "url": "https://www.nytimes.com/2026/12/20/world/asia/india-mine-explosion.html"
+            },
+            {
+              "source": "The Times of India",
+              "url": "https://timesofindia.indiatimes.com/india/bengal-mine-blast-35-bodies-recovered-army-divers-join-final-search-top-developments/articleshow/136890738.cms"
+            }
+          ],
+          "nl": {
+            "headline": "India.",
+            "summary": "Mijnwerkers vertelden The New York Times dat zij hun bazen wekenlang hadden gewaarschuwd voor gevaarlijke omstandigheden, voorafgaand aan de explosie deze maand in een kolenmijn in West-Bengalen, de dodelijkste mijnexplosie in India in decennia, waarbij meer dan 40 mensen omkwamen. The Times of India meldde dat 35 lichamen zijn geborgen en dat duikers van het leger zich bij de laatste zoektocht hebben aangesloten."
+          }
+        },
+        {
+          "headline": "Chile.",
+          "summary": "Chile's environmental watchdog ordered the Los Bronces copper mine, majority-owned by Anglo American and 65km east of Santiago, to suspend operations for ten days after copper-rich acidic solutions spilled into a tributary of the Mapocho river, affecting water supplied to some homes. The company, which blamed sudden snowmelt, said it would comply.",
+          "links": [
+            {
+              "source": "BBC",
+              "url": "https://www.bbc.co.uk/news/articles/cm8686eyen6vo"
+            }
+          ],
+          "background": {
+            "text": "Last month a power failure caused pumps to malfunction and solutions similarly contaminated the tributary. The watchdog had accused Anglo American's local subsidiary of possible violations recently, which could lead to closure, revocation of its environmental permit or a fine of up to $13.8m, and prosecutors have opened a criminal investigation. Chile is one of the world's top copper producers, and Los Bronces accounts for more than 2% of globally known copper resources, according to Anglo American. The government and the water utility said drinking water remained safe.",
+            "links": [
+              {
+                "source": "BBC",
+                "url": "https://www.bbc.co.uk/news/articles/cm8686eyen6vo"
+              }
+            ]
+          },
+          "nl": {
+            "headline": "Chili.",
+            "summary": "De Chileense milieutoezichthouder beval de kopermijn Los Bronces, voor het merendeel eigendom van Anglo American en 65 kilometer ten oosten van Santiago gelegen, tien dagen stil te leggen nadat koperrijke zure oplossingen in een zijrivier van de Mapocho waren gelekt, wat gevolgen had voor het water van sommige huishoudens. Het bedrijf, dat plotseling smeltende sneeuw de schuld gaf, zei het bevel op te volgen.",
+            "background": "Vorige maand leidde een stroomstoring tot defecte pompen, waardoor oplossingen op vergelijkbare wijze in de zijrivier terechtkwamen. De toezichthouder had de lokale dochter van Anglo American onlangs beschuldigd van mogelijke overtredingen, wat kan leiden tot sluiting, intrekking van de milieuvergunning of een boete van maximaal 13,8 miljoen dollar, en het openbaar ministerie is een strafrechtelijk onderzoek begonnen. Chili is een van de grootste koperproducenten ter wereld, en Los Bronces is volgens Anglo American goed voor meer dan 2% van de wereldwijd bekende kopervoorraden. De regering en het waterbedrijf zeiden dat het drinkwater veilig bleef."
+          }
+        },
+        {
+          "headline": "Iraq.",
+          "summary": "Supporters of Kataib Hezbollah, an Iran-backed armed group, rallied in Basra after the government issued a disarmament order. Under American pressure, Iraq's government is seeking to bring all weapons under state control.",
+          "links": [
+            {
+              "source": "Al Jazeera",
+              "url": "https://www.aljazeera.com/video/newsfeed/2026/12/20/iraqi-militias-protest-government-disarmament-order"
+            }
+          ],
+          "nl": {
+            "headline": "Irak.",
+            "summary": "Aanhangers van Kataib Hezbollah, een door Iran gesteunde gewapende groep, demonstreerden in Basra nadat de regering een ontwapeningsbevel had uitgevaardigd. Onder Amerikaanse druk probeert de Iraakse regering alle wapens onder staatscontrole te brengen."
+          }
+        }
+      ]
+    }
+  ]
+}
