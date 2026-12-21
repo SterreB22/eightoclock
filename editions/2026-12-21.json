@@ -1,0 +1,476 @@
+{
+  "date": "2026-12-21",
+  "coversFrom": "2026-12-20T08:00:00+01:00",
+  "coversTo": "2026-12-21T08:00:00+01:00",
+  "generatedAt": "2026-12-21T06:43:50Z",
+  "lede": "Tens of thousands of Hezbollah supporters rallied in Beirut, where one person was shot dead, as the group's stand-off with Lebanon's government deepened. Ukraine said fresh strikes on the Crimean Bridge had completely halted rail traffic to the peninsula, and two more tankers caught fire in the Strait of Hormuz.",
+  "nl": {
+    "lede": "Tienduizenden aanhangers van Hezbollah demonstreerden in Beiroet, waar één persoon werd doodgeschoten, terwijl het conflict van de groepering met de Libanese regering verder escaleert. Oekraïne zei dat nieuwe aanvallen op de Krimbrug het treinverkeer naar het schiereiland volledig hebben stilgelegd, en in de Straat van Hormuz vlogen nog twee tankers in brand."
+  },
+  "sections": [
+    {
+      "key": "world",
+      "items": [
+        {
+          "headline": "Lebanon.",
+          "summary": "Tens of thousands of Hezbollah supporters rallied in central Beirut, in the group's worst confrontation with the Lebanese state in almost two decades. At least one person was killed when shots were fired as the crowds left. Hezbollah's leader, Naim Qassem, called for the expulsion of America's ambassador; the prime minister, Nawaf Salam, appealed for unity.",
+          "links": [
+            {
+              "source": "BBC",
+              "url": "https://www.bbc.co.uk/news/articles/cq3dd9xlz8x9o"
+            },
+            {
+              "source": "Financial Times",
+              "url": "https://www.ft.com/content/bda7bfbd-bb32-4816-ab83-0f5774e9f28a"
+            },
+            {
+              "source": "Al Jazeera",
+              "url": "https://www.aljazeera.com/video/newsfeed/2026/12/20/beirut-shooting-leaves-one-person-dead-after-hezbollah-rally"
+            }
+          ],
+          "background": {
+            "text": "Hezbollah, a Shia armed group backed by Iran, is weakened and increasingly isolated after two devastating conflicts with Israel, and the Lebanese authorities have vowed to disarm it. In March the government banned the group's military activities. Earlier this year Lebanon and Israel struck a US-brokered deal, which Hezbollah condemned as capitulation. For nearly three weeks the group has organised protests, in which more than 150 members of the security forces have been wounded, according to the prime minister. Sunday's rally followed the government's decision to send a case over the seizure of half a tonne of explosives to its top national-security court; 13 people, including Hezbollah members, have been charged.",
+            "links": [
+              {
+                "source": "BBC",
+                "url": "https://www.bbc.co.uk/news/articles/cq3dd9xlz8x9o"
+              }
+            ]
+          },
+          "nl": {
+            "headline": "Libanon.",
+            "summary": "Tienduizenden aanhangers van Hezbollah demonstreerden in het centrum van Beiroet, bij de zwaarste confrontatie van de groepering met de Libanese staat in bijna twintig jaar. Zeker één persoon kwam om toen er schoten werden gelost terwijl de menigte vertrok. Hezbollah-leider Naim Qassem riep op tot de uitzetting van de Amerikaanse ambassadeur; premier Nawaf Salam deed een oproep tot eenheid.",
+            "background": "Hezbollah, een door Iran gesteunde sjiitische gewapende groepering, is verzwakt en steeds geïsoleerder na twee verwoestende conflicten met Israël, en de Libanese autoriteiten hebben beloofd de groepering te ontwapenen. In maart verbood de regering de militaire activiteiten van de groep. Eerder dit jaar sloten Libanon en Israël een door de VS bemiddeld akkoord, dat Hezbollah veroordeelde als capitulatie. Al bijna drie weken organiseert de groepering protesten, waarbij volgens de premier meer dan 150 leden van de veiligheidstroepen gewond zijn geraakt. De demonstratie van zondag volgde op het besluit van de regering om een zaak over de inbeslagname van een halve ton explosieven voor te leggen aan de hoogste rechtbank voor nationale veiligheid; 13 mensen, onder wie leden van Hezbollah, zijn aangeklaagd."
+          }
+        },
+        {
+          "headline": "Israel.",
+          "summary": "Right-wing opponents of Gadi Eisenkot's new government clashed with police again and chanted anti-Arab slogans; Mr Eisenkot vowed not to \"surrender\". Benjamin Netanyahu, who lost power this month, has urged his supporters onto the streets. Mr Eisenkot is preparing to meet Donald Trump in Florida.",
+          "links": [
+            {
+              "source": "The New York Times",
+              "url": "https://www.nytimes.com/2026/12/20/world/middleeast/eisenkot-violent-protests-netanyahu.html"
+            },
+            {
+              "source": "Financial Times",
+              "url": "https://www.ft.com/content/cd77a621-da72-47e7-8016-5f85f890134b"
+            },
+            {
+              "source": "de Volkskrant",
+              "url": "https://www.volkskrant.nl/buitenland/geweld-in-de-straten-netanyahu-roept-aanhangers-op-om-door-te-vechten-tegen-nieuwe-regering~b2be5566/"
+            }
+          ],
+          "background": {
+            "text": "Gadi Eisenkot, who led Israel's army from 2015 to 2019, removed Benjamin Netanyahu from power earlier this month. His coalition, the most diverse in Israel's history, is a minority coalition of Jewish parties supported by the votes of Israeli Arab lawmakers. Mr Netanyahu has called the protests a \"fight\" for his supporters' home and said the government should have a \"solid Jewish majority\". At a rally in Tel Aviv on Saturday night police said 43 officers were injured and 45 people arrested. The meeting in Florida will be the first between Mr Trump and Mr Eisenkot since the latter formed his government.",
+            "links": [
+              {
+                "source": "BBC",
+                "url": "https://www.bbc.co.uk/news/articles/cw1mdyp0z55po"
+              },
+              {
+                "source": "BBC",
+                "url": "https://www.bbc.co.uk/news/articles/cqp9d9l7lxr5o"
+              },
+              {
+                "source": "BBC",
+                "url": "https://www.bbc.co.uk/news/articles/cqn7046m1k77o"
+              }
+            ]
+          },
+          "nl": {
+            "headline": "Israël.",
+            "summary": "Rechtse tegenstanders van de nieuwe regering van Gadi Eisenkot raakten opnieuw slaags met de politie en scandeerden anti-Arabische leuzen; Eisenkot zwoer zich niet \"over te geven\". Benjamin Netanyahu, die deze maand de macht verloor, heeft zijn aanhangers opgeroepen de straat op te gaan. Eisenkot bereidt een ontmoeting met Donald Trump in Florida voor.",
+            "background": "Gadi Eisenkot, die van 2015 tot 2019 het Israëlische leger leidde, zette Benjamin Netanyahu eerder deze maand af. Zijn coalitie, de meest diverse in de Israëlische geschiedenis, is een minderheidscoalitie van Joodse partijen die wordt gesteund door de stemmen van Israëlisch-Arabische parlementariërs. Netanyahu noemt de protesten een \"strijd\" van zijn aanhangers voor hun thuis en zei dat de regering een \"stevige Joodse meerderheid\" zou moeten hebben. Bij een demonstratie in Tel Aviv op zaterdagavond raakten volgens de politie 43 agenten gewond en werden 45 mensen gearresteerd. De ontmoeting in Florida wordt de eerste tussen Trump en Eisenkot sinds die laatste zijn regering vormde."
+          }
+        },
+        {
+          "headline": "Iran.",
+          "summary": "Two more tankers caught fire in the Strait of Hormuz on Sunday; Iranian forces said they had hit mines, while other reports spoke of an attack by an unknown projectile. Abbas Araghchi, Iran's foreign minister, said no one in Iran would \"kneel before the enemy\" despite harsh sanctions. Iran's parliament approved Hamid Bovard as oil minister.",
+          "links": [
+            {
+              "source": "Al Jazeera",
+              "url": "https://www.aljazeera.com/news/liveblog/2026/12/21/iran-war-live-araghchi-says-iranians-will-not-kneel-despite-us-sanctions"
+            },
+            {
+              "source": "de Volkskrant",
+              "url": "https://www.volkskrant.nl/buitenland/live-brand-uitgebroken-op-twee-schepen-in-straat-van-hormuz-na-aanval-met-onbekend-projectiel~b6440ed1/"
+            },
+            {
+              "source": "Al Jazeera",
+              "url": "https://www.aljazeera.com/news/2026/12/20/who-is-irans-new-oil-minister-hamid-bovard"
+            }
+          ],
+          "background": {
+            "text": "Shipping in the Strait of Hormuz has repeatedly come under attack since the US and Israel's war with Iran began at the end of February. By September the International Maritime Organization counted at least 22 seafarers killed in 79 confirmed incidents in the strait and the wider Middle East. Iran has often said stricken ships hit naval mines, while America has said some were struck by Iranian missiles and drones. In July America and Iran traded strikes after attacks on three tankers, their worst exchange of fire since an interim deal in June.",
+            "links": [
+              {
+                "source": "BBC",
+                "url": "https://www.bbc.co.uk/news/articles/c3n07ydqdzlvo"
+              },
+              {
+                "source": "BBC",
+                "url": "https://www.bbc.co.uk/news/articles/cwykq59jwpvo"
+              }
+            ]
+          },
+          "nl": {
+            "headline": "Iran.",
+            "summary": "Zondag vlogen nog twee tankers in brand in de Straat van Hormuz; Iraanse strijdkrachten zeiden dat ze op mijnen waren gelopen, terwijl andere berichten spraken van een aanval met een onbekend projectiel. De Iraanse minister van Buitenlandse Zaken, Abbas Araghchi, zei dat niemand in Iran \"voor de vijand zal knielen\", ondanks zware sancties. Het Iraanse parlement keurde Hamid Bovard goed als minister van Olie.",
+            "background": "De scheepvaart in de Straat van Hormuz is herhaaldelijk aangevallen sinds eind februari de oorlog van de VS en Israël tegen Iran begon. In september telde de Internationale Maritieme Organisatie zeker 22 omgekomen zeelieden bij 79 bevestigde incidenten in de zeestraat en de rest van het Midden-Oosten. Iran zegt vaak dat getroffen schepen op zeemijnen zijn gelopen, terwijl Amerika heeft gezegd dat sommige werden geraakt door Iraanse raketten en drones. In juli bestookten Amerika en Iran elkaar na aanvallen op drie tankers, hun zwaarste vuurwisseling sinds een tussentijds akkoord in juni."
+          }
+        },
+        {
+          "headline": "Ebola.",
+          "summary": "Militia violence, fear and fleeing medics have crippled the response to Ebola in eastern Congo, and the virus has now reached a busy trade route to Kinshasa, a city of 17 million people. Efforts to stop it travelling down the Congo River to the capital are faltering, the New York Times reports.",
+          "links": [
+            {
+              "source": "The New York Times",
+              "url": "https://www.nytimes.com/2026/12/20/world/ebola-congo-kinshasa-hezbollah.html"
+            },
+            {
+              "source": "The New York Times",
+              "url": "https://www.nytimes.com/2026/12/17/world/africa/ebola-outbreak-congo-kinshasa.html"
+            }
+          ],
+          "background": {
+            "text": "The outbreak, of the Bundibugyo strain of Ebola, is concentrated in eastern DR Congo, where more than 95% of cases have been reported. Early this month the head of the World Health Organization, Tedros Adhanom Ghebreyesus, warned that \"relentless fighting\" was actively derailing the response and that containing the virus would become \"nearly impossible\" if the violence did not stop. Tens of thousands of people have been uprooted almost daily in North Kivu and Ituri provinces by clashes between armed groups, disrupting contact tracing, patient care and safe burials.",
+            "links": [
+              {
+                "source": "BBC",
+                "url": "https://www.bbc.co.uk/news/articles/c69vw0vj8v13o"
+              }
+            ]
+          },
+          "nl": {
+            "headline": "Ebola.",
+            "summary": "Geweld van milities, angst en vluchtende artsen hebben de bestrijding van ebola in het oosten van Congo verlamd, en het virus heeft nu een drukke handelsroute naar Kinshasa bereikt, een stad met 17 miljoen inwoners. Pogingen om te voorkomen dat het virus via de Congorivier de hoofdstad bereikt, haperen, meldt The New York Times.",
+            "background": "De uitbraak, van de Bundibugyo-variant van ebola, is geconcentreerd in het oosten van DR Congo, waar meer dan 95 procent van de gevallen is gemeld. Begin deze maand waarschuwde de directeur-generaal van de Wereldgezondheidsorganisatie, Tedros Adhanom Ghebreyesus, dat \"onophoudelijke gevechten\" de bestrijding actief ondermijnen en dat het indammen van het virus \"bijna onmogelijk\" wordt als het geweld niet stopt. Door botsingen tussen gewapende groepen raken in de provincies Noord-Kivu en Ituri bijna dagelijks tienduizenden mensen ontheemd, wat het opsporen van contacten, de zorg voor patiënten en veilige begrafenissen verstoort."
+          }
+        },
+        {
+          "headline": "America.",
+          "summary": "The Senate blocked the $1.15trn National Defense Authorization Act, threatening to end a more than six-decade streak of bipartisan action on the annual defence bill.",
+          "links": [
+            {
+              "source": "The New York Times",
+              "url": "https://www.nytimes.com/2026/12/20/us/politics/senate-defense-bill-fisa-iran.html"
+            }
+          ],
+          "nl": {
+            "headline": "Amerika.",
+            "summary": "De Senaat blokkeerde de National Defense Authorization Act van 1.150 miljard dollar, waardoor een reeks van meer dan zestig jaar waarin beide partijen de jaarlijkse defensiewet steunden, dreigt te eindigen."
+          }
+        }
+      ]
+    },
+    {
+      "key": "europe",
+      "items": [
+        {
+          "headline": "Ukraine.",
+          "summary": "Ukraine said fresh strikes on the Crimean Bridge had \"completely halted\" rail traffic to the occupied peninsula, with more than 20 hits on its railway section. The Russian-installed head of Crimea said Ukraine had launched more than 200 drones and missiles. Russia said it had struck one of the main bridges over the Dnipro in Zaporizhzhia.",
+          "links": [
+            {
+              "source": "BBC",
+              "url": "https://www.bbc.co.uk/news/articles/cxnvvyqjeldzo"
+            },
+            {
+              "source": "The New York Times",
+              "url": "https://www.nytimes.com/2026/12/20/world/europe/crimea-kerch-bridge-ukraine-russia.html"
+            },
+            {
+              "source": "de Volkskrant",
+              "url": "https://www.volkskrant.nl/buitenland/live-verkeer-op-krimbrug-opnieuw-stilgelegd-na-oekraiense-aanval~bfd27ce1/"
+            }
+          ],
+          "background": {
+            "text": "Vladimir Putin opened the 19km bridge, also known as the Kerch bridge, in 2018, four years after Russia annexed Crimea. It has become a vital route for moving Russian troops, fuel and weapons between Crimea and southern Ukraine, and is the only structure connecting Russia to the peninsula. Ukraine has attacked it repeatedly as part of a strategy to isolate Crimea; last month it destroyed a road section and one of the bridge's two arches. Attacks in 2022 and 2023 caused serious damage but left both road and rail spans intact.",
+            "links": [
+              {
+                "source": "BBC",
+                "url": "https://www.bbc.co.uk/news/articles/cxnvvyqjeldzo"
+              },
+              {
+                "source": "The New York Times",
+                "url": "https://www.nytimes.com/2026/12/20/world/europe/crimea-kerch-bridge-ukraine-russia.html"
+              }
+            ]
+          },
+          "nl": {
+            "headline": "Oekraïne.",
+            "summary": "Oekraïne zei dat nieuwe aanvallen op de Krimbrug het treinverkeer naar het bezette schiereiland \"volledig hebben stilgelegd\", met meer dan twintig treffers op het spoorgedeelte. Het door Rusland aangestelde hoofd van de Krim zei dat Oekraïne meer dan tweehonderd drones en raketten had afgevuurd. Rusland zei een van de belangrijkste bruggen over de Dnipro in Zaporizja te hebben getroffen.",
+            "background": "Vladimir Poetin opende de 19 kilometer lange brug, ook bekend als de Kertsjbrug, in 2018, vier jaar nadat Rusland de Krim had geannexeerd. Ze is een essentiële route geworden voor het vervoer van Russische troepen, brandstof en wapens tussen de Krim en het zuiden van Oekraïne, en is de enige verbinding tussen Rusland en het schiereiland. Oekraïne heeft de brug herhaaldelijk aangevallen als onderdeel van een strategie om de Krim te isoleren; vorige maand verwoestte het een deel van de weg en een van de twee bogen van de brug. Aanvallen in 2022 en 2023 richtten zware schade aan, maar lieten zowel het weg- als het spoorgedeelte intact."
+          }
+        },
+        {
+          "headline": "Serbia.",
+          "summary": "A team from Eurojust, the European agency for cooperation on criminal justice, is due in Serbia on Monday to help investigate the blast at a munitions factory in Barič that killed 16 people on December 12th. Prosecutors say all options remain open. Belgrade is reluctant to blame Moscow ahead of presidential elections on December 27th.",
+          "links": [
+            {
+              "source": "BBC",
+              "url": "https://www.bbc.co.uk/news/articles/cvrllr2w18n0o"
+            },
+            {
+              "source": "Financial Times",
+              "url": "https://www.ft.com/content/62bc5695-3346-4886-86ac-966604afb562"
+            },
+            {
+              "source": "de Volkskrant",
+              "url": "https://www.volkskrant.nl/buitenland/servie-wil-internationale-hulp-bij-onderzoek-sabotage-munitiefabriek~bb1a5038/"
+            }
+          ],
+          "background": {
+            "text": "The explosion at the Prva Iskra factory, about 30km south-west of Belgrade, injured more than 1,700 people and left 6,000 displaced. The New York Times has reported that US intelligence believes Russia's military spy agency was behind it, and that Serbian factories have quietly shipped weapons to European intermediaries for use in Ukraine. Russia denies involvement and called the claims \"entirely groundless speculations\". Serbia is in political transition after a student-led movement defeated former president Aleksandar Vucic's nationalist party in an October snap election.",
+            "links": [
+              {
+                "source": "BBC",
+                "url": "https://www.bbc.co.uk/news/articles/c8r4g4v691xgo"
+              },
+              {
+                "source": "BBC",
+                "url": "https://www.bbc.co.uk/news/articles/cvrllr2w18n0o"
+              }
+            ]
+          },
+          "nl": {
+            "headline": "Servië.",
+            "summary": "Een team van Eurojust, het Europese agentschap voor justitiële samenwerking in strafzaken, wordt maandag in Servië verwacht om te helpen bij het onderzoek naar de explosie in een munitiefabriek in Barič waarbij op 12 december 16 mensen omkwamen. Volgens aanklagers liggen alle opties nog open. Belgrado aarzelt om Moskou de schuld te geven met het oog op de presidentsverkiezingen van 27 december.",
+            "background": "Bij de explosie in de fabriek van Prva Iskra, zo'n 30 kilometer ten zuidwesten van Belgrado, raakten meer dan 1.700 mensen gewond en werden 6.000 mensen ontheemd. The New York Times meldde dat de Amerikaanse inlichtingendiensten denken dat de Russische militaire inlichtingendienst erachter zat, en dat Servische fabrieken in stilte wapens hebben geleverd aan Europese tussenpersonen voor gebruik in Oekraïne. Rusland ontkent betrokkenheid en noemde de beweringen \"volkomen ongegronde speculaties\". Servië zit in een politieke overgang nadat een door studenten geleide beweging de nationalistische partij van oud-president Aleksandar Vučić versloeg bij vervroegde verkiezingen in oktober."
+          }
+        },
+        {
+          "headline": "Russia.",
+          "summary": "Roman Abramovich, the oligarch and former owner of Chelsea FC, played a crucial role in the rise of A7, a money-laundering enterprise that is now Russia's main channel for foreign payments, insiders told the Financial Times.",
+          "links": [
+            {
+              "source": "Financial Times",
+              "url": "https://www.ft.com/content/81145e9f-60c9-48e9-9015-5d350969cbbc"
+            }
+          ],
+          "nl": {
+            "headline": "Rusland.",
+            "summary": "Roman Abramovitsj, de oligarch en voormalig eigenaar van Chelsea FC, speelde een cruciale rol in de opkomst van A7, een witwasonderneming die nu het belangrijkste kanaal voor Russische buitenlandse betalingen is, zeiden ingewijden tegen de Financial Times."
+          }
+        },
+        {
+          "headline": "EU and America.",
+          "summary": "The American embassy asked the European Union to explain how it was cracking down on migration, in a questionnaire seen by the New York Times.",
+          "links": [
+            {
+              "source": "The New York Times",
+              "url": "https://www.nytimes.com/2026/12/21/world/europe/with-a-questionnaire-trump-administration-pressures-eu-on-migration.html"
+            }
+          ],
+          "nl": {
+            "headline": "EU en Amerika.",
+            "summary": "De Amerikaanse ambassade vroeg de Europese Unie uit te leggen hoe zij migratie aanpakt, in een vragenlijst die The New York Times heeft ingezien."
+          }
+        },
+        {
+          "headline": "EU trade.",
+          "summary": "Brussels will review its free-trade agreements to root out hidden barriers, Maroš Šefčovič told the Financial Times; the EU wants to avoid repeating its €1bn-a-day deficit with China with other countries.",
+          "links": [
+            {
+              "source": "Financial Times",
+              "url": "https://www.ft.com/content/ee7e6b66-1ce8-4332-a127-f5903b5d11e0"
+            }
+          ],
+          "nl": {
+            "headline": "EU-handel.",
+            "summary": "Brussel gaat zijn vrijhandelsakkoorden doorlichten om verborgen handelsbelemmeringen op te sporen, zei Maroš Šefčovič tegen de Financial Times; de EU wil voorkomen dat haar tekort van 1 miljard euro per dag met China zich met andere landen herhaalt."
+          }
+        }
+      ]
+    },
+    {
+      "key": "netherlands",
+      "items": [
+        {
+          "headline": "Chip exports.",
+          "summary": "America's Senate approved three bills to curb chip exports, including the Match Act, which would ban sales to China of ASML's less advanced DUV machines because they contain American parts. The House of Representatives is expected to vote on Monday under a fast-track procedure that needs a two-thirds majority. The prime minister, Rob Jetten, and the trade minister, Sjoerd Sjoerdsma, lobbied hard against the bill this month.",
+          "links": [
+            {
+              "source": "NRC",
+              "url": "https://www.nrc.nl/nieuws/2026/12/20/amerikaanse-senaat-akkoord-met-exportregels-chipmachines-huis-van-afgevaardigden-stemt-waarschijnlijk-maandag-a4944215"
+            }
+          ],
+          "background": {
+            "text": "ASML is already barred from selling its most advanced chipmaking machines to China. Under the Match Act, America would claim a say over where allies may export chipmaking equipment that contains even one American part. The Netherlands has opposed the bill since the spring: Mr Sjoerdsma flew to Washington to try to stop it, and Mr Jetten argued against it at the G20 meeting in Florida. The proposal was later dropped from the American defence-budget package, but has now passed the Senate by another route.",
+            "links": [
+              {
+                "source": "NRC",
+                "url": "https://www.nrc.nl/nieuws/2026/12/20/amerikaanse-senaat-akkoord-met-exportregels-chipmachines-huis-van-afgevaardigden-stemt-waarschijnlijk-maandag-a4944215"
+              }
+            ]
+          },
+          "nl": {
+            "headline": "Chipexport.",
+            "summary": "De Amerikaanse Senaat stemde in met drie wetsvoorstellen om de export van chips te beperken, waaronder de Match Act, die de verkoop van de minder geavanceerde DUV-machines van ASML aan China zou verbieden omdat die Amerikaanse onderdelen bevatten. Het Huis van Afgevaardigden stemt naar verwachting maandag, via een versnelde procedure waarvoor een tweederdemeerderheid nodig is. Premier Rob Jetten en minister van Buitenlandse Handel Sjoerd Sjoerdsma lobbyden deze maand fel tegen het voorstel.",
+            "background": "ASML mag zijn meest geavanceerde machines voor chipproductie nu al niet aan China leveren. Met de Match Act eist Amerika zeggenschap over de vraag naar welke landen bondgenoten apparatuur voor chipproductie mogen exporteren waarin ook maar één Amerikaans onderdeel zit. Nederland verzet zich sinds het voorjaar tegen het voorstel: Sjoerdsma reisde naar Washington om het tegen te houden, en Jetten pleitte ertegen tijdens de G20-bijeenkomst in Florida. Het voorstel verdween later uit het wetgevingspakket voor de Amerikaanse defensiebegroting, maar is nu via een andere route alsnog door de Senaat gekomen."
+          }
+        },
+        {
+          "headline": "Parliament.",
+          "summary": "Two MPs, Shanna Schilder and Tamara ten Hove, left the Groep Markuszower for Mona Keijzer's new party, VooruitCVN, their third right-wing party in a year. They said the group was taking \"a direction that is not ours\", including a planned merger with BVNL, Wybren van Haga's party.",
+          "links": [
+            {
+              "source": "NRC",
+              "url": "https://www.nrc.nl/nieuws/2026/12/20/twee-kamerleden-groep-markuszower-verlaten-fractie-en-stappen-over-naar-partij-van-mona-keijzer-a4944228"
+            },
+            {
+              "source": "de Volkskrant",
+              "url": "https://www.volkskrant.nl/politiek/twee-kamerleden-van-groep-markuszower-stappen-over-naar-keijzer~b33581f8/"
+            }
+          ],
+          "background": {
+            "text": "In January the two left the PVV with five other MPs and continued as the Groep Markuszower. They say they left the PVV because they had had enough of incident-driven politics, but found political confrontation under Markuszower too. In the latest Ipsos I&O poll Ms Keijzer's VooruitCVN would win six seats; DNA, the name under which the Markuszower group wants to stand, would win none. Markuszower said the move took him by surprise and accused Ms Keijzer of dividing the right further.",
+            "links": [
+              {
+                "source": "NRC",
+                "url": "https://www.nrc.nl/nieuws/2026/12/20/twee-kamerleden-groep-markuszower-verlaten-fractie-en-stappen-over-naar-partij-van-mona-keijzer-a4944228"
+              }
+            ]
+          },
+          "nl": {
+            "headline": "Tweede Kamer.",
+            "summary": "Twee Kamerleden, Shanna Schilder en Tamara ten Hove, verlieten de Groep Markuszower voor de nieuwe partij van Mona Keijzer, VooruitCVN, hun derde rechtse partij in een jaar. Volgens hen slaat de groep \"een richting in die de onze niet is\", onder meer met een geplande fusie met BVNL, de partij van Wybren van Haga.",
+            "background": "In januari verlieten de twee samen met vijf andere Kamerleden de PVV en gingen verder als de Groep Markuszower. Ze zeggen de PVV te hebben verlaten omdat ze genoeg hadden van de incidentenpolitiek, maar zagen ook onder Markuszower politieke confrontaties. In de laatste peiling van Ipsos I&O zou VooruitCVN van Keijzer zes zetels halen; DNA, de naam waaronder de Groep Markuszower wil meedoen aan verkiezingen, zou er geen halen. Markuszower zei dat de overstap hem overviel en verweet Keijzer rechts nog verder te verdelen."
+          }
+        }
+      ]
+    },
+    {
+      "key": "globalsouth",
+      "items": [
+        {
+          "headline": "Thailand.",
+          "summary": "Thai police launched a human-trafficking investigation after finding 240 foreigners from Bangladesh and Myanmar, including Rohingya, on three islands in Krabi province, along with an abandoned makeshift detention camp. Police say they had paid smugglers to take them to Malaysia but were held for ransom instead. A court has approved arrest warrants for three Thai nationals.",
+          "links": [
+            {
+              "source": "BBC",
+              "url": "https://www.bbc.co.uk/news/articles/ck9qqgn3gy10o"
+            },
+            {
+              "source": "de Volkskrant",
+              "url": "https://www.volkskrant.nl/buitenland/thaise-politie-vindt-rohingya-en-andere-migranten-die-door-smokkelaars-vast-werden-gehouden~bf316225/"
+            }
+          ],
+          "background": {
+            "text": "The Rohingya are a stateless ethnic minority who have fled persecution in Myanmar for decades. A military crackdown in 2017 killed thousands and forced more than 700,000 to flee, most to refugee camps in Cox's Bazar, Bangladesh; in November the International Court of Justice found Myanmar guilty of genocide against them. Squalid conditions in the camps push many to make risky journeys to Malaysia, and Thailand is a key transit point, according to the UN's International Organization for Migration.",
+            "links": [
+              {
+                "source": "BBC",
+                "url": "https://www.bbc.co.uk/news/articles/ck9qqgn3gy10o"
+              }
+            ]
+          },
+          "nl": {
+            "headline": "Thailand.",
+            "summary": "De Thaise politie begon een onderzoek naar mensenhandel nadat op drie eilanden in de provincie Krabi 240 buitenlanders uit Bangladesh en Myanmar waren gevonden, onder wie Rohingya, samen met een verlaten geïmproviseerd detentiekamp. Volgens de politie hadden ze smokkelaars betaald om hen naar Maleisië te brengen, maar werden ze in plaats daarvan vastgehouden voor losgeld. Een rechter heeft arrestatiebevelen goedgekeurd voor drie Thaise staatsburgers.",
+            "background": "De Rohingya zijn een staatloze etnische minderheid die al decennia vervolging in Myanmar ontvlucht. Bij een militair optreden in 2017 werden duizenden van hen gedood en sloegen er meer dan 700.000 op de vlucht, de meesten naar vluchtelingenkampen in Cox's Bazar in Bangladesh; in november oordeelde het Internationaal Gerechtshof dat Myanmar schuldig is aan genocide op de Rohingya. Erbarmelijke omstandigheden in de kampen drijven velen tot riskante tochten naar Maleisië, en Thailand is volgens de Internationale Organisatie voor Migratie van de VN een belangrijk doorvoerland."
+          }
+        },
+        {
+          "headline": "India.",
+          "summary": "Many workers remain missing after a coal-mine explosion in West Bengal that is already India's deadliest in decades. Miners told the New York Times they had warned their bosses about dangerous conditions for weeks; relatives allege safety lapses as rescuers use underwater cameras and drones.",
+          "links": [
+            {
+              "source": "The New York Times",
+              "url": "https://www.nytimes.com/2026/12/20/world/asia/india-mine-explosion.html"
+            },
+            {
+              "source": "The Times of India",
+              "url": "https://timesofindia.indiatimes.com/india/bengal-mine-blast-rescuers-use-underwater-cameras-drones-kin-claim-safety-lapses-top-developments/articleshow/136910296.cms"
+            }
+          ],
+          "background": {
+            "text": "The blast hit a coal mine in Paschim Bardhaman district, shortly after workers had gone underground for the second shift. Preliminary findings suggested it may have been triggered by a build-up of methane, a flammable gas found naturally in coal mines. The mine is run by a private company under an agreement with state-owned Eastern Coalfields Limited. Dangerously high levels of toxic gases hampered the first rescue efforts.",
+            "links": [
+              {
+                "source": "BBC",
+                "url": "https://www.bbc.co.uk/news/articles/c32l5875vrpqo"
+              }
+            ]
+          },
+          "nl": {
+            "headline": "India.",
+            "summary": "Na een explosie in een kolenmijn in West-Bengalen, nu al de dodelijkste mijnramp van India in decennia, worden nog veel arbeiders vermist. Mijnwerkers vertelden The New York Times dat ze hun bazen wekenlang hadden gewaarschuwd voor gevaarlijke omstandigheden; familieleden spreken van tekortkomingen in de veiligheid, terwijl reddingswerkers onderwatercamera's en drones inzetten.",
+            "background": "De explosie trof een kolenmijn in het district Paschim Bardhaman, kort nadat arbeiders voor de tweede dienst ondergronds waren gegaan. Volgens voorlopige bevindingen is ze mogelijk veroorzaakt door een ophoping van methaan, een brandbaar gas dat van nature in kolenmijnen voorkomt. De mijn wordt geëxploiteerd door een particulier bedrijf op basis van een overeenkomst met het staatsbedrijf Eastern Coalfields Limited. Gevaarlijk hoge concentraties giftige gassen bemoeilijkten de eerste reddingspogingen."
+          }
+        },
+        {
+          "headline": "DR Congo.",
+          "summary": "Burundi's army denied rebel claims that drones of Congo's army were operating from Bujumbura's international airport. The rebel alliance led by former president Joseph Kabila said drone strikes in South Kivu on Saturday killed 12 people, without offering evidence; the BBC could not verify the casualties.",
+          "links": [
+            {
+              "source": "BBC",
+              "url": "https://www.bbc.co.uk/news/articles/ckq66r00gny6o"
+            }
+          ],
+          "background": {
+            "text": "The rebel alliance, the Front for the Refoundation of the Nation (FRN), includes the M23 rebel group and is led by Joseph Kabila. It controls large parts of North and South Kivu, including the provincial capitals Goma and Bukavu. The FRN blames the attacks on a coalition of the Congolese and Burundian armies, the FDLR armed group, pro-government militias known as Wazalendo, and mercenaries. Burundi's army said the rebels were threatening the country and that it was ready to counter any threat.",
+            "links": [
+              {
+                "source": "BBC",
+                "url": "https://www.bbc.co.uk/news/articles/ckq66r00gny6o"
+              }
+            ]
+          },
+          "nl": {
+            "headline": "DR Congo.",
+            "summary": "Het leger van Burundi ontkende beweringen van rebellen dat drones van het Congolese leger opereren vanaf de internationale luchthaven van Bujumbura. De rebellenalliantie onder leiding van oud-president Joseph Kabila zei dat bij droneaanvallen in Zuid-Kivu op zaterdag 12 mensen omkwamen, zonder bewijs te leveren; de BBC kon de aantallen slachtoffers niet verifiëren.",
+            "background": "De rebellenalliantie, het Front voor de Herstichting van de Natie (FRN), omvat de rebellengroep M23 en wordt geleid door Joseph Kabila. Ze controleert grote delen van Noord- en Zuid-Kivu, waaronder de provinciehoofdsteden Goma en Bukavu. Het FRN wijt de aanvallen aan een coalitie van het Congolese en het Burundese leger, de gewapende groepering FDLR, regeringsgezinde milities die bekendstaan als Wazalendo, en huurlingen. Het Burundese leger zei dat de rebellen het land bedreigen en dat het klaarstaat om elke dreiging te weerstaan."
+          }
+        },
+        {
+          "headline": "Iraq.",
+          "summary": "Iraq's federal government and Kurdish authorities agreed to set up a joint command for security along the country's international borders, with the Iraqi army leading field operations. The prime minister, Ali al-Zaidi, had ordered federal forces to take command of Kurdish-run border crossings and oil fields to combat oil smuggling.",
+          "links": [
+            {
+              "source": "Al Jazeera",
+              "url": "https://www.aljazeera.com/news/2026/12/21/iraq-kurdish-authorities-reach-border-deal-amid-tensions"
+            }
+          ],
+          "background": {
+            "text": "In late November Iraq's Federal Supreme Court ruled that the federal government could deploy troops to the country's international borders, including those of the semi-autonomous Kurdish region in the north. Kurdish authorities denounced the move as an assault on the region's constitutional rights. The deal coincides with Mr al-Zaidi's crackdown on Kataib Hezbollah, an Iran-aligned armed group; both steps are linked to alleged smuggling of stolen state oil.",
+            "links": [
+              {
+                "source": "Al Jazeera",
+                "url": "https://www.aljazeera.com/news/2026/12/21/iraq-kurdish-authorities-reach-border-deal-amid-tensions"
+              }
+            ]
+          },
+          "nl": {
+            "headline": "Irak.",
+            "summary": "De Iraakse federale regering en de Koerdische autoriteiten kwamen overeen een gezamenlijk commando op te zetten voor de beveiliging langs de internationale grenzen van het land, waarbij het Iraakse leger de operaties te velde leidt. Premier Ali al-Zaidi had federale troepen opdracht gegeven het bevel over te nemen bij door Koerden beheerde grensposten en olievelden, om oliesmokkel te bestrijden.",
+            "background": "Eind november oordeelde het Federale Hooggerechtshof van Irak dat de federale regering troepen mag inzetten aan de internationale grenzen van het land, ook die van de semi-autonome Koerdische regio in het noorden. De Koerdische autoriteiten veroordeelden dat als een aanval op de grondwettelijke rechten van de regio. Het akkoord valt samen met het optreden van al-Zaidi tegen Kataib Hezbollah, een aan Iran gelieerde gewapende groepering; beide stappen hangen samen met vermeende smokkel van gestolen staatsolie."
+          }
+        },
+        {
+          "headline": "China.",
+          "summary": "Authorities detained 60 people over a scandal in Harbin in which sick and dying pigs were sold to licensed slaughterhouses at a discount; prosecutors approved 15 arrests. The case came to light through an undercover investigation by The Paper, a Shanghai-based publisher.",
+          "links": [
+            {
+              "source": "BBC",
+              "url": "https://www.bbc.co.uk/news/articles/cmy00ny6dre9o"
+            }
+          ],
+          "background": {
+            "text": "Pig traders gave the diseased animals ear tags with fake serial numbers to pass them off as fit for sale, the investigation found, and the meat was distributed in Heilongjiang, Jilin and Shandong provinces. China stepped up its push for food safety after a 2008 scandal in which 300,000 children were poisoned by milk laced with melamine, and has since introduced new standards, regulations and supply-chain licensing.",
+            "links": [
+              {
+                "source": "BBC",
+                "url": "https://www.bbc.co.uk/news/articles/cmy00ny6dre9o"
+              }
+            ]
+          },
+          "nl": {
+            "headline": "China.",
+            "summary": "De autoriteiten hielden 60 mensen aan in verband met een schandaal in Harbin waarbij zieke en stervende varkens met korting aan erkende slachthuizen werden verkocht; aanklagers keurden 15 arrestaties goed. De zaak kwam aan het licht door undercoveronderzoek van The Paper, een uitgever uit Shanghai.",
+            "background": "Volgens het onderzoek gaven varkenshandelaren de zieke dieren oormerken met valse serienummers om ze als geschikt voor verkoop te laten doorgaan, en werd het vlees verspreid in de provincies Heilongjiang, Jilin en Shandong. China voerde de strijd voor voedselveiligheid op na een schandaal in 2008 waarbij 300.000 kinderen werden vergiftigd door melk waaraan melamine was toegevoegd, en heeft sindsdien nieuwe normen, regels en vergunningen voor de toeleveringsketen ingevoerd."
+          }
+        }
+      ]
+    }
+  ]
+}
