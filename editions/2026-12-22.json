@@ -1,0 +1,602 @@
+{
+  "date": "2026-12-22",
+  "coversFrom": "2026-12-21T08:00:00+01:00",
+  "coversTo": "2026-12-22T08:00:00+01:00",
+  "generatedAt": "2026-12-22T07:43:34+01:00",
+  "lede": "America's Congress passed sweeping controls on chip exports to China, with consequences for ASML; China threatened countermeasures. The UN Security Council, unable to agree on a new secretary-general, turned to a caretaker, and attacks on ships around the Strait of Hormuz hit a weekly record.",
+  "nl": {
+    "lede": "Het Amerikaanse Congres nam vergaande beperkingen op de chipexport naar China aan, met gevolgen voor ASML; China dreigde met tegenmaatregelen. De VN-Veiligheidsraad werd het niet eens over een nieuwe secretaris-generaal en koos voor een waarnemer, en het aantal aanvallen op schepen rond de Straat van Hormuz bereikte een weekrecord."
+  },
+  "sections": [
+    {
+      "key": "world",
+      "items": [
+        {
+          "headline": "Chip exports.",
+          "summary": "America's House of Representatives voted 331-0 to tighten export controls on AI chips, a day after the Senate passed the package unanimously. Firms must track chips to prevent smuggling, and allies must restrict more sales of chipmaking equipment to China, which will hit ASML's older machines. China threatened countermeasures; the European Commission and European Council criticised the bill. Donald Trump has not said whether he will sign it.",
+          "links": [
+            {
+              "source": "BBC",
+              "url": "https://www.bbc.co.uk/news/articles/ckq66r34m9z0o"
+            },
+            {
+              "source": "The Guardian",
+              "url": "https://www.theguardian.com/us-news/2026/dec/21/congress-china-exports-ai-chips"
+            },
+            {
+              "source": "Financial Times",
+              "url": "https://www.ft.com/content/e517cb5f-6522-4c66-af47-6707fc99d8ae"
+            }
+          ],
+          "background": {
+            "text": "The push followed revelations that Jensen Huang, Nvidia's chief executive, had an affair with Alice Huang, a businesswoman suspected of being a Chinese spy. Her Singapore-based firm, Megaspeed, bought $4.5bn of Nvidia's high-end AI chips, raising fears that they had been passed to China. The package includes the Match Act, which lets America restrict products containing at least one American part. ASML has never sold its most advanced EUV machines to China; the act targets its less advanced DUV machines. The Dutch government opposes it, arguing that the Netherlands and Europe should decide their own export policy.",
+            "links": [
+              {
+                "source": "BBC",
+                "url": "https://www.bbc.co.uk/news/articles/ckq66r34m9z0o"
+              },
+              {
+                "source": "The Guardian",
+                "url": "https://www.theguardian.com/us-news/2026/dec/21/congress-china-exports-ai-chips"
+              },
+              {
+                "source": "NRC",
+                "url": "https://www.nrc.nl/nieuws/2026/12/21/ook-amerikaans-huis-van-afgevaardigden-akkoord-met-exportregels-chipmachines-a4944284"
+              }
+            ]
+          },
+          "nl": {
+            "headline": "Chipexport.",
+            "summary": "Het Amerikaanse Huis van Afgevaardigden stemde met 331-0 voor strengere exportregels voor AI-chips, een dag nadat de Senaat het pakket unaniem had aangenomen. Bedrijven moeten chips volgen om smokkel te voorkomen, en bondgenoten moeten de verkoop van chipmachines aan China verder beperken, wat de oudere machines van ASML zal treffen. China dreigde met tegenmaatregelen; de Europese Commissie en de Europese Raad bekritiseerden de wet. Donald Trump heeft niet gezegd of hij zal tekenen.",
+            "background": "Aanleiding waren onthullingen dat Jensen Huang, de topman van Nvidia, een affaire had met Alice Huang, een zakenvrouw die ervan wordt verdacht een Chinese spion te zijn. Haar bedrijf Megaspeed, gevestigd in Singapore, kocht voor 4,5 miljard dollar aan geavanceerde AI-chips van Nvidia, waardoor de vrees ontstond dat die aan China waren doorgegeven. Het pakket bevat de Match Act, waarmee Amerika producten met ten minste één Amerikaans onderdeel aan beperkingen kan onderwerpen. ASML heeft zijn meest geavanceerde EUV-machines nooit aan China verkocht; de wet richt zich op de minder geavanceerde DUV-machines. De Nederlandse regering is tegen en vindt dat Nederland en Europa zelf over hun exportbeleid moeten beslissen."
+          }
+        },
+        {
+          "headline": "United Nations.",
+          "summary": "The Security Council, deadlocked over a new secretary-general, recommended Catherine Pollard, a UN official from Guyana, as caretaker from January 1st to February 28th. The General Assembly must still approve her. António Guterres's term ends on December 31st.",
+          "links": [
+            {
+              "source": "The Guardian",
+              "url": "https://www.theguardian.com/world/2026/dec/21/un-caretaker-secretary-general-uk-row-uae-lana-nusseibeh"
+            },
+            {
+              "source": "BBC",
+              "url": "https://www.bbc.co.uk/news/articles/cq62282nr221o"
+            },
+            {
+              "source": "NRC",
+              "url": "https://www.nrc.nl/nieuws/2026/12/21/machtige-landen-houden-vast-aan-hun-vetos-gevolg-de-vn-zitten-zonder-leider-a4942957"
+            }
+          ],
+          "background": {
+            "text": "A candidate needs at least nine votes in the 15-member council and no veto from China, France, Russia, Britain or America. After 11 rounds of voting nobody has managed that. The leading candidate, Rebeca Grynspan of Costa Rica, is opposed by America and Russia; Lana Nusseibeh of the United Arab Emirates is blocked by Britain. Critics object that Ms Nusseibeh has denied UN experts' findings that the UAE is arming the Rapid Support Forces in Sudan's civil war. The last time a caretaker took charge was in 1961, after Dag Hammarskjöld died in a plane crash.",
+            "links": [
+              {
+                "source": "BBC",
+                "url": "https://www.bbc.co.uk/news/articles/cq62282nr221o"
+              },
+              {
+                "source": "NRC",
+                "url": "https://www.nrc.nl/nieuws/2026/12/21/machtige-landen-houden-vast-aan-hun-vetos-gevolg-de-vn-zitten-zonder-leider-a4942957"
+              }
+            ]
+          },
+          "nl": {
+            "headline": "Verenigde Naties.",
+            "summary": "De Veiligheidsraad, die het niet eens wordt over een nieuwe secretaris-generaal, droeg Catherine Pollard, een VN-functionaris uit Guyana, voor als waarnemer van 1 januari tot en met 28 februari. De Algemene Vergadering moet haar nog goedkeuren. De termijn van António Guterres loopt af op 31 december.",
+            "background": "Een kandidaat heeft in de raad van vijftien leden minstens negen stemmen nodig en mag geen veto krijgen van China, Frankrijk, Rusland, het Verenigd Koninkrijk of Amerika. Na elf stemrondes is dat niemand gelukt. Koploper Rebeca Grynspan uit Costa Rica stuit op verzet van Amerika en Rusland; Lana Nusseibeh van de Verenigde Arabische Emiraten wordt door het Verenigd Koninkrijk geblokkeerd. Critici verwijten Nusseibeh dat zij bevindingen van VN-experts heeft ontkend dat de VAE de Rapid Support Forces bewapenen in de burgeroorlog in Soedan. De laatste keer dat een waarnemer de leiding kreeg was in 1961, nadat Dag Hammarskjöld was omgekomen bij een vliegtuigcrash."
+          }
+        },
+        {
+          "headline": "Iran war.",
+          "summary": "Iran's Revolutionary Guards said they had targeted Patriot missiles at an air base in Kuwait. A drone strike on a vehicle in southern Iraq killed four people, three of them Iranians according to an Iranian diplomat; nobody has claimed it. At least 13 ships were attacked in and around the Strait of Hormuz last week, the most since the war began, and Iran is holding its third national shutdown in a month to save energy.",
+          "links": [
+            {
+              "source": "Al Jazeera",
+              "url": "https://www.aljazeera.com/news/liveblog/2026/12/22/iran-war-live-irgc-claims-kuwait-attack-3-iranians-killed-in-iraq-strike"
+            },
+            {
+              "source": "Al Jazeera",
+              "url": "https://www.aljazeera.com/news/2026/12/21/iraq-orders-probe-after-flagrant-violation-drone-strike-kills-four"
+            },
+            {
+              "source": "BBC",
+              "url": "https://www.bbc.co.uk/news/articles/cmn002vzxyg9o"
+            }
+          ],
+          "background": {
+            "text": "The war began on February 28th, when America and Israel attacked Iran. A preliminary deal in June to end it and reopen the Strait of Hormuz fell apart within weeks, after Iranian attacks on shipping resumed and America reinstated its blockade of Iranian ports. Iran has fired missiles and drones at Gulf states that host American forces. American escorts have kept oil moving through the strait at about 68% of pre-war levels, but Iran's own oil exports have stalled. Sanctions, the blockade and war damage have left Iran with severe gas shortages and inflation of around 100%.",
+            "links": [
+              {
+                "source": "BBC",
+                "url": "https://www.bbc.co.uk/news/articles/cmx2254qlqpvo"
+              },
+              {
+                "source": "BBC",
+                "url": "https://www.bbc.co.uk/news/articles/cmn002vzxyg9o"
+              },
+              {
+                "source": "BBC",
+                "url": "https://www.bbc.co.uk/news/articles/cw4gn9jeqjq7o"
+              }
+            ]
+          },
+          "nl": {
+            "headline": "Oorlog met Iran.",
+            "summary": "De Iraanse Revolutionaire Garde zei Patriot-raketten op een luchtmachtbasis in Koeweit als doelwit te hebben genomen. Bij een droneaanval op een voertuig in het zuiden van Irak kwamen vier mensen om, onder wie drie Iraniërs volgens een Iraanse diplomaat; niemand heeft de aanval opgeëist. In en rond de Straat van Hormuz werden vorige week minstens dertien schepen aangevallen, het hoogste aantal sinds het begin van de oorlog, en Iran houdt zijn derde landelijke sluiting in een maand om energie te besparen.",
+            "background": "De oorlog begon op 28 februari, toen Amerika en Israël Iran aanvielen. Een voorlopig akkoord in juni om de oorlog te beëindigen en de Straat van Hormuz te heropenen viel binnen enkele weken uiteen, nadat Iran de aanvallen op de scheepvaart had hervat en Amerika de blokkade van Iraanse havens opnieuw had ingesteld. Iran heeft raketten en drones afgevuurd op Golfstaten waar Amerikaanse troepen zijn gelegerd. Dankzij Amerikaanse escortes stroomt er nog olie door de zeestraat, op ongeveer 68% van het vooroorlogse niveau, maar de Iraanse olie-export zelf ligt stil. Sancties, de blokkade en oorlogsschade hebben Iran opgezadeld met ernstige gastekorten en een inflatie van rond de 100%."
+          }
+        },
+        {
+          "headline": "Gaza.",
+          "summary": "Israeli strikes killed at least seven Palestinians, first responders and health officials said, including a five-year-old sheltering in a closed UN office; Israel said it was targeting Hamas fighters. Israel's defence minister, Avigdor Lieberman, gave Donald Trump's Board of Peace three months to disarm Hamas, or Israel would do so itself. Jean-Noël Barrot of France became the first foreign minister to enter Gaza since the war began.",
+          "links": [
+            {
+              "source": "BBC",
+              "url": "https://www.bbc.co.uk/news/articles/cmlyy90dlxdvo"
+            },
+            {
+              "source": "The New York Times",
+              "url": "https://www.nytimes.com/2026/12/21/world/middleeast/israel-gaza-eisenkot-liberman-board-of-peace.html"
+            },
+            {
+              "source": "The Guardian",
+              "url": "https://www.theguardian.com/world/2026/dec/21/gaza-french-foreign-minister-baby-girl-hypothermia"
+            }
+          ],
+          "background": {
+            "text": "The war was triggered by the Hamas-led attack on Israel on October 7th 2023, in which about 1,200 people were killed and 251 taken hostage. A ceasefire was agreed 14 months ago, but Mr Trump's peace plan has largely stalled over the disarmament of Hamas. Hamas has agreed to give up its weapons in exchange for a phased Israeli withdrawal from the more than 60% of Gaza that Israel occupies; Israel insists that Hamas disarm first. Near-daily Israeli strikes have continued. An estimated 1.4m people in Gaza live in tents or makeshift shelters.",
+            "links": [
+              {
+                "source": "BBC",
+                "url": "https://www.bbc.co.uk/news/articles/cmlyy90dlxdvo"
+              }
+            ]
+          },
+          "nl": {
+            "headline": "Gaza.",
+            "summary": "Bij Israëlische aanvallen kwamen volgens hulpverleners en gezondheidsfunctionarissen minstens zeven Palestijnen om, onder wie een kind van vijf dat schuilde in een gesloten VN-kantoor; Israël zei dat Hamas-strijders het doelwit waren. De Israëlische minister van Defensie, Avigdor Lieberman, gaf de Vredesraad van Donald Trump drie maanden om Hamas te ontwapenen, anders doet Israël het zelf. De Fransman Jean-Noël Barrot was de eerste minister van Buitenlandse Zaken die Gaza binnenging sinds het begin van de oorlog.",
+            "background": "Aanleiding voor de oorlog was de door Hamas geleide aanval op Israël op 7 oktober 2023, waarbij ongeveer 1.200 mensen werden gedood en 251 gegijzeld. Veertien maanden geleden werd een staakt-het-vuren gesloten, maar het vredesplan van Trump is grotendeels vastgelopen op de ontwapening van Hamas. Hamas heeft ermee ingestemd de wapens in te leveren in ruil voor een gefaseerde Israëlische terugtrekking uit de ruim 60% van Gaza die Israël bezet houdt; Israël eist dat Hamas eerst ontwapent. Israël voert nog bijna dagelijks aanvallen uit. Naar schatting 1,4 miljoen mensen in Gaza leven in tenten of geïmproviseerde onderkomens."
+          }
+        },
+        {
+          "headline": "Israel.",
+          "summary": "Gadi Eisenkot, the new prime minister, meets Donald Trump in Florida on Tuesday for the first time. At home, Israel tightened security around Yair Golan, the police minister, over what his office called \"credible threats\" of assassination. Mr Golan called a week of violent right-wing protests \"Netanyahu's intifada\".",
+          "links": [
+            {
+              "source": "Al Jazeera",
+              "url": "https://www.aljazeera.com/news/2026/12/22/trump-to-meet-israels-eisenkot-in-florida-what-to-expect"
+            },
+            {
+              "source": "The Guardian",
+              "url": "https://www.theguardian.com/world/2026/dec/21/israel-increases-protection-security-minister-yair-golan-violent-rightwing-protests"
+            },
+            {
+              "source": "The New York Times",
+              "url": "https://www.nytimes.com/2026/12/21/world/middleeast/israel-protests-security-minister-netanyahu.html"
+            }
+          ],
+          "background": {
+            "text": "Mr Eisenkot, a former military chief, replaced Benjamin Netanyahu on December 10th. His coalition ranges from far-right settlers to Mr Golan's centre-left Democrats, and relied on a Palestinian-led party to win a confidence vote. Mr Netanyahu made groundless claims of electoral fraud and has urged supporters to fight \"in the Knesset, in the streets, and everywhere\". Ties with America are also strained: on November 3rd Mr Trump announced that annual financial aid to Israel would end by the close of 2026, and Democrats, many of whom campaigned on restricting support for Israel, take control of Congress in January.",
+            "links": [
+              {
+                "source": "Al Jazeera",
+                "url": "https://www.aljazeera.com/news/2026/12/22/trump-to-meet-israels-eisenkot-in-florida-what-to-expect"
+              },
+              {
+                "source": "The Guardian",
+                "url": "https://www.theguardian.com/world/2026/dec/21/israel-increases-protection-security-minister-yair-golan-violent-rightwing-protests"
+              }
+            ]
+          },
+          "nl": {
+            "headline": "Israël.",
+            "summary": "Gadi Eisenkot, de nieuwe premier, ontmoet dinsdag in Florida voor het eerst Donald Trump. In eigen land verscherpte Israël de beveiliging van Yair Golan, de minister van Politie, vanwege wat zijn bureau \"geloofwaardige dreigingen\" met een moordaanslag noemde. Golan noemde een week van gewelddadige rechtse protesten \"Netanyahu's intifada\".",
+            "background": "Eisenkot, een voormalig legerchef, volgde op 10 december Benjamin Netanyahu op. Zijn coalitie loopt van extreemrechtse kolonisten tot Golans centrumlinkse Democraten en had de steun van een door Palestijnen geleide partij nodig om een vertrouwensstemming te winnen. Netanyahu deed ongegronde beweringen over verkiezingsfraude en heeft aanhangers opgeroepen te strijden \"in de Knesset, op straat en overal\". Ook de band met Amerika staat onder druk: op 3 november maakte Trump bekend dat de jaarlijkse financiële hulp aan Israël eind 2026 stopt, en in januari krijgen de Democraten, van wie velen campagne voerden voor beperking van de steun aan Israël, het Congres in handen."
+          }
+        },
+        {
+          "headline": "Cuba.",
+          "summary": "America is sending hundreds of troops to Guantánamo Bay for exercises and has announced new sanctions, feeding fears of an attack on Cuba. Jack Reed, the incoming Democratic chairman of the Senate Armed Services Committee, told the BBC that military action would be \"an invitation to disaster\". Cuba's president, Miguel Díaz-Canel, said his country would become \"hell on earth for any invader\".",
+          "links": [
+            {
+              "source": "The Guardian",
+              "url": "https://www.theguardian.com/world/2026/dec/21/us-cuba-threats-attack-trump"
+            },
+            {
+              "source": "BBC",
+              "url": "https://www.bbc.co.uk/news/articles/ckddd7d41nljo"
+            }
+          ],
+          "background": {
+            "text": "In January American forces seized Venezuela's president, Nicolás Maduro, and Donald Trump has since repeatedly suggested military action to topple Cuba's communist government. America has restricted oil shipments to the island for months, worsening shortages. It has reportedly urged Cuban leaders to accept exile in Turkey or face an intervention; they declined. The build-up near Cuba remains far smaller than the one before the raid on Venezuela, and no order to attack appears to have been given.",
+            "links": [
+              {
+                "source": "The Guardian",
+                "url": "https://www.theguardian.com/world/2026/dec/21/us-cuba-threats-attack-trump"
+              },
+              {
+                "source": "BBC",
+                "url": "https://www.bbc.co.uk/news/articles/ckddd7d41nljo"
+              }
+            ]
+          },
+          "nl": {
+            "headline": "Cuba.",
+            "summary": "Amerika stuurt honderden militairen naar Guantánamo Bay voor oefeningen en heeft nieuwe sancties aangekondigd, wat de vrees voor een aanval op Cuba voedt. Jack Reed, de aankomende Democratische voorzitter van de defensiecommissie van de Senaat, zei tegen de BBC dat militair ingrijpen \"een uitnodiging tot een ramp\" zou zijn. De Cubaanse president, Miguel Díaz-Canel, zei dat zijn land \"de hel op aarde voor elke indringer\" zou worden.",
+            "background": "In januari namen Amerikaanse troepen de Venezolaanse president Nicolás Maduro gevangen, en sindsdien heeft Donald Trump herhaaldelijk gezinspeeld op militair ingrijpen om de communistische regering van Cuba ten val te brengen. Amerika beperkt al maanden de olieleveringen aan het eiland, waardoor de tekorten zijn verergerd. Het zou Cubaanse leiders hebben aangespoord ballingschap in Turkije te aanvaarden, op straffe van een interventie; zij weigerden. De troepenopbouw bij Cuba is nog altijd veel kleiner dan die vóór de operatie in Venezuela, en een aanvalsbevel lijkt niet te zijn gegeven."
+          }
+        },
+        {
+          "headline": "MERS.",
+          "summary": "China is on alert after three cases of Middle East Respiratory Syndrome, a coronavirus last seen there in 2015; one patient has died. Extensive contact tracing is under way and the authorities are searching for the source.",
+          "links": [
+            {
+              "source": "The New York Times",
+              "url": "https://www.nytimes.com/2026/12/21/world/asia/china-mers-disease-virus-cases.html"
+            },
+            {
+              "source": "de Volkskrant",
+              "url": "https://www.volkskrant.nl/wetenschap/china-koortsachtig-op-zoek-naar-bron-van-kamelenhoest-bij-mensen-drie-patienten-ontdekt-met-het-mersvirus~bb9c0f7d/"
+            }
+          ],
+          "background": {
+            "text": "MERS is a coronavirus that passes from animals to humans; the World Health Organisation says camels are a likely source. It causes fever, cough and breathing difficulties, and can lead to pneumonia. The first recorded death was in Saudi Arabia in 2012, and most cases have been reported there. Experts consider it not very contagious, as it seems to need close contact to spread, but by June 2015 about 36% of reported patients had died. China's first case, in May 2015, was a South Korean traveller during an outbreak in his country.",
+            "links": [
+              {
+                "source": "BBC",
+                "url": "https://www.bbc.co.uk/news/health-19699677"
+              },
+              {
+                "source": "BBC",
+                "url": "https://www.bbc.co.uk/news/world-asia-china-32926170"
+              }
+            ]
+          },
+          "nl": {
+            "headline": "MERS.",
+            "summary": "China is in staat van paraatheid na drie gevallen van het Middle East Respiratory Syndrome, een coronavirus dat er voor het laatst in 2015 werd gezien; één patiënt is overleden. Er loopt een uitgebreid contactonderzoek en de autoriteiten zoeken naar de bron.",
+            "background": "MERS is een coronavirus dat van dier op mens overgaat; volgens de Wereldgezondheidsorganisatie zijn kamelen een waarschijnlijke bron. Het veroorzaakt koorts, hoesten en ademhalingsproblemen en kan tot longontsteking leiden. Het eerste geregistreerde sterfgeval was in 2012 in Saoedi-Arabië, waar ook de meeste gevallen zijn gemeld. Deskundigen achten het virus niet erg besmettelijk, omdat voor verspreiding nauw contact nodig lijkt, maar in juni 2015 was ongeveer 36% van de gemelde patiënten overleden. Het eerste geval in China, in mei 2015, was een Zuid-Koreaanse reiziger tijdens een uitbraak in zijn land."
+          }
+        }
+      ]
+    },
+    {
+      "key": "europe",
+      "items": [
+        {
+          "headline": "Ukraine.",
+          "summary": "Ukraine's Third Army Corps said it had retaken 100 sq km in the Donetsk and Luhansk regions, bringing the gains of its \"Operation Vivaldi\" to 400 sq km; the claim could not be independently verified. Long-distance trains still cannot cross the Kerch bridge to Crimea. In Zaporizhzhia, 49 people have been killed since the start of December, city officials say.",
+          "links": [
+            {
+              "source": "The Guardian",
+              "url": "https://www.theguardian.com/world/2026/dec/22/ukraine-war-briefing-kyiv-says-100-sq-km-of-frontline-territory-reclaimed-across-eastern-donbas"
+            },
+            {
+              "source": "The Guardian",
+              "url": "https://www.theguardian.com/world/2026/dec/21/russia-suspends-rail-traffic-kerch-bridge-ukraine-strike"
+            },
+            {
+              "source": "BBC",
+              "url": "https://www.bbc.co.uk/news/articles/cqrkkm5v2038o"
+            }
+          ],
+          "background": {
+            "text": "The Donbas, Ukraine's eastern industrial heartland, is one of the main sticking points in peace talks. Moscow armed separatist proxies there in 2014 and seized much of the region after its full-scale invasion in 2022. It demands that Kyiv give up the rest; Ukraine refuses, arguing that Russia could use the territory to launch further attacks. Ukraine is also trying to cut off Crimea, which Russia annexed in 2014: last month it destroyed a road section of the Kerch bridge, a vital route for Russian troops, fuel and weapons.",
+            "links": [
+              {
+                "source": "The Guardian",
+                "url": "https://www.theguardian.com/world/2026/dec/22/ukraine-war-briefing-kyiv-says-100-sq-km-of-frontline-territory-reclaimed-across-eastern-donbas"
+              },
+              {
+                "source": "BBC",
+                "url": "https://www.bbc.co.uk/news/articles/cxnvvyqjeldzo"
+              }
+            ]
+          },
+          "nl": {
+            "headline": "Oekraïne.",
+            "summary": "Het Oekraïense Derde Legerkorps zei 100 vierkante kilometer te hebben heroverd in de regio's Donetsk en Loehansk, waarmee de winst van \"Operatie Vivaldi\" op 400 vierkante kilometer komt; de claim kon niet onafhankelijk worden geverifieerd. Langeafstandstreinen kunnen de Kertsjbrug naar de Krim nog steeds niet over. In Zaporizja zijn sinds begin december 49 mensen gedood, zeggen stadsfunctionarissen.",
+            "background": "De Donbas, het industriële hart in het oosten van Oekraïne, is een van de belangrijkste twistpunten in de vredesbesprekingen. Moskou bewapende er in 2014 separatisten en veroverde een groot deel van de regio na de grootschalige invasie van 2022. Het eist dat Kyiv de rest opgeeft; Oekraïne weigert dat, omdat Rusland het gebied voor nieuwe aanvallen zou kunnen gebruiken. Oekraïne probeert ook de Krim af te snijden, die Rusland in 2014 annexeerde: vorige maand verwoestte het een deel van het wegdek van de Kertsjbrug, een vitale route voor Russische troepen, brandstof en wapens."
+          }
+        },
+        {
+          "headline": "Romania.",
+          "summary": "Nato allies have sent drone-jamming and interception equipment to Romania over the past two weeks, a government source told Reuters, after a series of deadly drone strikes on merchant ships in the Black Sea. It should be operational by January.",
+          "links": [
+            {
+              "source": "The Guardian",
+              "url": "https://www.theguardian.com/world/2026/dec/22/ukraine-war-briefing-kyiv-says-100-sq-km-of-frontline-territory-reclaimed-across-eastern-donbas"
+            },
+            {
+              "source": "de Volkskrant",
+              "url": "https://www.volkskrant.nl/buitenland/liveblog-hybride-oorlog-rusland-eu-navo~b08413ca/"
+            }
+          ],
+          "background": {
+            "text": "Romania, a Nato member, shares a 614km border with Ukraine and has repeatedly reported Russian drones in its airspace. It began shooting them down over its territory earlier this year and has downed at least seven. Since October strikes on ships off Romania and Bulgaria have left dozens of sailors dead or missing. On Friday three ships were hit by drones that President Nicușor Dan said Russia had launched from Crimea.",
+            "links": [
+              {
+                "source": "The Guardian",
+                "url": "https://www.theguardian.com/world/2026/dec/22/ukraine-war-briefing-kyiv-says-100-sq-km-of-frontline-territory-reclaimed-across-eastern-donbas"
+              }
+            ]
+          },
+          "nl": {
+            "headline": "Roemenië.",
+            "summary": "NAVO-bondgenoten hebben de afgelopen twee weken apparatuur om drones te storen en te onderscheppen naar Roemenië gestuurd, zei een regeringsbron tegen Reuters, na een reeks dodelijke droneaanvallen op koopvaardijschepen in de Zwarte Zee. De apparatuur moet in januari operationeel zijn.",
+            "background": "NAVO-lid Roemenië deelt een grens van 614 kilometer met Oekraïne en heeft herhaaldelijk Russische drones in zijn luchtruim gemeld. Eerder dit jaar begon het die boven eigen grondgebied neer te schieten; het heeft er minstens zeven neergehaald. Sinds oktober zijn door aanvallen op schepen voor de kust van Roemenië en Bulgarije tientallen zeelieden omgekomen of vermist geraakt. Vrijdag werden drie schepen getroffen door drones die Rusland volgens president Nicușor Dan vanaf de Krim had gelanceerd."
+          }
+        },
+        {
+          "headline": "Electric cars.",
+          "summary": "The EU and Britain agreed to suspend tariffs on each other's electric vehicles until December 31st 2028. A 10% levy had been due to take effect on January 1st. Britain's motor-industry body said it could have cost the country's carmakers €1.8bn.",
+          "links": [
+            {
+              "source": "The Guardian",
+              "url": "https://www.theguardian.com/business/2026/dec/21/eu-uk-suspend-tariffs-ev-exports-car-industry-brexit"
+            }
+          ],
+          "background": {
+            "text": "The tariffs stem from the 2020 Brexit trade agreement. Under its \"rules of origin\", electric cars traded between the two must be at least 45% made in Britain or the EU to avoid a levy. The aim was to protect European industry from cheap imports and encourage local production. Battery-making in Europe has not grown enough for carmakers to do without Chinese suppliers, so the industry lobbied for a second delay, after an earlier three-year suspension. European carmakers also face growing competition from Chinese brands.",
+            "links": [
+              {
+                "source": "The Guardian",
+                "url": "https://www.theguardian.com/business/2026/dec/21/eu-uk-suspend-tariffs-ev-exports-car-industry-brexit"
+              },
+              {
+                "source": "BBC",
+                "url": "https://www.bbc.co.uk/news/business-67634706"
+              }
+            ]
+          },
+          "nl": {
+            "headline": "Elektrische auto's.",
+            "summary": "De EU en het Verenigd Koninkrijk zijn het eens geworden over opschorting van de heffingen op elkaars elektrische auto's tot en met 31 december 2028. Een heffing van 10% zou op 1 januari ingaan. Die had de Britse autofabrikanten volgens hun brancheorganisatie 1,8 miljard euro kunnen kosten.",
+            "background": "De heffingen komen voort uit het brexit-handelsakkoord van 2020. Volgens de \"oorsprongsregels\" daarvan moeten elektrische auto's die tussen beide worden verhandeld voor minstens 45% in het Verenigd Koninkrijk of de EU zijn gemaakt om een heffing te vermijden. Het doel was de Europese industrie te beschermen tegen goedkope import en lokale productie te stimuleren. De Europese batterijproductie is niet genoeg gegroeid om autofabrikanten zonder Chinese leveranciers te laten werken, dus lobbyde de sector voor een tweede uitstel, na een eerdere opschorting van drie jaar. Europese autofabrikanten krijgen ook steeds meer concurrentie van Chinese merken."
+          }
+        },
+        {
+          "headline": "Britain.",
+          "summary": "Philip Young, a former Conservative councillor, was jailed for life, with a minimum of 24 years, for drugging and raping his then wife, Joanne Young, and inviting other men to rape her over a 13-year period. Four of the men were also jailed. British police warned that drug-facilitated sexual offences are more widespread than previously thought.",
+          "links": [
+            {
+              "source": "The Guardian",
+              "url": "https://www.theguardian.com/society/2026/dec/21/philip-young-jailed-drug-rape-joanne-young"
+            },
+            {
+              "source": "NRC",
+              "url": "https://www.nrc.nl/nieuws/2026/12/21/levenslang-voor-britse-man-die-zijn-vrouw-jarenlang-drogeerde-en-liet-verkrachten-a4944368"
+            },
+            {
+              "source": "The New York Times",
+              "url": "https://www.nytimes.com/2026/12/21/world/europe/uk-drug-rape-sexual-assault-pelicot-joanne-young.html"
+            }
+          ],
+          "background": {
+            "text": "Mr Young, 50, pleaded guilty to 56 charges. He contacted men online and presented the invitation as a game; in reality his wife had been drugged and was unconscious. The abuse took place between 2010 and 2023. The four other men received sentences of between nine and 14 years. The case has been compared to that of Gisèle Pelicot in France, whose husband drugged her for almost ten years and let other men abuse her. Like Ms Pelicot, Joanne Young gave up her anonymity.",
+            "links": [
+              {
+                "source": "NRC",
+                "url": "https://www.nrc.nl/nieuws/2026/12/21/levenslang-voor-britse-man-die-zijn-vrouw-jarenlang-drogeerde-en-liet-verkrachten-a4944368"
+              },
+              {
+                "source": "The Guardian",
+                "url": "https://www.theguardian.com/society/2026/dec/21/philip-young-jailed-drug-rape-joanne-young"
+              }
+            ]
+          },
+          "nl": {
+            "headline": "Verenigd Koninkrijk.",
+            "summary": "Philip Young, een voormalig gemeenteraadslid voor de Conservatieven, kreeg levenslang, met een minimum van 24 jaar, omdat hij zijn toenmalige vrouw, Joanne Young, dertien jaar lang drogeerde en verkrachtte en andere mannen uitnodigde haar te verkrachten. Vier van die mannen kregen ook celstraf. De Britse politie waarschuwde dat seksuele misdrijven met verdovende middelen vaker voorkomen dan gedacht.",
+            "background": "Young, 50 jaar oud, bekende schuld aan 56 aanklachten. Hij legde online contact met mannen en stelde de uitnodiging voor als een spelletje; in werkelijkheid was zijn vrouw gedrogeerd en buiten bewustzijn. Het misbruik vond plaats tussen 2010 en 2023. De vier andere mannen kregen straffen van negen tot veertien jaar. De zaak wordt vergeleken met die van Gisèle Pelicot in Frankrijk, die bijna tien jaar door haar man werd gedrogeerd en door andere mannen werd misbruikt. Net als Pelicot gaf Joanne Young haar anonimiteit op."
+          }
+        },
+        {
+          "headline": "Euro.",
+          "summary": "The euro is heading for its biggest yearly drop in more than a decade. A sell-off in French bonds and high energy prices have helped reverse most of last year's gains, the Financial Times reports.",
+          "links": [
+            {
+              "source": "Financial Times",
+              "url": "https://www.ft.com/content/48c52399-8d00-40d8-a6a9-28c56d3ad602"
+            }
+          ],
+          "nl": {
+            "headline": "Euro.",
+            "summary": "De euro stevent af op zijn grootste jaarlijkse daling in meer dan tien jaar. Een uitverkoop van Franse staatsobligaties en hoge energieprijzen hebben ertoe bijgedragen dat de winst van vorig jaar grotendeels is verdampt, meldt de Financial Times."
+          }
+        }
+      ]
+    },
+    {
+      "key": "netherlands",
+      "items": [
+        {
+          "headline": "Boskalis.",
+          "summary": "Boskalis, a dredging giant based in Papendrecht, plans to move its head office to Luxembourg, at least on paper. Its supervisory board blames the Dutch legal climate, including a law on mass damage claims and planned rules on responsible business. The firm says the move will not affect staff; business leaders and some politicians called it proof of a worsening business climate.",
+          "links": [
+            {
+              "source": "NRC",
+              "url": "https://www.nrc.nl/nieuws/2026/12/21/boskalis-vertrekt-uit-nederland-hoe-steekhoudend-zijn-de-argumenten-van-de-baggeraar-a4944358"
+            },
+            {
+              "source": "de Volkskrant",
+              "url": "https://www.volkskrant.nl/economie/boskalis-vlucht-voor-wet-die-nog-geen-bedrijf-tot-een-schadevergoeding-heeft-gedwongen~baa12e43/"
+            }
+          ],
+          "background": {
+            "text": "Boskalis had revenue of €4.5bn in 2025 and employs more than 11,000 people. Its supervisory chairman, Peter Berdowski, objects to the Wamca, a law introduced almost seven years ago that lets interest groups claim damages on behalf of many victims at once. An evaluation in 2025 found no evidence of the American-style litigation that businesses had feared. He also says that a Dutch bill turning EU rules on responsible business into national law goes further than those rules; the trade minister, Sjoerd Sjoerdsma, called that \"nonsense\". Because no activities will move, Boskalis will still face Dutch wage and energy costs, a congested power grid and nitrogen limits.",
+            "links": [
+              {
+                "source": "NRC",
+                "url": "https://www.nrc.nl/nieuws/2026/12/21/boskalis-vertrekt-uit-nederland-hoe-steekhoudend-zijn-de-argumenten-van-de-baggeraar-a4944358"
+              }
+            ]
+          },
+          "nl": {
+            "headline": "Boskalis.",
+            "summary": "Boskalis, de baggerreus uit Papendrecht, wil zijn hoofdkantoor naar Luxemburg verplaatsen, althans op papier. De raad van commissarissen wijst naar het Nederlandse juridische klimaat, waaronder een wet over massaschadeclaims en geplande regels voor verantwoord ondernemen. Volgens het bedrijf heeft de verhuizing geen gevolgen voor het personeel; ondernemers en sommige politici zagen er een bewijs in dat het vestigingsklimaat verslechtert.",
+            "background": "Boskalis had in 2025 een omzet van 4,5 miljard euro en heeft ruim 11.000 medewerkers. President-commissaris Peter Berdowski heeft bezwaar tegen de Wamca, een bijna zeven jaar geleden ingevoerde wet waarmee belangenorganisaties namens veel gedupeerden tegelijk schadevergoeding kunnen eisen. Een evaluatie in 2025 vond geen bewijs voor de Amerikaanse claimcultuur waarvoor bedrijven hadden gevreesd. Ook zegt hij dat een Nederlands wetsvoorstel dat EU-regels voor verantwoord ondernemen omzet in nationale wetgeving verder gaat dan die regels; minister Sjoerd Sjoerdsma van Buitenlandse Handel noemde dat \"onzin\". Omdat er geen activiteiten verhuizen, houdt Boskalis te maken met Nederlandse loon- en energiekosten, netcongestie en stikstofbeperkingen."
+          }
+        },
+        {
+          "headline": "ShinyHunters.",
+          "summary": "A 24-year-old Dutchman suspected of leading the ShinyHunters hacking group appeared in court in Rotterdam for the first time. Prosecutors say he ran the group's servers for money and ordered two contract killings, of a French member of the group and an American security researcher. He denied leading the group and said he had been investigating it.",
+          "links": [
+            {
+              "source": "NRC",
+              "url": "https://www.nrc.nl/nieuws/2026/12/21/vermeende-shinyhunter-pepijn-van-der-s-deed-naar-eigen-zeggen-onderzoek-naar-de-hackgroep-a4944373"
+            },
+            {
+              "source": "de Volkskrant",
+              "url": "https://www.volkskrant.nl/binnenland/om-prominent-nederlands-lid-van-hackersgroep-shinyhunters-chatte-over-moord-op-google-onderzoeker~ba96f9f0/"
+            }
+          ],
+          "background": {
+            "text": "ShinyHunters is an international collective that steals data and extorts companies. In the Netherlands it was behind the hack of the telecoms provider Odido, which exposed data on millions of customers; in September it claimed to have stolen information on all FBI staff. The suspect was arrested on September 15th, and police found €2m in cryptocurrency on his computer. Prosecutors concede that the evidence that he led the group is not very extensive. He was convicted in 2023 of hacking and extorting companies.",
+            "links": [
+              {
+                "source": "NRC",
+                "url": "https://www.nrc.nl/nieuws/2026/12/21/vermeende-shinyhunter-pepijn-van-der-s-deed-naar-eigen-zeggen-onderzoek-naar-de-hackgroep-a4944373"
+              },
+              {
+                "source": "BBC",
+                "url": "https://www.bbc.co.uk/news/articles/cw5ym18znr0ro"
+              }
+            ]
+          },
+          "nl": {
+            "headline": "ShinyHunters.",
+            "summary": "Een 24-jarige Nederlander die ervan wordt verdacht leiding te hebben gegeven aan hackersgroep ShinyHunters, verscheen in Rotterdam voor het eerst voor de rechter. Volgens het OM beheerde hij tegen betaling de servers van de groep en bestelde hij twee huurmoorden, op een Frans lid van de groep en op een Amerikaanse beveiligingsonderzoeker. Hij ontkende de groep te hebben geleid en zei er onderzoek naar te hebben gedaan.",
+            "background": "ShinyHunters is een internationaal collectief dat gegevens steelt en bedrijven afperst. In Nederland zat het achter de hack bij telecomprovider Odido, waarbij gegevens van miljoenen klanten uitlekten; in september beweerde het informatie over al het FBI-personeel te hebben gestolen. De verdachte werd op 15 september aangehouden, en op zijn computer vond de politie 2 miljoen euro aan cryptovaluta. Het OM geeft toe dat het bewijs dat hij de groep leidde niet erg omvangrijk is. Hij werd in 2023 veroordeeld voor het hacken en afpersen van bedrijven."
+          }
+        }
+      ]
+    },
+    {
+      "key": "globalsouth",
+      "items": [
+        {
+          "headline": "Ecuador.",
+          "summary": "The death toll from Friday's flash flood in San Vicente, a fishing town on the Pacific coast, rose to 19, including five children. More than 250 families were evacuated. It was the second flood to hit the town in 15 days.",
+          "links": [
+            {
+              "source": "BBC",
+              "url": "https://www.bbc.co.uk/news/articles/c8y5542lpp35o"
+            }
+          ],
+          "background": {
+            "text": "The rains are linked to this year's El Niño, the strongest since records began. Ecuador declared a nationwide state of emergency earlier this month. The national risk agency has recorded 85 deaths associated with El Niño since August 29th. President Daniel Noboa has warned that the worst is yet to come, as the effects are expected to be hardest in January and February.",
+            "links": [
+              {
+                "source": "BBC",
+                "url": "https://www.bbc.co.uk/news/articles/c8y5542lpp35o"
+              }
+            ]
+          },
+          "nl": {
+            "headline": "Ecuador.",
+            "summary": "Het dodental van de stortvloed van vrijdag in San Vicente, een vissersplaats aan de Stille Oceaan, is gestegen tot negentien, onder wie vijf kinderen. Meer dan 250 gezinnen werden geëvacueerd. Het was de tweede overstroming in de plaats in vijftien dagen.",
+            "background": "De regens hangen samen met de El Niño van dit jaar, de sterkste sinds het begin van de metingen. Ecuador riep eerder deze maand de landelijke noodtoestand uit. De nationale risicodienst heeft sinds 29 augustus 85 sterfgevallen geregistreerd die met El Niño samenhangen. President Daniel Noboa heeft gewaarschuwd dat het ergste nog moet komen, omdat de gevolgen naar verwachting in januari en februari het zwaarst zijn."
+          }
+        },
+        {
+          "headline": "Lebanon.",
+          "summary": "The judge investigating the explosion that devastated Beirut's port in 2020 unveiled his long-awaited indictment and issued new arrest warrants for former senior officials. At least four people have been detained, including a former army chief, Jean Kahwaji.",
+          "links": [
+            {
+              "source": "BBC",
+              "url": "https://www.bbc.co.uk/news/articles/cvlyy8xxzl5po"
+            }
+          ],
+          "background": {
+            "text": "The blast killed 220 people and injured more than 6,500. The authorities say it was caused by a fire in a warehouse where hundreds of tons of ammonium nitrate had been stored for years without proper supervision, despite warnings. Until now nobody had been charged. The judge, Tarek Bitar, had to suspend his inquiry in January 2023 in the face of legal challenges, and could resume only after a new government took office last year. Hezbollah, which had hampered the investigation, had by then been weakened by war with Israel.",
+            "links": [
+              {
+                "source": "BBC",
+                "url": "https://www.bbc.co.uk/news/articles/cvlyy8xxzl5po"
+              }
+            ]
+          },
+          "nl": {
+            "headline": "Libanon.",
+            "summary": "De rechter die de explosie onderzoekt die in 2020 de haven van Beiroet verwoestte, presenteerde zijn langverwachte aanklacht en vaardigde nieuwe arrestatiebevelen uit tegen voormalige topfunctionarissen. Zeker vier mensen zijn vastgezet, onder wie voormalig legerchef Jean Kahwaji.",
+            "background": "Bij de explosie kwamen 220 mensen om en raakten er meer dan 6.500 gewond. Volgens de autoriteiten was de oorzaak een brand in een loods waar honderden tonnen ammoniumnitraat jarenlang zonder goed toezicht lagen opgeslagen, ondanks waarschuwingen. Tot nu toe was niemand aangeklaagd. Rechter Tarek Bitar moest zijn onderzoek in januari 2023 opschorten door juridische bezwaren en kon het pas hervatten nadat vorig jaar een nieuwe regering was aangetreden. Hezbollah, dat het onderzoek had tegengewerkt, was toen verzwakt door de oorlog met Israël."
+          }
+        },
+        {
+          "headline": "Kenya and Ethiopia.",
+          "summary": "Kenya has told thousands of Ethiopian refugees sheltering in schools in the north to go home, so that the buildings can be repaired before classes resume in January. Those unwilling to return can move to established camps elsewhere in Kenya. Many fear that the fighting they fled will flare up again.",
+          "links": [
+            {
+              "source": "The Guardian",
+              "url": "https://www.theguardian.com/world/2026/dec/22/ethiopian-refugees-told-to-leave-school-shelters-in-kenya-after-fleeing-fighting"
+            }
+          ],
+          "background": {
+            "text": "More than 60,000 Ethiopians crossed into Kenya after fighting broke out in October between the Borana and Garre communities of southern Ethiopia. The two have long disputed boundaries, grazing land and water in the Oromia and Somali regions. The clashes began on October 18th, after the Somali region opened an office in a contested part of the border town of Moyale. A ceasefire reported on November 17th failed to hold; another was announced on November 23rd.",
+            "links": [
+              {
+                "source": "The Guardian",
+                "url": "https://www.theguardian.com/world/2026/dec/22/ethiopian-refugees-told-to-leave-school-shelters-in-kenya-after-fleeing-fighting"
+              }
+            ]
+          },
+          "nl": {
+            "headline": "Kenia en Ethiopië.",
+            "summary": "Kenia heeft duizenden Ethiopische vluchtelingen die in scholen in het noorden verblijven gezegd naar huis te gaan, zodat de gebouwen kunnen worden opgeknapt voordat in januari de lessen weer beginnen. Wie niet terug wil, kan naar bestaande kampen elders in Kenia. Velen vrezen dat de gevechten waarvoor zij vluchtten weer oplaaien.",
+            "background": "Meer dan 60.000 Ethiopiërs staken de grens met Kenia over nadat in oktober gevechten waren uitgebroken tussen de Borana- en Garre-gemeenschappen in het zuiden van Ethiopië. Die twisten al lang over grenzen, weidegrond en water in de regio's Oromia en Somali. De gevechten begonnen op 18 oktober, nadat de regio Somali een kantoor had geopend in een betwist deel van de grensplaats Moyale. Een staakt-het-vuren dat op 17 november werd gemeld hield geen stand; op 23 november werd een nieuw aangekondigd."
+          }
+        },
+        {
+          "headline": "Nigeria.",
+          "summary": "Hundreds of court cases have thrown next month's election into disarray, the Financial Times reports. Critics accuse President Bola Tinubu and his party, the APC, of using the judiciary to try to neuter rivals.",
+          "links": [
+            {
+              "source": "Financial Times",
+              "url": "https://www.ft.com/content/d24976d7-72d3-4777-b229-c8b8c14df0c5"
+            }
+          ],
+          "background": {
+            "text": "Nigeria holds its presidential election on January 16th. Mr Tinubu faces the same two main challengers as in 2023: Atiku Abubakar, of the African Democratic Congress, and Peter Obi, of the Nigeria Democratic Congress. Last time the two together won about 13m votes, against 8.7m for Mr Tinubu, but the divided opposition lost. Early this month its parties were still struggling to agree on a single candidate.",
+            "links": [
+              {
+                "source": "BBC",
+                "url": "https://www.bbc.co.uk/news/articles/cr4gn871pj57o"
+              }
+            ]
+          },
+          "nl": {
+            "headline": "Nigeria.",
+            "summary": "Honderden rechtszaken hebben de verkiezingen van volgende maand in wanorde gestort, meldt de Financial Times. Critici beschuldigen president Bola Tinubu en zijn partij, het APC, ervan de rechterlijke macht te gebruiken om rivalen uit te schakelen.",
+            "background": "Nigeria houdt op 16 januari presidentsverkiezingen. Tinubu neemt het op tegen dezelfde twee belangrijkste uitdagers als in 2023: Atiku Abubakar, van het African Democratic Congress, en Peter Obi, van het Nigeria Democratic Congress. De vorige keer haalden die twee samen ongeveer 13 miljoen stemmen, tegen 8,7 miljoen voor Tinubu, maar de verdeelde oppositie verloor. Begin deze maand lukte het de oppositiepartijen nog niet het eens te worden over één kandidaat."
+          }
+        },
+        {
+          "headline": "Afghanistan.",
+          "summary": "More than 736,000 Afghans returned from Pakistan this year up to the end of November, over 75,000 of them deported, according to UN agencies. Many barely know the country; the Taliban can so far offer them little more than land and a tent, NRC reports from the border.",
+          "links": [
+            {
+              "source": "NRC",
+              "url": "https://www.nrc.nl/nieuws/2026/12/21/honderdduizenden-afghanen-keren-terug-uit-pakistan-naar-een-vaderland-dat-ze-nauwelijks-kennen-a4944244"
+            }
+          ],
+          "background": {
+            "text": "Pakistan was a refuge for millions of Afghans during their country's many wars. Relations have soured since the Taliban took power in 2021: Pakistan accuses them of sheltering the Pakistani Taliban, who carry out attacks in Pakistan, which Kabul denies. Pakistan began mass expulsions in 2023, at first of Afghans without valid papers, and extended them to registered Afghans in 2025. In Afghanistan girls may not continue school beyond the sixth grade.",
+            "links": [
+              {
+                "source": "NRC",
+                "url": "https://www.nrc.nl/nieuws/2026/12/21/honderdduizenden-afghanen-keren-terug-uit-pakistan-naar-een-vaderland-dat-ze-nauwelijks-kennen-a4944244"
+              }
+            ]
+          },
+          "nl": {
+            "headline": "Afghanistan.",
+            "summary": "Dit jaar keerden tot eind november ruim 736.000 Afghanen terug uit Pakistan, van wie er ruim 75.000 werden uitgezet, volgens VN-organisaties. Velen kennen het land nauwelijks; de Taliban kunnen hun voorlopig weinig meer bieden dan grond en een tent, meldt NRC vanaf de grens.",
+            "background": "Pakistan was tijdens de vele oorlogen in Afghanistan een toevluchtsoord voor miljoenen Afghanen. Sinds de Taliban in 2021 de macht overnamen, is de verhouding verslechterd: Pakistan beschuldigt hen ervan onderdak te bieden aan de Pakistaanse Taliban, die aanslagen plegen in Pakistan, wat Kabul ontkent. Pakistan begon in 2023 met grootschalige uitzettingen, eerst van Afghanen zonder geldige papieren, en breidde die in 2025 uit naar geregistreerde Afghanen. In Afghanistan mogen meisjes na de zesde klas niet verder leren."
+          }
+        }
+      ]
+    }
+  ]
+}
