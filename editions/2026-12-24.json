@@ -1,0 +1,560 @@
+{
+  "date": "2026-12-24",
+  "coversFrom": "2026-12-23T08:00:00+01:00",
+  "coversTo": "2026-12-24T08:00:00+01:00",
+  "generatedAt": "2026-12-24T07:43:33+01:00",
+  "lede": "A Christmas ceasefire between Russia and Ukraine took hold after a day of Russian strikes that killed at least 16 people. America and China extended their trade truce by six months, even as a fight over chip exports looms.",
+  "nl": {
+    "lede": "Een kerstbestand tussen Rusland en Oekraïne ging in na een dag van Russische aanvallen waarbij minstens zestien mensen omkwamen. Amerika en China verlengden hun handelsbestand met zes maanden, terwijl een conflict over chipexport dreigt."
+  },
+  "sections": [
+    {
+      "key": "world",
+      "items": [
+        {
+          "headline": "America and China.",
+          "summary": "The two countries extended their trade truce by six months, to July 10th 2027; it had been due to expire on January 10th. China's commerce ministry confirmed the deal. Donald Trump has still not said whether he will sign a law tightening curbs on chip exports to China, which is reportedly considering a ban on rare-earth exports in response.",
+          "links": [
+            {
+              "source": "BBC",
+              "url": "https://www.bbc.co.uk/news/articles/cwr55m6j35r9o"
+            },
+            {
+              "source": "Financial Times",
+              "url": "https://www.ft.com/content/07d20f82-4e8e-45da-98a8-cd3a722f23c5"
+            },
+            {
+              "source": "The Guardian",
+              "url": "https://www.theguardian.com/world/2026/dec/23/china-rare-earth-exports-us-curbs-ai-chips"
+            }
+          ],
+          "background": {
+            "text": "In early 2025 Mr Trump launched a tariff war in which duties on Chinese imports climbed as high as 145%. He and Xi Jinping agreed a truce in South Korea in October 2025: tariffs came down and China suspended export restrictions on rare earths, metals that are essential to carmaking, electronics and defence. China refines about 90% of the world's supply. This week America's Congress passed legislation to restrict sales of advanced AI chips and press allies, including the Netherlands and Japan, to limit sales of chipmaking equipment to China. China has promised \"resolute measures\" to protect its interests.",
+            "links": [
+              {
+                "source": "BBC",
+                "url": "https://www.bbc.co.uk/news/articles/cwr55m6j35r9o"
+              },
+              {
+                "source": "The Guardian",
+                "url": "https://www.theguardian.com/us-news/2026/dec/23/us-china-extend-trade-truce"
+              },
+              {
+                "source": "The Guardian",
+                "url": "https://www.theguardian.com/world/2026/dec/23/china-rare-earth-exports-us-curbs-ai-chips"
+              }
+            ]
+          },
+          "nl": {
+            "headline": "Amerika en China.",
+            "summary": "De twee landen verlengden hun handelsbestand met zes maanden, tot 10 juli 2027; het zou op 10 januari aflopen. Het Chinese ministerie van Handel bevestigde het akkoord. Donald Trump heeft nog altijd niet gezegd of hij een wet ondertekent die de export van chips naar China verder beperkt; China overweegt naar verluidt als reactie een exportverbod op zeldzame aardmetalen.",
+            "background": "Begin 2025 ontketende Trump een tarievenoorlog waarin de heffingen op Chinese goederen opliepen tot 145%. In oktober 2025 sloten hij en Xi Jinping in Zuid-Korea een bestand: de tarieven gingen omlaag en China schortte exportbeperkingen op voor zeldzame aardmetalen, die onmisbaar zijn voor de auto-industrie, elektronica en defensie. China raffineert ongeveer 90% van het wereldaanbod. Deze week nam het Amerikaanse Congres wetgeving aan die de verkoop van geavanceerde AI-chips beperkt en bondgenoten, waaronder Nederland en Japan, onder druk zet om minder chipmachines aan China te verkopen. China heeft \"vastberaden maatregelen\" beloofd om zijn belangen te beschermen."
+          }
+        },
+        {
+          "headline": "Yemen and Saudi Arabia.",
+          "summary": "Saudi Arabia said it had shot down a ballistic missile and several drones fired by the Houthis, who claimed attacks on three energy sites in Riyadh and the port of Yanbu. The Houthis said 156 Saudi air strikes had hit territory they hold, killing or wounding dozens of people. Fighting raged around the city of Taiz, where, the UN says, 1m people are trapped.",
+          "links": [
+            {
+              "source": "Al Jazeera",
+              "url": "https://www.aljazeera.com/news/2026/12/24/saudi-forces-down-missile-drones-as-houthis-claim-hits-on-energy-sites"
+            }
+          ],
+          "background": {
+            "text": "Yemen's conflict began in 2014 and pits the Iran-backed Houthis, who control much of the north-west, against the internationally recognised government, which Saudi Arabia supports. A years-long truce broke down this year and the civil war reignited in July. The Houthis have since fired on Saudi cities, airports and oil facilities, and seized territory overlooking the Bab al-Mandab strait, a vital trade route. At least 13,000 people have been killed in Yemen this year, up from 3,000 last year, according to ACLED, a monitoring group. The UN refugee agency says more than 400,000 people have been uprooted within the country since the start of August.",
+            "links": [
+              {
+                "source": "Al Jazeera",
+                "url": "https://www.aljazeera.com/news/2026/12/24/saudi-forces-down-missile-drones-as-houthis-claim-hits-on-energy-sites"
+              },
+              {
+                "source": "BBC",
+                "url": "https://www.bbc.co.uk/news/articles/cr782q4gv2glo"
+              }
+            ]
+          },
+          "nl": {
+            "headline": "Jemen en Saoedi-Arabië.",
+            "summary": "Saoedi-Arabië zei een ballistische raket en verschillende drones te hebben neergehaald van de Houthi's, die aanvallen opeisten op drie energielocaties in Riyad en de havenstad Yanbu. Volgens de Houthi's troffen 156 Saoedische luchtaanvallen gebied dat zij beheersen, waarbij tientallen mensen omkwamen of gewond raakten. Er werd hevig gevochten rond de stad Taiz, waar volgens de VN een miljoen mensen vastzitten.",
+            "background": "Het conflict in Jemen begon in 2014 en gaat tussen de door Iran gesteunde Houthi's, die een groot deel van het noordwesten beheersen, en de internationaal erkende regering, die door Saoedi-Arabië wordt gesteund. Een jarenlang bestand hield dit jaar geen stand en in juli laaide de burgeroorlog weer op. Sindsdien beschoten de Houthi's Saoedische steden, vliegvelden en olie-installaties, en veroverden ze gebied dat uitkijkt over de zeestraat Bab al-Mandab, een vitale handelsroute. Volgens ACLED, een organisatie die conflicten volgt, zijn dit jaar in Jemen minstens 13.000 mensen gedood, tegen 3.000 vorig jaar. De VN-vluchtelingenorganisatie zegt dat sinds begin augustus ruim 400.000 mensen binnen het land zijn verdreven."
+          }
+        },
+        {
+          "headline": "Lebanon.",
+          "summary": "Supporters of Hezbollah blocked roads in Beirut with rubble and burning tyres, bringing traffic to a standstill and disrupting access to the airport. Nawaf Salam, the prime minister, ordered \"more firmness in dealing with rioters\". The protests, now in their third week, are aimed at the government's push to disarm the militia.",
+          "links": [
+            {
+              "source": "BBC",
+              "url": "https://www.bbc.co.uk/news/articles/cme33zrnk2ero"
+            },
+            {
+              "source": "The New York Times",
+              "url": "https://www.nytimes.com/2026/12/23/world/middleeast/lebanon-beirut-protests-hezbollah.html"
+            }
+          ],
+          "background": {
+            "text": "Hezbollah, a Shia militia and political party backed by Iran, was created in the 1980s during Israel's occupation of Lebanon. In March the government banned its military activities after it fired rockets into Israel at the start of the American-Israeli war against Iran, drawing Lebanon into another conflict. The protests began after the cabinet referred the seizure of explosives destined for Hezbollah to a top court; the group says they were meant for use against Israel, which occupies parts of southern Lebanon. It is the worst confrontation between Hezbollah and the state in almost two decades. In a Gallup poll last December nearly four in five Lebanese favoured only the national army having weapons, but more than two-thirds of Shias disagreed.",
+            "links": [
+              {
+                "source": "BBC",
+                "url": "https://www.bbc.co.uk/news/articles/cme33zrnk2ero"
+              },
+              {
+                "source": "BBC",
+                "url": "https://www.bbc.co.uk/news/articles/c3rrgyz9gj4qo"
+              }
+            ]
+          },
+          "nl": {
+            "headline": "Libanon.",
+            "summary": "Aanhangers van Hezbollah blokkeerden wegen in Beiroet met puin en brandende banden, waardoor het verkeer stilviel en het vliegveld slecht bereikbaar was. Premier Nawaf Salam gaf opdracht tot \"meer hardheid in de omgang met relschoppers\". De protesten, die al in hun derde week zijn, zijn gericht tegen het streven van de regering om de militie te ontwapenen.",
+            "background": "Hezbollah, een door Iran gesteunde sjiitische militie en politieke partij, ontstond in de jaren tachtig tijdens de Israëlische bezetting van Libanon. In maart verbood de regering de militaire activiteiten van de groep, nadat die bij het begin van de Amerikaans-Israëlische oorlog tegen Iran raketten op Israël had afgevuurd en Libanon zo in een nieuw conflict had meegesleept. De protesten begonnen nadat het kabinet een zaak over in beslag genomen explosieven voor Hezbollah naar een hoge rechtbank had verwezen; volgens de groep waren die bedoeld voor gebruik tegen Israël, dat delen van Zuid-Libanon bezet. Het is de ergste confrontatie tussen Hezbollah en de staat in bijna twee decennia. In een peiling van Gallup van afgelopen december vond bijna vier op de vijf Libanezen dat alleen het nationale leger wapens mag hebben, maar ruim twee derde van de sjiieten was het daar niet mee eens."
+          }
+        },
+        {
+          "headline": "Gaza.",
+          "summary": "An international stabilisation force should be on the ground in Gaza between mid-January and February, said Josh Gruenbaum, an adviser to the American-backed Board of Peace. Morocco, Kosovo and Albania have agreed to take part, he said, but reconstruction depends on Hamas disarming. The Financial Times reports that slow medical evacuations are leaving many Palestinians at risk of dying.",
+          "links": [
+            {
+              "source": "Al Jazeera",
+              "url": "https://www.aljazeera.com/news/2026/12/23/international-force-to-deploy-to-gaza-by-february-board-of-peace-official"
+            },
+            {
+              "source": "Financial Times",
+              "url": "https://www.ft.com/content/1b9fa522-e82d-42f0-9f30-b1a7dd3dd05c"
+            }
+          ],
+          "background": {
+            "text": "Israel and Hamas agreed a ceasefire in October 2025 based on a 20-point plan, now in the hands of the Board of Peace. Hamas's disarmament is in dispute: the government of Israel's new prime minister, Gadi Eisenkot, has set a 90-day deadline. Hamas accuses the board of adopting Israel's position and ignoring killings in Gaza; some experts say disarmament and Israel's withdrawal were meant to happen in tandem. At least 1,700 Palestinians have been killed since the ceasefire began. Countries in the region have pledged more than $10bn for reconstruction.",
+            "links": [
+              {
+                "source": "Al Jazeera",
+                "url": "https://www.aljazeera.com/news/2026/12/23/international-force-to-deploy-to-gaza-by-february-board-of-peace-official"
+              }
+            ]
+          },
+          "nl": {
+            "headline": "Gaza.",
+            "summary": "Tussen half januari en februari moet er een internationale stabilisatiemacht in Gaza aanwezig zijn, zei Josh Gruenbaum, adviseur van de door Amerika gesteunde Board of Peace (Vredesraad). Volgens hem hebben Marokko, Kosovo en Albanië toegezegd mee te doen, maar hangt de wederopbouw af van de ontwapening van Hamas. De Financial Times meldt dat veel Palestijnen dreigen te sterven doordat medische evacuaties traag verlopen.",
+            "background": "Israël en Hamas werden het in oktober 2025 eens over een staakt-het-vuren op basis van een twintigpuntenplan, dat nu in handen is van de Vredesraad. De ontwapening van Hamas is omstreden: de regering van de nieuwe Israëlische premier, Gadi Eisenkot, heeft een termijn van negentig dagen gesteld. Hamas verwijt de raad het Israëlische standpunt over te nemen en het doden van mensen in Gaza te negeren; volgens sommige deskundigen hadden de ontwapening en de Israëlische terugtrekking gelijk op moeten gaan. Sinds het begin van het staakt-het-vuren zijn minstens 1.700 Palestijnen gedood. Landen in de regio hebben meer dan 10 miljard dollar toegezegd voor de wederopbouw."
+          }
+        },
+        {
+          "headline": "Cuba.",
+          "summary": "American warships are holding exercises in the Caribbean, and hundreds of marines and commandos have reportedly been sent to the Guantánamo Bay base and its surroundings, feeding speculation about an attack on Cuba. Mr Trump told Politico there was no \"immediate situation\" requiring military action, but said America would \"probably do something\" if Cuba had weapons.",
+          "links": [
+            {
+              "source": "NRC",
+              "url": "https://www.nrc.nl/nieuws/2026/12/23/verenigde-staten-voeren-militaire-druk-op-cuba-op-geruchten-over-aanval-a4944542"
+            },
+            {
+              "source": "BBC",
+              "url": "https://www.bbc.co.uk/news/articles/c6vggln8l99do"
+            }
+          ],
+          "background": {
+            "text": "In January Mr Trump declared Cuba's communist government a threat to national security, accusing it of supporting hostile governments including Russia and Iran. America has since enforced an oil blockade and added sanctions, deepening the island's economic crisis. The threats have drawn more attention since American forces seized Venezuela's president, Nicolás Maduro, in Caracas in January. In May American prosecutors charged Raúl Castro, Cuba's former president, with murder over an attack on two humanitarian planes in 1996. Cuba says it takes the threat of intervention seriously and is preparing to defend itself.",
+            "links": [
+              {
+                "source": "BBC",
+                "url": "https://www.bbc.co.uk/news/articles/c6vggln8l99do"
+              },
+              {
+                "source": "NRC",
+                "url": "https://www.nrc.nl/nieuws/2026/12/23/verenigde-staten-voeren-militaire-druk-op-cuba-op-geruchten-over-aanval-a4944542"
+              }
+            ]
+          },
+          "nl": {
+            "headline": "Cuba.",
+            "summary": "Amerikaanse oorlogsschepen houden oefeningen in het Caribisch gebied en naar verluidt zijn honderden mariniers en commando's naar de basis Guantánamo Bay en omgeving gestuurd, wat speculaties over een aanval op Cuba voedt. Trump zei tegen Politico dat er geen \"directe situatie\" is die om militair ingrijpen vraagt, maar dat Amerika \"waarschijnlijk iets zou doen\" als Cuba wapens heeft.",
+            "background": "In januari noemde Trump de communistische regering van Cuba een bedreiging voor de nationale veiligheid; hij beschuldigde haar van steun aan vijandige regeringen, waaronder Rusland en Iran. Sindsdien handhaaft Amerika een olieblokkade en legde het extra sancties op, waardoor de economische crisis op het eiland verergerde. De dreigementen krijgen meer aandacht sinds Amerikaanse troepen in januari in Caracas de Venezolaanse president Nicolás Maduro gevangennamen. In mei klaagden Amerikaanse aanklagers oud-president Raúl Castro aan voor moord vanwege een aanval op twee humanitaire vliegtuigen in 1996. Cuba zegt de dreiging van een interventie serieus te nemen en bereidt zich voor op verdediging."
+          }
+        },
+        {
+          "headline": "Somali refugees.",
+          "summary": "A federal judge in Boston temporarily blocked the Trump administration from making more than 4,400 Somalis who were admitted as refugees subject to deportation. The order holds until January 8th, while the judge, Myong Joun, considers a legal challenge by three advocacy groups.",
+          "links": [
+            {
+              "source": "The Guardian",
+              "url": "https://www.theguardian.com/us-news/2026/dec/23/judge-blocks-somali-refugee-deportations-trump"
+            },
+            {
+              "source": "The New York Times",
+              "url": "https://www.nytimes.com/2026/12/23/us/politics/judge-pauses-effort-to-deport-somalis.html"
+            }
+          ],
+          "background": {
+            "text": "On Tuesday the homeland-security secretary, Markwayne Mullin, gave the refugees until February 15th to leave voluntarily, with an offer of $3,000, or face deportation. That followed a finding by Marco Rubio, the secretary of state, that the presence of Somali refugees without permanent residence poses \"serious foreign policy consequences\". The groups say the policy violates the refugees' rights to due process and equal protection. It covers Somalis who reached America over the past five years. Refugees must apply for a green card after one year, but the administration has made that harder.",
+            "links": [
+              {
+                "source": "The Guardian",
+                "url": "https://www.theguardian.com/us-news/2026/dec/23/judge-blocks-somali-refugee-deportations-trump"
+              }
+            ]
+          },
+          "nl": {
+            "headline": "Somalische vluchtelingen.",
+            "summary": "Een federale rechter in Boston verbood de regering-Trump voorlopig om ruim 4.400 Somaliërs die als vluchteling waren toegelaten uitzetbaar te maken. Het bevel geldt tot 8 januari, terwijl rechter Myong Joun een zaak van drie belangenorganisaties beoordeelt.",
+            "background": "Dinsdag gaf minister van Binnenlandse Veiligheid Markwayne Mullin de vluchtelingen tot 15 februari om vrijwillig te vertrekken, met een aanbod van 3.000 dollar, of anders te worden uitgezet. Dat volgde op de vaststelling door minister van Buitenlandse Zaken Marco Rubio dat de aanwezigheid van Somalische vluchtelingen zonder permanente verblijfsstatus \"ernstige gevolgen voor het buitenlands beleid\" heeft. Volgens de organisaties schendt het beleid het recht van de vluchtelingen op een eerlijke procedure en gelijke bescherming. Het gaat om Somaliërs die de afgelopen vijf jaar naar Amerika kwamen. Vluchtelingen moeten na een jaar een green card aanvragen, maar de regering heeft dat moeilijker gemaakt."
+          }
+        }
+      ]
+    },
+    {
+      "key": "europe",
+      "items": [
+        {
+          "headline": "Ukraine.",
+          "summary": "A 48-hour Christmas ceasefire between Russia and Ukraine took effect late on Wednesday and appeared to be holding on Thursday morning. In the hours before it, Russian missiles and drones killed at least 16 people in Kyiv, Zaporizhzhia and Dnipro, including a mother and her two daughters, and damaged the Kyiv office of the International Committee of the Red Cross. Volodymyr Zelensky said Ukraine was willing to extend the ceasefire beyond January 8th.",
+          "links": [
+            {
+              "source": "BBC",
+              "url": "https://www.bbc.co.uk/news/articles/c9m228j70d4go"
+            },
+            {
+              "source": "BBC",
+              "url": "https://www.bbc.co.uk/news/articles/cqgkk722013zo"
+            },
+            {
+              "source": "The Guardian",
+              "url": "https://www.theguardian.com/world/2026/dec/24/ukraine-war-briefing-russian-strikes-condemned-as-christmas-truce-takes-effect"
+            }
+          ],
+          "background": {
+            "text": "Russia launched its full-scale invasion in February 2022. This is the first of three 48-hour truces backed by Donald Trump; the others cover New Year and Orthodox Christmas on January 6th and 7th. Both countries promised to observe it but vowed to respond to violations. Earlier temporary ceasefires had little success, with each side accusing the other of breaches. Mr Zelensky doubts that Vladimir Putin would agree to a longer halt, while the Kremlin says a settlement will also require an agreement between Russia and Europe.",
+            "links": [
+              {
+                "source": "BBC",
+                "url": "https://www.bbc.co.uk/news/articles/c9m228j70d4go"
+              },
+              {
+                "source": "The Guardian",
+                "url": "https://www.theguardian.com/world/2026/dec/22/at-least-six-killed-in-zaporizhzhia-by-russian-attacks-as-kyiv-also-hit"
+              },
+              {
+                "source": "The Guardian",
+                "url": "https://www.theguardian.com/world/2026/dec/24/ukraine-war-briefing-russian-strikes-condemned-as-christmas-truce-takes-effect"
+              }
+            ]
+          },
+          "nl": {
+            "headline": "Oekraïne.",
+            "summary": "Woensdagavond laat ging een kerstbestand van 48 uur tussen Rusland en Oekraïne in, dat donderdagochtend leek stand te houden. In de uren daarvoor doodden Russische raketten en drones minstens zestien mensen in Kyiv, Zaporizja en Dnipro, onder wie een moeder en haar twee dochters, en raakte het kantoor van het Internationale Comité van het Rode Kruis in Kyiv beschadigd. Volodymyr Zelensky zei dat Oekraïne bereid is het bestand na 8 januari te verlengen.",
+            "background": "Rusland begon in februari 2022 aan zijn grootschalige invasie. Dit is het eerste van drie bestanden van 48 uur die Donald Trump steunt; de andere gelden rond Nieuwjaar en het orthodoxe kerstfeest op 6 en 7 januari. Beide landen beloofden zich eraan te houden, maar zeiden op schendingen te zullen reageren. Eerdere tijdelijke bestanden hadden weinig succes, waarbij de partijen elkaar van schendingen beschuldigden. Zelensky betwijfelt of Vladimir Poetin met een langere pauze zou instemmen, terwijl volgens het Kremlin voor een regeling ook een akkoord tussen Rusland en Europa nodig is."
+          }
+        },
+        {
+          "headline": "Starlink.",
+          "summary": "Elon Musk's SpaceX confirmed that it had slowed its Starlink satellite internet in Ukraine in October, saying Ukraine had used it for \"extensive\" unauthorised drone activity. It has lifted the limits on contracted connections in territory under Ukrainian control, but not in areas occupied by Russia. Ukraine said it had never been told that the service was being misused.",
+          "links": [
+            {
+              "source": "BBC",
+              "url": "https://www.bbc.co.uk/news/articles/cxyvv777r1rdo"
+            },
+            {
+              "source": "The Guardian",
+              "url": "https://www.theguardian.com/science/2026/dec/23/spacex-starlink-ukraine-drone-use"
+            }
+          ],
+          "background": {
+            "text": "Starlink has been a vital tool for Ukraine's defence since Russia's full-scale invasion in 2022, as it resists jamming and lets Ukrainian forces guide drones remotely. SpaceX says its contract with the US Air Force limits use to land and sea and excludes aircraft; Ukraine says it understood that low-speed drones were allowed. In October Mr Zelensky said the slowdown had hindered operations for days, and it sparked a dispute involving the White House and Mr Musk over who had ordered it. Richard Blumenthal, a Democratic senator, then opened an inquiry into the government's dependence on SpaceX.",
+            "links": [
+              {
+                "source": "BBC",
+                "url": "https://www.bbc.co.uk/news/articles/cxyvv777r1rdo"
+              },
+              {
+                "source": "The Guardian",
+                "url": "https://www.theguardian.com/science/2026/dec/23/spacex-starlink-ukraine-drone-use"
+              }
+            ]
+          },
+          "nl": {
+            "headline": "Starlink.",
+            "summary": "SpaceX, het bedrijf van Elon Musk, bevestigde dat het zijn satellietinternet Starlink in Oekraïne in oktober had vertraagd, omdat Oekraïne het zou hebben gebruikt voor \"uitgebreide\" ongeoorloofde droneactiviteiten. De beperkingen op de contractuele verbindingen zijn opgeheven in gebied onder Oekraïens gezag, maar niet in door Rusland bezet gebied. Oekraïne zei nooit te hebben gehoord dat de dienst werd misbruikt.",
+            "background": "Starlink is sinds de grootschalige Russische invasie in 2022 van vitaal belang voor de Oekraïense verdediging, omdat het bestand is tegen stoorzenders en Oekraïense troepen er drones op afstand mee kunnen besturen. Volgens SpaceX beperkt het contract met de Amerikaanse luchtmacht het gebruik tot land en zee en sluit het luchtvaartuigen uit; Oekraïne zegt te hebben begrepen dat langzaam vliegende drones waren toegestaan. In oktober zei Zelensky dat de vertraging operaties dagenlang had gehinderd, en er ontstond een conflict met onder meer het Witte Huis en Musk over wie er opdracht toe had gegeven. De Democratische senator Richard Blumenthal begon daarna een onderzoek naar de afhankelijkheid van de overheid van SpaceX."
+          }
+        },
+        {
+          "headline": "Finland.",
+          "summary": "Finnish fighter jets shot down an unmanned object, probably a drone or missile, that had crossed the eastern border with Russia. It came down in a sparsely populated area in central Finland and no one was hurt. Officials declined to say whether it had been launched from Russia.",
+          "links": [
+            {
+              "source": "BBC",
+              "url": "https://www.bbc.co.uk/news/articles/cw200m0pekdro"
+            }
+          ],
+          "background": {
+            "text": "It is thought to be the first time that an unidentified object has been shot down over Finland since the second world war. Finland, a NATO member, shares a long land border with Russia and is a strong supporter of Ukraine. Several drones strayed into the country earlier this year. Finnish border guards found that those had come from Ukraine and were not aimed at Finland, but had been thrown off course by signal jamming and weather conditions.",
+            "links": [
+              {
+                "source": "BBC",
+                "url": "https://www.bbc.co.uk/news/articles/cw200m0pekdro"
+              }
+            ]
+          },
+          "nl": {
+            "headline": "Finland.",
+            "summary": "Finse gevechtsvliegtuigen schoten een onbemand object neer, vermoedelijk een drone of raket, dat de oostgrens met Rusland was overgestoken. Het kwam neer in een dunbevolkt gebied in Midden-Finland en niemand raakte gewond. Functionarissen wilden niet zeggen of het vanuit Rusland was gelanceerd.",
+            "background": "Vermoedelijk is het voor het eerst sinds de Tweede Wereldoorlog dat boven Finland een onbekend object is neergeschoten. Finland, lid van de NAVO, deelt een lange landgrens met Rusland en steunt Oekraïne krachtig. Eerder dit jaar kwamen al verschillende drones in het land terecht. De Finse grenswacht stelde vast dat die uit Oekraïne kwamen en niet op Finland waren gericht, maar door stoorsignalen en weersomstandigheden uit koers waren geraakt."
+          }
+        },
+        {
+          "headline": "Greece.",
+          "summary": "A court in Athens briefly detained Grigoris Dimitriadis, a nephew and former chief of staff of Kyriakos Mitsotakis, the prime minister, after he repeatedly refused to testify in a trial over the Predator spyware scandal. He was released hours later. The case was adjourned until January.",
+          "links": [
+            {
+              "source": "BBC",
+              "url": "https://www.bbc.co.uk/news/articles/ck622rypgmezo"
+            },
+            {
+              "source": "The Guardian",
+              "url": "https://www.theguardian.com/world/2026/dec/23/greece-pm-wiretapping-scandal-grigoris-dimitriadis-court-order-detention"
+            }
+          ],
+          "background": {
+            "text": "Mr Dimitriadis, who is a witness and not a defendant, resigned when the scandal broke in 2022. Predator was found on the phones of ministers, senior officers, businesspeople and journalists. Tal Dilian, founder of the spyware's maker, was given a long prison sentence in February, suspended pending appeal; he told the court last week that Greece's intelligence agency bought Predator in 2019. The government denies involvement and says Mr Mitsotakis knew nothing about the spyware. Elections are due next year, and opposition politicians want him to step down.",
+            "links": [
+              {
+                "source": "BBC",
+                "url": "https://www.bbc.co.uk/news/articles/ck622rypgmezo"
+              }
+            ]
+          },
+          "nl": {
+            "headline": "Griekenland.",
+            "summary": "Een rechtbank in Athene hield Grigoris Dimitriadis, neef en voormalig stafchef van premier Kyriakos Mitsotakis, korte tijd vast nadat hij herhaaldelijk had geweigerd te getuigen in een proces over het schandaal rond de spionagesoftware Predator. Enkele uren later kwam hij vrij. De zaak is verdaagd tot januari.",
+            "background": "Dimitriadis, die getuige is en geen verdachte, stapte op toen het schandaal in 2022 uitbrak. Predator werd aangetroffen op telefoons van ministers, hoge militairen, zakenmensen en journalisten. Tal Dilian, oprichter van de maker van de software, kreeg in februari een lange celstraf, die is opgeschort in afwachting van het hoger beroep; vorige week zei hij in de rechtbank dat de Griekse inlichtingendienst Predator in 2019 had gekocht. De regering ontkent betrokkenheid en zegt dat Mitsotakis niets van de spionagesoftware wist. Volgend jaar zijn er verkiezingen, en oppositiepolitici willen dat hij opstapt."
+          }
+        },
+        {
+          "headline": "France.",
+          "summary": "The presidential election was brought forward by a week: the first round will be held on April 11th and the second on April 25th. The run-off had been planned for May 2nd, the day after Labour Day, when unions and politicians give speeches; campaigning is banned on the day before a vote.",
+          "links": [
+            {
+              "source": "NRC",
+              "url": "https://www.nrc.nl/nieuws/2026/12/23/franse-presidentsverkiezingen-een-week-vervroegd-wegens-dag-van-de-arbeid-a4944559"
+            }
+          ],
+          "background": {
+            "text": "The original dates, April 18th and May 2nd, were chosen because of school holidays, in the hope of a high turnout, but most parties objected. Candidates have until March 5th to collect the signatures they need. If, as expected, no one wins an absolute majority in the first round, the top two go through to the second. Marine Le Pen of the radical-right National Rally, convicted on appeal this summer over the misuse of European funds, leads comfortably in the polls. Jean-Luc Mélenchon, on the radical left, and David Lisnard, a conservative, follow at some distance.",
+            "links": [
+              {
+                "source": "NRC",
+                "url": "https://www.nrc.nl/nieuws/2026/12/23/franse-presidentsverkiezingen-een-week-vervroegd-wegens-dag-van-de-arbeid-a4944559"
+              }
+            ]
+          },
+          "nl": {
+            "headline": "Frankrijk.",
+            "summary": "De presidentsverkiezingen zijn een week vervroegd: de eerste ronde is op 11 april en de tweede op 25 april. De beslissende ronde stond gepland op 2 mei, de dag na de Dag van de Arbeid, waarop vakbonden en politici toespraken houden; campagnevoeren is verboden op de dag voor de stemming.",
+            "background": "De oorspronkelijke data, 18 april en 2 mei, waren gekozen vanwege de schoolvakanties, in de hoop op een hoge opkomst, maar de meeste partijen maakten bezwaar. Kandidaten hebben tot 5 maart om de benodigde handtekeningen te verzamelen. Als, zoals verwacht, niemand in de eerste ronde een absolute meerderheid haalt, gaan de bovenste twee door naar de tweede. Marine Le Pen van het radicaal-rechtse Rassemblement National, die deze zomer in hoger beroep werd veroordeeld voor misbruik van Europees geld, gaat in de peilingen ruim aan kop. De radicaal-linkse Jean-Luc Mélenchon en de conservatief David Lisnard volgen op enige afstand."
+          }
+        }
+      ]
+    },
+    {
+      "key": "netherlands",
+      "items": [
+        {
+          "headline": "Gaza evacuation.",
+          "summary": "The appeal court in The Hague ruled that the Dutch state must help to evacuate Ghaith, a six-year-old boy from Gaza with a serious heart condition, and his family, so that he can be operated on in the Netherlands. The foreign ministry said it had taken the first steps.",
+          "links": [
+            {
+              "source": "NRC",
+              "url": "https://www.nrc.nl/nieuws/2026/12/23/gerechtshof-nederlandse-staat-moet-ghaith-6-helpen-om-van-gaza-naar-nederland-te-komen-voor-levensreddende-operatie-a4944527"
+            },
+            {
+              "source": "de Volkskrant",
+              "url": "https://www.volkskrant.nl/binnenland/rechter-verplicht-nederland-om-ghaith-6-uit-gaza-te-helpen-naar-nederland-te-komen~b4a1f146/"
+            }
+          ],
+          "background": {
+            "text": "The immigration service had already granted Ghaith an entry visa, but it has to be collected in Jordan, which he could not reach because of Israel's blockade. The government had refused to help, saying it preferred medical care in the region, and a majority of parliament agreed. A lower court had ruled that consular help was a political choice. The judgment covers only Ghaith and the relatives travelling with him. Dozens of other claimants, with permission to come for family reunion, study or work, must wait until January 19th.",
+            "links": [
+              {
+                "source": "NRC",
+                "url": "https://www.nrc.nl/nieuws/2026/12/23/gerechtshof-nederlandse-staat-moet-ghaith-6-helpen-om-van-gaza-naar-nederland-te-komen-voor-levensreddende-operatie-a4944527"
+              }
+            ]
+          },
+          "nl": {
+            "headline": "Evacuatie uit Gaza.",
+            "summary": "Het gerechtshof in Den Haag oordeelde dat de Nederlandse staat moet helpen bij de evacuatie van Ghaith, een zesjarige jongen uit Gaza met een ernstige hartaandoening, en zijn gezin, zodat hij in Nederland kan worden geopereerd. Het ministerie van Buitenlandse Zaken zei de eerste stappen te hebben gezet.",
+            "background": "De immigratiedienst IND had Ghaith al een inreisvisum toegekend, maar dat moet worden opgehaald in Jordanië, waar hij door de Israëlische blokkade niet kon komen. De regering weigerde te helpen omdat zij de voorkeur gaf aan medische zorg in de regio, en een meerderheid van de Tweede Kamer was het daarmee eens. De rechtbank had eerder geoordeeld dat consulaire hulp een politieke keuze was. De uitspraak geldt alleen voor Ghaith en de familieleden die met hem meereizen. Tientallen andere eisers, die mogen komen voor gezinshereniging, studie of werk, moeten wachten tot 19 januari."
+          }
+        },
+        {
+          "headline": "Ongehoord Nederland.",
+          "summary": "The Dutch media regulator fined Ongehoord Nederland (ON), a public broadcaster, €140,000 for failing to safeguard journalistic standards. The immediate cause was a programme in July in which its then editor-in-chief and two presenters commented \"approvingly\" on a speech by Adolf Hitler from 1933. ON can still appeal.",
+          "links": [
+            {
+              "source": "NRC",
+              "url": "https://www.nrc.nl/nieuws/2026/12/23/ongehoord-nederland-krijgt-140-000-euro-boete-voor-hitler-uitspraken-in-uitzending-a4944529"
+            },
+            {
+              "source": "de Volkskrant",
+              "url": "https://www.volkskrant.nl/cultuur-media/nabrander-voor-ongehoord-nederland-mediawaakhond-legt-boete-van-140-duizend-euro-op-vanwege-hitler-uitzending~b0219607/"
+            }
+          ],
+          "background": {
+            "text": "The regulator has watched ON closely for some time: it raised concerns about journalistic standards and disinformation in 2022, and issued a warning in April after finding a pattern of breaches. It had also fined the broadcaster earlier over conflicts of interest. After the Hitler programme it advised the media minister, Rianne Letschert, to withdraw ON's recognition. ON will go off air on January 1st, the first broadcaster to be removed from the public system. The fine is separate from that decision.",
+            "links": [
+              {
+                "source": "NRC",
+                "url": "https://www.nrc.nl/nieuws/2026/12/23/ongehoord-nederland-krijgt-140-000-euro-boete-voor-hitler-uitspraken-in-uitzending-a4944529"
+              }
+            ]
+          },
+          "nl": {
+            "headline": "Ongehoord Nederland.",
+            "summary": "Het Commissariaat voor de Media legde de publieke omroep Ongehoord Nederland (ON) een boete van 140.000 euro op omdat die tekortschoot in het waarborgen van journalistieke kwaliteit. Directe aanleiding was een programma in juli waarin de toenmalige hoofdredacteur en twee presentatrices \"op instemmende wijze\" commentaar gaven bij een toespraak van Adolf Hitler uit 1933. ON kan nog in beroep gaan.",
+            "background": "De toezichthouder houdt ON al langer scherp in de gaten: in 2022 uitte hij zorgen over journalistieke kwaliteit en desinformatie, en in april gaf hij een waarschuwing nadat hij een patroon van overtredingen had vastgesteld. Ook had de omroep al eerder een boete gekregen, voor belangenverstrengeling. Na de Hitler-uitzending adviseerde de toezichthouder mediaminister Rianne Letschert om de erkenning van ON in te trekken. ON verdwijnt op 1 januari van de buis, als eerste omroep die uit het publieke bestel wordt gezet. De boete staat los van dat besluit."
+          }
+        }
+      ]
+    },
+    {
+      "key": "globalsouth",
+      "items": [
+        {
+          "headline": "Latin American floods.",
+          "summary": "The death toll from Monday's landslide in Peru's Puno region rose to at least 54, with 60 people missing. In Bolivia rescuers were trying to reach 34 miners trapped in a gold mine by a flash flood; two others were reported dead. Paraguay declared a nationwide climate disaster after flooding displaced more than 40,000 families.",
+          "links": [
+            {
+              "source": "BBC",
+              "url": "https://www.bbc.co.uk/news/articles/c84gg2pgvzgzo"
+            },
+            {
+              "source": "The Guardian",
+              "url": "https://www.theguardian.com/world/2026/dec/23/bolivia-reports-35-miners-trapped-after-deadly-floods"
+            }
+          ],
+          "background": {
+            "text": "El Niño, a natural phenomenon in which the eastern Pacific warms every few years, is at its strongest in decades and possibly centuries. It has caused severe rainfall and flooding across Latin America. Peru's mountain regions have had more than 100 landslides so far, including one in Huancavelica last week that killed 25 people. Flash floods have also killed more than 20 people on Ecuador's coast. The Bolivian miners reportedly climbed into ventilation shafts to escape the water, while oxygen was supplied through a hose.",
+            "links": [
+              {
+                "source": "BBC",
+                "url": "https://www.bbc.co.uk/news/articles/c84gg2pgvzgzo"
+              },
+              {
+                "source": "The Guardian",
+                "url": "https://www.theguardian.com/world/2026/dec/23/bolivia-reports-35-miners-trapped-after-deadly-floods"
+              }
+            ]
+          },
+          "nl": {
+            "headline": "Overstromingen in Latijns-Amerika.",
+            "summary": "Het dodental van de aardverschuiving van maandag in de Peruaanse regio Puno is gestegen tot minstens 54; zestig mensen worden vermist. In Bolivia probeerden reddingswerkers 34 mijnwerkers te bereiken die door een stortvloed vastzitten in een goudmijn; twee anderen zijn naar verluidt omgekomen. Paraguay riep een landelijke klimaatramp uit nadat ruim 40.000 gezinnen door overstromingen waren verdreven.",
+            "background": "El Niño, een natuurverschijnsel waarbij het oosten van de Stille Oceaan om de paar jaar opwarmt, is op zijn sterkst in decennia en mogelijk eeuwen. Het veroorzaakt zware regenval en overstromingen in heel Latijns-Amerika. In de bergstreken van Peru waren er tot nu toe meer dan honderd aardverschuivingen, waaronder een in Huancavelica vorige week, waarbij 25 mensen omkwamen. Aan de kust van Ecuador vielen door stortvloeden ruim twintig doden. De Boliviaanse mijnwerkers klommen naar verluidt in ventilatieschachten om aan het water te ontkomen, terwijl er via een slang zuurstof werd aangevoerd."
+          }
+        },
+        {
+          "headline": "Bangladesh.",
+          "summary": "Sheikh Hasina, the deposed prime minister, plans to return from India on Saturday by crossing the land border at Benapole-Petrapole, an aide said. A political assistant to the prime minister, Tarique Rahman, said it was \"not possible\" for her to enter without valid travel documents. The authorities have warned that she would be arrested on arrival.",
+          "links": [
+            {
+              "source": "The Guardian",
+              "url": "https://www.theguardian.com/world/2026/dec/24/ousted-bangladesh-pm-sheikh-hasina-to-return-home"
+            },
+            {
+              "source": "BBC",
+              "url": "https://www.bbc.co.uk/news/articles/crn44yd9q1d5o"
+            }
+          ],
+          "background": {
+            "text": "Ms Hasina, now 79, led Bangladesh from 1996 to 2001 and again from 2009 to 2024. Student protests over job quotas in 2024 grew into a mass uprising; the UN estimates that up to 1,400 people died in the crackdown. She fled to India and was later sentenced to death in absentia for crimes against humanity, charges she rejects as politically motivated. Her party, the Awami League, is banned, but she keeps fervent support in parts of the country. At least 26 people have been killed in clashes between rival political factions since November.",
+            "links": [
+              {
+                "source": "BBC",
+                "url": "https://www.bbc.co.uk/news/articles/crn44yd9q1d5o"
+              },
+              {
+                "source": "The Guardian",
+                "url": "https://www.theguardian.com/world/2026/dec/24/ousted-bangladesh-pm-sheikh-hasina-to-return-home"
+              }
+            ]
+          },
+          "nl": {
+            "headline": "Bangladesh.",
+            "summary": "Sheikh Hasina, de afgezette premier, wil zaterdag uit India terugkeren via de grensovergang Benapole-Petrapole, zei een medewerker. Volgens een politiek assistent van premier Tarique Rahman is het \"niet mogelijk\" dat zij zonder geldige reisdocumenten het land binnenkomt. De autoriteiten hebben gewaarschuwd dat zij bij aankomst wordt gearresteerd.",
+            "background": "Hasina, inmiddels 79, leidde Bangladesh van 1996 tot 2001 en opnieuw van 2009 tot 2024. Studentenprotesten tegen banenquota groeiden in 2024 uit tot een massale opstand; de VN schat dat bij het neerslaan daarvan tot 1.400 mensen omkwamen. Ze vluchtte naar India en werd later bij verstek ter dood veroordeeld voor misdaden tegen de menselijkheid, aanklachten die zij als politiek gemotiveerd verwerpt. Haar partij, de Awami League, is verboden, maar in delen van het land heeft zij nog vurige aanhangers. Sinds november zijn minstens 26 mensen omgekomen bij botsingen tussen rivaliserende politieke groepen."
+          }
+        },
+        {
+          "headline": "Syria.",
+          "summary": "A court in Damascus sentenced Akram al-Abdullah, a former head of the military police, to death over the torture of detainees at Saydnaya prison under Bashar al-Assad. State television said the prison was \"completely under his command\" between 2013 and 2016. He had asked to be acquitted.",
+          "links": [
+            {
+              "source": "BBC",
+              "url": "https://www.bbc.co.uk/news/articles/cqz00m7vnzl1o"
+            }
+          ],
+          "background": {
+            "text": "More than 30,000 detainees are estimated to have been executed or to have died of torture, starvation or lack of medical care at Saydnaya during Syria's 13-year civil war. Amnesty International called the prison a \"human slaughterhouse\". Rebels overthrew Mr Assad in December 2024 and he fled to Moscow. Syria's new leaders have been trying to bring former officials to justice. In August a Syrian court sentenced Mr Assad himself to death in absentia for war crimes and crimes against humanity.",
+            "links": [
+              {
+                "source": "BBC",
+                "url": "https://www.bbc.co.uk/news/articles/cqz00m7vnzl1o"
+              }
+            ]
+          },
+          "nl": {
+            "headline": "Syrië.",
+            "summary": "Een rechtbank in Damascus veroordeelde Akram al-Abdullah, voormalig hoofd van de militaire politie, ter dood wegens het martelen van gevangenen in de Saydnaya-gevangenis onder Bashar al-Assad. Volgens de staatstelevisie stond de gevangenis tussen 2013 en 2016 \"volledig onder zijn bevel\". Hij had om vrijspraak gevraagd.",
+            "background": "Naar schatting meer dan 30.000 gevangenen werden tijdens de dertienjarige burgeroorlog in Saydnaya geëxecuteerd of stierven er door marteling, honger of gebrek aan medische zorg. Amnesty International noemde de gevangenis een \"menselijk slachthuis\". Rebellen verdreven Assad in december 2024, waarna hij naar Moskou vluchtte. De nieuwe Syrische leiders proberen voormalige functionarissen te berechten. In augustus veroordeelde een Syrische rechtbank Assad zelf bij verstek ter dood voor oorlogsmisdaden en misdaden tegen de menselijkheid."
+          }
+        },
+        {
+          "headline": "Ebola.",
+          "summary": "Kenya declared itself free of Ebola after 42 days without a new case. It had nine cases and two deaths, all linked to a businessman who arrived from the Democratic Republic of Congo in October. In Congo at least 6,800 people have died in the outbreak, which began in May.",
+          "links": [
+            {
+              "source": "BBC",
+              "url": "https://www.bbc.co.uk/news/articles/cqm22902kn23o"
+            }
+          ],
+          "background": {
+            "text": "The outbreak is caused by the Bundibugyo species of Ebola, which is relatively rare and has no approved vaccine or treatment, though trials are under way. Under World Health Organisation guidelines 42 days must pass after the last patient tests negative and is discharged, or the last victim is safely buried, before an outbreak can be declared over. Uganda and Nigeria have also ended their outbreaks. In eastern Congo, where most cases have been reported, fighting is hampering the response; the WHO's head warned that containing the virus could become \"nearly impossible\" unless the violence stops.",
+            "links": [
+              {
+                "source": "BBC",
+                "url": "https://www.bbc.co.uk/news/articles/cqm22902kn23o"
+              }
+            ]
+          },
+          "nl": {
+            "headline": "Ebola.",
+            "summary": "Kenia verklaarde zich vrij van ebola na 42 dagen zonder nieuw geval. Het land telde negen gevallen en twee doden, allemaal te herleiden tot een zakenman die in oktober uit de Democratische Republiek Congo aankwam. In Congo zijn minstens 6.800 mensen overleden bij de uitbraak, die in mei begon.",
+            "background": "De uitbraak wordt veroorzaakt door de Bundibugyo-variant van ebola, die betrekkelijk zeldzaam is en waarvoor nog geen goedgekeurd vaccin of medicijn bestaat, al lopen er proeven. Volgens de richtlijnen van de Wereldgezondheidsorganisatie moeten er 42 dagen verstrijken nadat de laatste patiënt negatief is getest en ontslagen, of het laatste slachtoffer veilig is begraven, voordat een uitbraak voorbij mag worden verklaard. Ook in Oeganda en Nigeria is de uitbraak voorbij. In Oost-Congo, waar de meeste gevallen zijn gemeld, hinderen gevechten de bestrijding; het hoofd van de WHO waarschuwde dat indamming \"vrijwel onmogelijk\" kan worden als het geweld niet stopt."
+          }
+        },
+        {
+          "headline": "Nigeria.",
+          "summary": "The government blacklisted seven people and four companies for allegedly financing armed groups, and ordered banks to freeze their accounts. They are accused of links to Ansaru and Iswap, two jihadist groups, or to Ipob, a banned separatist movement. One of them, Ngozi Orabueze, a Biafra campaigner based in America, denies links to Ipob and has threatened legal action.",
+          "links": [
+            {
+              "source": "BBC",
+              "url": "https://www.bbc.co.uk/news/articles/cw1mm9vyv0yzo"
+            }
+          ],
+          "background": {
+            "text": "Jihadist violence in Nigeria began with the Boko Haram insurgency in the north-east in 2009 and has since spread to the north-west and north-central regions. Iswap broke away from Boko Haram in 2016. Ipob has campaigned since 2012 for an independent Biafra in the south-east. Many groups raise money through kidnapping; SBM Intelligence, a risk consultancy, recorded at least $5.6m in ransom payments between July 2025 and June 2026. Observers say sanctions may have limited effect, because armed groups rely largely on cash.",
+            "links": [
+              {
+                "source": "BBC",
+                "url": "https://www.bbc.co.uk/news/articles/cw1mm9vyv0yzo"
+              }
+            ]
+          },
+          "nl": {
+            "headline": "Nigeria.",
+            "summary": "De regering zette zeven mensen en vier bedrijven op een zwarte lijst omdat ze gewapende groepen zouden financieren, en droeg banken op hun rekeningen te bevriezen. Ze worden beschuldigd van banden met de jihadistische groepen Ansaru en Iswap, of met Ipob, een verboden separatistische beweging. Een van hen, de in Amerika gevestigde Biafra-activist Ngozi Orabueze, ontkent banden met Ipob en dreigt met juridische stappen.",
+            "background": "Het jihadistische geweld in Nigeria begon in 2009 met de opstand van Boko Haram in het noordoosten en heeft zich sindsdien uitgebreid naar het noordwesten en het noorden van Midden-Nigeria. Iswap splitste zich in 2016 af van Boko Haram. Ipob voert sinds 2012 campagne voor een onafhankelijk Biafra in het zuidoosten. Veel groepen komen aan geld door ontvoeringen; risicoadviesbureau SBM Intelligence registreerde tussen juli 2025 en juni 2026 minstens 5,6 miljoen dollar aan losgeld. Volgens waarnemers hebben sancties mogelijk beperkt effect, omdat gewapende groepen grotendeels op contant geld draaien."
+          }
+        }
+      ]
+    }
+  ]
+}
