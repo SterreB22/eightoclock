@@ -1,0 +1,552 @@
+{
+  "date": "2026-12-25",
+  "coversFrom": "2026-12-24T08:00:00+01:00",
+  "coversTo": "2026-12-25T08:00:00+01:00",
+  "generatedAt": "2026-12-25T07:43:30+01:00",
+  "lede": "The Christmas truce in Ukraine was largely holding, and European leaders called for it to be extended. Donald Trump said he would sign new curbs on chip exports to China, and that he would decide within weeks whether to take military action against Cuba.",
+  "nl": {
+    "lede": "Het kerstbestand in Oekraïne hield grotendeels stand en Europese leiders riepen op tot verlenging. Donald Trump zei nieuwe beperkingen op de chipexport naar China te zullen ondertekenen en binnen enkele weken te beslissen over militair ingrijpen in Cuba."
+  },
+  "sections": [
+    {
+      "key": "world",
+      "items": [
+        {
+          "headline": "Chip exports.",
+          "summary": "Donald Trump said he would sign a law tightening curbs on exports of AI chips and chipmaking equipment to China, although it could \"cause lots of problems\". China promised \"resolute measures\" in response. Singapore, meanwhile, is to bring criminal charges against Megaspeed, a data-centre firm that American authorities are investigating over suspected smuggling of Nvidia chips.",
+          "links": [
+            {
+              "source": "The Guardian",
+              "url": "https://www.theguardian.com/us-news/2026/dec/24/trump-china-chip-crackdown-cuba-military"
+            },
+            {
+              "source": "Financial Times",
+              "url": "https://www.ft.com/content/a1c420b6-a0a0-48f5-8b28-5b22ade35aa2"
+            },
+            {
+              "source": "The New York Times",
+              "url": "https://www.nytimes.com/2026/12/24/business/singapore-megaspeed-nvidia.html"
+            }
+          ],
+          "background": {
+            "text": "America bars the sale of Nvidia's most advanced chips to China, but Jensen Huang, the firm's boss, has admitted that some were smuggled there. Congress approved the new law unanimously. It gives Congress power over exports of advanced chips, obliges firms to track them and requires allies to restrict more sales of chipmaking equipment, which affects the Netherlands and Japan. The EU says it keeps \"all options on the table\" to protect its interests. The announcement came a day after America and China extended their trade truce by six months.",
+            "links": [
+              {
+                "source": "The Guardian",
+                "url": "https://www.theguardian.com/us-news/2026/dec/24/trump-china-chip-crackdown-cuba-military"
+              },
+              {
+                "source": "BBC",
+                "url": "https://www.bbc.co.uk/news/articles/cmglr31p7w87o"
+              }
+            ]
+          },
+          "nl": {
+            "headline": "Chipexport.",
+            "summary": "Donald Trump zei een wet te zullen ondertekenen die de export van AI-chips en chipmachines naar China verder beperkt, al kan die \"veel problemen veroorzaken\". China beloofde als reactie \"vastberaden maatregelen\". Singapore gaat intussen Megaspeed strafrechtelijk vervolgen, een datacenterbedrijf waarnaar de Amerikaanse autoriteiten onderzoek doen wegens vermoedelijke smokkel van Nvidia-chips.",
+            "background": "Amerika verbiedt de verkoop van de geavanceerdste Nvidia-chips aan China, maar topman Jensen Huang heeft toegegeven dat er chips naartoe zijn gesmokkeld. Het Congres nam de nieuwe wet unaniem aan. Die geeft het Congres zeggenschap over de export van geavanceerde chips, verplicht bedrijven om ze te volgen en eist dat bondgenoten de verkoop van chipmachines verder beperken, wat Nederland en Japan raakt. De EU zegt \"alle opties open\" te houden om haar belangen te beschermen. De aankondiging kwam een dag nadat Amerika en China hun handelsbestand met zes maanden hadden verlengd."
+          }
+        },
+        {
+          "headline": "Iran war.",
+          "summary": "Iran's army said two more oil tankers had hit sea mines and caught fire near the Strait of Hormuz, bringing the total to 14 in two days. Scott Bessent, America's treasury secretary, said Iran was \"lying\". India said an oil tanker had come under attack off Oman, leaving two Indian crew members missing and three injured.",
+          "links": [
+            {
+              "source": "Al Jazeera",
+              "url": "https://www.aljazeera.com/news/liveblog/2026/12/25/iran-war-live-us-says-iran-lying-about-tankers-hitting-mines-in-hormuz"
+            },
+            {
+              "source": "Al Jazeera",
+              "url": "https://www.aljazeera.com/news/2026/12/24/two-indian-crew-missing-after-tankers-struck-off-oman-coast"
+            }
+          ],
+          "background": {
+            "text": "The American-Israeli war with Iran began in February; America and Iran announced a ceasefire in April, but the conflict is deadlocked. America has blockaded Iran's ports since mid-July and escorts tankers through the strait. Iran insists that ships use a route closer to its own shore. At least 13 vessels were reported attacked between December 14th and 20th, a weekly record since the war began. Even so, crude flows through the strait are at about 68% of their pre-war average.",
+            "links": [
+              {
+                "source": "BBC",
+                "url": "https://www.bbc.co.uk/news/articles/cmn002vzxyg9o"
+              },
+              {
+                "source": "Al Jazeera",
+                "url": "https://www.aljazeera.com/news/2026/12/24/in-call-with-macron-iranian-president-rejects-cyberattack-accusations"
+              },
+              {
+                "source": "Al Jazeera",
+                "url": "https://www.aljazeera.com/news/2026/12/24/drone-strikes-hit-vehicles-in-former-kataib-hezbollah-stronghold-in-iraq"
+              }
+            ]
+          },
+          "nl": {
+            "headline": "Iran-oorlog.",
+            "summary": "Het Iraanse leger zei dat nog eens twee olietankers bij de Straat van Hormuz op zeemijnen waren gevaren en in brand waren gevlogen, waarmee het totaal op veertien in twee dagen komt. De Amerikaanse minister van Financiën, Scott Bessent, zei dat Iran \"liegt\". Volgens India werd voor de kust van Oman een olietanker aangevallen; twee Indiase bemanningsleden worden vermist en drie raakten gewond.",
+            "background": "De Amerikaans-Israëlische oorlog met Iran begon in februari; in april kondigden Amerika en Iran een staakt-het-vuren aan, maar het conflict zit muurvast. Amerika blokkeert sinds half juli de Iraanse havens en begeleidt tankers door de zeestraat. Iran eist dat schepen een route dichter bij de eigen kust nemen. Tussen 14 en 20 december werden aanvallen op minstens dertien schepen gemeld, een weekrecord sinds het begin van de oorlog. Toch ligt de stroom ruwe olie door de zeestraat op ongeveer 68% van het gemiddelde van voor de oorlog."
+          }
+        },
+        {
+          "headline": "Gaza.",
+          "summary": "Israel's own military data show that it has kept aid to Gaza far below the level agreed under Mr Trump's peace plan, the Guardian reports. The target of 600 lorries a day was not met in any week between May and the end of November. The Israeli defence unit responsible called the data \"inaccurate\". Israeli attacks killed at least three people on Thursday, local sources said.",
+          "links": [
+            {
+              "source": "The Guardian",
+              "url": "https://www.theguardian.com/world/ng-interactive/2026/dec/24/shelter-water-health-food-security-disaster-data-israel-aid-gaza"
+            },
+            {
+              "source": "Al Jazeera",
+              "url": "https://www.aljazeera.com/news/2026/12/24/israeli-strike-kills-two-in-gaza-as-childrens-hospital-generator-fails"
+            }
+          ],
+          "background": {
+            "text": "The 20-point plan that Mr Trump brokered in October 2025 was meant to end the war that began in 2023. It provides for more aid, a halt to military operations and an Israeli withdrawal to a line marking off 53% of the territory. Israel has instead expanded its direct control to about 70% of Gaza, the Guardian reports. Israel accuses Hamas of breaking the agreement by refusing to hand over its weapons. More than 1,700 Palestinians have been killed in Israeli attacks since the plan was agreed.",
+            "links": [
+              {
+                "source": "The Guardian",
+                "url": "https://www.theguardian.com/world/ng-interactive/2026/dec/24/shelter-water-health-food-security-disaster-data-israel-aid-gaza"
+              }
+            ]
+          },
+          "nl": {
+            "headline": "Gaza.",
+            "summary": "Uit cijfers van het Israëlische leger zelf blijkt dat het de hulp aan Gaza ver onder het niveau houdt dat in Trumps vredesplan is afgesproken, meldt The Guardian. Het doel van 600 vrachtwagens per dag werd tussen mei en eind november in geen enkele week gehaald. De verantwoordelijke Israëlische defensie-eenheid noemde de cijfers \"onjuist\". Bij Israëlische aanvallen kwamen donderdag volgens lokale bronnen minstens drie mensen om.",
+            "background": "Het twintigpuntenplan waarover Trump in oktober 2025 bemiddelde, moest een einde maken aan de oorlog die in 2023 begon. Het voorziet in meer hulp, het stilleggen van militaire operaties en een Israëlische terugtrekking tot een lijn die 53% van het gebied afbakent. In plaats daarvan heeft Israël zijn directe controle uitgebreid tot ongeveer 70% van Gaza, meldt The Guardian. Israël verwijt Hamas het akkoord te schenden door zijn wapens niet in te leveren. Sinds het plan werd overeengekomen zijn meer dan 1.700 Palestijnen gedood bij Israëlische aanvallen."
+          }
+        },
+        {
+          "headline": "Cuba.",
+          "summary": "Mr Trump said he would decide \"over the next couple of weeks\" whether to take military action against Cuba. Marco Rubio, his secretary of state, has been in touch with the island, he added. Democrats said they would oppose any American military action there, the Financial Times reports.",
+          "links": [
+            {
+              "source": "The Guardian",
+              "url": "https://www.theguardian.com/us-news/2026/dec/24/trump-china-chip-crackdown-cuba-military"
+            },
+            {
+              "source": "Financial Times",
+              "url": "https://www.ft.com/content/dac1d333-9042-486a-9dfe-6a31e3aacdf1"
+            },
+            {
+              "source": "de Volkskrant",
+              "url": "https://www.volkskrant.nl/buitenland/trump-zegt-komende-weken-besluit-te-nemen-over-militaire-interventie-op-cuba~ba7bd5d5/"
+            }
+          ],
+          "background": {
+            "text": "America has enforced an oil blockade against Cuba since January, when Mr Trump accused its communist government of supporting hostile states including Russia and Iran. The blockade has pushed the island's economy further into crisis. Threats of military action have drawn more attention since American forces seized Venezuela's president, Nicolás Maduro, in Caracas in January. American forces have been training near Cuban waters. Cuba's president, Miguel Díaz-Canel, has promised fierce resistance to any attack.",
+            "links": [
+              {
+                "source": "BBC",
+                "url": "https://www.bbc.co.uk/news/articles/c6vggln8l99do"
+              }
+            ]
+          },
+          "nl": {
+            "headline": "Cuba.",
+            "summary": "Trump zei \"in de komende paar weken\" te beslissen over militair ingrijpen in Cuba. Zijn minister van Buitenlandse Zaken, Marco Rubio, heeft volgens hem contact met het eiland. De Democraten zeiden zich tegen elke Amerikaanse militaire actie daar te zullen verzetten, meldt de Financial Times.",
+            "background": "Amerika handhaaft sinds januari een olieblokkade tegen Cuba; Trump beschuldigde de communistische regering toen van steun aan vijandige staten, waaronder Rusland en Iran. De blokkade heeft de economie van het eiland dieper in de crisis geduwd. De dreigementen met militair ingrijpen krijgen meer aandacht sinds Amerikaanse troepen in januari in Caracas de Venezolaanse president Nicolás Maduro gevangennamen. Amerikaanse troepen hebben in de buurt van Cubaanse wateren getraind. De Cubaanse president Miguel Díaz-Canel heeft bij een aanval fel verzet beloofd."
+          }
+        },
+        {
+          "headline": "Trump family.",
+          "summary": "Investors with ties to the ruling family of the United Arab Emirates have given up their $500m stake in World Liberty Financial, the Trump family's crypto firm, NRC writes, citing the New York Times. The 49% holding goes to a fund run by Tom Harkin, a former Democratic senator, who will distribute the proceeds to American charities and educational institutions.",
+          "links": [
+            {
+              "source": "NRC",
+              "url": "https://www.nrc.nl/nieuws/2026/12/24/emiratische-investeerders-stoten-belang-in-cryptobedrijf-trump-af-mogelijk-om-aankomend-onderzoek-onderlinge-banden-a4944586"
+            }
+          ],
+          "background": {
+            "text": "Mr Trump's son Eric struck the deal with a company led by Sheikh Tahnoon bin Zayed Al Nahyan, the UAE's national security adviser. Some months after the investment, in May 2025, Mr Trump announced that the UAE could import up to 500,000 advanced chips a year. Some Democrats link the two; Elizabeth Warren, a senator, called the deal \"corruption\". The Democrats have won a majority in Congress, which plans to investigate the ties between Emirati leaders and Mr Trump's circle next year.",
+            "links": [
+              {
+                "source": "NRC",
+                "url": "https://www.nrc.nl/nieuws/2026/12/24/emiratische-investeerders-stoten-belang-in-cryptobedrijf-trump-af-mogelijk-om-aankomend-onderzoek-onderlinge-banden-a4944586"
+              }
+            ]
+          },
+          "nl": {
+            "headline": "Familie Trump.",
+            "summary": "Investeerders met banden met de heersende familie van de Verenigde Arabische Emiraten hebben hun belang van 500 miljoen dollar in World Liberty Financial, het cryptobedrijf van de familie Trump, afgestoten, schrijft NRC op basis van The New York Times. Het belang van 49% gaat naar een fonds onder beheer van oud-senator Tom Harkin, een Democraat, die de opbrengsten verdeelt onder Amerikaanse goede doelen en onderwijsinstellingen.",
+            "background": "Trumps zoon Eric sloot de deal met een bedrijf onder leiding van sjeik Tahnoon bin Zayed Al Nahyan, de nationale veiligheidsadviseur van de VAE. Enkele maanden na de investering, in mei 2025, kondigde Trump aan dat de VAE jaarlijks tot 500.000 geavanceerde chips mochten importeren. Sommige Democraten leggen een verband tussen beide; senator Elizabeth Warren noemde de deal \"corruptie\". De Democraten hebben een meerderheid behaald in het Congres, dat volgend jaar onderzoek wil doen naar de banden tussen Emiratische leiders en de kring rond Trump."
+          }
+        },
+        {
+          "headline": "American storm.",
+          "summary": "A winter storm disrupted Christmas travel across America. More than 1,200 flights were cancelled and more than 6,800 delayed on Thursday, and about 185,000 customers were without power in the evening. Heavy rain flooded streets in New York and Connecticut, while other parts of the country had blizzard conditions.",
+          "links": [
+            {
+              "source": "BBC",
+              "url": "https://www.bbc.co.uk/news/articles/c6n88g99jy72o"
+            }
+          ],
+          "nl": {
+            "headline": "Amerikaanse storm.",
+            "summary": "Een winterstorm ontregelde het kerstverkeer in Amerika. Donderdag werden meer dan 1.200 vluchten geschrapt en ruim 6.800 vertraagd, en 's avonds zaten ongeveer 185.000 klanten zonder stroom. Door zware regen liepen straten onder in New York en Connecticut, terwijl andere delen van het land met sneeuwstormen kampten."
+          }
+        }
+      ]
+    },
+    {
+      "key": "europe",
+      "items": [
+        {
+          "headline": "Ukraine.",
+          "summary": "The Christmas truce between Russia and Ukraine was largely holding, both countries' leaders said, although each side accused the other of violations and Volodymyr Zelensky said people had been killed and wounded. Mr Zelensky and European leaders called for it to be extended across the whole holiday period. The Kremlin said it had not discussed this. The truce is due to expire late on Friday.",
+          "links": [
+            {
+              "source": "BBC",
+              "url": "https://www.bbc.co.uk/news/articles/c6eww2r589vzo"
+            },
+            {
+              "source": "BBC",
+              "url": "https://www.bbc.co.uk/news/articles/cmvggevxrdzno"
+            },
+            {
+              "source": "The Guardian",
+              "url": "https://www.theguardian.com/world/2026/dec/24/zelenskyy-calls-for-two-week-christmas-ceasfire-between-ukraine-and-russia"
+            }
+          ],
+          "background": {
+            "text": "Russia launched its full-scale invasion in February 2022 and controls about 20% of Ukraine. America brokered three short truces this month, around Christmas, New Year and Orthodox Christmas on January 7th. None of the earlier temporary ceasefires passed without reports of hundreds of violations. Russia fired more than 80 missiles and 200 drones in the run-up to this one. European leaders want provisions to monitor the truce and establish who is responsible for violations.",
+            "links": [
+              {
+                "source": "BBC",
+                "url": "https://www.bbc.co.uk/news/articles/c6eww2r589vzo"
+              },
+              {
+                "source": "BBC",
+                "url": "https://www.bbc.co.uk/news/articles/cmvggevxrdzno"
+              },
+              {
+                "source": "The Guardian",
+                "url": "https://www.theguardian.com/world/2026/dec/24/zelenskyy-calls-for-two-week-christmas-ceasfire-between-ukraine-and-russia"
+              }
+            ]
+          },
+          "nl": {
+            "headline": "Oekraïne.",
+            "summary": "Het kerstbestand tussen Rusland en Oekraïne hield volgens de leiders van beide landen grotendeels stand, al beschuldigden de partijen elkaar van schendingen en zei Volodymyr Zelensky dat er doden en gewonden waren gevallen. Zelensky en Europese leiders riepen op het bestand over de hele feestperiode te verlengen. Het Kremlin zei dat dit niet is besproken. Het bestand loopt vrijdagavond laat af.",
+            "background": "Rusland begon in februari 2022 aan zijn grootschalige invasie en beheerst ongeveer 20% van Oekraïne. Amerika bemiddelde deze maand over drie korte bestanden, rond Kerstmis, Nieuwjaar en het orthodoxe kerstfeest op 7 januari. Geen van de eerdere tijdelijke bestanden verliep zonder meldingen van honderden schendingen. In de aanloop naar dit bestand vuurde Rusland meer dan 80 raketten en 200 drones af. Europese leiders willen afspraken om het bestand te controleren en vast te stellen wie verantwoordelijk is voor schendingen."
+          }
+        },
+        {
+          "headline": "Belgium.",
+          "summary": "King Philippe used his Christmas address to call for a swift end to the political crisis. He said that \"partisan interests, personal antagonisms and ill-timed statements\" had prevailed over the common good, and that Belgium \"cannot afford a prolonged crisis\". The king rarely comments on current affairs.",
+          "links": [
+            {
+              "source": "BBC",
+              "url": "https://www.bbc.co.uk/news/articles/c65yyrjn18vno"
+            },
+            {
+              "source": "de Volkskrant",
+              "url": "https://www.volkskrant.nl/buitenland/belgische-koning-in-kersttoespraak-ongekend-kritisch-op-politieke-leiders-na-vallen-regering~b0cde17c/"
+            }
+          ],
+          "background": {
+            "text": "Bart De Wever resigned as prime minister on December 12th, after his five-party coalition failed to agree on an austerity budget. Four parties backed his plan to save €10bn, but the socialist Vooruit refused; it wanted higher taxes on the rich and smaller cuts to pensions and health care. Mr De Wever stays on as caretaker. Belgium holds the peacetime record for a democracy without an elected government: 541 days in 2010-11.",
+            "links": [
+              {
+                "source": "BBC",
+                "url": "https://www.bbc.co.uk/news/articles/c65yyrjn18vno"
+              }
+            ]
+          },
+          "nl": {
+            "headline": "België.",
+            "summary": "Koning Filip riep in zijn kersttoespraak op tot een snel einde aan de politieke crisis. Volgens hem hebben \"partijbelangen, persoonlijke tegenstellingen en ongelukkig getimede uitspraken\" het gewonnen van het algemeen belang, en kan België zich \"geen langdurige crisis veroorloven\". De koning laat zich zelden uit over de actualiteit.",
+            "background": "Bart De Wever trad op 12 december af als premier, nadat zijn vijfpartijencoalitie het niet eens was geworden over een bezuinigingsbegroting. Vier partijen steunden zijn plan om 10 miljard euro te besparen, maar het socialistische Vooruit weigerde; die partij wilde hogere belastingen voor rijken en minder bezuinigingen op pensioenen en zorg. De Wever blijft aan als demissionair premier. België heeft het record in vredestijd voor een democratie zonder gekozen regering: 541 dagen in 2010-2011."
+          }
+        },
+        {
+          "headline": "France and Iran.",
+          "summary": "Emmanuel Macron told Iran's president, Masoud Pezeshkian, that Iran's \"hostile actions\" against France \"must cease immediately\". He did not specify the actions, but France blames Iran's Revolutionary Guards for cyber-attacks on supermarket fridges. Mr Pezeshkian called the allegations \"baseless and unfounded\".",
+          "links": [
+            {
+              "source": "Al Jazeera",
+              "url": "https://www.aljazeera.com/news/2026/12/24/in-call-with-macron-iranian-president-rejects-cyberattack-accusations"
+            }
+          ],
+          "background": {
+            "text": "In October hackers took control of software that regulates the refrigeration units in many French supermarkets. In some shops fridges reportedly warmed to 50°C overnight, and tons of food had to be destroyed. Shops in several other European countries were hit in a second wave. In November France blamed the Revolutionary Guards, but it has not said how it reached that conclusion. This month the EU imposed sanctions on three Iranians and one entity over the attacks.",
+            "links": [
+              {
+                "source": "BBC",
+                "url": "https://www.bbc.co.uk/news/articles/cmg474vk6dyqo"
+              },
+              {
+                "source": "Al Jazeera",
+                "url": "https://www.aljazeera.com/news/2026/12/24/in-call-with-macron-iranian-president-rejects-cyberattack-accusations"
+              }
+            ]
+          },
+          "nl": {
+            "headline": "Frankrijk en Iran.",
+            "summary": "Emmanuel Macron zei tegen de Iraanse president Masoud Pezeshkian dat Irans \"vijandige acties\" tegen Frankrijk \"onmiddellijk moeten ophouden\". Hij zei niet om welke acties het ging, maar Frankrijk houdt de Iraanse Revolutionaire Garde verantwoordelijk voor cyberaanvallen op koelingen van supermarkten. Pezeshkian noemde de beschuldigingen \"ongegrond\".",
+            "background": "In oktober namen hackers de software over die de koelinstallaties in veel Franse supermarkten regelt. In sommige winkels liep de temperatuur in de koelingen naar verluidt in één nacht op tot 50 °C, en tonnen voedsel moesten worden vernietigd. In een tweede golf werden winkels in verschillende andere Europese landen getroffen. In november wees Frankrijk de Revolutionaire Garde als schuldige aan, maar het heeft niet gezegd hoe het tot die conclusie kwam. De EU legde deze maand vanwege de aanvallen sancties op aan drie Iraniërs en één organisatie."
+          }
+        },
+        {
+          "headline": "Germany.",
+          "summary": "The Alternative for Germany (AfD) appointed a convicted extremist who hit a demonstrator with a vehicle as chief of staff for justice in Saxony-Anhalt, the state it governs, de Volkskrant reports.",
+          "links": [
+            {
+              "source": "de Volkskrant",
+              "url": "https://www.volkskrant.nl/buitenland/afd-stelt-veroordeelde-extremist-die-demonstrant-aanreed-aan-als-stafchef-justitie-in-saksen-anhalt~b6e3c0fc/"
+            }
+          ],
+          "background": {
+            "text": "This month Saxony-Anhalt became the first German state since the second world war to be run by a far-right party, a label the AfD rejects. Ulrich Siegmund, the state premier, leads a government without a working majority in parliament. An earlier appointment also caused controversy: according to a domestic intelligence report Laurens Nothdurft, head of the state chancellery, was once active in a youth group banned in 2009 over its links to Nazism. He has distanced himself from that ideology through his lawyer. Domestic intelligence has designated the local party right-wing extremist, which it disputes.",
+            "links": [
+              {
+                "source": "BBC",
+                "url": "https://www.bbc.co.uk/news/articles/cm2d92w5ze3do"
+              }
+            ]
+          },
+          "nl": {
+            "headline": "Duitsland.",
+            "summary": "De Alternative für Deutschland (AfD) heeft een veroordeelde extremist die een demonstrant aanreed, aangesteld als stafchef justitie in Saksen-Anhalt, de deelstaat die de partij bestuurt, meldt de Volkskrant.",
+            "background": "Saksen-Anhalt werd deze maand de eerste Duitse deelstaat sinds de Tweede Wereldoorlog die door een radicaal-rechtse partij wordt bestuurd, een etiket dat de AfD afwijst. Deelstaatpremier Ulrich Siegmund leidt een regering zonder werkbare meerderheid in het parlement. Ook een eerdere benoeming was omstreden: volgens een rapport van de binnenlandse inlichtingendienst was Laurens Nothdurft, hoofd van de staatskanselarij, ooit actief in een jeugdgroep die in 2009 werd verboden vanwege banden met het nazisme. Via zijn advocaat heeft hij afstand genomen van die ideologie. De inlichtingendienst heeft de lokale partij als rechts-extremistisch aangemerkt, wat de partij bestrijdt."
+          }
+        },
+        {
+          "headline": "Russia and Britain.",
+          "summary": "A Russian military court charged Ben Wallace, a former British defence secretary, with terrorism. He is accused in absentia of \"assisting terrorist activity\", the Financial Times reports.",
+          "links": [
+            {
+              "source": "Financial Times",
+              "url": "https://www.ft.com/content/900c0e89-e095-4477-be4b-9501f0d013c0"
+            }
+          ],
+          "nl": {
+            "headline": "Rusland en Groot-Brittannië.",
+            "summary": "Een Russische militaire rechtbank heeft de Britse oud-minister van Defensie Ben Wallace aangeklaagd voor terrorisme. Hij wordt bij verstek beschuldigd van \"het ondersteunen van terroristische activiteiten\", meldt de Financial Times."
+          }
+        }
+      ]
+    },
+    {
+      "key": "netherlands",
+      "items": [
+        {
+          "headline": "Meta glasses.",
+          "summary": "A court in Amsterdam banned Meta from selling its camera-equipped smart glasses in the Netherlands with immediate effect, ruling that they breach privacy law. Meta may also not use recordings of people living in the country to train AI. It faces fines of €100,000 a day from January 18th if it does not comply with the sales ban, and says it will appeal.",
+          "links": [
+            {
+              "source": "NRC",
+              "url": "https://www.nrc.nl/nieuws/2026/12/24/rechter-verbiedt-de-verkoop-van-meta-bril-in-een-baanbrekende-uitspraak-a4944595"
+            },
+            {
+              "source": "BBC",
+              "url": "https://www.bbc.co.uk/news/articles/cqdrrd642v36o"
+            },
+            {
+              "source": "de Volkskrant",
+              "url": "https://www.volkskrant.nl/economie/rechter-verbiedt-verkoop-gluurbrillen-van-meta~b9d07a8f/"
+            }
+          ],
+          "background": {
+            "text": "The case was brought by Offlimits, which combats online abuse, The Firewall, a foundation that opposes big tech, and the consumer association Consumentenbond. They argued that the glasses make it too easy to film people secretly and that it is unclear how Meta processes the personal data. The court said that if any pair of glasses could be a camera, people can no longer be themselves without inhibition. Meta says its glasses have better privacy safeguards than any smartphone and that it is not responsible for misuse by a small group. The claimants say it is the first time anywhere that a judge has ruled on a sales ban.",
+            "links": [
+              {
+                "source": "NRC",
+                "url": "https://www.nrc.nl/nieuws/2026/12/24/rechter-verbiedt-de-verkoop-van-meta-bril-in-een-baanbrekende-uitspraak-a4944595"
+              },
+              {
+                "source": "BBC",
+                "url": "https://www.bbc.co.uk/news/articles/cqdrrd642v36o"
+              },
+              {
+                "source": "The Guardian",
+                "url": "https://www.theguardian.com/technology/2026/dec/24/netherlands-dutch-court-bans-meta-smart-glasses-sales-privacy-concerns"
+              }
+            ]
+          },
+          "nl": {
+            "headline": "Meta-bril.",
+            "summary": "De rechtbank in Amsterdam heeft Meta per direct verboden zijn slimme camerabril in Nederland te verkopen, omdat die in strijd is met de privacywetgeving. Meta mag opnamen van mensen die in Nederland wonen ook niet gebruiken om AI te trainen. Houdt het bedrijf zich niet aan het verkoopverbod, dan geldt vanaf 18 januari een dwangsom van 100.000 euro per dag. Meta gaat in hoger beroep.",
+            "background": "De zaak was aangespannen door Offlimits, dat onlinemisbruik bestrijdt, The Firewall, een stichting die zich tegen big tech keert, en de Consumentenbond. Zij stelden dat het met de bril te makkelijk is om mensen heimelijk te filmen en dat onduidelijk is hoe Meta de persoonsgegevens verwerkt. Als elke bril een camerabril kan zijn, kunnen mensen volgens de rechter niet langer onbevangen zichzelf zijn. Meta zegt dat de bril betere privacybescherming biedt dan welke smartphone ook en dat het niet verantwoordelijk is voor misbruik door een kleine groep. Volgens de eisers is het de eerste keer ter wereld dat een rechter zich uitspreekt over een verkoopverbod."
+          }
+        },
+        {
+          "headline": "Asylum.",
+          "summary": "A judge in Haarlem ruled that abolishing penalty payments for late asylum decisions by the immigration service, the IND, does not breach European law. That contradicts another court's ruling earlier this month. Courts can still set the IND a deadline, the judge reasoned.",
+          "links": [
+            {
+              "source": "NRC",
+              "url": "https://www.nrc.nl/nieuws/2026/12/24/rechter-gaat-tegen-eerdere-uitspraak-in-afschaffen-dwangsom-tegen-ind-is-toch-geoorloofd-a4944599"
+            },
+            {
+              "source": "de Volkskrant",
+              "url": "https://www.volkskrant.nl/binnenland/dwangsom-bij-te-laat-besluit-ind-over-asiel-mag-toch-worden-afgeschaft~bf81fe49/"
+            }
+          ],
+          "background": {
+            "text": "Bart van den Brink, the asylum and migration minister, scrapped the penalties in October with the approval of both houses of parliament. In recent years an average of 200 were requested every working day, and the IND paid out more than €100m up to and including September. The earlier ruling said that abolition deprives asylum-seekers of a means of forcing a decision. The Haarlem judgment in principle applies only to the two asylum-seekers who brought the case. The court called it a situation with \"only losers\" and said that politicians must ensure realistic deadlines.",
+            "links": [
+              {
+                "source": "NRC",
+                "url": "https://www.nrc.nl/nieuws/2026/12/24/rechter-gaat-tegen-eerdere-uitspraak-in-afschaffen-dwangsom-tegen-ind-is-toch-geoorloofd-a4944599"
+              }
+            ]
+          },
+          "nl": {
+            "headline": "Asiel.",
+            "summary": "De afschaffing van dwangsommen bij te late asielbesluiten van de immigratiedienst IND is niet in strijd met het Europees recht, oordeelde een rechter in Haarlem. Dat gaat in tegen een uitspraak van een andere rechter eerder deze maand. Rechters kunnen de IND nog steeds een beslistermijn opleggen, redeneerde de rechter.",
+            "background": "Minister van Asiel en Migratie Bart van den Brink schrapte de dwangsommen in oktober, met instemming van de Tweede en Eerste Kamer. De afgelopen jaren werden er gemiddeld tweehonderd per werkdag aangevraagd, en tot en met september keerde de IND meer dan 100 miljoen euro uit. Volgens de eerdere uitspraak ontneemt de afschaffing asielzoekers een middel om een beslissing af te dwingen. Het Haarlemse vonnis geldt in beginsel alleen voor de twee asielzoekers die de zaak hadden aangespannen. De rechtbank sprak van een situatie met \"alleen maar verliezers\" en vindt dat de politiek moet zorgen voor realistische beslistermijnen."
+          }
+        }
+      ]
+    },
+    {
+      "key": "globalsouth",
+      "items": [
+        {
+          "headline": "Congo.",
+          "summary": "Floods in Kinshasa, the capital of the Democratic Republic of Congo, have killed at least 115 people this week, officials said. As many as 81 died within a few hours on Wednesday night and 12 were still missing. A health-ministry report warned that urgent action was needed to prevent a cholera outbreak.",
+          "links": [
+            {
+              "source": "BBC",
+              "url": "https://www.bbc.co.uk/news/articles/cmx22n1ekdz3o"
+            }
+          ],
+          "background": {
+            "text": "Kinshasa, home to nearly 19m people, lies on the Congo river, one of the biggest in the world. Flooding is common in the city and often has devastating consequences. At least 33 people died in floods in April 2025 and more than 120 in December 2022. Some of this week's victims drowned, while others were electrocuted or killed when buildings collapsed.",
+            "links": [
+              {
+                "source": "BBC",
+                "url": "https://www.bbc.co.uk/news/articles/cmx22n1ekdz3o"
+              }
+            ]
+          },
+          "nl": {
+            "headline": "Congo.",
+            "summary": "Bij overstromingen in Kinshasa, de hoofdstad van de Democratische Republiek Congo, zijn deze week volgens functionarissen minstens 115 mensen omgekomen. Tot wel 81 van hen stierven woensdagavond binnen een paar uur; twaalf mensen werden nog vermist. Een rapport van het ministerie van Gezondheid waarschuwde dat snel ingrijpen nodig is om een uitbraak van cholera te voorkomen.",
+            "background": "Kinshasa, een stad met bijna 19 miljoen inwoners, ligt aan de Congo, een van de grootste rivieren ter wereld. Overstromingen komen er vaak voor en hebben dikwijls verwoestende gevolgen. In april 2025 kwamen bij overstromingen minstens 33 mensen om en in december 2022 meer dan 120. Sommige slachtoffers van deze week verdronken, anderen werden geëlektrocuteerd of kwamen om toen gebouwen instortten."
+          }
+        },
+        {
+          "headline": "Pakistan.",
+          "summary": "A suicide bomber killed at least 21 people at a funeral in the north-western province of Khyber Pakhtunkhwa; more than 50 others were wounded. No group claimed responsibility. Police blamed the Pakistani Taliban, which denied involvement.",
+          "links": [
+            {
+              "source": "BBC",
+              "url": "https://www.bbc.co.uk/news/articles/c3j44v14x8wzo"
+            },
+            {
+              "source": "The New York Times",
+              "url": "https://www.nytimes.com/2026/12/24/world/asia/pakistan-funeral-bombing.html"
+            }
+          ],
+          "background": {
+            "text": "The funeral, in the Bara area, was for two people who had been shot dead the day before. Pakistan faces a surge in militant violence. Khyber Pakhtunkhwa lies near the border with Afghanistan, and Pakistan repeatedly accuses the Afghan Taliban of harbouring militants who plan attacks from Afghan territory. The Afghan Taliban deny this and call the violence Pakistan's internal problem.",
+            "links": [
+              {
+                "source": "BBC",
+                "url": "https://www.bbc.co.uk/news/articles/c3j44v14x8wzo"
+              },
+              {
+                "source": "The New York Times",
+                "url": "https://www.nytimes.com/2026/12/24/world/asia/pakistan-funeral-bombing.html"
+              }
+            ]
+          },
+          "nl": {
+            "headline": "Pakistan.",
+            "summary": "Bij een zelfmoordaanslag op een begrafenis in de noordwestelijke provincie Khyber Pakhtunkhwa kwamen minstens 21 mensen om; meer dan vijftig anderen raakten gewond. Geen enkele groep eiste de aanslag op. De politie wees naar de Pakistaanse Taliban, die betrokkenheid ontkenden.",
+            "background": "De begrafenis, in het gebied Bara, was voor twee mensen die de dag ervoor waren doodgeschoten. Pakistan kampt met een golf van extremistisch geweld. Khyber Pakhtunkhwa ligt bij de grens met Afghanistan, en Pakistan beschuldigt de Afghaanse Taliban er herhaaldelijk van militanten te herbergen die vanaf Afghaans grondgebied aanslagen beramen. De Afghaanse Taliban ontkennen dat en noemen het geweld een intern probleem van Pakistan."
+          }
+        },
+        {
+          "headline": "Latin American floods.",
+          "summary": "Military divers rescued 26 miners who had been trapped for nearly two days in a flooded gold mine in Bolivia; one miner died. In Peru the death toll from Monday's landslide in the Puno region rose to at least 61, with 60 people missing. At least 30 people have died in storms and floods in Paraguay.",
+          "links": [
+            {
+              "source": "The Guardian",
+              "url": "https://www.theguardian.com/world/2026/dec/24/bolivian-miners-trapped-by-el-nino-floods-rescued-after-two-days-underground"
+            }
+          ],
+          "background": {
+            "text": "The extreme weather is linked to El Niño, a natural phenomenon that occurs every two to seven years, when warmer water spreads across the tropical Pacific. The UN's weather agency says this one is the strongest since records began in 1950. It may still be a few weeks from its peak and is expected to last well into 2027. Besides floods in South America it has fuelled drought in Central America and an intense fire season in Indonesia. The extra heat comes on top of long-term warming caused by human activity.",
+            "links": [
+              {
+                "source": "BBC",
+                "url": "https://www.bbc.co.uk/news/articles/cklyexwdev96o"
+              },
+              {
+                "source": "The Guardian",
+                "url": "https://www.theguardian.com/world/2026/dec/24/bolivian-miners-trapped-by-el-nino-floods-rescued-after-two-days-underground"
+              }
+            ]
+          },
+          "nl": {
+            "headline": "Overstromingen Latijns-Amerika.",
+            "summary": "Militaire duikers redden 26 mijnwerkers die bijna twee dagen vastzaten in een ondergelopen goudmijn in Bolivia; één mijnwerker kwam om. In Peru steeg het dodental van de aardverschuiving van maandag in de regio Puno tot minstens 61; zestig mensen worden vermist. In Paraguay zijn bij stormen en overstromingen minstens dertig mensen omgekomen.",
+            "background": "Het extreme weer hangt samen met El Niño, een natuurverschijnsel dat zich elke twee tot zeven jaar voordoet, wanneer warmer water zich over de tropische Stille Oceaan verspreidt. Volgens het weeragentschap van de VN is dit de sterkste sinds het begin van de metingen in 1950. De piek kan nog enkele weken op zich laten wachten en het verschijnsel houdt naar verwachting tot ver in 2027 aan. Behalve overstromingen in Zuid-Amerika heeft het droogte in Midden-Amerika en een hevig brandseizoen in Indonesië aangewakkerd. De extra warmte komt boven op de langdurige opwarming door menselijk handelen."
+          }
+        },
+        {
+          "headline": "Bangladesh.",
+          "summary": "Bangladesh tightened security before the promised return of Sheikh Hasina, its deposed prime minister, who says she will come back from India between December 25th and 27th. Border guards were given powers to disperse protests and make arrests. The authorities say she will be arrested on arrival.",
+          "links": [
+            {
+              "source": "The New York Times",
+              "url": "https://www.nytimes.com/2026/12/24/world/asia/bangladesh-exiled-sheikh-hasina.html"
+            },
+            {
+              "source": "BBC",
+              "url": "https://www.bbc.co.uk/news/articles/crn44yd9q1d5o"
+            },
+            {
+              "source": "BBC",
+              "url": "https://www.bbc.co.uk/news/articles/cqj33m7vg8exo"
+            }
+          ],
+          "background": {
+            "text": "Ms Hasina fled to India in August 2024, after a crackdown on student-led protests grew into a mass uprising; the UN estimates that as many as 1,400 people died. A tribunal in Dhaka sentenced her to death in her absence for crimes against humanity, in a trial she calls politically motivated. Bangladesh is now led by Tarique Rahman, the son of her former rival, and her party, the Awami League, is banned. Last week at least nine people were killed in clashes between her supporters and security forces. She has postponed a planned return before.",
+            "links": [
+              {
+                "source": "BBC",
+                "url": "https://www.bbc.co.uk/news/articles/crn44yd9q1d5o"
+              },
+              {
+                "source": "BBC",
+                "url": "https://www.bbc.co.uk/news/articles/cqj33m7vg8exo"
+              }
+            ]
+          },
+          "nl": {
+            "headline": "Bangladesh.",
+            "summary": "Bangladesh heeft de beveiliging opgevoerd vanwege de aangekondigde terugkeer van de afgezette premier Sheikh Hasina, die zegt tussen 25 en 27 december terug te komen uit India. Grenswachten kregen de bevoegdheid om protesten uiteen te drijven en mensen te arresteren. Volgens de autoriteiten wordt ze bij aankomst gearresteerd.",
+            "background": "Hasina vluchtte in augustus 2024 naar India, nadat hard optreden tegen studentenprotesten was uitgelopen op een massale opstand; volgens schatting van de VN vielen er tot 1.400 doden. Een tribunaal in Dhaka veroordeelde haar bij verstek ter dood voor misdaden tegen de menselijkheid, in een proces dat zij politiek gemotiveerd noemt. Bangladesh wordt nu geleid door Tarique Rahman, de zoon van haar vroegere rivaal, en haar partij, de Awami League, is verboden. Vorige week kwamen minstens negen mensen om bij botsingen tussen haar aanhangers en veiligheidstroepen. Ze heeft een geplande terugkeer al eens uitgesteld."
+          }
+        },
+        {
+          "headline": "Myanmar.",
+          "summary": "Myanmar bombed churches on the eve of a short \"Christmas truce\", de Volkskrant reports.",
+          "links": [
+            {
+              "source": "de Volkskrant",
+              "url": "https://www.volkskrant.nl/buitenland/myanmar-bombardeert-kerken-aan-vooravond-van-kort-kerstbestand~bc3ce07d/"
+            }
+          ],
+          "background": {
+            "text": "Myanmar's army seized power in a coup in 2021, toppling the elected government led by Aung San Suu Kyi and setting off a long civil war. Since then it has carried out air strikes almost daily, and parts of the country are held by ethnic armed groups and the exiled National Unity Government. Recent strikes hit a wedding venue and a school, killing dozens of people. Last month the International Court of Justice found Myanmar guilty of genocide against its Rohingya minority, which it denies.",
+            "links": [
+              {
+                "source": "BBC",
+                "url": "https://www.bbc.co.uk/news/articles/cm752q30q5leo"
+              },
+              {
+                "source": "BBC",
+                "url": "https://www.bbc.co.uk/news/articles/c61wr87wyg5wo"
+              }
+            ]
+          },
+          "nl": {
+            "headline": "Myanmar.",
+            "summary": "Myanmar heeft kerken gebombardeerd aan de vooravond van een kort \"kerstbestand\", meldt de Volkskrant.",
+            "background": "Het leger van Myanmar greep in 2021 de macht met een staatsgreep, waarbij het de gekozen regering onder leiding van Aung San Suu Kyi afzette en een lange burgeroorlog ontketende. Sindsdien voert het bijna dagelijks luchtaanvallen uit; delen van het land zijn in handen van etnische gewapende groepen en de verbannen Regering van Nationale Eenheid. Bij recente aanvallen op een trouwlocatie en een school kwamen tientallen mensen om. Vorige maand oordeelde het Internationaal Gerechtshof dat Myanmar schuldig is aan genocide op de Rohingya-minderheid, wat het land ontkent."
+          }
+        }
+      ]
+    }
+  ]
+}
