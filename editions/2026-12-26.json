@@ -1,0 +1,524 @@
+{
+  "date": "2026-12-26",
+  "coversFrom": "2026-12-25T08:00:00+01:00",
+  "coversTo": "2026-12-26T08:00:00+01:00",
+  "generatedAt": "2026-12-26T07:42:55+01:00",
+  "lede": "Russia attacked Kyiv with ballistic missiles shortly after the Christmas truce expired, and Finland said an object it shot down this week was probably a Russian cruise missile. China threatened countermeasures against America's new controls on chip exports.",
+  "nl": {
+    "lede": "Rusland viel Kyiv kort na afloop van het kerstbestand aan met ballistische raketten, en Finland zei dat een object dat het deze week neerschoot waarschijnlijk een Russische kruisraket was. China dreigde met tegenmaatregelen tegen de nieuwe Amerikaanse beperkingen op de export van chips."
+  },
+  "sections": [
+    {
+      "key": "world",
+      "items": [
+        {
+          "headline": "Chip exports.",
+          "summary": "China warned that new American controls on chip exports would trigger \"massive disruption and chaos in international supply chains\". Its commerce ministry promised \"resolute countermeasures\" to protect its interests. Donald Trump has said he will sign the law, which he conceded would \"likely cause a large-scale trade war and worse\".",
+          "links": [
+            {
+              "source": "BBC",
+              "url": "https://www.bbc.co.uk/news/articles/c9x22ny8pjpno"
+            },
+            {
+              "source": "Financial Times",
+              "url": "https://www.ft.com/content/a1c420b6-a0a0-48f5-8b28-5b22ade35aa2"
+            }
+          ],
+          "background": {
+            "text": "Since 2022 America has banned sales of the most advanced chips to China, fearing they could aid its military and technological capabilities. The new law, passed by Congress this week, tightens licensing, requires chips to be tracked and extends controls on chipmaking equipment. That could affect ASML, a Dutch firm: its most advanced machines are already barred from China, but lower-level machines and maintenance could now be hit too. China controls about 90% of refining capacity for rare earths and has used them as leverage before. The row casts doubt on the six-month extension of the trade truce that the two countries announced earlier this week.",
+            "links": [
+              {
+                "source": "BBC",
+                "url": "https://www.bbc.co.uk/news/articles/c9x22ny8pjpno"
+              }
+            ]
+          },
+          "nl": {
+            "headline": "Chipexport.",
+            "summary": "China waarschuwde dat nieuwe Amerikaanse exportbeperkingen voor chips zullen leiden tot \"enorme ontwrichting en chaos in internationale toeleveringsketens\". Het ministerie van Handel beloofde \"vastberaden tegenmaatregelen\" om de Chinese belangen te beschermen. Donald Trump heeft gezegd dat hij de wet zal tekenen, al erkende hij dat die \"waarschijnlijk een grootschalige handelsoorlog en erger\" zal veroorzaken.",
+            "background": "Sinds 2022 verbiedt Amerika de verkoop van de meest geavanceerde chips aan China, uit vrees dat die de militaire en technologische capaciteiten van het land versterken. De nieuwe wet, deze week aangenomen door het Congres, verscherpt de vergunningen, verplicht tot het volgen van chips en breidt de beperkingen op chipmachines uit. Dat kan het Nederlandse ASML raken: de meest geavanceerde machines mogen al niet naar China, maar nu kunnen ook eenvoudigere machines en onderhoud worden getroffen. China beheerst ongeveer 90% van de raffinagecapaciteit voor zeldzame aardmetalen en heeft die eerder als pressiemiddel gebruikt. De ruzie zet vraagtekens bij de verlenging van het handelsbestand met zes maanden die beide landen eerder deze week aankondigden."
+          }
+        },
+        {
+          "headline": "Iran war.",
+          "summary": "Iran's foreign minister, Abbas Araghchi, said that no serious ceasefire talks with America were under way, and that the war would end if America accepted Iran's conditions. Mr Trump warned that if Iran does not \"behave\" it will not be \"around very long\". Iran also declared the Australian navy a terrorist organisation, in response to Australia's listing of its Revolutionary Guards as a state sponsor of terrorism.",
+          "links": [
+            {
+              "source": "Al Jazeera",
+              "url": "https://www.aljazeera.com/news/liveblog/2026/12/26/iran-war-live-air-strike-hits-vessel-at-yemens-houthi-run-ras-isa-port"
+            },
+            {
+              "source": "Al Jazeera",
+              "url": "https://www.aljazeera.com/news/2026/12/25/as-trump-again-threatens-iran-what-are-the-wars-prospects-in-2027"
+            },
+            {
+              "source": "The Guardian",
+              "url": "https://www.theguardian.com/australia-news/2026/dec/26/iran-designates-australian-navy-as-terrorist-organisation-in-political-retaliation-ntwnfb"
+            }
+          ],
+          "background": {
+            "text": "America and Israel launched a joint attack on Iran in February that killed its supreme leader, Ayatollah Ali Khamenei, and started a war that spread across the Middle East, killed thousands of people and sent oil prices surging. All-out hostilities have ended, but America and Iran still exchange intermittent strikes. America says its naval blockade is working; the International Monetary Fund said this month that Iran's seaborne crude exports had effectively come to a halt. Iranian officials say exports continue by other routes. After meeting Israel's new prime minister on Tuesday, Mr Trump said he was not looking for any immediate action.",
+            "links": [
+              {
+                "source": "BBC",
+                "url": "https://www.bbc.co.uk/news/articles/cj3vvk1e9wd4o"
+              },
+              {
+                "source": "Al Jazeera",
+                "url": "https://www.aljazeera.com/news/2026/12/25/how-is-iran-exporting-oil-despite-the-us-naval-blockade"
+              }
+            ]
+          },
+          "nl": {
+            "headline": "Oorlog met Iran.",
+            "summary": "De Iraanse minister van Buitenlandse Zaken, Abbas Araghchi, zei dat er geen serieuze onderhandelingen met Amerika over een staakt-het-vuren lopen, en dat de oorlog eindigt als Amerika de Iraanse voorwaarden accepteert. Trump waarschuwde dat Iran er \"niet lang meer zal zijn\" als het zich niet \"gedraagt\". Iran verklaarde ook de Australische marine tot terroristische organisatie, als reactie op de aanmerking van de Revolutionaire Garde als staatssponsor van terrorisme door Australië.",
+            "background": "Amerika en Israël voerden in februari een gezamenlijke aanval uit op Iran, waarbij de opperste leider, ayatollah Ali Khamenei, omkwam. Daarmee begon een oorlog die zich over het Midden-Oosten verspreidde, duizenden mensen het leven kostte en de olieprijs opjoeg. De grootschalige gevechten zijn voorbij, maar Amerika en Iran voeren over en weer nog steeds af en toe aanvallen uit. Amerika zegt dat zijn zeeblokkade werkt; het Internationaal Monetair Fonds meldde deze maand dat de Iraanse export van ruwe olie over zee feitelijk tot stilstand is gekomen. Volgens Iraanse functionarissen gaat de export via andere routes door. Na zijn ontmoeting met de nieuwe Israëlische premier zei Trump dinsdag dat hij geen onmiddellijke actie nastreeft."
+          }
+        },
+        {
+          "headline": "Israel.",
+          "summary": "Gadi Eisenkot, the prime minister, said he would restore regular briefings for the leader of the opposition, now his predecessor Binyamin Netanyahu. Mr Netanyahu has called another anti-government demonstration for Saturday. Mr Eisenkot will hold a special discussion on incitement and violence on Sunday, after protests marked by racist attacks on Arabs.",
+          "links": [
+            {
+              "source": "Al Jazeera",
+              "url": "https://www.aljazeera.com/news/2026/12/26/eisenkot-to-restore-regular-briefings-for-opposition-head-netanyahu"
+            },
+            {
+              "source": "de Volkskrant",
+              "url": "https://www.volkskrant.nl/buitenland/live-eisenkot-bespreekt-anti-arabisch-geweld-zondag-met-veiligheidsraad-130-prominenten-veroordelen-racistische-pogroms~bef8db53/"
+            }
+          ],
+          "background": {
+            "text": "Mr Eisenkot took office on December 10th, ousting Mr Netanyahu, Israel's longest-serving leader, after an inconclusive election. His minority government of left-wing, centrist, right-wing and ultra-Orthodox Jewish parties was approved by 58 votes to 50 with the support of Arab-led parties outside the coalition. Mr Netanyahu calls the government illegitimate for that reason and wants protests to bring it down, though \"without violence\". Police said people identified as Arabs were attacked during a demonstration in Jerusalem this month. At the largest rally so far, in Tel Aviv on December 19th, 43 officers were injured and 45 people arrested.",
+            "links": [
+              {
+                "source": "Al Jazeera",
+                "url": "https://www.aljazeera.com/news/2026/12/26/eisenkot-to-restore-regular-briefings-for-opposition-head-netanyahu"
+              },
+              {
+                "source": "BBC",
+                "url": "https://www.bbc.co.uk/news/articles/ckj05l606jggo"
+              }
+            ]
+          },
+          "nl": {
+            "headline": "Israël.",
+            "summary": "Premier Gadi Eisenkot zei dat hij de oppositieleider, nu zijn voorganger Benjamin Netanyahu, weer regelmatig zal bijpraten. Netanyahu heeft voor zaterdag opnieuw opgeroepen tot een demonstratie tegen de regering. Eisenkot houdt zondag een speciaal overleg over opruiing en geweld, na protesten met racistische aanvallen op Arabieren.",
+            "background": "Eisenkot trad op 10 december aan en verdreef daarmee Netanyahu, de langstzittende leider van Israël, na verkiezingen zonder duidelijke winnaar. Zijn minderheidsregering van linkse, centrum-, rechtse en ultraorthodox-joodse partijen werd met 58 tegen 50 stemmen goedgekeurd, met steun van door Arabieren geleide partijen buiten de coalitie. Netanyahu noemt de regering daarom onwettig en wil dat protesten haar ten val brengen, zij het \"zonder geweld\". Volgens de politie werden deze maand bij een demonstratie in Jeruzalem mensen aangevallen die als Arabieren waren herkend. Bij de grootste betoging tot nu toe, op 19 december in Tel Aviv, raakten 43 agenten gewond en werden 45 mensen aangehouden."
+          }
+        },
+        {
+          "headline": "Japan.",
+          "summary": "Japan agreed to pay 50% more for the presence of American troops, the New York Times reports. The increase, a record, covers the next five years and follows heavy pressure from the Trump administration. Japan has a heavy debt load.",
+          "links": [
+            {
+              "source": "The New York Times",
+              "url": "https://www.nytimes.com/2026/12/25/world/asia/japan-us-american-military-troops.html"
+            }
+          ],
+          "background": {
+            "text": "Japan is in the middle of its biggest military build-up since the second world war, in response to growing threats from Russia, North Korea and China. This month the government approved a record five-year defence plan worth ¥66.3trn (£321bn). It would raise security spending from 2% to 3% of GDP by 2031. The plan calls China the \"greatest strategic challenge\"; China accuses Japan of threatening regional peace. Japan's postwar constitution restricts it to using force only in self-defence.",
+            "links": [
+              {
+                "source": "BBC",
+                "url": "https://www.bbc.co.uk/news/articles/c804w4evprzko"
+              }
+            ]
+          },
+          "nl": {
+            "headline": "Japan.",
+            "summary": "Japan gaat 50% meer betalen voor de aanwezigheid van Amerikaanse troepen, meldt The New York Times. De verhoging, een record, geldt voor de komende vijf jaar en volgt op zware druk van de regering-Trump. Japan heeft een hoge schuldenlast.",
+            "background": "Japan is bezig met zijn grootste militaire opbouw sinds de Tweede Wereldoorlog, als reactie op de groeiende dreiging van Rusland, Noord-Korea en China. Deze maand keurde de regering een recordplan voor defensie goed, voor vijf jaar en ter waarde van 66,3 biljoen yen (321 miljard pond). Daarmee zouden de veiligheidsuitgaven tegen 2031 stijgen van 2% naar 3% van het bbp. Het plan noemt China de \"grootste strategische uitdaging\"; China beschuldigt Japan ervan de vrede in de regio te bedreigen. De naoorlogse grondwet staat Japan alleen toe geweld te gebruiken uit zelfverdediging."
+          }
+        },
+        {
+          "headline": "Cuba.",
+          "summary": "Passengers on a Dutch cruise ship saw an American navy vessel near Cuba, de Volkskrant reports. American forces have been training near Cuban waters, and American media report that marines are being sent to the base at Guantánamo Bay for exercises. Mr Trump has said he will decide within weeks whether action against the island is needed.",
+          "links": [
+            {
+              "source": "de Volkskrant",
+              "url": "https://www.volkskrant.nl/buitenland/liveblog-politiek-vs-trump-amerika~be80fb9e/"
+            },
+            {
+              "source": "BBC",
+              "url": "https://www.bbc.co.uk/news/articles/c6vggln8l99do"
+            }
+          ],
+          "background": {
+            "text": "The Trump administration calls communist-run Cuba a threat to American national security. In January Mr Trump accused it of supporting hostile governments, including Russia and Iran, and imposed an oil blockade that has pushed the island's economy further into crisis. His threats have drawn more attention since American forces seized Venezuela's president, Nicolás Maduro, in Caracas that same month. On December 22nd Mr Trump described America's engagement with Cuba as solely \"diplomatic\" for now. BBC Verify has found no obvious build-up of American ships or aircraft on public tracking sites.",
+            "links": [
+              {
+                "source": "BBC",
+                "url": "https://www.bbc.co.uk/news/articles/c6vggln8l99do"
+              }
+            ]
+          },
+          "nl": {
+            "headline": "Cuba.",
+            "summary": "Opvarenden van een Nederlands cruiseschip zagen een Amerikaans marineschip bij Cuba, meldt de Volkskrant. Amerikaanse troepen trainen in de buurt van Cubaanse wateren, en Amerikaanse media melden dat mariniers voor oefeningen naar de basis Guantánamo Bay worden gestuurd. Trump heeft gezegd dat hij binnen enkele weken beslist of actie tegen het eiland nodig is.",
+            "background": "De regering-Trump noemt het communistisch bestuurde Cuba een bedreiging voor de Amerikaanse nationale veiligheid. In januari beschuldigde Trump het land van steun aan vijandige regeringen, waaronder Rusland en Iran, en stelde hij een olieblokkade in die de economie van het eiland verder in crisis heeft gebracht. Zijn dreigementen krijgen meer aandacht sinds Amerikaanse troepen diezelfde maand in Caracas de Venezolaanse president Nicolás Maduro oppakten. Op 22 december noemde Trump de Amerikaanse bemoeienis met Cuba vooralsnog uitsluitend \"diplomatiek\". BBC Verify vond op openbare volgsites geen duidelijke opbouw van Amerikaanse schepen of vliegtuigen."
+          }
+        },
+        {
+          "headline": "The pope.",
+          "summary": "In his Christmas address Pope Leo XIV highlighted the suffering of children in Gaza, Ukraine and Sudan, and called the message of Christ's birth a \"wake-up call\" to \"act with humanity\". He condemned \"grave violations of international humanitarian law\" and repeated his warnings about artificial intelligence.",
+          "links": [
+            {
+              "source": "BBC",
+              "url": "https://www.bbc.co.uk/news/articles/crp331wp7gnlo"
+            },
+            {
+              "source": "The Guardian",
+              "url": "https://www.theguardian.com/world/2026/dec/25/pope-leo-laments-darkness-of-wars-warns-ai-risks-christmas-message"
+            }
+          ],
+          "nl": {
+            "headline": "De paus.",
+            "summary": "Paus Leo XIV vroeg in zijn kersttoespraak aandacht voor het lijden van kinderen in Gaza, Oekraïne en Soedan, en noemde de boodschap van Christus' geboorte een \"wake-upcall\" om \"menselijk te handelen\". Hij veroordeelde \"ernstige schendingen van het internationaal humanitair recht\" en herhaalde zijn waarschuwingen over kunstmatige intelligentie."
+          }
+        },
+        {
+          "headline": "American storm.",
+          "summary": "Winter storms left about 150,000 customers without power on Christmas afternoon, mainly on America's east coast; Maine was among the worst-hit states. More than 2,600 flights to or from the country were delayed on Friday and 400 cancelled.",
+          "links": [
+            {
+              "source": "BBC",
+              "url": "https://www.bbc.co.uk/news/articles/ck055pjm7gyno"
+            },
+            {
+              "source": "The Guardian",
+              "url": "https://www.theguardian.com/us-news/2026/dec/25/us-winter-storm-christmas"
+            }
+          ],
+          "nl": {
+            "headline": "Amerikaanse storm.",
+            "summary": "Door winterstormen zaten op eerste kerstdag in de middag ongeveer 150.000 aansluitingen zonder stroom, vooral aan de Amerikaanse oostkust; Maine was een van de zwaarst getroffen staten. Meer dan 2.600 vluchten van of naar het land waren vrijdag vertraagd en 400 werden geschrapt."
+          }
+        }
+      ]
+    },
+    {
+      "key": "europe",
+      "items": [
+        {
+          "headline": "Ukraine.",
+          "summary": "Russia fired ballistic missiles at Kyiv shortly after the two-day Christmas truce expired on Friday evening, injuring at least 11 people, officials said. An infrastructure facility was hit, cutting off water to the entire east bank of the Dnipro. Russia had rejected calls to extend the truce, during which neither side reported major strikes, though each accused the other of thousands of violations.",
+          "links": [
+            {
+              "source": "BBC",
+              "url": "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo"
+            },
+            {
+              "source": "The New York Times",
+              "url": "https://www.nytimes.com/2026/12/25/world/europe/russia-ukraine-cease-fire.html"
+            },
+            {
+              "source": "The Guardian",
+              "url": "https://www.theguardian.com/world/2026/dec/26/kyiv-hit-missiles-after-christmas-ceasefire-ends-russia"
+            }
+          ],
+          "background": {
+            "text": "Russia launched its full-scale invasion of Ukraine in February 2022 and controls about 20% of the country. The Christmas truce was the first of three brokered by America; the others are planned for New Year and for Orthodox Christmas on January 7th. Ukraine and its allies want a \"full and continuous\" truce, which Russia refuses. Large-scale attacks dropped markedly during the truce, but Russian strikes killed two people on Friday. At least 16 people were killed in Russian attacks in the run-up to it, Ukraine said.",
+            "links": [
+              {
+                "source": "BBC",
+                "url": "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo"
+              },
+              {
+                "source": "The Guardian",
+                "url": "https://www.theguardian.com/world/2026/dec/26/ukraine-war-briefing-finland-reports-new-suspected-airspace-russian-violation"
+              }
+            ]
+          },
+          "nl": {
+            "headline": "Oekraïne.",
+            "summary": "Rusland vuurde ballistische raketten af op Kyiv, kort nadat het tweedaagse kerstbestand vrijdagavond was afgelopen. Zeker 11 mensen raakten gewond, zeiden functionarissen. Een infrastructuurvoorziening werd geraakt, waardoor de hele oostoever van de Dnipro zonder water zit. Rusland had oproepen om het bestand te verlengen afgewezen. Tijdens het bestand meldde geen van beide partijen grote aanvallen, al beschuldigden ze elkaar van duizenden schendingen.",
+            "background": "Rusland begon in februari 2022 zijn grootschalige invasie van Oekraïne en beheerst ongeveer 20% van het land. Het kerstbestand was het eerste van drie waarover Amerika bemiddelde; de andere staan gepland rond Nieuwjaar en het orthodoxe kerstfeest op 7 januari. Oekraïne en zijn bondgenoten willen een \"volledig en doorlopend\" bestand, wat Rusland weigert. Tijdens het bestand nam het aantal grootschalige aanvallen duidelijk af, maar vrijdag kwamen twee mensen om door Russische aanvallen. In de aanloop ernaartoe vielen volgens Oekraïne zeker 16 doden bij Russische aanvallen."
+          }
+        },
+        {
+          "headline": "Finland.",
+          "summary": "Finland said an object that its fighter jets shot down on Wednesday was probably a Russian cruise missile armed with explosives. Alexander Stubb, the president, called the incident \"very serious\" but saw no reason to think it was deliberate. Hours later Finland reported that a Russian military aircraft was suspected of violating its airspace. NATO said it would keep strengthening its eastern defences.",
+          "links": [
+            {
+              "source": "The Guardian",
+              "url": "https://www.theguardian.com/world/2026/dec/25/nato-bolster-defences-suspected-russian-missile-shot-down-over-finland"
+            },
+            {
+              "source": "The New York Times",
+              "url": "https://www.nytimes.com/2026/12/25/world/europe/finland-russia-stubb-missile.html"
+            },
+            {
+              "source": "Financial Times",
+              "url": "https://www.ft.com/content/3e8bd92e-b0ad-4744-8a82-c7a07e742dc6"
+            }
+          ],
+          "background": {
+            "text": "Finland, a NATO member and a strong supporter of Ukraine, shares a long land border with Russia. The object crossed that border and was destroyed over a sparsely populated part of central Finland; nobody was hurt. It is thought to be the first time since the second world war that an unidentified object has been shot down over Finnish airspace. Several drones strayed into the country earlier this year, but investigators found that they came from Ukraine and had been thrown off course. The Kremlin says it will not comment until there has been a proper investigation.",
+            "links": [
+              {
+                "source": "BBC",
+                "url": "https://www.bbc.co.uk/news/articles/cw200m0pekdro"
+              },
+              {
+                "source": "BBC",
+                "url": "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo"
+              }
+            ]
+          },
+          "nl": {
+            "headline": "Finland.",
+            "summary": "Finland zei dat een object dat zijn gevechtsvliegtuigen woensdag neerschoten waarschijnlijk een Russische kruisraket met explosieven was. President Alexander Stubb noemde het incident \"zeer ernstig\", maar zag geen reden om aan te nemen dat het opzet was. Uren later meldde Finland dat een Russisch militair vliegtuig vermoedelijk zijn luchtruim had geschonden. De NAVO zei haar verdediging in het oosten te blijven versterken.",
+            "background": "Finland, NAVO-lid en een trouwe steunpilaar van Oekraïne, deelt een lange landgrens met Rusland. Het object kwam die grens over en werd vernietigd boven een dunbevolkt deel van Midden-Finland; niemand raakte gewond. Vermoedelijk is het voor het eerst sinds de Tweede Wereldoorlog dat boven Fins grondgebied een onbekend object is neergeschoten. Eerder dit jaar kwamen verschillende drones in het land terecht, maar volgens onderzoekers kwamen die uit Oekraïne en waren ze uit koers geraakt. Het Kremlin wil geen commentaar geven voordat er goed onderzoek is gedaan."
+          }
+        },
+        {
+          "headline": "Serbia.",
+          "summary": "Radomir Saicic, the front-runner in Sunday's presidential election, said it was \"irresponsible\" to speculate about who caused a deadly blast at an explosives factory this month. The New York Times had reported that American intelligence agencies blamed Russia's military spy service.",
+          "links": [
+            {
+              "source": "The Guardian",
+              "url": "https://www.theguardian.com/world/2026/dec/26/ukraine-war-briefing-finland-reports-new-suspected-airspace-russian-violation"
+            },
+            {
+              "source": "The New York Times",
+              "url": "https://www.nytimes.com/2026/12/25/world/europe/serbia-blasts-russia-armenia-moldova.html"
+            }
+          ],
+          "background": {
+            "text": "The explosions destroyed most of the Prva Iskra factory at Barič, near Belgrade. The BBC reported the next day that 14 people had been killed and nearly 1,800 injured. The factory's director said the first blast took place in a building where explosives were dried; Serbia's acting defence minister said sabotage could not be ruled out. There have been fires at weapons facilities in several European countries in recent months. Some governments blame Russia, which denies sabotaging suppliers of arms to Ukraine.",
+            "links": [
+              {
+                "source": "BBC",
+                "url": "https://www.bbc.co.uk/news/articles/c6jrevxpgnrgo"
+              }
+            ]
+          },
+          "nl": {
+            "headline": "Servië.",
+            "summary": "Radomir Saicic, de favoriet voor de presidentsverkiezingen van zondag, noemde het \"onverantwoordelijk\" om te speculeren over wie achter een dodelijke explosie in een explosievenfabriek deze maand zit. The New York Times had gemeld dat Amerikaanse inlichtingendiensten de Russische militaire spionagedienst verantwoordelijk houden.",
+            "background": "De explosies verwoestten het grootste deel van de fabriek Prva Iskra in Barič, bij Belgrado. De BBC meldde een dag later 14 doden en bijna 1.800 gewonden. Volgens de directeur van de fabriek was de eerste explosie in een gebouw waar explosieven werden gedroogd; de waarnemend minister van Defensie van Servië zei dat sabotage niet kon worden uitgesloten. De afgelopen maanden waren er branden bij wapenfabrieken in verschillende Europese landen. Sommige regeringen wijzen naar Rusland, dat ontkent leveranciers van wapens aan Oekraïne te saboteren."
+          }
+        },
+        {
+          "headline": "English hospitals.",
+          "summary": "Almost every hospital trust in England is missing the main waiting-time target for cancer treatment, a Guardian investigation found. In October 107 of 117 trusts fell short of it. Over the past year 103,205 patients waited more than 62 days for treatment to begin.",
+          "links": [
+            {
+              "source": "The Guardian",
+              "url": "https://www.theguardian.com/society/2026/dec/25/hospitals-england-missing-key-cancer-target"
+            }
+          ],
+          "background": {
+            "text": "The National Health Service aims for at least 85% of patients to wait no more than 62 days between referral and the start of cancer treatment. Speed matters: every four-week delay reduces survival by an average of 10%, the Guardian writes. More than a quarter of the delayed patients, 28,672 people, waited more than 104 days. At the worst-performing trust, Mid and South Essex, 45.9% started treatment on time in October.",
+            "links": [
+              {
+                "source": "The Guardian",
+                "url": "https://www.theguardian.com/society/2026/dec/25/hospitals-england-missing-key-cancer-target"
+              }
+            ]
+          },
+          "nl": {
+            "headline": "Engelse ziekenhuizen.",
+            "summary": "Bijna alle ziekenhuisorganisaties in Engeland halen de belangrijkste wachttijdnorm voor kankerbehandeling niet, blijkt uit onderzoek van The Guardian. In oktober bleven 107 van de 117 organisaties eronder. Het afgelopen jaar wachtten 103.205 patiënten meer dan 62 dagen op het begin van hun behandeling.",
+            "background": "De Britse gezondheidsdienst NHS streeft ernaar dat minstens 85% van de patiënten niet langer dan 62 dagen wacht tussen verwijzing en het begin van een kankerbehandeling. Snelheid is belangrijk: elke vier weken vertraging verkleint de overlevingskans met gemiddeld 10%, schrijft The Guardian. Meer dan een kwart van de vertraagde patiënten, 28.672 mensen, wachtte langer dan 104 dagen. Bij de slechtst presterende organisatie, Mid and South Essex, begon in oktober 45,9% op tijd met de behandeling."
+          }
+        }
+      ]
+    },
+    {
+      "key": "netherlands",
+      "items": [
+        {
+          "headline": "Nijmegen hostages.",
+          "summary": "A hostage-taking at the Pompekliniek, a secure psychiatric clinic in Nijmegen, ended on Friday night. Police arrested two suspects; the four hostages are safe. In an audio message to De Telegraaf the suspected hostage-takers said they had a grenade and a firearm. Police have not disclosed their identities or a motive.",
+          "links": [
+            {
+              "source": "NRC",
+              "url": "https://www.nrc.nl/nieuws/2026/12/26/twee-verdachten-gearresteerd-na-gijzeling-bij-tbs-kliniek-in-nijmegen-vier-gegijzelden-veilig-a4944640"
+            },
+            {
+              "source": "de Volkskrant",
+              "url": "https://www.volkskrant.nl/binnenland/gijzeling-in-tbs-kliniek-in-nijmegen-voorbij-twee-arrestaties-vier-gegijzelden-in-veiligheid~b55edd03/"
+            }
+          ],
+          "background": {
+            "text": "The clinic houses men sentenced to compulsory treatment under a Dutch measure known as tbs. Judges can impose it on people convicted of serious crimes linked to a psychiatric disorder when there is a real risk that they will reoffend. In the strictest form they are released only once a judge finds that the danger to others has sufficiently declined. The system is under strain: in November about 300 people were on the waiting list for a clinic, many of them held in prisons.",
+            "links": [
+              {
+                "source": "NRC",
+                "url": "https://www.nrc.nl/nieuws/2026/12/26/twee-verdachten-gearresteerd-na-gijzeling-bij-tbs-kliniek-in-nijmegen-vier-gegijzelden-veilig-a4944640"
+              },
+              {
+                "source": "NRC",
+                "url": "https://www.nrc.nl/nieuws/2026/02/09/gijzelnemer-uit-ede-een-tikkende-tijdbom-krijgt-nog-steeds-geen-tbs-plek-de-crisis-in-het-stelsel-in-een-zaak-samengebald-a4919906"
+              },
+              {
+                "source": "NRC",
+                "url": "https://www.nrc.nl/nieuws/2026/11/24/oudere-tbsers-van-wie-sommige-kampen-met-dementie-krijgen-voor-het-eerst-een-speciale-afdeling-een-grote-stap-voorwaarts-a4942108"
+              }
+            ]
+          },
+          "nl": {
+            "headline": "Gijzeling Nijmegen.",
+            "summary": "Een gijzeling in de Pompekliniek, een beveiligde tbs-kliniek in Nijmegen, is vrijdagnacht beëindigd. De politie hield twee verdachten aan; de vier gegijzelden zijn veilig. In een audiobericht aan De Telegraaf zeiden de vermoedelijke gijzelnemers dat ze een granaat en een vuurwapen hadden. De politie heeft hun identiteit en een motief niet bekendgemaakt.",
+            "background": "In de kliniek verblijven mannen die zijn veroordeeld tot verplichte behandeling, de Nederlandse maatregel tbs. Rechters kunnen die opleggen aan mensen die zijn veroordeeld voor een ernstig misdrijf dat samenhangt met een psychische stoornis, als er een reële kans op herhaling is. In de strengste vorm komen ze pas vrij als het gevaar voor anderen volgens de rechter voldoende is afgenomen. Het stelsel staat onder druk: in november stonden ongeveer 300 mensen op de wachtlijst voor een kliniek, van wie velen in de gevangenis zitten."
+          }
+        },
+        {
+          "headline": "The Hague trains.",
+          "summary": "A fire in an electrical substation on Friday morning halted rail traffic around The Hague. Services around the city resumed later in the day, but repairs will take days and only local trains will run to the central station until Sunday, de Volkskrant reports. The cause is unknown; police said there were no signs of sabotage.",
+          "links": [
+            {
+              "source": "NRC",
+              "url": "https://www.nrc.nl/nieuws/2026/12/25/treinverkeer-rond-den-haag-weer-opgestart-na-brand-bij-spoor-nog-geen-treinen-naar-stad-zelf-a4944625"
+            },
+            {
+              "source": "de Volkskrant",
+              "url": "https://www.volkskrant.nl/binnenland/herstel-onderstation-prorail-in-den-haag-gaat-dagen-duren-tot-zondag-alleen-sprinters-naar-centraal~bbad018c/"
+            }
+          ],
+          "background": {
+            "text": "A substation converts electricity for the overhead lines that power trains. ProRail, which manages the tracks, called the damage considerable and said the investigation could take weeks. Suspicions of sabotage have surrounded several recent disruptions of Dutch infrastructure. Investigators are looking into incidents on Budget Day in September, when the railway was allegedly sabotaged in dozens of places. Sabotage is also being considered in a hydrogen fire on the Maasvlakte in mid-December.",
+            "links": [
+              {
+                "source": "NRC",
+                "url": "https://www.nrc.nl/nieuws/2026/12/25/treinverkeer-rond-den-haag-weer-opgestart-na-brand-bij-spoor-nog-geen-treinen-naar-stad-zelf-a4944625"
+              }
+            ]
+          },
+          "nl": {
+            "headline": "Treinen Den Haag.",
+            "summary": "Door een brand in een elektrisch onderstation viel vrijdagochtend het treinverkeer rond Den Haag stil. Rond de stad kwam het later op de dag weer op gang, maar het herstel gaat dagen duren en tot zondag rijden er alleen sprinters naar Den Haag Centraal, meldt de Volkskrant. De oorzaak is onbekend; volgens de politie zijn er geen aanwijzingen voor sabotage.",
+            "background": "Een onderstation zet stroom om voor de bovenleiding waarop treinen rijden. Spoorbeheerder ProRail noemde de schade aanzienlijk en zei dat het onderzoek weken kan duren. Rond verschillende recente verstoringen van Nederlandse infrastructuur bestaat een vermoeden van sabotage. Er loopt een onderzoek naar incidenten op Prinsjesdag in september, toen het spoor op tientallen plekken zou zijn gesaboteerd. Ook bij een waterstofbrand op de Maasvlakte half december wordt rekening gehouden met sabotage."
+          }
+        }
+      ]
+    },
+    {
+      "key": "globalsouth",
+      "items": [
+        {
+          "headline": "Yemen.",
+          "summary": "An air strike hit a vessel at Ras Isa, a fuel port held by the Houthis. Their television channel blamed Saudi Arabia and said two people were killed and ten wounded; the Saudi-led coalition denied targeting civilians. Around the besieged city of Taiz, where the Houthis claim gains, more than 4,000 families fled within 24 hours, a local official said.",
+          "links": [
+            {
+              "source": "Al Jazeera",
+              "url": "https://www.aljazeera.com/news/2026/12/25/air-attack-kills-two-at-yemen-fuel-port"
+            }
+          ],
+          "background": {
+            "text": "The Iran-aligned Houthis control Yemen's capital, Sanaa, and much of the north-west; a Saudi-led coalition backs the internationally recognised government. Fighting resumed in July after several years of relative calm that followed a UN-mediated truce in 2022. In the autumn the Houthis seized territory around the Bab al-Mandab strait, at the southern end of the Red Sea, which contributed to a surge in oil prices. The last major road linking Taiz to the south was closed on December 9th. The UN warns that about 900,000 people there face severe shortages of drinking water unless supplies reach them.",
+            "links": [
+              {
+                "source": "Al Jazeera",
+                "url": "https://www.aljazeera.com/news/2026/12/25/air-attack-kills-two-at-yemen-fuel-port"
+              },
+              {
+                "source": "BBC",
+                "url": "https://www.bbc.co.uk/news/articles/cmx2rd4glgy0o"
+              }
+            ]
+          },
+          "nl": {
+            "headline": "Jemen.",
+            "summary": "Een luchtaanval trof een schip in Ras Isa, een brandstofhaven in handen van de Houthi's. Hun televisiezender wees naar Saoedi-Arabië en meldde twee doden en tien gewonden; de door Saoedi-Arabië geleide coalitie ontkende burgers te hebben aangevallen. Rond de belegerde stad Taiz, waar de Houthi's terreinwinst claimen, sloegen binnen 24 uur meer dan 4.000 gezinnen op de vlucht, aldus een lokale functionaris.",
+            "background": "De aan Iran gelieerde Houthi's beheersen de Jemenitische hoofdstad Sanaa en een groot deel van het noordwesten; een door Saoedi-Arabië geleide coalitie steunt de internationaal erkende regering. De gevechten laaiden in juli weer op, na enkele jaren van betrekkelijke rust die volgden op een bestand onder bemiddeling van de VN in 2022. In het najaar veroverden de Houthi's gebied rond de zeestraat Bab al-Mandab, aan de zuidkant van de Rode Zee, wat bijdroeg aan een sterke stijging van de olieprijs. De laatste grote weg tussen Taiz en het zuiden werd op 9 december afgesloten. De VN waarschuwt dat ongeveer 900.000 mensen daar een ernstig tekort aan drinkwater krijgen als er geen hulp doorkomt."
+          }
+        },
+        {
+          "headline": "Nigeria.",
+          "summary": "At least 19 people were killed in a stampede on Christmas Day in the city of Calabar, where a large crowd had gathered expecting to receive food and Christmas packages. Police are investigating what set it off.",
+          "links": [
+            {
+              "source": "The New York Times",
+              "url": "https://www.nytimes.com/2026/12/25/world/africa/nigeria-christmas-day-stampede.html"
+            }
+          ],
+          "nl": {
+            "headline": "Nigeria.",
+            "summary": "Zeker 19 mensen kwamen op eerste kerstdag om het leven in het gedrang in de stad Calabar, waar een grote menigte bijeen was gekomen in de verwachting voedsel en kerstpakketten te krijgen. De politie onderzoekt wat de aanleiding was."
+          }
+        },
+        {
+          "headline": "Bangladesh.",
+          "summary": "Sheikh Hasina, the deposed prime minister, planned to cross into Bangladesh from India by land on Saturday, her spokesman said on Thursday, though she has named several dates before. She faces a death sentence at home. Humayun Kobir, the foreign minister, said in November that she could be brought back only by extradition, in handcuffs.",
+          "links": [
+            {
+              "source": "NRC",
+              "url": "https://www.nrc.nl/nieuws/2026/12/25/de-terugkeer-van-de-verdreven-premier-sheikh-hasina-is-voor-bangladesh-en-india-een-hoofdpijndossier-a4944603"
+            }
+          ],
+          "background": {
+            "text": "Ms Hasina fled to India in August 2024 after a mass uprising against her government; the UN estimates that as many as 1,400 people were killed in the crackdown. A tribunal sentenced her to death in her absence in 2025, a verdict she rejects. Her party, the Awami League, was banned and could not contest February's election, which brought Tarique Rahman, the son of her old rival, to power. Bangladesh wants India to extradite her; India says it is examining the legal process. At least nine people were killed last week in clashes between her supporters and security forces.",
+            "links": [
+              {
+                "source": "NRC",
+                "url": "https://www.nrc.nl/nieuws/2026/12/25/de-terugkeer-van-de-verdreven-premier-sheikh-hasina-is-voor-bangladesh-en-india-een-hoofdpijndossier-a4944603"
+              },
+              {
+                "source": "BBC",
+                "url": "https://www.bbc.co.uk/news/articles/cx622r8r0mqqo"
+              },
+              {
+                "source": "BBC",
+                "url": "https://www.bbc.co.uk/news/articles/crn44yd9q1d5o"
+              }
+            ]
+          },
+          "nl": {
+            "headline": "Bangladesh.",
+            "summary": "Sheikh Hasina, de afgezette premier, wilde zaterdag over land vanuit India naar Bangladesh reizen, zei haar woordvoerder donderdag, al heeft ze eerder verschillende data genoemd. In eigen land hangt haar de doodstraf boven het hoofd. Minister van Buitenlandse Zaken Humayun Kobir zei in november dat ze alleen via uitlevering kan worden teruggebracht, in handboeien.",
+            "background": "Hasina vluchtte in augustus 2024 naar India na een massale opstand tegen haar regering; de VN schat dat bij het neerslaan daarvan wel 1.400 mensen omkwamen. Een tribunaal veroordeelde haar in 2025 bij verstek ter dood, een vonnis dat zij verwerpt. Haar partij, de Awami League, werd verboden en mocht niet meedoen aan de verkiezingen van februari, die Tarique Rahman, de zoon van haar oude rivaal, aan de macht brachten. Bangladesh wil dat India haar uitlevert; India zegt de juridische procedure te onderzoeken. Vorige week vielen zeker negen doden bij botsingen tussen haar aanhangers en veiligheidstroepen."
+          }
+        },
+        {
+          "headline": "Ecuador.",
+          "summary": "Landslides caused by torrential rain killed at least 17 people in the northern province of Esmeraldas, the government said. Rescuers searched through thick mud for survivors. A flash flood in the coastal town of San Vicente killed at least 19 people last week.",
+          "links": [
+            {
+              "source": "BBC",
+              "url": "https://www.bbc.co.uk/news/videos/cklyyvr00yvpo"
+            }
+          ],
+          "background": {
+            "text": "Ecuador declared a nationwide state of emergency earlier this month because of extreme rain and weather associated with El Niño. This is a natural phenomenon that occurs every two to seven years, when warmer water spreads across the tropical Pacific. The UN's weather agency says this year's is the strongest since records began. It may still be a few weeks from its peak and is expected to last well into 2027.",
+            "links": [
+              {
+                "source": "BBC",
+                "url": "https://www.bbc.co.uk/news/videos/cklyyvr00yvpo"
+              },
+              {
+                "source": "BBC",
+                "url": "https://www.bbc.co.uk/news/articles/cklyexwdev96o"
+              }
+            ]
+          },
+          "nl": {
+            "headline": "Ecuador.",
+            "summary": "Aardverschuivingen door hevige regen hebben in de noordelijke provincie Esmeraldas aan zeker 17 mensen het leven gekost, meldde de regering. Reddingswerkers zochten in dikke modder naar overlevenden. Vorige week kwamen bij een plotselinge overstroming in de kustplaats San Vicente zeker 19 mensen om.",
+            "background": "Ecuador riep eerder deze maand in het hele land de noodtoestand uit vanwege extreme regen en weersomstandigheden die samenhangen met El Niño. Dat is een natuurverschijnsel dat eens in de twee tot zeven jaar optreedt, wanneer warmer water zich over de tropische Stille Oceaan verspreidt. Volgens de weerorganisatie van de VN is El Niño dit jaar de sterkste sinds het begin van de metingen. De piek is mogelijk pas over een paar weken en het verschijnsel houdt naar verwachting tot ver in 2027 aan."
+          }
+        },
+        {
+          "headline": "Brazil.",
+          "summary": "A fire at a retirement home in Porto Belo, in the southern state of Santa Catarina, killed at least 14 people on Christmas Day and injured eight. The cause is under investigation. The town declared seven days of mourning.",
+          "links": [
+            {
+              "source": "BBC",
+              "url": "https://www.bbc.co.uk/news/articles/cmy5530nvexxo"
+            },
+            {
+              "source": "The Guardian",
+              "url": "https://www.theguardian.com/world/2026/dec/26/deadly-retirement-home-fire-brazil"
+            }
+          ],
+          "nl": {
+            "headline": "Brazilië.",
+            "summary": "Bij een brand in een verzorgingshuis in Porto Belo, in de zuidelijke staat Santa Catarina, kwamen op eerste kerstdag zeker 14 mensen om en raakten er acht gewond. De oorzaak wordt onderzocht. De plaats kondigde zeven dagen van rouw af."
+          }
+        }
+      ]
+    }
+  ]
+}
