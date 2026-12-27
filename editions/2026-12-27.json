@@ -1,0 +1,610 @@
+{
+  "date": "2026-12-27",
+  "coversFrom": "2026-12-26T08:00:00+01:00",
+  "coversTo": "2026-12-27T08:00:00+01:00",
+  "generatedAt": "2026-12-27T07:43:36+01:00",
+  "lede": "Israel killed Hezbollah's military chief of staff in an air strike south of Beirut, while at home supporters of Binyamin Netanyahu clashed with police at a mass rally against the new government. Volodymyr Zelensky warned that Russia was preparing a \"massive\" attack before the next truce, due around New Year.",
+  "nl": {
+    "lede": "Israël doodde de militaire stafchef van Hezbollah bij een luchtaanval ten zuiden van Beiroet, terwijl in eigen land aanhangers van Benjamin Netanyahu slaags raakten met de politie bij een massale betoging tegen de nieuwe regering. Volodymyr Zelensky waarschuwde dat Rusland een \"massale\" aanval voorbereidt voor het volgende bestand, dat rond Nieuwjaar gepland staat."
+  },
+  "sections": [
+    {
+      "key": "world",
+      "items": [
+        {
+          "headline": "Lebanon.",
+          "summary": "An Israeli air strike south of Beirut killed Bilal Abu Issa, Hezbollah's military chief of staff; the group confirmed his death. It was the most significant attack on Hezbollah since Gadi Eisenkot became Israel's prime minister this month. Beirut's airport suspended flights for Sunday morning after Hezbollah supporters blocked the roads to it.",
+          "links": [
+            {
+              "source": "BBC",
+              "url": "https://www.bbc.co.uk/news/articles/cw5yy4l24873o"
+            },
+            {
+              "source": "Al Jazeera",
+              "url": "https://www.aljazeera.com/news/2026/12/27/israel-says-hezbollahs-chief-of-staff-targeted-in-strike-near-beirut"
+            },
+            {
+              "source": "Al Jazeera",
+              "url": "https://www.aljazeera.com/news/2026/12/27/beirut-airport-to-suspend-flights-as-hezbollah-stages-longest-sit-in-yet"
+            }
+          ],
+          "background": {
+            "text": "Fighting between Israel and Hezbollah, an Iran-backed Shia group, resumed in March, when Hezbollah fired rockets at Israel after the killing of Iran's supreme leader. A framework agreed in June ties Israel's withdrawal from southern Lebanon to Hezbollah's disarmament, which the group rejects; Israeli troops remain and strikes have continued. Lebanon's health ministry says at least 4,390 people have been killed in Israeli attacks since March. Hezbollah has staged protests since December 1st, after the Lebanese government referred a case over half a tonne of its seized explosives to a national security court. The group is both a militia and a political party with seats in parliament.",
+            "links": [
+              {
+                "source": "BBC",
+                "url": "https://www.bbc.co.uk/news/articles/cw5yy4l24873o"
+              },
+              {
+                "source": "Al Jazeera",
+                "url": "https://www.aljazeera.com/news/2026/12/27/israel-says-hezbollahs-chief-of-staff-targeted-in-strike-near-beirut"
+              },
+              {
+                "source": "Al Jazeera",
+                "url": "https://www.aljazeera.com/news/2026/12/27/beirut-airport-to-suspend-flights-as-hezbollah-stages-longest-sit-in-yet"
+              },
+              {
+                "source": "BBC",
+                "url": "https://www.bbc.co.uk/news/articles/c3rrgyz9gj4qo"
+              }
+            ]
+          },
+          "nl": {
+            "headline": "Libanon.",
+            "summary": "Bij een Israëlische luchtaanval ten zuiden van Beiroet is Bilal Abu Issa gedood, de militaire stafchef van Hezbollah; de groep bevestigde zijn dood. Het was de belangrijkste aanval op Hezbollah sinds Gadi Eisenkot deze maand premier van Israël werd. De luchthaven van Beiroet schortte het vliegverkeer voor zondagochtend op nadat aanhangers van Hezbollah de toegangswegen hadden geblokkeerd.",
+            "background": "De gevechten tussen Israël en Hezbollah, een door Iran gesteunde sjiitische groep, laaiden in maart weer op, toen Hezbollah raketten op Israël afvuurde na het doden van de opperste leider van Iran. Een raamakkoord uit juni koppelt de Israëlische terugtrekking uit Zuid-Libanon aan de ontwapening van Hezbollah, die de groep afwijst; Israëlische troepen zijn er nog en de aanvallen gaan door. Volgens het Libanese ministerie van Gezondheid zijn sinds maart zeker 4.390 mensen gedood bij Israëlische aanvallen. Hezbollah houdt sinds 1 december protesten, nadat de Libanese regering een zaak over een halve ton in beslag genomen explosieven van de groep had doorverwezen naar een rechtbank voor nationale veiligheid. De groep is zowel een militie als een politieke partij met zetels in het parlement."
+          }
+        },
+        {
+          "headline": "Israel.",
+          "summary": "Supporters of Binyamin Netanyahu, the former prime minister, clashed with police at a mass rally in Tel Aviv against the new government. At least 31 officers were injured; about 100 people were arrested before order was restored, the Guardian reports. Mr Netanyahu said the rallies would continue until the government was ousted. Mr Eisenkot warned against \"dangerous\" incitement.",
+          "links": [
+            {
+              "source": "BBC",
+              "url": "https://www.bbc.co.uk/news/articles/c50mmvep8xwzo"
+            },
+            {
+              "source": "The Guardian",
+              "url": "https://www.theguardian.com/world/2026/dec/27/protest-eisenkot-government-israel-violent"
+            },
+            {
+              "source": "The New York Times",
+              "url": "https://www.nytimes.com/2026/12/26/world/middleeast/israel-protests-netanyahu-eisenkot.html"
+            }
+          ],
+          "background": {
+            "text": "Mr Eisenkot's government was sworn in on December 10th, ousting Mr Netanyahu, Israel's longest-serving prime minister. It is a minority coalition that won its confidence vote with outside support from Arab-led parties; Mr Netanyahu says a government should have a \"solid Jewish majority\". Protesters have repeatedly assaulted Arab citizens, who make up about a fifth of the population. Mr Netanyahu has condemned those attacks and asked his supporters to refrain from violence. At a similar rally a week earlier 43 officers were hurt and 45 people arrested.",
+            "links": [
+              {
+                "source": "The Guardian",
+                "url": "https://www.theguardian.com/world/2026/dec/27/protest-eisenkot-government-israel-violent"
+              },
+              {
+                "source": "BBC",
+                "url": "https://www.bbc.co.uk/news/articles/cqp9d9l7lxr5o"
+              }
+            ]
+          },
+          "nl": {
+            "headline": "Israël.",
+            "summary": "Aanhangers van oud-premier Benjamin Netanyahu raakten slaags met de politie bij een massale betoging in Tel Aviv tegen de nieuwe regering. Zeker 31 agenten raakten gewond; ongeveer 100 mensen werden aangehouden voordat de orde was hersteld, meldt The Guardian. Netanyahu zei dat de betogingen doorgaan tot de regering is verdreven. Eisenkot waarschuwde voor \"gevaarlijke\" opruiing.",
+            "background": "De regering van Eisenkot werd op 10 december beëdigd en verdreef Netanyahu, de langstzittende premier van Israël. Het is een minderheidscoalitie die de vertrouwensstemming won met steun van buitenaf van door Arabieren geleide partijen; volgens Netanyahu hoort een regering een \"solide Joodse meerderheid\" te hebben. Betogers hebben herhaaldelijk Arabische burgers aangevallen, die ongeveer een vijfde van de bevolking uitmaken. Netanyahu heeft die aanvallen veroordeeld en zijn aanhangers gevraagd geen geweld te gebruiken. Bij een vergelijkbare betoging een week eerder raakten 43 agenten gewond en werden 45 mensen aangehouden."
+          }
+        },
+        {
+          "headline": "Yemen and Saudi Arabia.",
+          "summary": "A Houthi drone strike killed seven civilians and wounded 60 at a school housing displaced people in the besieged city of Taiz, Yemen's government said. The Houthis have taken a strategic mountain overlooking the city. In Riyadh debris from an intercepted missile killed two women and wounded 24 people, according to the Saudi authorities, who blamed the Houthis.",
+          "links": [
+            {
+              "source": "The Guardian",
+              "url": "https://www.theguardian.com/world/2026/dec/26/houthi-drone-strike-reportedly-kills-seven-at-school-in-yemeni-city-of-taiz"
+            },
+            {
+              "source": "The New York Times",
+              "url": "https://www.nytimes.com/2026/12/26/world/middleeast/houthi-attack-deaths-saudi-arabia.html"
+            }
+          ],
+          "background": {
+            "text": "The Iran-backed Houthis seized Yemen's capital, Sanaa, more than a decade ago and control much of the north; Saudi Arabia supports the internationally recognised government. An informal ceasefire unravelled in July. In September the Houthis launched a renewed assault, seizing much of the Red Sea coast before being stopped near Taiz, which they have besieged. Taking the city would make it significantly easier to reach Aden, the government's current seat. The Houthis say their strikes on Saudi Arabia are retaliation for Saudi air strikes and for a blockade of their ports.",
+            "links": [
+              {
+                "source": "The Guardian",
+                "url": "https://www.theguardian.com/world/2026/dec/26/houthi-drone-strike-reportedly-kills-seven-at-school-in-yemeni-city-of-taiz"
+              },
+              {
+                "source": "BBC",
+                "url": "https://www.bbc.co.uk/news/articles/cx7v2d8q879eo"
+              },
+              {
+                "source": "BBC",
+                "url": "https://www.bbc.co.uk/news/articles/c6ly7jgv7jzdo"
+              }
+            ]
+          },
+          "nl": {
+            "headline": "Jemen en Saoedi-Arabië.",
+            "summary": "Bij een droneaanval van de Houthi's op een school met ontheemden in de belegerde stad Taiz zijn zeven burgers gedood en 60 gewond geraakt, zei de Jemenitische regering. De Houthi's hebben een strategische berg ingenomen die uitkijkt over de stad. In Riyad kwamen twee vrouwen om en raakten 24 mensen gewond door brokstukken van een onderschepte raket, aldus de Saoedische autoriteiten, die de Houthi's verantwoordelijk houden.",
+            "background": "De door Iran gesteunde Houthi's veroverden meer dan tien jaar geleden de Jemenitische hoofdstad Sanaa en beheersen een groot deel van het noorden; Saoedi-Arabië steunt de internationaal erkende regering. Een informeel bestand viel in juli uiteen. In september begonnen de Houthi's een nieuw offensief, waarbij ze een groot deel van de kust van de Rode Zee innamen voordat ze werden gestuit bij Taiz, dat ze belegeren. Na inname van die stad zou Aden, de huidige zetel van de regering, aanzienlijk makkelijker te bereiken zijn. De Houthi's noemen hun aanvallen op Saoedi-Arabië vergelding voor Saoedische luchtaanvallen en voor een blokkade van hun havens."
+          }
+        },
+        {
+          "headline": "Iraq.",
+          "summary": "Iraq put its security forces on the highest alert after Kataib Hezbollah, an Iran-aligned militia, told people living near the American embassy in Baghdad to keep at least 250 metres away. The group also gave customers of a bank it linked to Ali al-Zaidi, the prime minister, three days to withdraw their money. The threats followed arrests of its leaders.",
+          "links": [
+            {
+              "source": "Al Jazeera",
+              "url": "https://www.aljazeera.com/news/2026/12/26/iraq-deploys-forces-kataib-hezbollah-issues-us-embassy-alert-what-we-know"
+            },
+            {
+              "source": "The New York Times",
+              "url": "https://www.nytimes.com/2026/12/26/world/middleeast/iran-allied-militia-warns-residents-near-us-embassy-in-iraq-to-evacuate.html"
+            },
+            {
+              "source": "Financial Times",
+              "url": "https://www.ft.com/content/7112a3c2-2f12-4a49-8ab3-18fa58577363"
+            }
+          ],
+          "background": {
+            "text": "Kataib Hezbollah is widely regarded as one of Iraq's most powerful armed groups, with thousands of fighters, rockets, missiles and drones. America calls it a terrorist organisation. Some of its brigades belong to the Popular Mobilisation Forces, an umbrella body of mostly Shia groups created in 2014 to fight Islamic State. It refuses to disarm while foreign forces remain in Iraq. Mr al-Zaidi is trying to bring such groups under government control, and on December 18th his forces said they had seized weapons from its stronghold.",
+            "links": [
+              {
+                "source": "Al Jazeera",
+                "url": "https://www.aljazeera.com/news/2026/12/26/iraq-deploys-forces-kataib-hezbollah-issues-us-embassy-alert-what-we-know"
+              },
+              {
+                "source": "Financial Times",
+                "url": "https://www.ft.com/content/7112a3c2-2f12-4a49-8ab3-18fa58577363"
+              }
+            ]
+          },
+          "nl": {
+            "headline": "Irak.",
+            "summary": "Irak bracht zijn veiligheidstroepen in de hoogste staat van paraatheid nadat Kataib Hezbollah, een aan Iran gelieerde militie, omwonenden van de Amerikaanse ambassade in Bagdad had opgedragen minstens 250 meter afstand te houden. De groep gaf klanten van een bank die zij in verband bracht met premier Ali al-Zaidi ook drie dagen om hun geld op te nemen. De dreigementen volgden op arrestaties van leiders van de groep.",
+            "background": "Kataib Hezbollah geldt als een van de machtigste gewapende groepen van Irak, met duizenden strijders, raketten en drones. Amerika noemt het een terroristische organisatie. Een deel van zijn brigades hoort bij de Volksmobilisatiestrijdkrachten, een koepel van vooral sjiitische groepen die in 2014 werd opgericht om Islamitische Staat te bestrijden. De groep weigert te ontwapenen zolang er buitenlandse troepen in Irak zijn. Al-Zaidi probeert zulke groepen onder controle van de regering te brengen, en op 18 december meldden zijn troepen dat ze wapens in het bolwerk van de groep in beslag hadden genomen."
+          }
+        },
+        {
+          "headline": "Cuba.",
+          "summary": "Miguel Díaz-Canel, the president, said Cuba had been preparing for \"the latent danger of aggression\" and that there would be \"no surrender\". Mike Waltz, America's ambassador to the UN, called the regime \"shaky\". More than a dozen American refuelling aircraft flew to Florida on Friday and Saturday, the Miami Herald reported. Lawmakers from both American parties said an attack would need approval from Congress.",
+          "links": [
+            {
+              "source": "BBC",
+              "url": "https://www.bbc.co.uk/news/articles/cmn44xd9ndxzo"
+            },
+            {
+              "source": "The Guardian",
+              "url": "https://www.theguardian.com/us-news/2026/dec/26/cuba-trump-attack-us-lawmakers"
+            }
+          ],
+          "background": {
+            "text": "The Trump administration portrays communist-run Cuba, 90 miles from Florida, as a threat to national security, and accuses it of supporting hostile governments such as Russia and Iran. An American oil blockade imposed in January has pushed the island's economy further into crisis. That same month American forces seized Nicolás Maduro, Venezuela's president, which has drawn more attention to Donald Trump's threats. On December 24th Mr Trump said he would decide on Cuba \"over the next couple of weeks\". The Pentagon calls its troop movements to the base at Guantánamo Bay routine.",
+            "links": [
+              {
+                "source": "BBC",
+                "url": "https://www.bbc.co.uk/news/articles/c6vggln8l99do"
+              },
+              {
+                "source": "BBC",
+                "url": "https://www.bbc.co.uk/news/articles/cmn44xd9ndxzo"
+              },
+              {
+                "source": "The Guardian",
+                "url": "https://www.theguardian.com/us-news/2026/dec/26/cuba-trump-attack-us-lawmakers"
+              }
+            ]
+          },
+          "nl": {
+            "headline": "Cuba.",
+            "summary": "President Miguel Díaz-Canel zei dat Cuba zich heeft voorbereid op \"het latente gevaar van agressie\" en dat er \"geen overgave\" komt. Mike Waltz, de Amerikaanse ambassadeur bij de VN, noemde het regime \"wankel\". Meer dan twaalf Amerikaanse tankvliegtuigen vlogen vrijdag en zaterdag naar Florida, meldde de Miami Herald. Politici van beide Amerikaanse partijen zeiden dat een aanval toestemming van het Congres vereist.",
+            "background": "De regering-Trump schildert het communistisch bestuurde Cuba, op 145 kilometer van Florida, af als een bedreiging voor de nationale veiligheid en beschuldigt het van steun aan vijandige regeringen, zoals die van Rusland en Iran. Een Amerikaanse olieblokkade sinds januari heeft de economie van het eiland verder in crisis gebracht. In diezelfde maand pakten Amerikaanse troepen de Venezolaanse president Nicolás Maduro op, waardoor de dreigementen van Donald Trump meer aandacht krijgen. Op 24 december zei Trump dat hij \"in de komende paar weken\" over Cuba beslist. Het Pentagon noemt de troepenverplaatsingen naar de basis Guantánamo Bay routine."
+          }
+        },
+        {
+          "headline": "El Niño.",
+          "summary": "The death toll from a mudslide near San Gaban, in southern Peru, climbed to 73, with about 60 people missing. Keiko Fujimori, the president, cancelled a trip to America. In Bolivia one miner died and 26 were rescued after flash floods trapped them in a goldmine for nearly two days.",
+          "links": [
+            {
+              "source": "The Guardian",
+              "url": "https://www.theguardian.com/environment/2026/dec/26/ecuador-landslides-deadly-mudslide-deaths-peru"
+            },
+            {
+              "source": "NRC",
+              "url": "https://www.nrc.nl/nieuws/2026/12/26/niet-voor-niets-heet-el-nino-het-kerstkindje-a4944642"
+            }
+          ],
+          "background": {
+            "text": "El Niño is a natural phenomenon that recurs every few years, when warmer water spreads across the tropical Pacific and disrupts weather around the world. The UN's weather agency says this year's is the strongest on record. Sea temperatures in the key region have been more than 3°C above the long-term average. It brings heavy rain to some areas and drought to others. It is potentially still a few weeks from its peak and is expected to last well into 2027.",
+            "links": [
+              {
+                "source": "BBC",
+                "url": "https://www.bbc.co.uk/news/articles/cklyexwdev96o"
+              },
+              {
+                "source": "The Guardian",
+                "url": "https://www.theguardian.com/environment/2026/dec/26/ecuador-landslides-deadly-mudslide-deaths-peru"
+              },
+              {
+                "source": "NRC",
+                "url": "https://www.nrc.nl/nieuws/2026/12/26/niet-voor-niets-heet-el-nino-het-kerstkindje-a4944642"
+              }
+            ]
+          },
+          "nl": {
+            "headline": "El Niño.",
+            "summary": "Het dodental van een modderstroom bij San Gaban, in het zuiden van Peru, is opgelopen tot 73; ongeveer 60 mensen worden vermist. President Keiko Fujimori zegde een reis naar Amerika af. In Bolivia kwam één mijnwerker om en werden er 26 gered nadat ze door plotselinge overstromingen bijna twee dagen vastzaten in een goudmijn.",
+            "background": "El Niño is een natuurverschijnsel dat eens in de paar jaar terugkeert, wanneer warmer water zich over de tropische Stille Oceaan verspreidt en wereldwijd het weer ontregelt. Volgens de weerorganisatie van de VN is El Niño dit jaar de sterkste ooit gemeten. In het belangrijkste meetgebied was het zeewater meer dan 3 °C warmer dan het langjarig gemiddelde. Het verschijnsel brengt in sommige gebieden zware regen en in andere droogte. De piek is mogelijk pas over een paar weken, en El Niño houdt naar verwachting tot ver in 2027 aan."
+          }
+        },
+        {
+          "headline": "American immigration.",
+          "summary": "Three people died in the custody of America's immigration agency, ICE, within four days this month. That brings the total for 2026 to 33, the most on record in a calendar year. The Department of Homeland Security denied that there had been a spike in deaths, and said death rates were in line with the past decade.",
+          "links": [
+            {
+              "source": "The Guardian",
+              "url": "https://www.theguardian.com/us-news/2026/dec/26/ice-custody-three-people-die-four-days"
+            }
+          ],
+          "background": {
+            "text": "The previous record was 32 deaths in a calendar year, in 2004 and again in 2025. Donald Trump returned to office in January 2025 on a platform of mass arrests and deportations. A report by Human Rights Watch and Physicians for Human Rights this summer found that the mortality rate in ICE custody had more than doubled since then. The government says detention space has expanded rapidly and that detainees receive proper medical care.",
+            "links": [
+              {
+                "source": "The Guardian",
+                "url": "https://www.theguardian.com/us-news/2026/dec/26/ice-custody-three-people-die-four-days"
+              }
+            ]
+          },
+          "nl": {
+            "headline": "Amerikaanse immigratie.",
+            "summary": "Deze maand stierven binnen vier dagen drie mensen in hechtenis van de Amerikaanse immigratiedienst ICE. Daarmee komt het totaal voor 2026 op 33, het hoogste aantal ooit gemeten in een kalenderjaar. Het ministerie van Binnenlandse Veiligheid ontkende dat er sprake is van een piek en zei dat de sterftecijfers in lijn zijn met het afgelopen decennium.",
+            "background": "Het vorige record was 32 sterfgevallen in een kalenderjaar, in 2004 en opnieuw in 2025. Donald Trump keerde in januari 2025 terug als president met een programma van massale arrestaties en uitzettingen. Uit een rapport van Human Rights Watch en Physicians for Human Rights bleek deze zomer dat het sterftecijfer in ICE-hechtenis sindsdien meer dan verdubbeld is. Volgens de regering is de detentiecapaciteit snel uitgebreid en krijgen gedetineerden goede medische zorg."
+          }
+        }
+      ]
+    },
+    {
+      "key": "europe",
+      "items": [
+        {
+          "headline": "Ukraine.",
+          "summary": "Volodymyr Zelensky warned that Russia was preparing a \"massive\" attack in the days before New Year, when a second short truce is due. Strikes that began soon after the Christmas truce ended killed one person in Kyiv, and at least 3,000 apartment buildings there were left without heating. Some of the missiles were North Korean, he said.",
+          "links": [
+            {
+              "source": "BBC",
+              "url": "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo"
+            },
+            {
+              "source": "The Guardian",
+              "url": "https://www.theguardian.com/world/2026/dec/27/ukraine-war-briefing-zelenskyy-warns-russia-planning-massive-attacks"
+            },
+            {
+              "source": "Financial Times",
+              "url": "https://www.ft.com/content/5ae852fa-4c64-4db0-a5c4-2fde23e9162e"
+            }
+          ],
+          "background": {
+            "text": "Russia launched its full-scale invasion of Ukraine in 2022. America brokered three short holiday truces: the first covered Christmas, the second falls around New Year and the third around Orthodox Christmas, from January 5th to 7th. Neither side reported major attacks during the first, though each accused the other of thousands of violations. Russia refused to extend it. Ukraine's foreign minister said the truces were meant to build trust and help diplomacy, and accused Russia of using the pause to plan new attacks.",
+            "links": [
+              {
+                "source": "BBC",
+                "url": "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo"
+              },
+              {
+                "source": "The Guardian",
+                "url": "https://www.theguardian.com/world/2026/dec/27/ukraine-war-briefing-zelenskyy-warns-russia-planning-massive-attacks"
+              }
+            ]
+          },
+          "nl": {
+            "headline": "Oekraïne.",
+            "summary": "Volodymyr Zelensky waarschuwde dat Rusland een \"massale\" aanval voorbereidt in de dagen voor Nieuwjaar, wanneer een tweede kort bestand gepland staat. Bij aanvallen die kort na afloop van het kerstbestand begonnen, kwam in Kyiv één persoon om en kwamen daar zeker 3.000 flatgebouwen zonder verwarming te zitten. Een deel van de raketten was Noord-Koreaans, zei hij.",
+            "background": "Rusland begon in 2022 zijn grootschalige invasie van Oekraïne. Amerika bemiddelde bij drie korte bestanden rond de feestdagen: het eerste gold met Kerstmis, het tweede valt rond Nieuwjaar en het derde rond het orthodoxe kerstfeest, van 5 tot en met 7 januari. Tijdens het eerste meldde geen van beide partijen grote aanvallen, al beschuldigden ze elkaar van duizenden schendingen. Rusland weigerde het te verlengen. Volgens de Oekraïense minister van Buitenlandse Zaken waren de bestanden bedoeld om vertrouwen op te bouwen en de diplomatie te helpen; hij beschuldigde Rusland ervan de pauze te gebruiken om nieuwe aanvallen te plannen."
+          }
+        },
+        {
+          "headline": "NATO's eastern flank.",
+          "summary": "A Russian drone breached Polish airspace and crashed far from any buildings, 13km south of Hrubieszow. Poland's defence minister said everything pointed to the Ukrainian army having disrupted its flight. Finland is investigating whether a Russian military aircraft violated its airspace over the Gulf of Finland on Friday, days after it shot down a suspected Russian cruise missile.",
+          "links": [
+            {
+              "source": "The Guardian",
+              "url": "https://www.theguardian.com/world/2026/dec/27/ukraine-war-briefing-zelenskyy-warns-russia-planning-massive-attacks"
+            },
+            {
+              "source": "BBC",
+              "url": "https://www.bbc.co.uk/news/articles/cmq55l7xl5qpo"
+            },
+            {
+              "source": "NRC",
+              "url": "https://www.nrc.nl/nieuws/2026/12/26/vliegtuig-russische-krijgsmacht-schendt-mogelijk-fins-luchtruim-a4944645"
+            }
+          ],
+          "background": {
+            "text": "Finland, which joined NATO in 2023, shares a 1,300km border with Russia. The missile it shot down on December 23rd is thought to be the first unidentified object downed over its airspace since the second world war. It was on a path towards one of the country's most important ammunition depots. Russian air-traffic controllers had warned Finland beforehand, and Finland's defence minister has said it may have been a mistake; one British defence analyst thinks a deliberate test of NATO's defences more likely. NATO says it will reinforce its eastern flank.",
+            "links": [
+              {
+                "source": "BBC",
+                "url": "https://www.bbc.co.uk/news/articles/cmq55l7xl5qpo"
+              },
+              {
+                "source": "NRC",
+                "url": "https://www.nrc.nl/nieuws/2026/12/26/vliegtuig-russische-krijgsmacht-schendt-mogelijk-fins-luchtruim-a4944645"
+              }
+            ]
+          },
+          "nl": {
+            "headline": "De oostflank van de NAVO.",
+            "summary": "Een Russische drone drong het Poolse luchtruim binnen en stortte ver van bebouwing neer, 13 kilometer ten zuiden van Hrubieszow. Volgens de Poolse minister van Defensie wijst alles erop dat het Oekraïense leger de vlucht had verstoord. Finland onderzoekt of een Russisch militair vliegtuig vrijdag het Finse luchtruim boven de Finse Golf heeft geschonden, enkele dagen nadat het land een vermoedelijk Russische kruisraket had neergeschoten.",
+            "background": "Finland, sinds 2023 lid van de NAVO, deelt een grens van 1.300 kilometer met Rusland. De raket die het op 23 december neerschoot, is vermoedelijk het eerste onbekende object dat sinds de Tweede Wereldoorlog boven Fins gebied is neergehaald. De raket vloog in de richting van een van de belangrijkste munitiedepots van het land. Russische luchtverkeersleiders hadden Finland vooraf gewaarschuwd, en volgens de Finse minister van Defensie kan het een vergissing zijn geweest; een Britse defensieanalist acht een bewuste test van de NAVO-verdediging waarschijnlijker. De NAVO zegt haar oostflank te zullen versterken."
+          }
+        },
+        {
+          "headline": "Serbia.",
+          "summary": "Serbs vote for a new president on Sunday. Radomir Saicic, a chemistry professor backed by the student movement that won October's parliamentary election, faces Ivica Dacic, the acting interior minister, among others. The party of Aleksandar Vucic, the former president, is not fielding a candidate.",
+          "links": [
+            {
+              "source": "The New York Times",
+              "url": "https://www.nytimes.com/2026/12/27/world/europe/serbia-russia-explosives-factory.html"
+            },
+            {
+              "source": "BBC",
+              "url": "https://www.bbc.co.uk/news/articles/cm4ggdqgv0e1o"
+            }
+          ],
+          "background": {
+            "text": "The student movement grew out of protests over the collapse of a railway-station canopy in Novi Sad in November 2024, which killed 16 people. It has chosen Dejan Soskic, a former central-bank governor, as prime minister; he has until February 15th to form a government. The presidency is largely ceremonial but has influence over foreign policy and the armed forces. The campaign was overshadowed by a blast at an explosives factory on December 12th that killed 20 people. The New York Times reported that American intelligence blamed Russia, which denies involvement; Serbian officials have not ruled out sabotage.",
+            "links": [
+              {
+                "source": "BBC",
+                "url": "https://www.bbc.co.uk/news/articles/cm4ggdqgv0e1o"
+              },
+              {
+                "source": "BBC",
+                "url": "https://www.bbc.co.uk/news/articles/cm5yy961lk41o"
+              }
+            ]
+          },
+          "nl": {
+            "headline": "Servië.",
+            "summary": "Servië kiest zondag een nieuwe president. Radomir Saicic, een hoogleraar scheikunde die wordt gesteund door de studentenbeweging die in oktober de parlementsverkiezingen won, neemt het onder anderen op tegen Ivica Dacic, de waarnemend minister van Binnenlandse Zaken. De partij van oud-president Aleksandar Vucic doet niet mee met een eigen kandidaat.",
+            "background": "De studentenbeweging kwam voort uit protesten na het instorten van een stationsluifel in Novi Sad in november 2024, waarbij 16 mensen omkwamen. Ze heeft Dejan Soskic, een voormalig president van de centrale bank, gekozen als premier; hij heeft tot 15 februari om een regering te vormen. Het presidentschap is grotendeels ceremonieel, maar heeft invloed op het buitenlands beleid en de strijdkrachten. De campagne werd overschaduwd door een explosie in een explosievenfabriek op 12 december, waarbij 20 mensen omkwamen. The New York Times meldde dat Amerikaanse inlichtingendiensten Rusland verantwoordelijk houden, dat betrokkenheid ontkent; Servische functionarissen sluiten sabotage niet uit."
+          }
+        },
+        {
+          "headline": "The OSCE.",
+          "summary": "The Organisation for Security and Co-operation in Europe ended a stalemate over its leadership. Its governing council recommended that Norway, Azerbaijan, Austria and Armenia chair the body in turn from 2027 to 2030, diplomats said. The deadlock had threatened to hamper its role in monitoring any future ceasefire in Ukraine. Foreign ministers of its 57 members must still formally approve the choice.",
+          "links": [
+            {
+              "source": "The Guardian",
+              "url": "https://www.theguardian.com/world/2026/dec/27/ukraine-war-briefing-zelenskyy-warns-russia-planning-massive-attacks"
+            }
+          ],
+          "nl": {
+            "headline": "De OVSE.",
+            "summary": "De Organisatie voor Veiligheid en Samenwerking in Europa heeft een patstelling over haar leiderschap doorbroken. De bestuursraad beval aan dat Noorwegen, Azerbeidzjan, Oostenrijk en Armenië van 2027 tot en met 2030 om de beurt voorzitter worden, zeiden diplomaten. De impasse dreigde de rol van de organisatie bij het toezicht op een toekomstig staakt-het-vuren in Oekraïne te belemmeren. De ministers van Buitenlandse Zaken van de 57 lidstaten moeten de keuze nog formeel goedkeuren."
+          }
+        }
+      ]
+    },
+    {
+      "key": "netherlands",
+      "items": [
+        {
+          "headline": "Nijmegen hostages.",
+          "summary": "The two men arrested after Friday's hostage-taking at the Pompekliniek, a secure psychiatric clinic, were themselves patients there, aged 38 and 52. Police are still investigating what happened and have given no motive. The four hostages are safe.",
+          "links": [
+            {
+              "source": "NRC",
+              "url": "https://www.nrc.nl/nieuws/2026/12/26/twee-verdachten-gearresteerd-na-gijzeling-bij-tbs-kliniek-in-nijmegen-vier-gegijzelden-veilig-a4944640"
+            },
+            {
+              "source": "de Volkskrant",
+              "url": "https://www.volkskrant.nl/binnenland/verdachten-gijzeling-in-tbs-kliniek-in-nijmegen-waren-zelf-patient~b55edd03/"
+            }
+          ],
+          "background": {
+            "text": "The clinic houses men sentenced to compulsory treatment under a Dutch measure known as tbs. Judges can impose it on people convicted of serious crimes linked to a psychiatric disorder when there is a real risk that they will reoffend. In the strictest form they are released only once a judge finds that the danger to others has sufficiently declined. The system is under strain: in November about 300 people were waiting for a place in a clinic, many of them held in prisons.",
+            "links": [
+              {
+                "source": "NRC",
+                "url": "https://www.nrc.nl/nieuws/2026/12/26/twee-verdachten-gearresteerd-na-gijzeling-bij-tbs-kliniek-in-nijmegen-vier-gegijzelden-veilig-a4944640"
+              },
+              {
+                "source": "NRC",
+                "url": "https://www.nrc.nl/nieuws/2026/02/09/gijzelnemer-uit-ede-een-tikkende-tijdbom-krijgt-nog-steeds-geen-tbs-plek-de-crisis-in-het-stelsel-in-een-zaak-samengebald-a4919906"
+              },
+              {
+                "source": "NRC",
+                "url": "https://www.nrc.nl/nieuws/2026/11/24/oudere-tbsers-van-wie-sommige-kampen-met-dementie-krijgen-voor-het-eerst-een-speciale-afdeling-een-grote-stap-voorwaarts-a4942108"
+              }
+            ]
+          },
+          "nl": {
+            "headline": "Gijzeling Nijmegen.",
+            "summary": "De twee mannen die zijn aangehouden na de gijzeling van vrijdag in de Pompekliniek, een beveiligde tbs-kliniek, waren daar zelf patiënt; ze zijn 38 en 52 jaar. De politie onderzoekt nog wat er is gebeurd en heeft geen motief bekendgemaakt. De vier gegijzelden zijn veilig.",
+            "background": "In de kliniek verblijven mannen die zijn veroordeeld tot verplichte behandeling, de Nederlandse maatregel tbs. Rechters kunnen die opleggen aan mensen die zijn veroordeeld voor een ernstig misdrijf dat samenhangt met een psychische stoornis, als er een reële kans op herhaling is. In de strengste vorm komen ze pas vrij als het gevaar voor anderen volgens de rechter voldoende is afgenomen. Het stelsel staat onder druk: in november wachtten ongeveer 300 mensen op een plek in een kliniek, van wie velen in de gevangenis zitten."
+          }
+        },
+        {
+          "headline": "Geert Wilders.",
+          "summary": "The leader of the PVV is again the target of protests and death threats in Pakistan, NRC reports. A religious leader, Muhammed Ashraf Jalali, repeated a fatwa against him on December 1st. The Dutch foreign ministry summoned Pakistan's chargé d'affaires in mid-December and called threats against MPs unacceptable.",
+          "links": [
+            {
+              "source": "NRC",
+              "url": "https://www.nrc.nl/nieuws/2026/12/26/in-pakistan-is-wilders-weer-het-onderwerp-van-demonstraties-en-dreigvideos-wat-zit-daarachter-a4944063"
+            }
+          ],
+          "background": {
+            "text": "Mr Wilders, a fierce critic of Islam, has lived under heavy protection since 2004. In 2018 a Pakistani man was arrested in The Hague; he had come to the Netherlands to kill Mr Wilders, who was organising a contest for cartoons of the prophet Muhammad. In 2024 a Dutch court sentenced Mr Jalali to 14 years in prison for calling for his murder. Analysts told NRC that many of the recent videos were orchestrated, and that radical groups under political pressure in Pakistan are using Mr Wilders to mobilise their followers.",
+            "links": [
+              {
+                "source": "NRC",
+                "url": "https://www.nrc.nl/nieuws/2026/12/26/in-pakistan-is-wilders-weer-het-onderwerp-van-demonstraties-en-dreigvideos-wat-zit-daarachter-a4944063"
+              }
+            ]
+          },
+          "nl": {
+            "headline": "Geert Wilders.",
+            "summary": "De PVV-leider is in Pakistan opnieuw het doelwit van protesten en doodsbedreigingen, meldt NRC. De religieuze leider Muhammed Ashraf Jalali herhaalde op 1 december een fatwa tegen hem. Het ministerie van Buitenlandse Zaken riep half december de Pakistaanse zaakgelastigde op het matje en noemde bedreigingen van volksvertegenwoordigers onacceptabel.",
+            "background": "Wilders, een fel criticus van de islam, wordt sinds 2004 zwaar beveiligd. In 2018 werd in Den Haag een Pakistaanse man opgepakt; hij was naar Nederland gekomen om Wilders te vermoorden, die een wedstrijd voor cartoons over de profeet Mohammed organiseerde. In 2024 veroordeelde een Nederlandse rechter Jalali tot 14 jaar cel voor het oproepen tot moord op Wilders. Analisten zeiden tegen NRC dat veel van de recente video's zijn georkestreerd, en dat radicale groepen die in Pakistan politiek onder druk staan Wilders gebruiken om hun achterban te mobiliseren."
+          }
+        }
+      ]
+    },
+    {
+      "key": "globalsouth",
+      "items": [
+        {
+          "headline": "Sudan.",
+          "summary": "The Rapid Support Forces, a paramilitary group, launched attacks on Sudan's army from Ethiopia, de Volkskrant reports. Sudan called it a \"declaration of war\".",
+          "links": [
+            {
+              "source": "de Volkskrant",
+              "url": "https://www.volkskrant.nl/buitenland/rsf-lanceert-aanvallen-op-soedanese-regeringsleger-vanuit-ethiopie-soedan-spreekt-van-oorlogsverklaring~b931cfce/"
+            }
+          ],
+          "background": {
+            "text": "Sudan's army and the Rapid Support Forces (RSF) have been fighting for power since 2023. The war has killed more than 150,000 people, displaced millions and created one of the world's worst humanitarian crises. The army holds much of the centre and east; the RSF is based in Darfur, in the west, and also controls areas in the south. Sudan has before accused Ethiopia of letting drones take off from its territory, and the United Arab Emirates of backing such attacks. Both countries have denied involvement.",
+            "links": [
+              {
+                "source": "BBC",
+                "url": "https://www.bbc.co.uk/news/articles/c8vgx9ew571wo"
+              },
+              {
+                "source": "BBC",
+                "url": "https://www.bbc.co.uk/news/articles/clype712r3qo"
+              }
+            ]
+          },
+          "nl": {
+            "headline": "Soedan.",
+            "summary": "De Rapid Support Forces, een paramilitaire groep, hebben vanuit Ethiopië aanvallen uitgevoerd op het Soedanese leger, meldt de Volkskrant. Soedan spreekt van een \"oorlogsverklaring\".",
+            "background": "Het Soedanese leger en de Rapid Support Forces (RSF) vechten sinds 2023 om de macht. De oorlog heeft meer dan 150.000 mensen het leven gekost, miljoenen mensen verdreven en een van de ergste humanitaire crises ter wereld veroorzaakt. Het leger beheerst een groot deel van het midden en oosten; de RSF heeft haar basis in Darfur, in het westen, en controleert ook gebieden in het zuiden. Soedan heeft Ethiopië er eerder van beschuldigd drones vanaf zijn grondgebied te laten opstijgen, en de Verenigde Arabische Emiraten van steun aan zulke aanvallen. Beide landen hebben betrokkenheid ontkend."
+          }
+        },
+        {
+          "headline": "Chad.",
+          "summary": "Boko Haram, a jihadist group, killed 56 Chadian soldiers and wounded 145 near Lake Chad on Thursday, the army said. It said that more than 200 of the militants were killed in the fighting, including four senior leaders. Mahamat Idriss Déby, the president, vowed to continue military operations against the group.",
+          "links": [
+            {
+              "source": "BBC",
+              "url": "https://www.bbc.co.uk/news/articles/cm700e9dg8xwo"
+            },
+            {
+              "source": "The Guardian",
+              "url": "https://www.theguardian.com/world/2026/dec/26/boko-haram-attack-chad-military"
+            },
+            {
+              "source": "NRC",
+              "url": "https://www.nrc.nl/nieuws/2026/12/26/tientallen-doden-na-boko-haram-aanval-op-regeringstroepen-in-tsjaad-a4944644"
+            }
+          ],
+          "background": {
+            "text": "The Lake Chad region, where Chad, Nigeria, Niger and Cameroon meet, has long been a stronghold for jihadists. Boko Haram and a breakaway faction, Islamic State West Africa Province, have waged a long insurgency in north-eastern Nigeria that spills over its borders. A multinational force was set up in 2015 to fight them, but Niger said in 2025 that it was withdrawing. Attacks have increased recently: in May Boko Haram killed 23 Chadian soldiers at a military base, the army said.",
+            "links": [
+              {
+                "source": "BBC",
+                "url": "https://www.bbc.co.uk/news/articles/cm700e9dg8xwo"
+              },
+              {
+                "source": "The Guardian",
+                "url": "https://www.theguardian.com/world/2026/dec/26/boko-haram-attack-chad-military"
+              }
+            ]
+          },
+          "nl": {
+            "headline": "Tsjaad.",
+            "summary": "De jihadistische groep Boko Haram doodde donderdag bij het Tsjaadmeer 56 Tsjadische militairen en verwondde er 145, zei het leger. Volgens het leger kwamen bij de gevechten meer dan 200 strijders om, onder wie vier hooggeplaatste leiders. President Mahamat Idriss Déby beloofde de militaire operaties tegen de groep voort te zetten.",
+            "background": "Het gebied rond het Tsjaadmeer, waar Tsjaad, Nigeria, Niger en Kameroen samenkomen, is al lange tijd een bolwerk van jihadisten. Boko Haram en een afsplitsing, Islamic State West Africa Province, voeren al lang een opstand in het noordoosten van Nigeria die over de grenzen heen reikt. In 2015 werd een multinationale troepenmacht opgericht om hen te bestrijden, maar Niger kondigde in 2025 aan zich terug te trekken. Het aantal aanvallen neemt de laatste tijd toe: in mei doodde Boko Haram volgens het leger 23 Tsjadische militairen op een legerbasis."
+          }
+        },
+        {
+          "headline": "Nigeria and Cameroon.",
+          "summary": "At least 21 people were killed in a crush in Nigeria's Bauchi state on Saturday, where thousands had gathered at the state government house for food and Christmas gifts. Two crushes in Calabar a day earlier killed at least 19. In Yaoundé, Cameroon's capital, several people died in a crush before a concert by Tiakola, a French rapper; the state broadcaster put the toll at nine.",
+          "links": [
+            {
+              "source": "BBC",
+              "url": "https://www.bbc.co.uk/news/articles/cwp883p2qeg5o"
+            },
+            {
+              "source": "BBC",
+              "url": "https://www.bbc.co.uk/news/articles/cv5yye85lrrro"
+            }
+          ],
+          "background": {
+            "text": "Crushes at handouts have happened before in Nigeria. In December 2024 at least 35 children died at a Christmas funfair in Ibadan; days later 10 people died at a food handout in Abuja, and 29 were reported killed at a rice distribution in Okija. Amnesty International partly blamed the latest deaths on worsening poverty and rising food prices. Bola Tinubu, the president, called for charitable distributions to be better organised.",
+            "links": [
+              {
+                "source": "BBC",
+                "url": "https://www.bbc.co.uk/news/articles/cwp883p2qeg5o"
+              }
+            ]
+          },
+          "nl": {
+            "headline": "Nigeria en Kameroen.",
+            "summary": "Zeker 21 mensen kwamen zaterdag om in het gedrang in de Nigeriaanse deelstaat Bauchi, waar duizenden mensen bij het regeringsgebouw van de deelstaat waren samengekomen voor voedsel en kerstcadeaus. Een dag eerder vielen bij twee incidenten in Calabar zeker 19 doden. In Yaoundé, de hoofdstad van Kameroen, kwamen verschillende mensen om in het gedrang voor een concert van de Franse rapper Tiakola; de staatsomroep meldde negen doden.",
+            "background": "In Nigeria vielen vaker doden in het gedrang bij uitdelingen. In december 2024 kwamen zeker 35 kinderen om op een kerstkermis in Ibadan; enkele dagen later stierven 10 mensen bij een voedseluitdeling in Abuja, en werden 29 doden gemeld bij een rijstuitdeling in Okija. Amnesty International wijt de jongste sterfgevallen deels aan toenemende armoede en stijgende voedselprijzen. President Bola Tinubu riep op om liefdadige uitdelingen beter te organiseren."
+          }
+        },
+        {
+          "headline": "Bangladesh.",
+          "summary": "Thousands of supporters of Sheikh Hasina, the deposed prime minister, blocked major roads ahead of her planned return on Monday, cutting off more than 20 districts from the capital. She plans to cross from India at Benapole, where police have set up 43 checkpoints and trade through the land port has been suspended for two days.",
+          "links": [
+            {
+              "source": "BBC",
+              "url": "https://www.bbc.co.uk/news/articles/cqrkk011ggjno"
+            }
+          ],
+          "background": {
+            "text": "Ms Hasina, 79, was ousted in 2024 by a student-led uprising and went into exile in India. The UN estimates that up to 1,400 people may have been killed in the violence. She was later sentenced to death in her absence over the crackdown on the protests. Her party, the Awami League, is banned; the Bangladesh Nationalist Party now governs. On Saturday she said that \"a death warrant does not frighten me\".",
+            "links": [
+              {
+                "source": "BBC",
+                "url": "https://www.bbc.co.uk/news/articles/cqrkk011ggjno"
+              }
+            ]
+          },
+          "nl": {
+            "headline": "Bangladesh.",
+            "summary": "Duizenden aanhangers van Sheikh Hasina, de afgezette premier, blokkeerden belangrijke wegen in aanloop naar haar geplande terugkeer op maandag, waardoor meer dan 20 districten van de hoofdstad zijn afgesneden. Ze wil bij Benapole vanuit India de grens oversteken; de politie heeft daar 43 controleposten ingericht en de handel via de grenspost is voor twee dagen stilgelegd.",
+            "background": "De 79-jarige Hasina werd in 2024 verdreven door een opstand onder leiding van studenten en ging in ballingschap in India. De VN schat dat bij het geweld tot 1.400 mensen kunnen zijn omgekomen. Later werd ze bij verstek ter dood veroordeeld vanwege het neerslaan van de protesten. Haar partij, de Awami League, is verboden; de Bangladesh Nationalist Party regeert nu. Zaterdag zei ze dat \"een doodvonnis mij niet bang maakt\"."
+          }
+        },
+        {
+          "headline": "Pakistan.",
+          "summary": "Pakistan closed the bureau of Al Jazeera, a Qatari broadcaster, and banned it from operating in the country. The government said the network had not met regulatory requirements, and criticised its coverage of an attack on a mining project this month as \"highly condemnable\". Al Jazeera called the ban a \"serious escalation that undermines press freedom\".",
+          "links": [
+            {
+              "source": "BBC",
+              "url": "https://www.bbc.co.uk/news/articles/cqz00rxr929lo"
+            },
+            {
+              "source": "The Guardian",
+              "url": "https://www.theguardian.com/world/2026/dec/26/pakistan-shuts-al-jazeeras-islamabad-bureau-after-taking-issue-with-separatist-attack-coverage"
+            },
+            {
+              "source": "The New York Times",
+              "url": "https://www.nytimes.com/2026/12/26/world/asia/pakistan-al-jazeera-islamabad-bureau-closed.html"
+            }
+          ],
+          "background": {
+            "text": "The Balochistan Liberation Front, a separatist group, claimed the attack on the Reko Diq mine in the south-western province of Balochistan. Eight people were killed, three of them foreigners. The government objected to Al Jazeera describing the attackers as \"fighters\" or \"separatists\" rather than terrorists. Its English-language website has been inaccessible in Pakistan since August 3rd, after reports on unrest and elections in Pakistan-administered Kashmir. Since August journalists for foreign media have needed permission to report outside the three main cities.",
+            "links": [
+              {
+                "source": "BBC",
+                "url": "https://www.bbc.co.uk/news/articles/cqz00rxr929lo"
+              },
+              {
+                "source": "The Guardian",
+                "url": "https://www.theguardian.com/world/2026/dec/26/pakistan-shuts-al-jazeeras-islamabad-bureau-after-taking-issue-with-separatist-attack-coverage"
+              }
+            ]
+          },
+          "nl": {
+            "headline": "Pakistan.",
+            "summary": "Pakistan sloot het kantoor van de Qatarese omroep Al Jazeera en verbood de zender in het land te werken. Volgens de regering voldeed de zender niet aan de regels; ook noemde ze de berichtgeving over een aanval op een mijnproject deze maand \"zeer verwerpelijk\". Al Jazeera noemde het verbod een \"ernstige escalatie die de persvrijheid ondermijnt\".",
+            "background": "De separatistische groep Balochistan Liberation Front eiste de aanval op de mijn Reko Diq in de zuidwestelijke provincie Balochistan op. Er vielen acht doden, onder wie drie buitenlanders. De regering maakte er bezwaar tegen dat Al Jazeera de aanvallers \"strijders\" of \"separatisten\" noemde in plaats van terroristen. De Engelstalige website is in Pakistan sinds 3 augustus niet bereikbaar, na berichtgeving over onrust en verkiezingen in het door Pakistan bestuurde deel van Kasjmir. Sinds augustus hebben journalisten van buitenlandse media toestemming nodig om buiten de drie grootste steden te werken."
+          }
+        }
+      ]
+    }
+  ]
+}
