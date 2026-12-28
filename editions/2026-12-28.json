@@ -1,0 +1,566 @@
+{
+  "date": "2026-12-28",
+  "coversFrom": "2026-12-27T08:00:00+01:00",
+  "coversTo": "2026-12-28T08:00:00+01:00",
+  "generatedAt": "2026-12-28T07:42:56+01:00",
+  "lede": "Donald Trump will let a law curbing chip exports take effect without his signature, calling it \"bad and dangerous\" for America. Sheikh Hasina, the deposed prime minister of Bangladesh, arrived at the Indian border for a planned return home, where she faces a death sentence.",
+  "nl": {
+    "lede": "Donald Trump laat een wet die de chipexport inperkt zonder zijn handtekening van kracht worden en noemt die \"slecht en gevaarlijk\" voor Amerika. Sheikh Hasina, de afgezette premier van Bangladesh, is aangekomen aan de Indiase grens voor een geplande terugkeer naar haar land, waar ze ter dood is veroordeeld."
+  },
+  "sections": [
+    {
+      "key": "world",
+      "items": [
+        {
+          "headline": "Chip exports.",
+          "summary": "Donald Trump said he would not sign a bill that tightens limits on exports of AI chips and chipmaking equipment, but would let it become law anyway. He called it \"bad and dangerous\" for America and \"insulting\" to China, days after saying he would sign it. China has promised countermeasures; the EU and Japan have also criticised the law.",
+          "links": [
+            {
+              "source": "BBC",
+              "url": "https://www.bbc.co.uk/news/articles/cr4ggw79p2qvo"
+            },
+            {
+              "source": "Financial Times",
+              "url": "https://www.ft.com/content/120bf049-ffde-40fb-bb4c-41c19b6a989d"
+            }
+          ],
+          "background": {
+            "text": "Congress passed the Export Controls Modernization Act without a single vote against; the House of Representatives backed it by 331 to 0. It requires firms to track chips to stop smuggling and presses allies to limit their own sales of chipmaking equipment to China. Lawmakers acted out of concern that chips were being illegally diverted to China, after Jensen Huang, Nvidia's boss, revealed an affair with a businesswoman suspected of being a Chinese spy. The law will particularly affect ASML, Europe's most valuable company. Its most advanced machines have never been sold to China, but older machines and their servicing will now face restrictions.",
+            "links": [
+              {
+                "source": "BBC",
+                "url": "https://www.bbc.co.uk/news/articles/cr4ggw79p2qvo"
+              },
+              {
+                "source": "BBC",
+                "url": "https://www.bbc.co.uk/news/articles/ckq66r34m9z0o"
+              }
+            ]
+          },
+          "nl": {
+            "headline": "Chipexport.",
+            "summary": "Donald Trump zei dat hij een wet die de export van AI-chips en chipmachines verder beperkt niet zal ondertekenen, maar die wel van kracht laat worden. Hij noemde de wet \"slecht en gevaarlijk\" voor Amerika en \"beledigend\" voor China, enkele dagen nadat hij had gezegd te zullen tekenen. China heeft tegenmaatregelen aangekondigd; ook de EU en Japan hebben kritiek op de wet.",
+            "background": "Het Congres nam de Export Controls Modernization Act zonder één tegenstem aan; in het Huis van Afgevaardigden was de uitslag 331 tegen 0. De wet verplicht bedrijven chips te volgen om smokkel tegen te gaan en zet bondgenoten onder druk om hun eigen verkoop van chipmachines aan China te beperken. Congresleden vreesden dat chips illegaal naar China werden doorgesluisd, nadat Jensen Huang, de topman van Nvidia, een affaire had onthuld met een zakenvrouw die ervan wordt verdacht een Chinese spion te zijn. De wet raakt vooral ASML, het meest waardevolle bedrijf van Europa. De meest geavanceerde machines van ASML zijn nooit aan China verkocht, maar voor oudere machines en het onderhoud daarvan gaan nu beperkingen gelden."
+          }
+        },
+        {
+          "headline": "Megaspeed.",
+          "summary": "Singapore brought criminal charges against Megaspeed, the firm at the centre of the Nvidia chip scandal, becoming the first country to do so. The two charges concern the alleged illegal transfer of 576 servers containing Nvidia chips, worth around $162m. Hearings were adjourned for eight weeks.",
+          "links": [
+            {
+              "source": "BBC",
+              "url": "https://www.bbc.co.uk/news/articles/c6wyy9080x2mo"
+            },
+            {
+              "source": "The New York Times",
+              "url": "https://www.nytimes.com/2026/12/28/business/singapore-megaspeed-charges.html"
+            }
+          ],
+          "background": {
+            "text": "Megaspeed was once the biggest buyer of Nvidia chips in South-East Asia. It has been under investigation in Singapore since early 2025. America is also investigating whether it helped ship Nvidia's chips to China in violation of export controls. The firm became widely known in October, when it emerged that Jensen Huang, Nvidia's boss, had had an affair with a former Megaspeed executive. American officials suspect her of being a Chinese spy, a claim Beijing denies; Mr Huang says his firm has found no evidence that Megaspeed was involved in smuggling.",
+            "links": [
+              {
+                "source": "BBC",
+                "url": "https://www.bbc.co.uk/news/articles/c6wyy9080x2mo"
+              }
+            ]
+          },
+          "nl": {
+            "headline": "Megaspeed.",
+            "summary": "Singapore heeft als eerste land strafrechtelijke aanklachten ingediend tegen Megaspeed, het bedrijf dat centraal staat in het chipschandaal rond Nvidia. De twee aanklachten gaan over de vermeende illegale overdracht van 576 servers met Nvidia-chips, ter waarde van ongeveer 162 miljoen dollar. De zittingen zijn acht weken uitgesteld.",
+            "background": "Megaspeed was ooit de grootste afnemer van Nvidia-chips in Zuidoost-Azië. In Singapore loopt sinds begin 2025 een onderzoek naar het bedrijf. Ook Amerika onderzoekt of het in strijd met exportregels heeft geholpen Nvidia-chips naar China te verschepen. Het bedrijf werd breed bekend in oktober, toen bleek dat Jensen Huang, de topman van Nvidia, een affaire had gehad met een voormalige bestuurder van Megaspeed. Amerikaanse functionarissen verdenken haar ervan een Chinese spion te zijn, wat Beijing ontkent; Huang zegt dat zijn bedrijf geen bewijs heeft gevonden dat Megaspeed bij smokkel betrokken was."
+          }
+        },
+        {
+          "headline": "Cuba.",
+          "summary": "Mr Trump told a Fox News correspondent that \"we have a chance to free Cuba\", and claimed that the island was building more drones and missiles. Caricom, a bloc of Caribbean states, offered to mediate. America has moved 22 refuelling aircraft to a base in Florida, according to AFP, but says its forces are in the region for training.",
+          "links": [
+            {
+              "source": "The Guardian",
+              "url": "https://www.theguardian.com/world/2026/dec/27/caribbean-countries-mediate-talks-cuba-us"
+            },
+            {
+              "source": "NRC",
+              "url": "https://www.nrc.nl/nieuws/2026/12/27/meer-signalen-voor-amerikaanse-militaire-actie-tegen-cuba-na-oorlogsschepen-ook-tankvliegtuigen-in-de-regio-a4944663"
+            },
+            {
+              "source": "Financial Times",
+              "url": "https://www.ft.com/content/8f813d2c-bb30-4ab0-8cae-f117cefe6dbb"
+            }
+          ],
+          "background": {
+            "text": "Mr Trump has been pressing Cuba's communist government since January with an oil embargo, among other measures. The island lost a supplier of oil that month, when American forces seized Nicolás Maduro, Venezuela's president. The sanctions have further unbalanced an already fragile economy and there is a humanitarian crisis, NRC writes, citing the New York Times. Politicians from both American parties say Cuba poses no imminent threat. An analyst told AFP that the build-up, much of it in plain sight, seems so far mainly meant to put pressure on the regime.",
+            "links": [
+              {
+                "source": "The Guardian",
+                "url": "https://www.theguardian.com/world/2026/dec/27/caribbean-countries-mediate-talks-cuba-us"
+              },
+              {
+                "source": "NRC",
+                "url": "https://www.nrc.nl/nieuws/2026/12/27/meer-signalen-voor-amerikaanse-militaire-actie-tegen-cuba-na-oorlogsschepen-ook-tankvliegtuigen-in-de-regio-a4944663"
+              }
+            ]
+          },
+          "nl": {
+            "headline": "Cuba.",
+            "summary": "Trump zei tegen een correspondent van Fox News: \"We hebben een kans om Cuba te bevrijden.\" Hij beweerde ook dat het eiland meer drones en raketten bouwt. Caricom, een verbond van Caribische landen, bood aan te bemiddelen. Amerika heeft volgens AFP 22 tankvliegtuigen naar een basis in Florida verplaatst, maar zegt dat zijn troepen in de regio zijn om te trainen.",
+            "background": "Trump zet de communistische regering van Cuba sinds januari onder druk, onder meer met een olie-embargo. Het eiland verloor die maand een olieleverancier, toen Amerikaanse militairen de Venezolaanse president Nicolás Maduro oppakten. De sancties hebben de toch al fragiele economie verder uit balans gebracht en er is een humanitaire crisis, schrijft NRC op basis van The New York Times. Politici van beide Amerikaanse partijen zeggen dat Cuba geen onmiddellijke bedreiging vormt. Een analist zei tegen AFP dat de opbouw, die grotendeels in het openbaar gebeurt, tot nu toe vooral bedoeld lijkt om druk uit te oefenen op het regime."
+          }
+        },
+        {
+          "headline": "Lebanon.",
+          "summary": "Israel struck the Bekaa region, a Hezbollah stronghold, a day after killing the group's military commander near Beirut. It said the targets included a weapons store. Crowds attended the commander's funeral, where a senior Hezbollah official said the killing \"opens a new phase\". Joseph Aoun, Lebanon's president, called the attacks a \"dangerous escalation\".",
+          "links": [
+            {
+              "source": "The Guardian",
+              "url": "https://www.theguardian.com/world/2026/dec/27/israel-escalates-military-action-in-lebanon-with-airstrikes-aimed-at-hezbollah"
+            },
+            {
+              "source": "BBC",
+              "url": "https://www.bbc.co.uk/news/articles/cw5yy4l24873o"
+            },
+            {
+              "source": "Financial Times",
+              "url": "https://www.ft.com/content/9d0b3304-8b2e-4b7b-ba77-d8d7afdf9363"
+            }
+          ],
+          "background": {
+            "text": "Fighting between Israel and Hezbollah resumed in March, when the Iran-backed group fired rockets into Israel after an Israeli strike killed Iran's supreme leader. A ceasefire framework agreed in June provides for Hezbollah's disarmament and a gradual Israeli withdrawal from southern Lebanon. Hezbollah rejected the plan, and Israel still occupies dozens of towns and villages. Hezbollah is also in open conflict with Lebanon's government: its supporters have been blocking roads in Beirut for weeks, after members caught with explosives were referred to the courts. Lebanon's health ministry says at least 4,390 people have been killed in Israeli attacks since March, without distinguishing civilians from combatants.",
+            "links": [
+              {
+                "source": "BBC",
+                "url": "https://www.bbc.co.uk/news/articles/cw5yy4l24873o"
+              },
+              {
+                "source": "BBC",
+                "url": "https://www.bbc.co.uk/news/articles/c6y44ped40gzo"
+              },
+              {
+                "source": "The Guardian",
+                "url": "https://www.theguardian.com/world/2026/dec/27/israel-escalates-military-action-in-lebanon-with-airstrikes-aimed-at-hezbollah"
+              }
+            ]
+          },
+          "nl": {
+            "headline": "Libanon.",
+            "summary": "Israël voerde aanvallen uit op de Bekaa, een bolwerk van Hezbollah, een dag nadat het de militaire commandant van de groep bij Beiroet had gedood. Volgens Israël was een wapenopslag een van de doelen. Een menigte woonde de begrafenis van de commandant bij, waar een hoge Hezbollah-functionaris zei dat zijn dood \"een nieuwe fase opent\". Joseph Aoun, de Libanese president, noemde de aanvallen een \"gevaarlijke escalatie\".",
+            "background": "De gevechten tussen Israël en Hezbollah laaiden in maart weer op, toen de door Iran gesteunde groep raketten op Israël afvuurde nadat een Israëlische aanval de opperste leider van Iran had gedood. Een kader voor een staakt-het-vuren uit juni voorziet in de ontwapening van Hezbollah en een geleidelijke Israëlische terugtrekking uit Zuid-Libanon. Hezbollah verwierp het plan en Israël bezet nog altijd tientallen steden en dorpen. Hezbollah ligt ook openlijk in conflict met de Libanese regering: aanhangers blokkeren al weken wegen in Beiroet, nadat leden die met explosieven waren betrapt naar justitie waren doorverwezen. Volgens het Libanese ministerie van Gezondheid zijn sinds maart ten minste 4.390 mensen gedood bij Israëlische aanvallen; daarbij wordt geen onderscheid gemaakt tussen burgers en strijders."
+          }
+        },
+        {
+          "headline": "Israel.",
+          "summary": "Gadi Eisenkot, the prime minister, promised \"firm action\" against those who resort to violence, after another night of clashes between police and supporters of Binyamin Netanyahu in Tel Aviv. He said there had been attacks on Arabs. The security minister spoke of \"attempted lynchings across the country\" since the new government took office.",
+          "links": [
+            {
+              "source": "The Guardian",
+              "url": "https://www.theguardian.com/world/2026/dec/27/protest-eisenkot-government-israel-violent"
+            },
+            {
+              "source": "The New York Times",
+              "url": "https://www.nytimes.com/2026/12/27/world/middleeast/eisenkot-netanyahu-protests-israel.html"
+            },
+            {
+              "source": "NRC",
+              "url": "https://www.nrc.nl/nieuws/2026/12/27/spoedbijeenkomst-na-nieuwe-rellen-in-israel-tegen-regering-eisenkot-a4944660"
+            }
+          ],
+          "background": {
+            "text": "Mr Netanyahu lost power after an inconclusive election in October. Mr Eisenkot, a former military chief of staff, was sworn in on December 10th, after Arab-led parties gave his coalition outside support in a confidence vote. Mr Netanyahu has since called for protests until the government falls, and accuses it of working with \"terror supporters\", an unfounded claim. Israel's Arab citizens make up a fifth of the population. The coalition is fragile, ranging from far-right settlers to the ultra-Orthodox and the centre-left.",
+            "links": [
+              {
+                "source": "The Guardian",
+                "url": "https://www.theguardian.com/world/2026/dec/27/protest-eisenkot-government-israel-violent"
+              }
+            ]
+          },
+          "nl": {
+            "headline": "Israël.",
+            "summary": "Premier Gadi Eisenkot beloofde \"krachtig optreden\" tegen mensen die geweld gebruiken, na opnieuw een nacht van botsingen in Tel Aviv tussen de politie en aanhangers van Benjamin Netanyahu. Hij zei dat er aanvallen op Arabieren waren geweest. De minister van Nationale Veiligheid sprak van \"pogingen tot lynchen in het hele land\" sinds het aantreden van de nieuwe regering.",
+            "background": "Netanyahu verloor de macht na verkiezingen in oktober die geen duidelijke winnaar opleverden. Eisenkot, een voormalige stafchef van het leger, werd op 10 december beëdigd, nadat door Arabieren geleide partijen zijn coalitie van buitenaf hadden gesteund in een vertrouwensstemming. Netanyahu roept sindsdien op tot protesten totdat de regering valt en beschuldigt haar van samenwerking met \"terreuraanhangers\", een ongegronde bewering. Arabische burgers vormen een vijfde van de Israëlische bevolking. De coalitie is broos en loopt uiteen van extreemrechtse kolonisten tot ultraorthodoxen en centrumlinks."
+          }
+        },
+        {
+          "headline": "Yemen.",
+          "summary": "Forces of Yemen's internationally recognised government said the Houthis had launched 14 ballistic missiles and several drones at the besieged city of Taiz in 24 hours. One hit a market on its outskirts. The Houthis now hold parts of Jabal Sabr, a mountain, Al Jazeera reports; government forces said they had carried out 86 air strikes around the city.",
+          "links": [
+            {
+              "source": "Al Jazeera",
+              "url": "https://www.aljazeera.com/news/2026/12/27/chk-houthis-launch-14-ballistic-missiles-drones-towards-yemens-taiz"
+            },
+            {
+              "source": "The New York Times",
+              "url": "https://www.nytimes.com/2026/12/27/world/middleeast/yemen-aden-houthis.html"
+            }
+          ],
+          "background": {
+            "text": "A Saudi-led coalition has been fighting the Houthis, who are backed by Iran and control most of north-western Yemen, for more than a decade. The conflict had been largely dormant in recent years, but intensified after the Iran war broke out. An informal ceasefire unravelled in July, when the Houthis declared a \"maritime embargo\" on Saudi Arabia and began attacking its airports, oil facilities and tankers. The Houthis say they are retaliating for a Saudi blockade and for strikes on Sana'a, the Yemeni capital.",
+            "links": [
+              {
+                "source": "BBC",
+                "url": "https://www.bbc.co.uk/news/articles/cmrllk3glgp1o"
+              }
+            ]
+          },
+          "nl": {
+            "headline": "Jemen.",
+            "summary": "Troepen van de internationaal erkende regering van Jemen zeiden dat de Houthi's in 24 uur veertien ballistische raketten en verschillende drones op de belegerde stad Taiz hadden afgevuurd. Eén daarvan trof een markt aan de rand van de stad. De Houthi's hebben nu delen van de berg Jabal Sabr in handen, meldt Al Jazeera; regeringstroepen zeiden 86 luchtaanvallen rond de stad te hebben uitgevoerd.",
+            "background": "Een door Saudi-Arabië geleide coalitie vecht al ruim tien jaar tegen de Houthi's, die door Iran worden gesteund en het grootste deel van Noordwest-Jemen beheersen. Het conflict was de afgelopen jaren grotendeels ingeslapen, maar verhevigde na het uitbreken van de Iran-oorlog. Een informeel staakt-het-vuren viel in juli uiteen, toen de Houthi's een \"maritiem embargo\" tegen Saudi-Arabië afkondigden en vliegvelden, olie-installaties en tankers begonnen aan te vallen. De Houthi's zeggen dat ze reageren op een Saudische blokkade en op aanvallen op de Jemenitische hoofdstad Sanaa."
+          }
+        },
+        {
+          "headline": "Russia and Brazil.",
+          "summary": "Russia freed a beach-soccer star to return to Brazil. In exchange it secured a Russian intelligence agent who had operated undercover in Brazil, according to a Brazilian official quoted by the New York Times.",
+          "links": [
+            {
+              "source": "The New York Times",
+              "url": "https://www.nytimes.com/2026/12/28/world/americas/brazil-russia-swap-leticia-villar-sergey-cherkasov.html"
+            }
+          ],
+          "nl": {
+            "headline": "Rusland en Brazilië.",
+            "summary": "Rusland heeft een beachsoccerster vrijgelaten, die kan terugkeren naar Brazilië. In ruil daarvoor kreeg het een Russische inlichtingenagent die undercover in Brazilië had gewerkt, aldus een Braziliaanse functionaris in The New York Times."
+          }
+        }
+      ]
+    },
+    {
+      "key": "europe",
+      "items": [
+        {
+          "headline": "Ukraine.",
+          "summary": "Volodymyr Zelensky said Ukraine had for the first time struck a target inside Russia using only its own cruise and ballistic missiles. They were aimed at a plant in the Bryansk region that makes electronics for Russian missiles; the local governor said three people were injured. Russian attacks killed 11 people across Ukraine in 24 hours, officials said.",
+          "links": [
+            {
+              "source": "BBC",
+              "url": "https://www.bbc.co.uk/news/articles/cx2447z85m8do"
+            },
+            {
+              "source": "The Guardian",
+              "url": "https://www.theguardian.com/world/2026/dec/28/ukraine-war-briefing-strike-russia-ukrainian-made-missiles"
+            },
+            {
+              "source": "The New York Times",
+              "url": "https://www.nytimes.com/2026/12/27/world/europe/ukraine-ballistic-missiles.html"
+            }
+          ],
+          "background": {
+            "text": "Ukraine has fought with weapons from allies, including America and Britain, but supplies have been limited. It has been trying to build its own missiles, though it cannot yet produce as many long-range weapons as Russia. America brokered three short ceasefires this month. The first ended on Christmas Day; the others run from December 31st to January 2nd and from January 6th to 8th. Mr Zelensky has warned of \"massive\" Russian strikes before the second begins.",
+            "links": [
+              {
+                "source": "BBC",
+                "url": "https://www.bbc.co.uk/news/articles/cx2447z85m8do"
+              },
+              {
+                "source": "The Guardian",
+                "url": "https://www.theguardian.com/world/2026/dec/28/ukraine-war-briefing-strike-russia-ukrainian-made-missiles"
+              }
+            ]
+          },
+          "nl": {
+            "headline": "Oekraïne.",
+            "summary": "Volodymyr Zelensky zei dat Oekraïne voor het eerst een doel in Rusland heeft getroffen met uitsluitend eigen kruisraketten en ballistische raketten. Ze waren gericht op een fabriek in de regio Brjansk die elektronica voor Russische raketten maakt; volgens de plaatselijke gouverneur raakten drie mensen gewond. Bij Russische aanvallen in heel Oekraïne kwamen in 24 uur elf mensen om, aldus functionarissen.",
+            "background": "Oekraïne vecht met wapens van bondgenoten, waaronder Amerika en Groot-Brittannië, maar de leveringen zijn beperkt. Het land probeert eigen raketten te bouwen, maar kan nog niet zoveel langeafstandswapens produceren als Rusland. Amerika bemiddelde deze maand bij drie korte bestanden. Het eerste eindigde op eerste kerstdag; de andere lopen van 31 december tot en met 2 januari en van 6 tot en met 8 januari. Zelensky heeft gewaarschuwd voor \"massale\" Russische aanvallen voordat het tweede bestand begint."
+          }
+        },
+        {
+          "headline": "Finland and Moldova.",
+          "summary": "Finland confirmed that the object its air force shot down on Wednesday was a Russian Kh-101 cruise missile carrying explosives. Moldova reported four violations of its airspace by drones, one of which crashed in a field near a village. Russia says Moldova has given no proof that the drones were Russian.",
+          "links": [
+            {
+              "source": "The Guardian",
+              "url": "https://www.theguardian.com/world/2026/dec/28/ukraine-war-briefing-strike-russia-ukrainian-made-missiles"
+            },
+            {
+              "source": "Financial Times",
+              "url": "https://www.ft.com/content/7ed8961c-0c36-46de-b256-9e3c67005e42"
+            }
+          ],
+          "nl": {
+            "headline": "Finland en Moldavië.",
+            "summary": "Finland heeft bevestigd dat het object dat de luchtmacht woensdag neerschoot een Russische Kh-101-kruisraket met explosieven was. Moldavië meldde vier schendingen van zijn luchtruim door drones, waarvan er één neerstortte in een veld bij een dorp. Rusland zegt dat Moldavië geen bewijs heeft geleverd dat de drones Russisch waren."
+          }
+        },
+        {
+          "headline": "Serbia.",
+          "summary": "Radomir Saicic, a chemistry professor backed by the student-led movement, won the presidential election with almost 85% of the vote, with nearly all polling stations counted. Turnout was low, at about 33%. The party of Aleksandar Vucic, the former president, did not field a candidate.",
+          "links": [
+            {
+              "source": "BBC",
+              "url": "https://www.bbc.co.uk/news/articles/cw2447qzr0vro"
+            },
+            {
+              "source": "The Guardian",
+              "url": "https://www.theguardian.com/world/2026/dec/27/serbias-saicic-set-to-win-presidential-election-exit-polls-suggest"
+            },
+            {
+              "source": "NRC",
+              "url": "https://www.nrc.nl/nieuws/2026/12/27/radomir-saicic-van-studentenlijst-hoogstwaarschijnlijk-nieuwe-president-van-servie-wint-met-ruim-tachtig-procent-van-de-stemmen-a4944683"
+            }
+          ],
+          "background": {
+            "text": "The student movement grew out of protests over the collapse of a railway-station canopy in Novi Sad in November 2024, which killed 16 people. In October this year its Student List won the parliamentary election, ending 14 years of dominance by Mr Vucic and his party. The presidency is largely ceremonial, but the president nominates prime ministers and commands the armed forces. The new leaders must also deal with an explosion at a munitions factory on December 12th that killed 20 people. Serbian officials have not ruled out sabotage; Russia denies involvement.",
+            "links": [
+              {
+                "source": "BBC",
+                "url": "https://www.bbc.co.uk/news/articles/cw2447qzr0vro"
+              }
+            ]
+          },
+          "nl": {
+            "headline": "Servië.",
+            "summary": "Radomir Saicic, een hoogleraar scheikunde die wordt gesteund door de studentenbeweging, heeft de presidentsverkiezingen gewonnen met bijna 85% van de stemmen, nadat vrijwel alle stembureaus waren geteld. De opkomst was laag: ongeveer 33%. De partij van oud-president Aleksandar Vucic had geen kandidaat.",
+            "background": "De studentenbeweging kwam voort uit protesten tegen de instorting van een stationsluifel in Novi Sad in november 2024, waarbij zestien mensen omkwamen. In oktober van dit jaar won haar Studentenlijst de parlementsverkiezingen, waarmee een einde kwam aan veertien jaar overheersing door Vucic en zijn partij. Het presidentschap is grotendeels ceremonieel, maar de president draagt premiers voor en is opperbevelhebber van het leger. De nieuwe leiders krijgen ook te maken met de nasleep van een explosie in een munitiefabriek op 12 december, waarbij twintig mensen omkwamen. Servische functionarissen sluiten sabotage niet uit; Rusland ontkent betrokkenheid."
+          }
+        },
+        {
+          "headline": "Irish unity.",
+          "summary": "Simon Harris, Ireland's deputy prime minister, said planning for a united Ireland should be stepped up, with proposals for the \"next natural step\" to go to cabinet early next year. Britain's government replied that there was \"no basis\" to suggest that most people in Northern Ireland want to leave the United Kingdom.",
+          "links": [
+            {
+              "source": "The Guardian",
+              "url": "https://www.theguardian.com/uk-news/2026/dec/27/northern-ireland-leave-uk-nio-simon-harris-reunification"
+            },
+            {
+              "source": "Financial Times",
+              "url": "https://www.ft.com/content/5b59d993-82f9-491d-b553-8d6a9f703b22"
+            }
+          ],
+          "background": {
+            "text": "Under the Good Friday agreement, Northern Ireland remains part of the United Kingdom for as long as its people wish. The Northern Ireland secretary, a British minister, should call a referendum if it appears likely that a majority favours change. Ireland has asked Britain to be clearer about how it would judge that. A judicial review in 2018 found that the government was not legally required to publish a policy on when it would call a vote. Mr Harris is due to become prime minister in late 2027 under a coalition deal.",
+            "links": [
+              {
+                "source": "The Guardian",
+                "url": "https://www.theguardian.com/uk-news/2026/dec/27/northern-ireland-leave-uk-nio-simon-harris-reunification"
+              }
+            ]
+          },
+          "nl": {
+            "headline": "Ierse eenwording.",
+            "summary": "Simon Harris, de vicepremier van Ierland, zei dat de voorbereiding op een verenigd Ierland moet worden opgevoerd; voorstellen voor de \"volgende natuurlijke stap\" gaan begin volgend jaar naar het kabinet. De Britse regering antwoordde dat er \"geen basis\" is om te veronderstellen dat de meeste mensen in Noord-Ierland het Verenigd Koninkrijk willen verlaten.",
+            "background": "Volgens het Goedevrijdagakkoord blijft Noord-Ierland deel van het Verenigd Koninkrijk zolang de bevolking dat wil. De Britse minister voor Noord-Ierland moet een referendum uitschrijven als het waarschijnlijk lijkt dat een meerderheid verandering wil. Ierland heeft Groot-Brittannië gevraagd duidelijker te zijn over hoe het dat zou beoordelen. Een rechterlijke toetsing in 2018 wees uit dat de regering niet wettelijk verplicht is beleid te publiceren over wanneer zij een stemming zou uitschrijven. Harris wordt volgens een coalitieafspraak eind 2027 premier."
+          }
+        },
+        {
+          "headline": "Frozen Russian assets.",
+          "summary": "Andy Burnham, Britain's prime minister, said he would push harder with European leaders to give Ukraine access to Russia's frozen sovereign assets. He put their value at £223bn across the G7, and said the money could be \"gamechanging\" for Ukraine's war effort.",
+          "links": [
+            {
+              "source": "The Guardian",
+              "url": "https://www.theguardian.com/world/2026/dec/27/andy-burnham-raise-efforts-to-hand-frozen-russian-assets-to-kyiv"
+            }
+          ],
+          "background": {
+            "text": "Up to £179bn of the assets were immobilised across the EU in 2022. Efforts to use the cash itself to fund Ukraine have failed because of the legal risks to Euroclear, the Brussels-based securities depository that holds most of it. Britain has already lent Ukraine £2.26bn, based on the profits the frozen assets generate, which Ukraine used to buy air-defence missiles. British officials are exploring a role in a second round of such loans.",
+            "links": [
+              {
+                "source": "The Guardian",
+                "url": "https://www.theguardian.com/world/2026/dec/27/andy-burnham-raise-efforts-to-hand-frozen-russian-assets-to-kyiv"
+              }
+            ]
+          },
+          "nl": {
+            "headline": "Bevroren Russische tegoeden.",
+            "summary": "De Britse premier Andy Burnham zei dat hij er bij Europese leiders harder op zal aandringen Oekraïne toegang te geven tot de bevroren Russische staatstegoeden. Hij schatte de waarde daarvan op 223 miljard pond in de G7-landen en zei dat het geld \"allesbepalend\" kan zijn voor de Oekraïense oorlogsinspanning.",
+            "background": "Tot 179 miljard pond aan tegoeden werd in 2022 in de EU geblokkeerd. Pogingen om het geld zelf voor Oekraïne te gebruiken zijn mislukt vanwege de juridische risico's voor Euroclear, de effectenbewaarder in Brussel die het grootste deel beheert. Groot-Brittannië heeft Oekraïne al 2,26 miljard pond geleend op basis van de winsten uit de bevroren tegoeden; Oekraïne kocht daarmee luchtafweerraketten. Britse ambtenaren onderzoeken deelname aan een tweede ronde van zulke leningen."
+          }
+        }
+      ]
+    },
+    {
+      "key": "netherlands",
+      "items": [
+        {
+          "headline": "Ongehoord Nederland.",
+          "summary": "A court in The Hague suspended the government's decision to strip Ongehoord Nederland, a public broadcaster, of its licence from January 1st. The broadcaster keeps its place in the public system at least until a hearing on January 8th. It is the first time that a Dutch government has tried to remove a broadcaster from the system.",
+          "links": [
+            {
+              "source": "NRC",
+              "url": "https://www.nrc.nl/nieuws/2026/12/28/rechtbank-schort-besluit-intrekken-licentie-ongehood-nederland-op-a4944695"
+            },
+            {
+              "source": "de Volkskrant",
+              "url": "https://www.volkskrant.nl/binnenland/rechtbank-schort-besluit-tot-intrekken-licentie-on-tijdelijk-op~bc3ffe519/"
+            }
+          ],
+          "background": {
+            "text": "Rianne Letschert, the culture minister, decided to withdraw the licence after a series of scandals. The broadcaster was fined over a programme that showed understanding for Adolf Hitler, which the media regulator said was clearly at odds with what may be expected of a public broadcaster. It was also in trouble for spreading incorrect information and for a lack of transparency about its spending. The judge has not yet made a final decision. One consideration was that the broadcaster might have had to start dismantling its organisation before January 1st, which would be hard to reverse.",
+            "links": [
+              {
+                "source": "NRC",
+                "url": "https://www.nrc.nl/nieuws/2026/12/28/rechtbank-schort-besluit-intrekken-licentie-ongehood-nederland-op-a4944695"
+              }
+            ]
+          },
+          "nl": {
+            "headline": "Ongehoord Nederland.",
+            "summary": "De rechtbank in Den Haag heeft het besluit van de regering opgeschort om de publieke omroep Ongehoord Nederland vanaf 1 januari zijn licentie af te nemen. De omroep blijft in ieder geval tot een zitting op 8 januari deel uitmaken van het publieke bestel. Het is de eerste keer dat een Nederlandse regering probeert een omroep uit het bestel te zetten.",
+            "background": "Rianne Letschert, de minister van Cultuur, besloot de licentie in te trekken na een reeks schandalen. De omroep kreeg een boete voor een uitzending waarin begrip werd getoond voor Adolf Hitler; volgens het Commissariaat voor de Media was dat duidelijk in strijd met wat van een publieke omroep mag worden verwacht. Ook was de omroep in de problemen vanwege het verspreiden van onjuiste informatie en een gebrek aan transparantie over de uitgaven. De rechter heeft nog geen definitief besluit genomen. Een van de overwegingen was dat de omroep mogelijk al voor 1 januari had moeten beginnen zijn organisatie te ontmantelen, wat lastig terug te draaien zou zijn."
+          }
+        },
+        {
+          "headline": "Water pollution.",
+          "summary": "The Rivierenland water board measured dichlorvos, a banned insecticide, at 6,000 times the water-quality norm in a ditch in the Bommelerwaard. It called the reading \"a new low\" and is looking to the greenhouse industry as the source.",
+          "links": [
+            {
+              "source": "NRC",
+              "url": "https://www.nrc.nl/nieuws/2026/12/27/het-water-in-de-bommelerwaard-is-ernstig-vervuild-door-verboden-bestrijdingsmiddel-niemand-gaat-elkaar-verlinken-a4944545"
+            }
+          ],
+          "background": {
+            "text": "Dichlorvos has been completely banned as a crop-protection product in the Netherlands since 1999, because it can destroy ecosystems in water and raises the risk of cancer in people. The water board has worked with greenhouse growers for years to prevent pollution, and a separate sewer for them was built in 2021. It says there is still no clear improvement in water quality. In the past two years it has recorded hundreds of breaches of the norms for strictly regulated or banned substances in the area.",
+            "links": [
+              {
+                "source": "NRC",
+                "url": "https://www.nrc.nl/nieuws/2026/12/27/het-water-in-de-bommelerwaard-is-ernstig-vervuild-door-verboden-bestrijdingsmiddel-niemand-gaat-elkaar-verlinken-a4944545"
+              }
+            ]
+          },
+          "nl": {
+            "headline": "Watervervuiling.",
+            "summary": "Waterschap Rivierenland heeft in een sloot in de Bommelerwaard het verboden insecticide dichloorvos gemeten in een concentratie van zesduizend keer de norm voor waterkwaliteit. Het noemde de meting \"een nieuw dieptepunt\" en kijkt voor de bron naar de glastuinbouw.",
+            "background": "Dichloorvos is in Nederland sinds 1999 volledig verboden als gewasbeschermingsmiddel, omdat het ecosystemen in het water kan vernietigen en bij mensen de kans op kanker vergroot. Het waterschap werkt al jaren met glastuinders samen om vervuiling te voorkomen en in 2021 werd voor hen een apart riool gebouwd. Toch is er volgens het waterschap nog geen duidelijke verbetering van de waterkwaliteit zichtbaar. De afgelopen twee jaar mat het in het gebied honderden overschrijdingen van de normen voor streng gereguleerde of verboden stoffen."
+          }
+        }
+      ]
+    },
+    {
+      "key": "globalsouth",
+      "items": [
+        {
+          "headline": "Bangladesh.",
+          "summary": "Sheikh Hasina, the deposed prime minister, appeared at the Indian border with Bangladesh on Monday, her first public appearance since 2024, ahead of a planned return. The government says she will be arrested at once if she crosses. At least one person was killed and more than 20 injured in clashes near Gopalganj, her stronghold; a police officer was shot dead on Sunday.",
+          "links": [
+            {
+              "source": "The Guardian",
+              "url": "https://www.theguardian.com/world/2026/dec/28/sheikh-hasina-arrives-india-bangladesh-border-return"
+            },
+            {
+              "source": "The New York Times",
+              "url": "https://www.nytimes.com/2026/12/28/world/asia/bangladesh-sheikh-hasina-prime-minister-return.html"
+            }
+          ],
+          "background": {
+            "text": "Sheikh Hasina was prime minister for about 20 years, until a student-led uprising drove her to India in August 2024. As many as 1,400 people were killed in the uprising and its immediate aftermath, the UN human-rights office estimated. In November 2025 a tribunal sentenced her to death in absentia for ordering lethal force against protesters. She denies this and calls the verdict politically motivated. Her party, the Awami League, was barred from February's election, which was won by the Bangladesh Nationalist Party of Tarique Rahman, now prime minister.",
+            "links": [
+              {
+                "source": "The Guardian",
+                "url": "https://www.theguardian.com/world/2026/dec/28/sheikh-hasina-arrives-india-bangladesh-border-return"
+              }
+            ]
+          },
+          "nl": {
+            "headline": "Bangladesh.",
+            "summary": "Sheikh Hasina, de afgezette premier, verscheen maandag aan de Indiase grens met Bangladesh, haar eerste publieke optreden sinds 2024, voorafgaand aan een geplande terugkeer. De regering zegt dat ze onmiddellijk wordt gearresteerd als ze de grens oversteekt. Bij botsingen nabij Gopalganj, haar bolwerk, kwam ten minste één persoon om en raakten meer dan twintig mensen gewond; zondag werd een politieman doodgeschoten.",
+            "background": "Sheikh Hasina was ongeveer twintig jaar premier, totdat een door studenten geleide opstand haar in augustus 2024 naar India verdreef. Bij de opstand en de directe nasleep kwamen volgens een schatting van het VN-mensenrechtenbureau tot wel 1.400 mensen om. In november 2025 veroordeelde een tribunaal haar bij verstek ter dood omdat ze opdracht zou hebben gegeven tot dodelijk geweld tegen demonstranten. Ze ontkent dit en noemt het vonnis politiek gemotiveerd. Haar partij, de Awami League, mocht niet meedoen aan de verkiezingen van februari, die werden gewonnen door de Bangladesh Nationalist Party van Tarique Rahman, de huidige premier."
+          }
+        },
+        {
+          "headline": "Sudan and Ethiopia.",
+          "summary": "Sudan declared Ethiopia an \"aggressor state\" and recalled its ambassador, accusing its neighbour of letting the Rapid Support Forces, a paramilitary group, attack from its territory. It also questioned whether the African Union should keep its headquarters in Addis Ababa. Nearly 5,000 people fled the border town of Gallabat on Friday alone, the International Organisation for Migration estimates.",
+          "links": [
+            {
+              "source": "BBC",
+              "url": "https://www.bbc.co.uk/news/articles/crwyywj9gn5lo"
+            },
+            {
+              "source": "The New York Times",
+              "url": "https://www.nytimes.com/2026/12/27/world/africa/sudan-rsf-ethiopia.html"
+            }
+          ],
+          "background": {
+            "text": "Sudan's civil war between the army and the Rapid Support Forces (RSF) broke out in April 2023. It has killed thousands, displaced millions and created one of the world's largest humanitarian crises. The army says it repelled an attack on Gallabat, while the RSF claims to have taken the town. Saudi Arabia, Egypt, Qatar and Turkey have voiced concern about the reported crossings from Ethiopia. Sudan was suspended from the African Union in 2021 after a military coup, so it cannot formally introduce or vote on motions there.",
+            "links": [
+              {
+                "source": "BBC",
+                "url": "https://www.bbc.co.uk/news/articles/crwyywj9gn5lo"
+              }
+            ]
+          },
+          "nl": {
+            "headline": "Soedan en Ethiopië.",
+            "summary": "Soedan heeft Ethiopië tot \"agressorstaat\" verklaard en zijn ambassadeur teruggeroepen. Het beschuldigt het buurland ervan de paramilitaire Rapid Support Forces vanaf zijn grondgebied te laten aanvallen. Ook trok Soedan in twijfel of de Afrikaanse Unie haar hoofdkwartier in Addis Abeba moet houden. Alleen al op vrijdag vluchtten bijna 5.000 mensen uit de grensplaats Gallabat, schat de Internationale Organisatie voor Migratie.",
+            "background": "De burgeroorlog in Soedan tussen het leger en de Rapid Support Forces (RSF) brak in april 2023 uit. Daarbij zijn duizenden mensen omgekomen en miljoenen ontheemd geraakt, en er is een van de grootste humanitaire crises ter wereld ontstaan. Het leger zegt een aanval op Gallabat te hebben afgeslagen, terwijl de RSF beweert de stad te hebben ingenomen. Saudi-Arabië, Egypte, Qatar en Turkije hebben hun zorgen geuit over de gemelde grensoverschrijdingen vanuit Ethiopië. Soedan werd in 2021 na een militaire coup geschorst door de Afrikaanse Unie en kan daar dus niet formeel moties indienen of erover stemmen."
+          }
+        },
+        {
+          "headline": "Somalia.",
+          "summary": "Mr Trump said he would soon ban money transfers from America to Somalia, claiming that the cash routinely ends up with criminals and terrorists. Remittances from abroad, including America, bring in some $2bn a year, about a quarter of Somalia's GDP. Somalia's embassy in Washington said a halt could hit millions of households.",
+          "links": [
+            {
+              "source": "BBC",
+              "url": "https://www.bbc.co.uk/news/articles/cqm223kp3py8o"
+            }
+          ],
+          "background": {
+            "text": "Remittances are a key source of income for Somali households, particularly for food, education and small businesses, according to a State Department report from 2025. It noted concerns about terrorist financing and money laundering, but also that Somalia had introduced new compliance measures and amended its law. Mr Trump has often criticised America's Somali community. This month his administration sought to deport more than 4,000 Somalis who had been admitted as refugees. A federal judge has blocked that order until January 8th.",
+            "links": [
+              {
+                "source": "BBC",
+                "url": "https://www.bbc.co.uk/news/articles/cqm223kp3py8o"
+              }
+            ]
+          },
+          "nl": {
+            "headline": "Somalië.",
+            "summary": "Trump zei dat hij geldovermakingen van Amerika naar Somalië binnenkort zal verbieden, omdat het geld volgens hem geregeld bij criminelen en terroristen terechtkomt. Overmakingen uit het buitenland, waaronder Amerika, leveren zo'n 2 miljard dollar per jaar op, ongeveer een kwart van het Somalische bbp. De Somalische ambassade in Washington zei dat een stop miljoenen huishoudens kan treffen.",
+            "background": "Geldovermakingen zijn een belangrijke bron van inkomsten voor Somalische huishoudens, vooral voor voedsel, onderwijs en kleine bedrijven, aldus een rapport van het Amerikaanse ministerie van Buitenlandse Zaken uit 2025. Het rapport noemde zorgen over terrorismefinanciering en witwassen, maar ook dat Somalië nieuwe nalevingsmaatregelen had ingevoerd en zijn wet had aangepast. Trump heeft vaak kritiek geuit op de Somalische gemeenschap in Amerika. Deze maand probeerde zijn regering ruim 4.000 Somaliërs uit te zetten die als vluchteling waren toegelaten. Een federale rechter heeft dat bevel tot 8 januari geblokkeerd."
+          }
+        },
+        {
+          "headline": "Cameroon.",
+          "summary": "The death toll from Saturday's crush before a concert by Tiakola, a French rapper, in Yaoundé rose to 21, with 31 injured. The organisers have been detained. The communications minister said an \"unofficial ticketing system\" had probably drawn far more people than the stadium's capacity of 5,000.",
+          "links": [
+            {
+              "source": "BBC",
+              "url": "https://www.bbc.co.uk/news/articles/c3n0019vj08do"
+            },
+            {
+              "source": "The New York Times",
+              "url": "https://www.nytimes.com/2026/12/27/world/africa/cameroon-crowd-crush-concert-tiakola.html"
+            },
+            {
+              "source": "NRC",
+              "url": "https://www.nrc.nl/nieuws/2026/12/27/21-doden-door-verdrukking-bij-concert-van-franse-rapper-tiakola-in-kameroen-a4944678"
+            }
+          ],
+          "nl": {
+            "headline": "Kameroen.",
+            "summary": "Het dodental van de verdrukking van zaterdag voor een concert van de Franse rapper Tiakola in Yaoundé is opgelopen tot 21; 31 mensen raakten gewond. De organisatoren zijn aangehouden. Volgens de minister van Communicatie heeft een \"onofficieel kaartverkoopsysteem\" waarschijnlijk veel meer mensen getrokken dan de 5.000 die in het stadion passen."
+          }
+        },
+        {
+          "headline": "Extreme weather.",
+          "summary": "A heatwave in southern Bolivia killed 13 people as temperatures reached 40°C, while floods in the La Paz region killed nine, the president said. In the western Himalayas record snow and rain caused at least 12 deaths in 48 hours. Bolivia's heat is linked to El Niño; experts disagree about its role in the Himalayas.",
+          "links": [
+            {
+              "source": "BBC",
+              "url": "https://www.bbc.co.uk/news/articles/c3y0085rxvlko"
+            },
+            {
+              "source": "BBC",
+              "url": "https://www.bbc.co.uk/news/articles/cq788x74yjz2o"
+            }
+          ],
+          "background": {
+            "text": "El Niño is a periodic warming of surface water in the Pacific that affects weather around the globe. This year's is a record. The warmer water pushes more energy and moisture into the atmosphere, which can cause heavier rain in some places and make heatwaves more likely in others. In neighbouring Peru landslides after heavy rain have killed dozens in recent weeks. In the Himalayas some experts say El Niño is intensifying low-pressure systems from the Mediterranean; others say more study is needed.",
+            "links": [
+              {
+                "source": "BBC",
+                "url": "https://www.bbc.co.uk/news/articles/c3y0085rxvlko"
+              },
+              {
+                "source": "BBC",
+                "url": "https://www.bbc.co.uk/news/articles/cq788x74yjz2o"
+              }
+            ]
+          },
+          "nl": {
+            "headline": "Extreem weer.",
+            "summary": "Een hittegolf in het zuiden van Bolivia kostte dertien mensen het leven bij temperaturen tot 40 °C, terwijl overstromingen in de regio La Paz negen levens eisten, zei de president. In de westelijke Himalaya vielen door recordhoeveelheden sneeuw en regen ten minste twaalf doden in 48 uur. De hitte in Bolivia wordt in verband gebracht met El Niño; over de rol daarvan in de Himalaya zijn deskundigen het oneens.",
+            "background": "El Niño is een periodieke opwarming van het oppervlaktewater in de Stille Oceaan die het weer over de hele wereld beïnvloedt. Die van dit jaar is een record. Het warmere water brengt meer energie en vocht in de atmosfeer, wat op sommige plaatsen zwaardere regen kan veroorzaken en elders hittegolven waarschijnlijker maakt. In buurland Peru kwamen de afgelopen weken tientallen mensen om door aardverschuivingen na zware regen. In de Himalaya versterkt El Niño volgens sommige deskundigen lagedrukgebieden uit de Middellandse Zee; anderen zeggen dat meer onderzoek nodig is."
+          }
+        }
+      ]
+    }
+  ]
+}
