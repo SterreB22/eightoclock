@@ -1,0 +1,462 @@
+{
+  "date": "2026-12-29",
+  "coversFrom": "2026-12-28T08:00:00+01:00",
+  "coversTo": "2026-12-29T08:00:00+01:00",
+  "generatedAt": "2026-12-29T07:43:21+01:00",
+  "lede": "America bombed a naval shipyard in Havana, its first direct military action against Cuba since 1961, and Donald Trump threatened to \"go all the way\". Vladimir Putin admitted that the missile shot down over Finland last week was Russian.",
+  "nl": {
+    "lede": "Amerika bombardeerde een marinewerf in Havana, zijn eerste directe militaire actie tegen Cuba sinds 1961, en Donald Trump dreigde \"tot het uiterste te gaan\". Vladimir Poetin gaf toe dat de raket die vorige week boven Finland werd neergeschoten Russisch was."
+  },
+  "sections": [
+    {
+      "key": "world",
+      "items": [
+        {
+          "headline": "Cuba.",
+          "summary": "American jets bombed a naval shipyard in the port of Havana early on Monday. Donald Trump said the strike had destroyed drones and missiles that threatened America, and warned that \"we may go all the way\". Cuba denied having such weapons, reported one person injured and cut diplomatic relations; Miguel Díaz-Canel, its president, told a rally that \"nobody here surrenders\".",
+          "links": [
+            {
+              "source": "BBC",
+              "url": "https://www.bbc.co.uk/news/articles/ckz66p2x3lzeo"
+            },
+            {
+              "source": "The Guardian",
+              "url": "https://www.theguardian.com/world/2026/dec/29/cuba-leader-no-surrender-us-trump-threatens-more-strikes"
+            },
+            {
+              "source": "The New York Times",
+              "url": "https://www.nytimes.com/2026/12/28/world/americas/cuba-us-strikes-trump.html"
+            }
+          ],
+          "background": {
+            "text": "This was the first direct American military action against Cuba since the failed Bay of Pigs invasion in 1961. The island has had a communist government since Fidel Castro's revolution of 1959. Pressure rose sharply almost a year ago, when American forces seized Nicolás Maduro, the leader of Venezuela, which was Cuba's main supplier of oil. Cutting that supply, and threatening others who sell to Cuba, turned a chronic economic crisis into an emergency with power cuts and failing health services. Russia, China, Brazil, Mexico and France were among the countries that called Monday's attack illegal.",
+            "links": [
+              {
+                "source": "The Guardian",
+                "url": "https://www.theguardian.com/world/2026/dec/29/cuba-leader-no-surrender-us-trump-threatens-more-strikes"
+              },
+              {
+                "source": "The Guardian",
+                "url": "https://www.theguardian.com/world/2026/dec/28/from-blockade-to-bombing-how-the-us-returned-to-combat-in-cuba"
+              }
+            ]
+          },
+          "nl": {
+            "headline": "Cuba.",
+            "summary": "Amerikaanse straaljagers bombardeerden maandagochtend vroeg een marinewerf in de haven van Havana. Donald Trump zei dat de aanval drones en raketten had vernietigd die Amerika bedreigden, en waarschuwde: \"Misschien gaan we tot het uiterste.\" Cuba ontkende zulke wapens te hebben, meldde één gewonde en verbrak de diplomatieke betrekkingen; president Miguel Díaz-Canel zei op een bijeenkomst dat \"niemand hier zich overgeeft\".",
+            "background": "Dit was de eerste directe Amerikaanse militaire actie tegen Cuba sinds de mislukte invasie in de Varkensbaai in 1961. Het eiland heeft een communistische regering sinds de revolutie van Fidel Castro in 1959. De druk liep bijna een jaar geleden sterk op, toen Amerikaanse militairen Nicolás Maduro oppakten, de leider van Venezuela, dat de belangrijkste olieleverancier van Cuba was. Door die aanvoer af te snijden en anderen die aan Cuba leveren te bedreigen, veranderde een chronische economische crisis in een noodsituatie met stroomuitval en een haperende gezondheidszorg. Onder meer Rusland, China, Brazilië, Mexico en Frankrijk noemden de aanval van maandag illegaal."
+          }
+        },
+        {
+          "headline": "War powers.",
+          "summary": "Democrats in Congress said the Trump administration had shown them no evidence of an imminent Cuban threat. Hakeem Jeffries, their leader in the House of Representatives, said they would introduce a resolution next week to \"prohibit military hostilities against Cuba\". Mike Lee, a Republican senator and ally of Mr Trump, asked why no authorisation had been sought.",
+          "links": [
+            {
+              "source": "BBC",
+              "url": "https://www.bbc.co.uk/news/articles/cwe99ne5gngdo"
+            },
+            {
+              "source": "Financial Times",
+              "url": "https://www.ft.com/content/bc6be68d-48d0-4ad6-973d-47a06588ab17"
+            },
+            {
+              "source": "The New York Times",
+              "url": "https://www.nytimes.com/2026/12/28/world/americas/cuba-us-strike-trump-gang-of-eight.html"
+            }
+          ],
+          "background": {
+            "text": "Under America's constitution only Congress can declare war, but the president can take military action. He must ask Congress for authorisation and funding for longer operations. Democrats won large majorities in both chambers in November's midterm elections and take control on January 3rd. Congress has already clashed with Mr Trump over his strikes on Iran, which began in February. In June both chambers passed a largely symbolic resolution demanding a halt; the Senate blocked a binding version in July.",
+            "links": [
+              {
+                "source": "BBC",
+                "url": "https://www.bbc.co.uk/news/articles/cwe99ne5gngdo"
+              }
+            ]
+          },
+          "nl": {
+            "headline": "Oorlogsbevoegdheden.",
+            "summary": "Democraten in het Congres zeiden dat de regering-Trump hun geen bewijs had getoond van een onmiddellijke Cubaanse dreiging. Hakeem Jeffries, hun leider in het Huis van Afgevaardigden, zei dat ze volgende week een resolutie indienen om \"militaire vijandelijkheden tegen Cuba te verbieden\". Mike Lee, een Republikeinse senator en bondgenoot van Trump, vroeg waarom er geen toestemming was gevraagd.",
+            "background": "Volgens de Amerikaanse grondwet kan alleen het Congres de oorlog verklaren, maar de president kan wel militair ingrijpen. Voor langere operaties moet hij het Congres om toestemming en geld vragen. De Democraten wonnen bij de tussentijdse verkiezingen in november grote meerderheden in beide kamers en krijgen op 3 januari de controle. Het Congres botste al eerder met Trump over zijn aanvallen op Iran, die in februari begonnen. In juni namen beide kamers een grotendeels symbolische resolutie aan die een einde eiste; de Senaat blokkeerde in juli een bindende versie."
+          }
+        },
+        {
+          "headline": "Taiwan.",
+          "summary": "Taiwan rejected Mr Trump's claim that the island is part of China. He had referred to it as \"China\" while criticising a bill that tightens controls on chip exports. He has now said twice that Taiwan is part of China, which goes against half a century of American policy, the New York Times writes.",
+          "links": [
+            {
+              "source": "The New York Times",
+              "url": "https://www.nytimes.com/2026/12/28/world/asia/taiwan-trump-china-chips.html"
+            },
+            {
+              "source": "The New York Times",
+              "url": "https://www.nytimes.com/2026/12/28/us/politics/trump-taiwan-china.html"
+            }
+          ],
+          "background": {
+            "text": "China claims self-governing Taiwan as part of its territory and has not ruled out taking it by force. America has no formal relations with Taiwan, but is bound by law to provide it with means of self-defence. Its established position is that it does not support Taiwanese independence. Most Taiwanese favour the status quo, neither declaring independence nor uniting with China. After a summit with Xi Jinping in May, Mr Trump said that he was \"not looking to have somebody go independent\".",
+            "links": [
+              {
+                "source": "BBC",
+                "url": "https://www.bbc.co.uk/news/articles/ce8p61v7l68o"
+              }
+            ]
+          },
+          "nl": {
+            "headline": "Taiwan.",
+            "summary": "Taiwan heeft de bewering van Trump verworpen dat het eiland deel is van China. Hij had het \"China\" genoemd toen hij kritiek uitte op een wet die de controle op chipexport aanscherpt. Hij heeft nu twee keer gezegd dat Taiwan deel is van China, wat ingaat tegen een halve eeuw Amerikaans beleid, schrijft The New York Times.",
+            "background": "China beschouwt het zelfbesturende Taiwan als deel van zijn grondgebied en sluit niet uit het met geweld in te nemen. Amerika heeft geen formele betrekkingen met Taiwan, maar is wettelijk verplicht het middelen voor zelfverdediging te leveren. Het vaste Amerikaanse standpunt is dat het Taiwanese onafhankelijkheid niet steunt. De meeste Taiwanezen zijn voor de status quo: geen onafhankelijkheid uitroepen, maar ook geen eenwording met China. Na een top met Xi Jinping in mei zei Trump dat hij \"er niet op uit is dat iemand onafhankelijk wordt\"."
+          }
+        },
+        {
+          "headline": "Iran.",
+          "summary": "Iran dismissed a leaked American proposal for direct talks as propaganda meant to \"prepare the ground for another attack\". The message, sent on December 5th by J.D. Vance, the vice-president, and Scott Bessent, the treasury secretary, included a WhatsApp number for a reply. Mr Trump said America was \"not fighting Iran right now\" but \"just waiting\".",
+          "links": [
+            {
+              "source": "The Guardian",
+              "url": "https://www.theguardian.com/world/2026/dec/28/iran-dismisses-us-proposal-of-direct-talks"
+            }
+          ],
+          "background": {
+            "text": "American strikes on Iran began in February. Iran wants sanctions lifted and an end to an oil blockade before talks; America says the lifting of sanctions would not be covered in the opening stages. Pakistan and Qatar have acted as intermediaries, a role that the American message called unnecessary. Iran's nuclear programme is another obstacle: the head of its atomic energy agency said last week that it would not export its stockpile of highly enriched uranium.",
+            "links": [
+              {
+                "source": "The Guardian",
+                "url": "https://www.theguardian.com/world/2026/dec/28/iran-dismisses-us-proposal-of-direct-talks"
+              },
+              {
+                "source": "BBC",
+                "url": "https://www.bbc.co.uk/news/articles/cwe99ne5gngdo"
+              }
+            ]
+          },
+          "nl": {
+            "headline": "Iran.",
+            "summary": "Iran deed een uitgelekt Amerikaans voorstel voor directe gesprekken af als propaganda die \"de weg moet bereiden voor een nieuwe aanval\". Het bericht, op 5 december gestuurd door vicepresident J.D. Vance en minister van Financiën Scott Bessent, bevatte een WhatsApp-nummer voor een antwoord. Trump zei dat Amerika \"op dit moment niet tegen Iran vecht\", maar \"gewoon wacht\".",
+            "background": "De Amerikaanse aanvallen op Iran begonnen in februari. Iran wil dat eerst de sancties worden opgeheven en een olieblokkade eindigt; Amerika zegt dat het opheffen van sancties in de beginfase van gesprekken niet aan de orde komt. Pakistan en Qatar traden op als bemiddelaars, een rol die het Amerikaanse bericht overbodig noemde. Ook het Iraanse kernprogramma is een obstakel: het hoofd van de Iraanse atoomorganisatie zei vorige week dat het land zijn voorraad hoogverrijkt uranium niet zal uitvoeren."
+          }
+        },
+        {
+          "headline": "Gaza.",
+          "summary": "Gaza's health ministry, which is part of the Hamas-run government, said the number of Palestinians killed since October 2023 had reached 75,000. Main generators failed at two hospitals, Al-Aqsa Martyrs and Nasser; the ministry called for Israel to let in new generators, spare parts and oil.",
+          "links": [
+            {
+              "source": "Al Jazeera",
+              "url": "https://www.aljazeera.com/news/2026/12/28/israeli-attacks-on-gaza-kill-one-person-as-hospital-generators-fail"
+            },
+            {
+              "source": "de Volkskrant",
+              "url": "https://www.volkskrant.nl/buitenland/live-palestijnen-melden-75-000-doden-in-gazastrook~bef8db53/"
+            }
+          ],
+          "background": {
+            "text": "Israel and Hamas agreed a ceasefire 14 months ago, but near-daily Israeli strikes have continued. Mr Trump's plan for ending the war has largely stalled, mainly over the disarmament of Hamas. Hamas has agreed to give up its weapons in exchange for a phased Israeli withdrawal from the more than 60% of Gaza that Israel occupies. Israel insists that it must disarm fully first. Gadi Eisenkot, Israel's new prime minister, has vowed to end Hamas's rule through the plan or, if necessary, by force.",
+            "links": [
+              {
+                "source": "BBC",
+                "url": "https://www.bbc.co.uk/news/articles/cmlyy90dlxdvo"
+              }
+            ]
+          },
+          "nl": {
+            "headline": "Gaza.",
+            "summary": "Het ministerie van Gezondheid in Gaza, onderdeel van het door Hamas geleide bestuur, zei dat het aantal gedode Palestijnen sinds oktober 2023 is opgelopen tot 75.000. In twee ziekenhuizen, Al-Aqsa Martyrs en Nasser, vielen de belangrijkste generatoren uit; het ministerie wil dat Israël nieuwe generatoren, reserveonderdelen en olie toelaat.",
+            "background": "Israël en Hamas sloten veertien maanden geleden een staakt-het-vuren, maar de Israëlische aanvallen gaan bijna dagelijks door. Het plan van Trump om de oorlog te beëindigen is grotendeels vastgelopen, vooral door de ontwapening van Hamas. Hamas is bereid zijn wapens op te geven in ruil voor een gefaseerde Israëlische terugtrekking uit de ruim 60% van Gaza die Israël bezet houdt. Israël eist dat Hamas zich eerst volledig ontwapent. Gadi Eisenkot, de nieuwe Israëlische premier, heeft beloofd een einde te maken aan het bewind van Hamas, via het plan of zo nodig met geweld."
+          }
+        },
+        {
+          "headline": "Hezbollah.",
+          "summary": "Hezbollah, the Lebanese militia backed by Iran, rebuilt itself with arms left over from the ousted regime of Bashar al-Assad in Syria, an investigation by the New York Times found. Mr Assad's fall had been seen as a blow to the group.",
+          "links": [
+            {
+              "source": "The New York Times",
+              "url": "https://www.nytimes.com/2026/12/29/world/middleeast/hezbollah-rebuilding-syria.html"
+            }
+          ],
+          "nl": {
+            "headline": "Hezbollah.",
+            "summary": "Hezbollah, de door Iran gesteunde Libanese militie, heeft zich hersteld met wapens die overbleven van het verdreven regime van Bashar al-Assad in Syrië, blijkt uit onderzoek van The New York Times. De val van Assad werd gezien als een klap voor de groep."
+          }
+        },
+        {
+          "headline": "Australia.",
+          "summary": "Bushfires burned out of control in Victoria and South Australia as temperatures passed 40°C and winds exceeded 100km/h. People in several towns were told to take shelter or leave immediately. At least a dozen homes were reportedly destroyed by a fire near Dereel and Enfield, in Victoria.",
+          "links": [
+            {
+              "source": "The Guardian",
+              "url": "https://www.theguardian.com/environment/2026/dec/29/fire-victoria-south-australia-catastrophic-danger-hot-windy-conditions"
+            }
+          ],
+          "nl": {
+            "headline": "Australië.",
+            "summary": "In Victoria en Zuid-Australië woedden onbeheersbare natuurbranden bij temperaturen boven 40°C en windsnelheden van meer dan 100 km/u. Inwoners van verschillende plaatsen kregen de opdracht te schuilen of onmiddellijk te vertrekken. Bij een brand bij Dereel en Enfield, in Victoria, zijn volgens berichten zeker twaalf huizen verwoest."
+          }
+        }
+      ]
+    },
+    {
+      "key": "europe",
+      "items": [
+        {
+          "headline": "Finland and Russia.",
+          "summary": "Vladimir Putin admitted that the missile shot down over Finland on December 23rd was a Russian Kh-101 cruise missile, and blamed a \"technical malfunction\". Alexander Stubb, Finland's president, said Mr Putin had apologised by phone, which he called \"quite rare\". Finland will decide on further measures shortly.",
+          "links": [
+            {
+              "source": "BBC",
+              "url": "https://www.bbc.co.uk/news/articles/c9m223jg817po"
+            },
+            {
+              "source": "The Guardian",
+              "url": "https://www.theguardian.com/world/2026/dec/29/ukraine-war-briefing-putin-apology-cruise-missile-finland"
+            },
+            {
+              "source": "Financial Times",
+              "url": "https://www.ft.com/content/7b66a3f1-dd5a-4e67-9bec-3a2a1e0963ed"
+            }
+          ],
+          "background": {
+            "text": "Finnish F/A-18 Hornet jets shot the missile down over open countryside. It was thought to be the first time since the second world war that an unidentified object had been shot down in Finnish airspace. Mr Putin said that it carried a conventional high-explosive warhead. He also confirmed that a Russian military plane had violated Finnish airspace for three minutes over the Gulf of Finland; Finland is investigating an incident on December 25th. Poland has previously said that Russian cruise missiles entered its airspace, including in November.",
+            "links": [
+              {
+                "source": "BBC",
+                "url": "https://www.bbc.co.uk/news/articles/c9m223jg817po"
+              }
+            ]
+          },
+          "nl": {
+            "headline": "Finland en Rusland.",
+            "summary": "Vladimir Poetin gaf toe dat de raket die op 23 december boven Finland werd neergeschoten een Russische Kh-101-kruisraket was, en weet het voorval aan een \"technische storing\". De Finse president Alexander Stubb zei dat Poetin telefonisch excuses had aangeboden, wat hij \"vrij zeldzaam\" noemde. Finland besluit binnenkort over verdere maatregelen.",
+            "background": "Finse F/A-18 Hornets schoten de raket neer boven open gebied. Het was vermoedelijk voor het eerst sinds de Tweede Wereldoorlog dat een onbekend object in het Finse luchtruim werd neergeschoten. Poetin zei dat de raket een conventionele, brisante springlading droeg. Hij bevestigde ook dat een Russisch militair vliegtuig drie minuten lang het Finse luchtruim had geschonden boven de Finse Golf; Finland onderzoekt een incident van 25 december. Polen zei eerder al dat Russische kruisraketten zijn luchtruim waren binnengedrongen, onder meer in november."
+          }
+        },
+        {
+          "headline": "Ukraine.",
+          "summary": "Russian drones killed four people in two cars in the Kharkiv region and three people in the Sumy region, officials said. Ukraine said it had struck an anti-aircraft facility near Adler, in southern Russia. Sergei Lavrov, Russia's foreign minister, ruled out a permanent ceasefire. A prisoner exchange planned for Wednesday will include 700 Ukrainians, a Ukrainian negotiator said.",
+          "links": [
+            {
+              "source": "The Guardian",
+              "url": "https://www.theguardian.com/world/2026/dec/29/ukraine-war-briefing-putin-apology-cruise-missile-finland"
+            },
+            {
+              "source": "de Volkskrant",
+              "url": "https://www.volkskrant.nl/buitenland/live-russische-aanval-op-charkiv-doodt-vier-mensen~bbecbf32/"
+            }
+          ],
+          "background": {
+            "text": "February 24th 2027 will mark five years since Russia's full-scale invasion. The second of three short holiday truces is due to run from December 31st to January 2nd; Volodymyr Zelensky has warned of mass Russian attacks before then. Both economies are showing signs of exhaustion, NRC writes. The IMF expects Russia to grow by 0.9% this year, and 38% of its budget goes on military spending. Ukraine's economy is now shrinking.",
+            "links": [
+              {
+                "source": "The Guardian",
+                "url": "https://www.theguardian.com/world/2026/dec/29/ukraine-war-briefing-putin-apology-cruise-missile-finland"
+              },
+              {
+                "source": "NRC",
+                "url": "https://www.nrc.nl/nieuws/2026/12/28/rusland-en-oekraine-raken-economisch-uitgeput-door-de-oorlog-a4944712"
+              }
+            ]
+          },
+          "nl": {
+            "headline": "Oekraïne.",
+            "summary": "Russische drones doodden vier mensen in twee auto's in de regio Charkiv en drie mensen in de regio Soemy, aldus functionarissen. Oekraïne zei een luchtafweerfaciliteit bij Adler, in het zuiden van Rusland, te hebben getroffen. De Russische minister van Buitenlandse Zaken Sergej Lavrov sloot een permanent staakt-het-vuren uit. Bij een gevangenenruil die voor woensdag gepland staat, komen 700 Oekraïners vrij, zei een Oekraïense onderhandelaar.",
+            "background": "Op 24 februari 2027 is het vijf jaar geleden dat Rusland zijn grootschalige invasie begon. Het tweede van drie korte bestanden rond de feestdagen moet lopen van 31 december tot en met 2 januari; Volodymyr Zelensky heeft gewaarschuwd voor massale Russische aanvallen voor die tijd. Beide economieën vertonen tekenen van uitputting, schrijft NRC. Het IMF verwacht dat Rusland dit jaar 0,9% groeit, en 38% van de begroting gaat naar militaire uitgaven. De Oekraïense economie krimpt nu."
+          }
+        },
+        {
+          "headline": "Channel crossings.",
+          "summary": "The number of migrants reaching Britain in small boats fell by nearly 40% in 2026, to its lowest level in five years. Some 25,636 people arrived, compared with 41,472 in 2025, according to the Home Office. At least 24 people died trying to cross.",
+          "links": [
+            {
+              "source": "BBC",
+              "url": "https://www.bbc.co.uk/news/articles/c64gg5nzdd15o"
+            }
+          ],
+          "background": {
+            "text": "Some 218,000 people have reached Britain by small boat since 2018, though such arrivals make up less than 4% of overall migration to the country. Fewer people are entering Europe without permission: Frontex, the EU's border agency, counted 29% fewer in the first ten months of 2026 than a year earlier. A researcher at Oxford University's Migration Observatory said that British and EU policies and developments across the world had all played a role, but were \"impossible to disentangle\". The government credits its pursuit of smuggling gangs; some opposition parties say it is still failing.",
+            "links": [
+              {
+                "source": "BBC",
+                "url": "https://www.bbc.co.uk/news/articles/c64gg5nzdd15o"
+              }
+            ]
+          },
+          "nl": {
+            "headline": "Oversteken van het Kanaal.",
+            "summary": "Het aantal migranten dat Groot-Brittannië in kleine boten bereikte, daalde in 2026 met bijna 40%, tot het laagste niveau in vijf jaar. Er kwamen 25.636 mensen aan, tegenover 41.472 in 2025, volgens het Britse ministerie van Binnenlandse Zaken. Zeker 24 mensen kwamen om bij een poging tot oversteek.",
+            "background": "Sinds 2018 hebben zo'n 218.000 mensen Groot-Brittannië in kleine boten bereikt, al vormen zij minder dan 4% van de totale migratie naar het land. Er komen minder mensen zonder toestemming Europa binnen: Frontex, het grensagentschap van de EU, telde er in de eerste tien maanden van 2026 29% minder dan een jaar eerder. Een onderzoeker van het Migration Observatory van de Universiteit van Oxford zei dat Brits en Europees beleid en ontwikkelingen in de wereld allemaal een rol speelden, maar \"onmogelijk te ontwarren\" zijn. De regering schrijft de daling toe aan haar aanpak van smokkelbendes; sommige oppositiepartijen zeggen dat ze nog altijd faalt."
+          }
+        },
+        {
+          "headline": "Britain and China.",
+          "summary": "Li Qiang, China's prime minister, will not be invited to address Britain's Parliament during a visit next month, the Financial Times reports. The decision is a response to Beijing's sanctions against several British legislators.",
+          "links": [
+            {
+              "source": "Financial Times",
+              "url": "https://www.ft.com/content/38837c5b-6af5-4e6a-af56-cc7193611eac"
+            }
+          ],
+          "nl": {
+            "headline": "Groot-Brittannië en China.",
+            "summary": "De Chinese premier Li Qiang wordt niet uitgenodigd om tijdens zijn bezoek volgende maand het Britse parlement toe te spreken, meldt de Financial Times. Het besluit is een reactie op de sancties van Beijing tegen verschillende Britse parlementariërs."
+          }
+        }
+      ]
+    },
+    {
+      "key": "netherlands",
+      "items": [
+        {
+          "headline": "BNG Bank.",
+          "summary": "Dutch municipalities reported problems in paying out benefits because of a security incident at BNG Bank, de Volkskrant reports.",
+          "links": [
+            {
+              "source": "de Volkskrant",
+              "url": "https://www.volkskrant.nl/buitenland/gemeenten-melden-problemen-met-uitbetalen-uitkeringen-door-beveiligingsincident-bij-bng-bank~bf4d80f7/"
+            }
+          ],
+          "nl": {
+            "headline": "BNG Bank.",
+            "summary": "Nederlandse gemeenten melden problemen met het uitbetalen van uitkeringen door een beveiligingsincident bij BNG Bank, meldt de Volkskrant."
+          }
+        },
+        {
+          "headline": "Temp agencies.",
+          "summary": "From January 1st temporary-employment agencies and other firms that supply workers will need official approval to operate. Agencies less than four years old must pay a deposit of up to €100,000 and show a certificate of good conduct. They must also prove that they pay correct wages and taxes. 2027 will be a transitional year.",
+          "links": [
+            {
+              "source": "NRC",
+              "url": "https://www.nrc.nl/nieuws/2026/12/28/kan-het-nieuwe-toelatingsstelsel-de-wildgroei-aan-malafide-uitzendbureaus-terugdraaien-a4944469"
+            }
+          ],
+          "background": {
+            "text": "The law is a response to abuses that mainly affect the estimated 1m migrant workers in the Netherlands, most of them from other EU countries. They face underpayment, having to work while ill and losing their housing when they are dismissed. The government abolished licences for agencies in the 1990s and left the sector to regulate itself, which failed to keep out rogue firms. A commission recommended compulsory certification in 2020. The number of agencies has risen from 400 in 2004 to around 8,000; experts expect many small ones to close or be taken over.",
+            "links": [
+              {
+                "source": "NRC",
+                "url": "https://www.nrc.nl/nieuws/2026/12/28/kan-het-nieuwe-toelatingsstelsel-de-wildgroei-aan-malafide-uitzendbureaus-terugdraaien-a4944469"
+              }
+            ]
+          },
+          "nl": {
+            "headline": "Uitzendbureaus.",
+            "summary": "Vanaf 1 januari hebben uitzendbureaus en andere bedrijven die arbeidskrachten uitlenen een officiële toelating nodig. Bureaus die korter dan vier jaar bestaan, moeten een waarborgsom van maximaal 100.000 euro betalen en een Verklaring Omtrent het Gedrag tonen. Ook moeten ze aantonen dat ze het juiste loon betalen en belasting afdragen. 2027 is een overgangsjaar.",
+            "background": "De wet is een reactie op misstanden die vooral de naar schatting één miljoen arbeidsmigranten in Nederland treffen, van wie de meesten uit andere EU-landen komen. Zij krijgen te maken met onderbetaling, moeten doorwerken bij ziekte en raken bij ontslag hun woning kwijt. De overheid schafte in de jaren negentig de vergunningsplicht voor uitzendbureaus af en liet de sector zichzelf reguleren, wat malafide bedrijven niet buiten de deur hield. Een commissie adviseerde in 2020 een verplichte certificering. Het aantal uitzendbureaus steeg van 400 in 2004 naar ongeveer 8.000; experts verwachten dat veel kleine bureaus stoppen of worden overgenomen."
+          }
+        }
+      ]
+    },
+    {
+      "key": "globalsouth",
+      "items": [
+        {
+          "headline": "Bangladesh.",
+          "summary": "Sheikh Hasina, the deposed prime minister, was refused entry to Bangladesh at the Indian border and vowed to try again. Her son said another attempt was unlikely until the government changed. At least six people were killed as her supporters marched to welcome her, the BBC reports. Bangladesh summoned India's high commissioner on Tuesday.",
+          "links": [
+            {
+              "source": "BBC",
+              "url": "https://www.bbc.co.uk/news/articles/cm755z9y31plo"
+            },
+            {
+              "source": "The Guardian",
+              "url": "https://www.theguardian.com/world/2026/dec/28/ousted-prime-minister-sheikh-hasina-denied-entry-into-bangladesh"
+            },
+            {
+              "source": "The Times of India",
+              "url": "https://timesofindia.indiatimes.com/india/bangladesh-summons-indian-high-commissioner-day-after-former-pm-sheikh-hasinas-failed-return-bid/articleshow/137128939.cms"
+            }
+          ],
+          "background": {
+            "text": "Hasina led Bangladesh for two decades in all, becoming increasingly autocratic. She fled to India in August 2024 after a student-led uprising; the UN estimates that as many as 1,400 people died in it, most of them shot by security forces. A tribunal in Dhaka sentenced her to death in absentia in November 2025 for crimes against humanity. She calls the trial politically motivated. The government of Tarique Rahman, whose party won elections in February, wants India to extradite her, and her Awami League is banned from political activity.",
+            "links": [
+              {
+                "source": "BBC",
+                "url": "https://www.bbc.co.uk/news/articles/crn44yd9q1d5o"
+              },
+              {
+                "source": "The Guardian",
+                "url": "https://www.theguardian.com/world/2026/dec/28/ousted-prime-minister-sheikh-hasina-denied-entry-into-bangladesh"
+              }
+            ]
+          },
+          "nl": {
+            "headline": "Bangladesh.",
+            "summary": "Sheikh Hasina, de afgezette premier, werd aan de Indiase grens de toegang tot Bangladesh geweigerd en zwoer het opnieuw te proberen. Haar zoon zei dat een nieuwe poging onwaarschijnlijk is zolang de regering niet verandert. Zeker zes mensen kwamen om toen haar aanhangers optrokken om haar te verwelkomen, meldt de BBC. Bangladesh ontbood dinsdag de Indiase hoge commissaris.",
+            "background": "Hasina leidde Bangladesh in totaal twintig jaar en werd steeds autocratischer. In augustus 2024 vluchtte ze naar India na een door studenten geleide opstand; volgens schattingen van de VN kwamen daarbij tot 1.400 mensen om, van wie de meesten door veiligheidstroepen werden doodgeschoten. Een tribunaal in Dhaka veroordeelde haar in november 2025 bij verstek ter dood wegens misdaden tegen de menselijkheid. Zij noemt het proces politiek gemotiveerd. De regering van Tarique Rahman, wiens partij in februari de verkiezingen won, wil dat India haar uitlevert, en haar Awami League mag geen politieke activiteiten ontplooien."
+          }
+        },
+        {
+          "headline": "Sudan.",
+          "summary": "The United Nations warned of \"alarming\" reports of civilian casualties and thousands of people fleeing fighting in Gedaref state, near the Ethiopian border. More than 55,000 refugees and 150,000 displaced people already living there are at risk, said Tom Fletcher, the UN's humanitarian chief. António Guterres, the secretary-general, called for cross-border attacks to stop at once.",
+          "links": [
+            {
+              "source": "BBC",
+              "url": "https://www.bbc.co.uk/news/articles/cqkggny12j9ro"
+            }
+          ],
+          "background": {
+            "text": "Sudan's civil war between the army and the Rapid Support Forces (RSF), a paramilitary group, broke out in April 2023. It has killed thousands and displaced millions. On Sunday Sudan declared Ethiopia an \"aggressor state\" and recalled its ambassador, saying that it had evidence that the RSF was attacking from Ethiopian territory. Ethiopia denies the allegations. Saudi Arabia, Egypt, Qatar and Turkey have expressed concern, and the UN fears a wider regional conflict.",
+            "links": [
+              {
+                "source": "BBC",
+                "url": "https://www.bbc.co.uk/news/articles/cqkggny12j9ro"
+              },
+              {
+                "source": "BBC",
+                "url": "https://www.bbc.co.uk/news/articles/crwyywj9gn5lo"
+              }
+            ]
+          },
+          "nl": {
+            "headline": "Sudan.",
+            "summary": "De Verenigde Naties waarschuwden voor \"alarmerende\" berichten over burgerslachtoffers en duizenden mensen die vluchten voor gevechten in de staat Gedaref, bij de grens met Ethiopië. Meer dan 55.000 vluchtelingen en 150.000 ontheemden die daar al leven, lopen gevaar, zei Tom Fletcher, het hoofd humanitaire zaken van de VN. Secretaris-generaal António Guterres riep op de grensoverschrijdende aanvallen onmiddellijk te staken.",
+            "background": "De burgeroorlog in Sudan tussen het leger en de Rapid Support Forces (RSF), een paramilitaire groep, brak uit in april 2023. Er zijn duizenden mensen gedood en miljoenen ontheemd geraakt. Zondag riep Sudan Ethiopië uit tot \"agressorstaat\" en riep het zijn ambassadeur terug, omdat het bewijs zou hebben dat de RSF vanaf Ethiopisch grondgebied aanvalt. Ethiopië ontkent de beschuldigingen. Saudi-Arabië, Egypte, Qatar en Turkije hebben hun zorgen geuit, en de VN vrezen een breder regionaal conflict."
+          }
+        },
+        {
+          "headline": "Yemen.",
+          "summary": "Major-General Hamdi Shukri, who led the government's effort to break the Houthi siege of Taiz, was killed, Yemen's presidency said. It did not say how; the Houthis claimed to have targeted him on Sunday. Government forces reported advances in the provinces of Taiz and Lahij.",
+          "links": [
+            {
+              "source": "Al Jazeera",
+              "url": "https://www.aljazeera.com/news/2026/12/28/yemeni-army-commander-leading-troops-against-houthis-killed-in-taiz"
+            },
+            {
+              "source": "Al Jazeera",
+              "url": "https://www.aljazeera.com/news/2026/12/28/yemeni-government-forces-advance-in-taiz-lahij-whats-the-latest"
+            }
+          ],
+          "background": {
+            "text": "The Houthis, who are aligned with Iran, took over Sana'a, Yemen's capital, in 2014. The internationally recognised government holds the south, and a Saudi-led coalition is fighting on its side. Taiz, the third-largest city, links the Houthi-held north, the government-held south and the Red Sea coast. About a million residents are trapped there by a siege that restricts food, water, medicine and fuel. The head of the government's leadership council calls breaking it the \"top priority\".",
+            "links": [
+              {
+                "source": "Al Jazeera",
+                "url": "https://www.aljazeera.com/news/2026/12/28/yemeni-government-forces-advance-in-taiz-lahij-whats-the-latest"
+              },
+              {
+                "source": "Al Jazeera",
+                "url": "https://www.aljazeera.com/news/2026/12/28/yemeni-army-commander-leading-troops-against-houthis-killed-in-taiz"
+              }
+            ]
+          },
+          "nl": {
+            "headline": "Jemen.",
+            "summary": "Generaal-majoor Hamdi Shukri, die leiding gaf aan de poging van de regering om het beleg van Taiz door de Houthi's te breken, is gedood, aldus het Jemenitische presidentschap. Het zei niet hoe; de Houthi's beweerden hem zondag gericht te hebben aangevallen. Regeringstroepen meldden terreinwinst in de provincies Taiz en Lahij.",
+            "background": "De Houthi's, die aan de kant van Iran staan, namen in 2014 de Jemenitische hoofdstad Sanaa over. De internationaal erkende regering heeft het zuiden in handen, en een door Saudi-Arabië geleide coalitie vecht aan haar zijde. Taiz, de derde stad van het land, verbindt het door de Houthi's beheerste noorden, het door de regering beheerste zuiden en de kust van de Rode Zee. Ongeveer een miljoen inwoners zitten er vast door een beleg dat de toevoer van voedsel, water, medicijnen en brandstof beperkt. Het hoofd van de leiderschapsraad van de regering noemt het breken ervan de \"hoogste prioriteit\"."
+          }
+        },
+        {
+          "headline": "India.",
+          "summary": "Twenty workers were still feared trapped after an explosion at a mine in West Bengal, as the rescue operation entered its 16th day, the Times of India reports.",
+          "links": [
+            {
+              "source": "The Times of India",
+              "url": "https://timesofindia.indiatimes.com/india/bengal-mine-blast-20-workers-still-feared-trapped-as-rescue-ops-enter-day-16/articleshow/137127447.cms"
+            }
+          ],
+          "nl": {
+            "headline": "India.",
+            "summary": "Na een explosie in een mijn in West-Bengalen wordt nog altijd gevreesd dat twintig arbeiders vastzitten. De reddingsoperatie is de zestiende dag ingegaan, meldt The Times of India."
+          }
+        }
+      ]
+    }
+  ]
+}
