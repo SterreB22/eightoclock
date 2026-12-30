@@ -1,0 +1,556 @@
+{
+  "date": "2026-12-30",
+  "coversFrom": "2026-12-29T08:00:00+01:00",
+  "coversTo": "2026-12-30T08:00:00+01:00",
+  "generatedAt": "2026-12-30T07:43:57+01:00",
+  "lede": "America found itself isolated at the UN Security Council over its strike on Cuba, while Donald Trump spoke of \"extremely good talks\" with Havana. Google said hackers had stolen the code of two of its most advanced AI models.",
+  "nl": {
+    "lede": "Amerika stond geïsoleerd in de VN-Veiligheidsraad vanwege zijn aanval op Cuba, terwijl Donald Trump sprak van \"uiterst goede gesprekken\" met Havana. Google zei dat hackers de code van twee van zijn meest geavanceerde AI-modellen hebben gestolen."
+  },
+  "sections": [
+    {
+      "key": "world",
+      "items": [
+        {
+          "headline": "Cuba.",
+          "summary": "America stood isolated at an emergency meeting of the UN Security Council on its air strike on Havana. Russia and China condemned the attack, Britain said it could not support it, and António Guterres, the secretary-general, called it a violation of international law. Colombia was the only other country to defend it. The meeting ended without a resolution.",
+          "links": [
+            {
+              "source": "BBC",
+              "url": "https://www.bbc.co.uk/news/articles/cm4gg0p7ljnyo"
+            },
+            {
+              "source": "The Guardian",
+              "url": "https://www.theguardian.com/world/2026/dec/29/us-isolated-un-security-council-condemn-attack-cuba-trump"
+            },
+            {
+              "source": "The New York Times",
+              "url": "https://www.nytimes.com/2026/12/29/world/americas/us-trump-cuba-strikes-un-security-council.html"
+            }
+          ],
+          "background": {
+            "text": "American jets dropped 32 bombs on a naval shipyard in Havana on Monday, and Donald Trump said they had destroyed drones and other weapons meant to strike America. Cuba denies having weapons that threaten America. The two countries have been at odds since Fidel Castro's revolution, which succeeded in 1959; America has kept an economic embargo in place since the 1960s. Mr Trump's administration tightened that embargo, and Cuba lost Venezuela's support after American forces captured Nicolás Maduro on January 3rd 2026. For months before the strike Mr Trump had warned of Cuba's \"imminent\" collapse while claiming that the two governments were negotiating.",
+            "links": [
+              {
+                "source": "The Guardian",
+                "url": "https://www.theguardian.com/world/2026/dec/29/us-isolated-un-security-council-condemn-attack-cuba-trump"
+              },
+              {
+                "source": "BBC",
+                "url": "https://www.bbc.co.uk/news/articles/cmzxx7wv07e7o"
+              }
+            ]
+          },
+          "nl": {
+            "headline": "Cuba.",
+            "summary": "Amerika stond geïsoleerd tijdens een spoedvergadering van de VN-Veiligheidsraad over zijn luchtaanval op Havana. Rusland en China veroordeelden de aanval, Groot-Brittannië zei die niet te kunnen steunen en secretaris-generaal António Guterres noemde hem een schending van het internationaal recht. Colombia was het enige andere land dat de aanval verdedigde. De vergadering eindigde zonder resolutie.",
+            "background": "Amerikaanse straaljagers wierpen maandag 32 bommen op een marinewerf in Havana; volgens Donald Trump zijn daarbij drones en andere wapens vernietigd die bedoeld waren om Amerika te treffen. Cuba ontkent wapens te hebben die Amerika bedreigen. De twee landen staan tegenover elkaar sinds de revolutie van Fidel Castro, die in 1959 slaagde; Amerika handhaaft sinds de jaren zestig een economisch embargo. De regering-Trump scherpte dat embargo aan, en Cuba verloor de steun van Venezuela nadat Amerikaanse troepen op 3 januari 2026 Nicolás Maduro gevangen hadden genomen. Maandenlang waarschuwde Trump vóór de aanval voor de \"ophanden zijnde\" ineenstorting van Cuba, terwijl hij beweerde dat de twee regeringen onderhandelden."
+          }
+        },
+        {
+          "headline": "Talks with Havana.",
+          "summary": "Donald Trump said that Marco Rubio, the secretary of state, was holding \"extremely good talks\" with figures in Cuba, but did not say with whom. He told Latin American leaders in Florida that some of the weapons hit in Havana \"could have been\" from Iran. Congress plans to vote next week on halting military action in Cuba, the New York Times reports.",
+          "links": [
+            {
+              "source": "BBC",
+              "url": "https://www.bbc.co.uk/news/articles/cm4gg0p7ljnyo"
+            },
+            {
+              "source": "Financial Times",
+              "url": "https://www.ft.com/content/028b0142-28f4-4926-862e-090b3958622e"
+            },
+            {
+              "source": "The New York Times",
+              "url": "https://www.nytimes.com/2026/12/29/world/americas/congress-military-action-cuba.html"
+            }
+          ],
+          "nl": {
+            "headline": "Gesprekken met Havana.",
+            "summary": "Donald Trump zei dat minister van Buitenlandse Zaken Marco Rubio \"uiterst goede gesprekken\" voert met personen in Cuba, maar zei niet met wie. Tegen Latijns-Amerikaanse leiders in Florida zei hij dat sommige van de in Havana getroffen wapens van Iran \"zouden kunnen zijn geweest\". Het Congres wil volgende week stemmen over het stopzetten van militaire actie in Cuba, meldt The New York Times."
+          }
+        },
+        {
+          "headline": "Google.",
+          "summary": "Google said that hackers had stolen the code of two of its most advanced AI models, Gemini 4 Hydrogen and Gemini 4 Carbon, on December 24th and 25th. The attacker got into a testing environment through an employee's credential. Google found no sign of tampering or of unauthorised access to customer data, and is working with the FBI.",
+          "links": [
+            {
+              "source": "BBC",
+              "url": "https://www.bbc.co.uk/news/articles/cw3dd82971jgo"
+            },
+            {
+              "source": "de Volkskrant",
+              "url": "https://www.volkskrant.nl/tech/live-code-ai-modellen-van-google-gestolen-door-hackers-fbi-doet-onderzoek~b7417701/"
+            }
+          ],
+          "background": {
+            "text": "The two models were released in November, but their code was kept secret. They specialise in carrying out tasks autonomously for users. A security expert told the BBC that this is believed to be the first publicly disclosed theft of code from a major AI company. It follows a wave of cyber-attacks around the world that has been linked to advanced AI systems; last month the FBI warned that hackers were using Artex, a Chinese open-source AI system, against financial services and governments. Executives of American tech firms, including Google, have been summoned to testify before Congress in February.",
+            "links": [
+              {
+                "source": "BBC",
+                "url": "https://www.bbc.co.uk/news/articles/cw3dd82971jgo"
+              }
+            ]
+          },
+          "nl": {
+            "headline": "Google.",
+            "summary": "Google zei dat hackers op 24 en 25 december de code hebben gestolen van twee van zijn meest geavanceerde AI-modellen, Gemini 4 Hydrogen en Gemini 4 Carbon. De aanvaller kwam via de inloggegevens van een medewerker in een testomgeving. Google vond geen tekenen van manipulatie of van ongeoorloofde toegang tot klantgegevens en werkt samen met de FBI.",
+            "background": "De twee modellen kwamen in november uit, maar hun code werd geheimgehouden. Ze zijn gespecialiseerd in het zelfstandig uitvoeren van taken voor gebruikers. Een beveiligingsexpert zei tegen de BBC dat dit vermoedelijk de eerste openbaar gemaakte diefstal van code bij een groot AI-bedrijf is. De inbraak volgt op een golf van cyberaanvallen wereldwijd die in verband wordt gebracht met geavanceerde AI-systemen; vorige maand waarschuwde de FBI dat hackers Artex, een Chinees opensource-AI-systeem, gebruikten tegen financiële diensten en overheden. Topmensen van Amerikaanse techbedrijven, waaronder Google, zijn opgeroepen om in februari voor het Congres te getuigen."
+          }
+        },
+        {
+          "headline": "Strait of Hormuz.",
+          "summary": "South Korea's parliament voted by 215 to 14 to let a naval unit operate in waters south of Oman, to help ships pass through the Strait of Hormuz. Iran said Seoul would be held responsible for the consequences. Separately, Qatar's gas-shipping company said one of its carriers had been hit by \"unidentified objects\" in the strait on Monday; no crew were injured.",
+          "links": [
+            {
+              "source": "Al Jazeera",
+              "url": "https://www.aljazeera.com/news/2026/12/29/iran-warns-seoul-over-expanding-naval-operations-near-strait-of-hormuz"
+            },
+            {
+              "source": "Al Jazeera",
+              "url": "https://www.aljazeera.com/news/2026/12/29/qatari-gas-carrier-struck-by-unidentified-objects-in-strait-of-hormuz"
+            }
+          ],
+          "background": {
+            "text": "America and Israel have been at war with Iran since February. America has blockaded Iranian ports since mid-July and escorts convoys of oil tankers through the strait. At least 13 vessels were reported attacked in and around it between December 14th and 20th, a weekly record since the war began. Even so, about 11.7m barrels of oil a day still pass through, some 68% of the pre-war average. South Korea gets 60-70% of its crude-oil imports through the strait and had been pressed for months by Mr Trump to do more.",
+            "links": [
+              {
+                "source": "BBC",
+                "url": "https://www.bbc.co.uk/news/articles/cmn002vzxyg9o"
+              },
+              {
+                "source": "Al Jazeera",
+                "url": "https://www.aljazeera.com/news/2026/12/29/iran-warns-seoul-over-expanding-naval-operations-near-strait-of-hormuz"
+              }
+            ]
+          },
+          "nl": {
+            "headline": "Straat van Hormuz.",
+            "summary": "Het Zuid-Koreaanse parlement stemde met 215 tegen 14 voor de inzet van een marine-eenheid in de wateren ten zuiden van Oman, om schepen te helpen door de Straat van Hormuz te varen. Iran zei dat Seoul verantwoordelijk zal worden gehouden voor de gevolgen. Los daarvan meldde het Qatarese gastransportbedrijf dat een van zijn schepen maandag in de zeestraat is geraakt door \"niet-geïdentificeerde objecten\"; er raakten geen bemanningsleden gewond.",
+            "background": "Amerika en Israël zijn sinds februari in oorlog met Iran. Amerika blokkeert sinds half juli de Iraanse havens en begeleidt konvooien van olietankers door de zeestraat. Tussen 14 en 20 december werden aanvallen gemeld op minstens 13 schepen in en rond de zeestraat, een weekrecord sinds het begin van de oorlog. Toch gaan er nog altijd zo'n 11,7 miljoen vaten olie per dag doorheen, ongeveer 68% van het gemiddelde van voor de oorlog. Zuid-Korea krijgt 60 tot 70% van zijn ruwe-olie-invoer via de zeestraat en werd al maanden door Trump onder druk gezet om meer te doen."
+          }
+        },
+        {
+          "headline": "North Korea.",
+          "summary": "Kim Jong Un vowed to deploy more long-range missiles. He said America's attack on Cuba gave North Korea a fresh reason to defend itself with nuclear weapons against American \"savagery\".",
+          "links": [
+            {
+              "source": "The New York Times",
+              "url": "https://www.nytimes.com/2026/12/29/world/asia/north-korea-missiles-trump-cuba.html"
+            }
+          ],
+          "background": {
+            "text": "Mr Trump has sought North Korea's complete denuclearisation since his first term, with little success. Talks between him and Mr Kim in Hanoi collapsed in February 2019 over the scope of disarmament. North Korea has since expanded its nuclear programme and developed more sophisticated missiles, and Mr Kim has called its nuclear status an \"irreversible reality\". On a state visit to Beijing that began on December 1st he was promised \"firm support\" by Xi Jinping, China's president.",
+            "links": [
+              {
+                "source": "BBC",
+                "url": "https://www.bbc.co.uk/news/articles/c6zjrp3lk84zo"
+              }
+            ]
+          },
+          "nl": {
+            "headline": "Noord-Korea.",
+            "summary": "Kim Jong-un beloofde meer langeafstandsraketten in te zetten. Hij zei dat de Amerikaanse aanval op Cuba Noord-Korea een nieuwe reden geeft om zich met kernwapens te verdedigen tegen de Amerikaanse \"wreedheid\".",
+            "background": "Trump streeft sinds zijn eerste ambtstermijn naar volledige denuclearisatie van Noord-Korea, met weinig succes. Gesprekken tussen hem en Kim in Hanoi liepen in februari 2019 stuk op de omvang van de ontwapening. Noord-Korea heeft sindsdien zijn kernprogramma uitgebreid en geavanceerdere raketten ontwikkeld, en Kim noemde de nucleaire status van het land een \"onomkeerbare realiteit\". Tijdens een staatsbezoek aan Beijing dat op 1 december begon, zegde de Chinese president Xi Jinping hem \"krachtige steun\" toe."
+          }
+        },
+        {
+          "headline": "South China Sea.",
+          "summary": "China is on track to complete a runway of nearly two miles in 2027 on Antelope Reef, less than 200 miles from Vietnam's coast, satellite images suggest. It could take fighter jets and bombers. An American think-tank says the base's main purpose is to improve China's ability to \"coerce Vietnam\".",
+          "links": [
+            {
+              "source": "The Guardian",
+              "url": "https://www.theguardian.com/world/2026/dec/30/china-nearing-completion-military-runway-disputed-south-china-sea"
+            }
+          ],
+          "background": {
+            "text": "China claims about 90% of the South China Sea, although an international ruling in 2016 found that the claim has no legal basis. It regularly clashes with Vietnam and the Philippines there. The sea is rich in fish and is thought to hold significant oil and gas reserves. China and Vietnam fought a brief conflict in 1974 over the Paracel Islands, where Antelope Reef lies. Vietnam has also been reclaiming land in the sea. China says that its activities are primarily civilian.",
+            "links": [
+              {
+                "source": "The Guardian",
+                "url": "https://www.theguardian.com/world/2026/dec/30/china-nearing-completion-military-runway-disputed-south-china-sea"
+              }
+            ]
+          },
+          "nl": {
+            "headline": "Zuid-Chinese Zee.",
+            "summary": "China ligt op koers om in 2027 een landingsbaan van bijna 2 mijl (ruim 3 kilometer) te voltooien op Antelope Reef, op minder dan 200 mijl (circa 320 kilometer) van de Vietnamese kust, zo suggereren satellietbeelden. Er zouden gevechtsvliegtuigen en bommenwerpers kunnen landen. Volgens een Amerikaanse denktank is het hoofddoel van de basis dat China beter in staat is om \"Vietnam onder druk te zetten\".",
+            "background": "China claimt ongeveer 90% van de Zuid-Chinese Zee, hoewel een internationale uitspraak uit 2016 oordeelde dat die claim geen juridische basis heeft. Het land botst er regelmatig met Vietnam en de Filipijnen. De zee is rijk aan vis en bevat vermoedelijk aanzienlijke olie- en gasreserves. China en Vietnam vochten in 1974 een kort conflict uit om de Paraceleilanden, waar Antelope Reef ligt. Ook Vietnam wint land in de zee. China zegt dat zijn activiteiten voornamelijk civiel zijn."
+          }
+        },
+        {
+          "headline": "Truth Social.",
+          "summary": "An American federal judge found that Mr Trump is probably violating the constitution by letting Wall Street firms pay up to $100,000 a month to receive his posts on Truth Social milliseconds before the public. The judge declined to throw out the case, but will not issue an order before further arguments, due by January 15th.",
+          "links": [
+            {
+              "source": "The Guardian",
+              "url": "https://www.theguardian.com/us-news/2026/dec/29/trump-judge-truth-social-wall-street"
+            }
+          ],
+          "nl": {
+            "headline": "Truth Social.",
+            "summary": "Een Amerikaanse federale rechter oordeelde dat Trump waarschijnlijk de grondwet schendt door bedrijven op Wall Street tot 100.000 dollar per maand te laten betalen om zijn berichten op Truth Social milliseconden eerder te ontvangen dan het publiek. De rechter weigerde de zaak te verwerpen, maar vaardigt geen bevel uit vóór er nadere argumenten zijn ingediend, uiterlijk op 15 januari."
+          }
+        }
+      ]
+    },
+    {
+      "key": "europe",
+      "items": [
+        {
+          "headline": "Ukraine.",
+          "summary": "Russia attacked Kyiv with missiles early on Wednesday, hours before a 48-hour New Year truce due to start that evening. Strikes on Zaporizhzhia killed at least five people on Tuesday, its governor said. In Kryvyi Rih a strike caused a complete blackout and trapped 223 miners underground; a rescue was under way.",
+          "links": [
+            {
+              "source": "The Guardian",
+              "url": "https://www.theguardian.com/world/2026/dec/30/ukraine-war-briefing-russian-air-strikes-hit-kyiv-ahead-of-new-year-ceasefire"
+            },
+            {
+              "source": "de Volkskrant",
+              "url": "https://www.volkskrant.nl/buitenland/live-223-oekraiense-mijnwerkers-ondergronds-vast-na-russische-aanvallen-kort-voor-nieuwjaarsbestand~bbecbf32/"
+            }
+          ],
+          "background": {
+            "text": "The truce is the second of three brokered by America: the first covered Christmas and the third will cover Orthodox Christmas in early January. Volodymyr Zelensky had warned for days that Russia would launch a big attack beforehand, as it did before the Christmas truce. Zaporizhzhia, a city of 600,000 people, is closer to the front line than any other major Ukrainian city. Russia has made its bridges a target, which Mr Zelensky says is meant to split the city in two. Ukraine has struck the bridges linking Crimea to Russia and to occupied Ukraine.",
+            "links": [
+              {
+                "source": "The Guardian",
+                "url": "https://www.theguardian.com/world/2026/dec/30/ukraine-war-briefing-russian-air-strikes-hit-kyiv-ahead-of-new-year-ceasefire"
+              },
+              {
+                "source": "BBC",
+                "url": "https://www.bbc.co.uk/news/articles/cre33wvjq8qno"
+              }
+            ]
+          },
+          "nl": {
+            "headline": "Oekraïne.",
+            "summary": "Rusland viel Kyiv woensdagochtend vroeg aan met raketten, uren voor een nieuwjaarsbestand van 48 uur dat die avond zou ingaan. Bij aanvallen op Zaporizja vielen dinsdag minstens vijf doden, zei de gouverneur. In Kryvy Rih veroorzaakte een aanval een volledige stroomuitval, waardoor 223 mijnwerkers ondergronds vastzaten; een reddingsactie was gaande.",
+            "background": "Het bestand is het tweede van drie die door Amerika zijn bemiddeld: het eerste gold met Kerstmis en het derde geldt rond het orthodoxe kerstfeest begin januari. Volodymyr Zelensky waarschuwde al dagen dat Rusland vooraf een grote aanval zou uitvoeren, net als voor het kerstbestand. Zaporizja, een stad met 600.000 inwoners, ligt dichter bij het front dan elke andere grote Oekraïense stad. Rusland heeft de bruggen van de stad tot doelwit gemaakt, volgens Zelensky om de stad in tweeën te splijten. Oekraïne heeft de bruggen aangevallen die de Krim verbinden met Rusland en met bezet Oekraïne."
+          }
+        },
+        {
+          "headline": "Peace talks.",
+          "summary": "European countries are struggling to secure a place at talks on the war in Ukraine, the Financial Times reports. EU members balk at the proposed venue, Moscow, and insist on choosing their own representatives. Russia and Ukraine are to exchange 700 prisoners each in Belarus on Wednesday and Thursday.",
+          "links": [
+            {
+              "source": "Financial Times",
+              "url": "https://www.ft.com/content/d119bced-b325-4cf8-be99-5f53151d0abd"
+            },
+            {
+              "source": "The Guardian",
+              "url": "https://www.theguardian.com/world/2026/dec/30/ukraine-war-briefing-russian-air-strikes-hit-kyiv-ahead-of-new-year-ceasefire"
+            }
+          ],
+          "background": {
+            "text": "America has led the diplomacy, through Steve Witkoff and Jared Kushner, Mr Trump's envoys, but there has been no major breakthrough. Mr Kushner has said that Europe and Russia must first agree on the continent's future security before America decides whether to give Ukraine a security guarantee. Ukraine wants any peace deal tied to an American commitment to come to its aid. This week's swap would complete the largest prisoner exchange of the war, with just over 3,400 people exchanged this month.",
+            "links": [
+              {
+                "source": "BBC",
+                "url": "https://www.bbc.co.uk/news/articles/cre33wvjq8qno"
+              },
+              {
+                "source": "BBC",
+                "url": "https://www.bbc.co.uk/news/articles/cwdr18prkzj2o"
+              },
+              {
+                "source": "The Guardian",
+                "url": "https://www.theguardian.com/world/2026/dec/30/ukraine-war-briefing-russian-air-strikes-hit-kyiv-ahead-of-new-year-ceasefire"
+              }
+            ]
+          },
+          "nl": {
+            "headline": "Vredesoverleg.",
+            "summary": "Europese landen hebben moeite om een plek te krijgen bij de gesprekken over de oorlog in Oekraïne, meldt de Financial Times. EU-lidstaten hebben bezwaar tegen de voorgestelde locatie, Moskou, en willen per se hun eigen vertegenwoordigers kiezen. Rusland en Oekraïne ruilen woensdag en donderdag in Belarus elk 700 gevangenen.",
+            "background": "Amerika leidt de diplomatie, via Trumps gezanten Steve Witkoff en Jared Kushner, maar een grote doorbraak is uitgebleven. Kushner heeft gezegd dat Europa en Rusland het eerst eens moeten worden over de toekomstige veiligheid van het continent, voordat Amerika beslist of het Oekraïne een veiligheidsgarantie geeft. Oekraïne wil dat elk vredesakkoord wordt gekoppeld aan een Amerikaanse toezegging om het te hulp te komen. Met de ruil van deze week zou de grootste gevangenenruil van de oorlog worden voltooid, met iets meer dan 3.400 uitgewisselde mensen deze maand."
+          }
+        },
+        {
+          "headline": "Germany.",
+          "summary": "The death toll from Monday's explosion in a block of flats in Leverkusen rose to seven, with one person still missing, NRC reported on Wednesday morning. Police suspect a 56-year-old resident of causing the blast. He is in hospital with serious injuries and has not yet been questioned.",
+          "links": [
+            {
+              "source": "NRC",
+              "url": "https://www.nrc.nl/nieuws/2026/12/30/vijfde-lichaam-geborgen-na-explosie-appartementencomplex-leverkusen-nog-drie-vermisten-a4944866"
+            },
+            {
+              "source": "NRC",
+              "url": "https://www.nrc.nl/nieuws/2026/12/29/duitse-politie-onderzoekt-mogelijke-betrokkenheid-flatbewoner-bij-dodelijke-explosie-leverkusen-a4944833"
+            }
+          ],
+          "nl": {
+            "headline": "Duitsland.",
+            "summary": "Het dodental van de explosie van maandag in een appartementencomplex in Leverkusen is opgelopen tot zeven; één persoon wordt nog vermist, meldde NRC woensdagochtend. De politie verdenkt een 56-jarige bewoner ervan de explosie te hebben veroorzaakt. Hij ligt zwaargewond in het ziekenhuis en is nog niet verhoord."
+          }
+        },
+        {
+          "headline": "Spain.",
+          "summary": "The exploratory phase that followed Spain's election has ended and the radical right is on its way to a share of power, de Volkskrant reports. The conservative People's Party won most seats in November, but has no majority without Vox, an anti-immigration party.",
+          "links": [
+            {
+              "source": "de Volkskrant",
+              "url": "https://www.volkskrant.nl/buitenland/verkenningsfase-na-spaanse-verkiezingen-afgesloten-radicaal-rechts-op-weg-naar-regeringsmacht~b29176aa/"
+            },
+            {
+              "source": "BBC",
+              "url": "https://www.bbc.co.uk/news/articles/cm1ew48pzg1jo"
+            }
+          ],
+          "background": {
+            "text": "The People's Party, led by Alberto Núñez Feijóo, won 132 seats in the 350-seat parliament, the Socialists 116 and Vox 52. Pedro Sánchez, the Socialist prime minister since 2018, resigned as party leader after the defeat. The far right has not been part of a Spanish government since the death of Francisco Franco, the dictator, in 1975. Vox wants a \"Spaniards-first\" policy, tax cuts and the deportation of migrants; Mr Feijóo has said any deal must comply with the constitution and EU treaties. On December 17th police entered Vox's headquarters as part of an EU inquiry into possible budget fraud; the party says it has nothing to hide.",
+            "links": [
+              {
+                "source": "BBC",
+                "url": "https://www.bbc.co.uk/news/articles/cm1ew48pzg1jo"
+              },
+              {
+                "source": "BBC",
+                "url": "https://www.bbc.co.uk/news/articles/c6kgvvkj4q8vo"
+              }
+            ]
+          },
+          "nl": {
+            "headline": "Spanje.",
+            "summary": "De verkenningsfase na de Spaanse verkiezingen is afgesloten en radicaal-rechts is op weg naar regeringsmacht, meldt de Volkskrant. De conservatieve Volkspartij won in november de meeste zetels, maar heeft geen meerderheid zonder Vox, een anti-immigratiepartij.",
+            "background": "De Volkspartij van Alberto Núñez Feijóo won 132 van de 350 zetels in het parlement, de socialisten 116 en Vox 52. Pedro Sánchez, sinds 2018 de socialistische premier, trad na de nederlaag af als partijleider. Extreemrechts heeft sinds de dood van dictator Francisco Franco in 1975 geen deel uitgemaakt van een Spaanse regering. Vox wil een beleid van \"Spanjaarden eerst\", belastingverlagingen en de uitzetting van migranten; Feijóo heeft gezegd dat elk akkoord moet voldoen aan de grondwet en de EU-verdragen. Op 17 december ging de politie het hoofdkantoor van Vox binnen in het kader van een EU-onderzoek naar mogelijke begrotingsfraude; de partij zegt niets te verbergen te hebben."
+          }
+        },
+        {
+          "headline": "German grid.",
+          "summary": "Germany's electricity grid faces hostile attacks \"every day\", the head of the country's largest power network has warned, according to the Financial Times. State actors are \"probably\" behind them.",
+          "links": [
+            {
+              "source": "Financial Times",
+              "url": "https://www.ft.com/content/b4bb85ad-e255-4aa7-978e-79908f454471"
+            }
+          ],
+          "nl": {
+            "headline": "Duits stroomnet.",
+            "summary": "Het Duitse elektriciteitsnet heeft \"elke dag\" te maken met vijandige aanvallen, waarschuwt het hoofd van het grootste stroomnetwerk van het land, aldus de Financial Times. Statelijke actoren zitten er \"waarschijnlijk\" achter."
+          }
+        }
+      ]
+    },
+    {
+      "key": "netherlands",
+      "items": [
+        {
+          "headline": "Banks.",
+          "summary": "Several Dutch banks have shut down online services since Monday over security problems. BNG Bank, which serves 95% of municipalities, expected no recovery on Wednesday. The Hague, Utrecht and Rotterdam said on Tuesday that they could not pay weekly living allowances to homeless people and people in debt relief; Amsterdam and The Hague then turned to accounts elsewhere. It is unclear whether the incidents are linked.",
+          "links": [
+            {
+              "source": "NRC",
+              "url": "https://www.nrc.nl/nieuws/2026/12/29/aan-het-eind-van-eenjaar-vol-cyberincidentenzijn-nu-banken-aan-de-beurt-a4944824"
+            },
+            {
+              "source": "NRC",
+              "url": "https://www.nrc.nl/nieuws/2026/12/29/gemeenten-kunnen-door-bankenstoring-geen-leefgeld-betalen-aan-mensen-in-schuldhulp-a4944825"
+            },
+            {
+              "source": "de Volkskrant",
+              "url": "https://www.volkskrant.nl/economie/drie-nederlandse-banken-tijdelijk-uit-de-lucht-door-cyberdreigingen~ba90883c/"
+            }
+          ],
+          "background": {
+            "text": "BNG, once called Bank Nederlandse Gemeenten, also serves provinces, care institutions and housing associations. It took its customer portal offline on Monday because of a \"security incident\". Ayvens Bank and NIBC reported \"increased cyber-activity\", and InsingerGilissen suspended online payments as a precaution; NIBC's savers regained access on Tuesday. Most monthly welfare benefits had already been paid on December 22nd and 23rd because of Christmas. The banks have said little about the cause. One Dutch security expert suspects AI-driven attacks using a hacking tool called Artex, but calls that speculation.",
+            "links": [
+              {
+                "source": "NRC",
+                "url": "https://www.nrc.nl/nieuws/2026/12/29/aan-het-eind-van-eenjaar-vol-cyberincidentenzijn-nu-banken-aan-de-beurt-a4944824"
+              },
+              {
+                "source": "NRC",
+                "url": "https://www.nrc.nl/nieuws/2026/12/29/gemeenten-kunnen-door-bankenstoring-geen-leefgeld-betalen-aan-mensen-in-schuldhulp-a4944825"
+              }
+            ]
+          },
+          "nl": {
+            "headline": "Banken.",
+            "summary": "Meerdere Nederlandse banken hebben sinds maandag onlinediensten afgesloten wegens beveiligingsproblemen. BNG Bank, waar 95% van de gemeenten bankiert, verwachtte woensdag nog geen herstel. Den Haag, Utrecht en Rotterdam meldden dinsdag geen wekelijks leefgeld te kunnen uitkeren aan daklozen en mensen in de schuldhulpverlening; Amsterdam en Den Haag weken daarna uit naar rekeningen elders. Het is onduidelijk of de incidenten met elkaar verband houden.",
+            "background": "BNG, dat vroeger Bank Nederlandse Gemeenten heette, bedient ook provincies, zorginstellingen en woningcorporaties. De bank haalde zijn klantenportaal maandag offline vanwege een \"security-incident\". Ayvens Bank en NIBC meldden \"verhoogde cyberactiviteit\" en InsingerGilissen schortte het onlinebetalingsverkeer uit voorzorg op; spaarders van NIBC kregen dinsdag weer toegang. De meeste maandelijkse bijstandsuitkeringen waren vanwege Kerstmis al op 22 en 23 december betaald. De banken hebben weinig gezegd over de oorzaak. Een Nederlandse beveiligingsexpert vermoedt AI-gedreven aanvallen met de hacktool Artex, maar noemt dat speculatie."
+          }
+        },
+        {
+          "headline": "Destinus.",
+          "summary": "Prosecutors will not open a criminal investigation into Destinus, a Dutch arms maker. Someone had filed a complaint arguing, among other things, that the firm's actions could draw the Netherlands into a war with Russia. The prosecution service saw \"insufficient concrete facts and circumstances\".",
+          "links": [
+            {
+              "source": "NRC",
+              "url": "https://www.nrc.nl/nieuws/2026/12/29/om-zet-geen-strafrechtelijk-onderzoek-in-gang-tegen-wapenfabrikant-destinus-a4944820"
+            }
+          ],
+          "background": {
+            "text": "The complaint was filed on November 19th, after Destinus said its missiles and drones had been used in a Ukrainian attack on the Crimean bridge. NRC then reported that the firm's employees had spent months in Ukraine in 2024 and 2025 hunting Russian Shahed drones with their own interceptors. Experts in the law of war told the paper that civilians may not simply take part in hostilities. The firm was founded in Switzerland in 2021 by Mikhail Kokorich, who was born in Russia, and later moved its headquarters to the Netherlands. The Dutch government has placed several orders with it and granted it export licences.",
+            "links": [
+              {
+                "source": "NRC",
+                "url": "https://www.nrc.nl/nieuws/2026/12/29/om-zet-geen-strafrechtelijk-onderzoek-in-gang-tegen-wapenfabrikant-destinus-a4944820"
+              }
+            ]
+          },
+          "nl": {
+            "headline": "Destinus.",
+            "summary": "Het Openbaar Ministerie begint geen strafrechtelijk onderzoek naar de Nederlandse wapenfabrikant Destinus. Iemand had aangifte gedaan, onder meer omdat Nederland door het handelen van het bedrijf in een oorlog met Rusland zou kunnen worden betrokken. Het OM zag \"onvoldoende concrete feiten en omstandigheden\".",
+            "background": "De aangifte werd op 19 november gedaan, nadat Destinus had gemeld dat zijn raketten en drones waren gebruikt bij een Oekraïense aanval op de Krimbrug. Daarna meldde NRC dat medewerkers van het bedrijf in 2024 en 2025 maandenlang in Oekraïne met eigen interceptiedrones op Russische Shahed-drones hadden gejaagd. Deskundigen in het oorlogsrecht zeiden tegen de krant dat burgers niet zomaar mogen deelnemen aan vijandelijkheden. Het bedrijf werd in 2021 in Zwitserland opgericht door Mikhail Kokorich, die in Rusland is geboren, en verplaatste zijn hoofdkantoor later naar Nederland. De Nederlandse overheid plaatste meermaals bestellingen en verleende het bedrijf exportvergunningen."
+          }
+        }
+      ]
+    },
+    {
+      "key": "globalsouth",
+      "items": [
+        {
+          "headline": "Yemen and Saudi Arabia.",
+          "summary": "The Houthis said Saudi air strikes had killed dozens of people in Mokha, a port on the Red Sea; Saudi Arabia did not comment. The group then claimed four attacks on energy sites and an airport in Saudi Arabia, and told ships to avoid the kingdom's Red Sea ports. A tanker was hit by an unknown projectile at the Jazan refinery; its crew were safe.",
+          "links": [
+            {
+              "source": "The New York Times",
+              "url": "https://www.nytimes.com/2026/12/29/world/middleeast/saudi-strikes-mokha-yemen-houthis.html"
+            },
+            {
+              "source": "Al Jazeera",
+              "url": "https://www.aljazeera.com/news/2026/12/30/yemens-houthis-claim-attacks-on-saudi-energy-sites-warn-red-sea-ports"
+            }
+          ],
+          "background": {
+            "text": "Yemen's civil war began in 2014, when the Iran-backed Houthis drove the government from Sanaa, the capital; a Saudi-led coalition intervened in 2015 to restore it. A four-year informal ceasefire unravelled in July, when the Houthis declared a \"maritime embargo\" against Saudi Arabia. They seized Mokha in September, near the Bab al-Mandab Strait, a key shipping route. A government offensive to retake the area began in October, but its forces withdrew in November to defend Aden. Saudi Arabia has relied on the Red Sea for its oil exports since the war with Iran disrupted the Strait of Hormuz.",
+            "links": [
+              {
+                "source": "BBC",
+                "url": "https://www.bbc.co.uk/news/articles/cqvg2xgyvnjpo"
+              },
+              {
+                "source": "BBC",
+                "url": "https://www.bbc.co.uk/news/articles/c4g7vr0lngwo"
+              },
+              {
+                "source": "BBC",
+                "url": "https://www.bbc.co.uk/news/articles/cw8rzd6lp0xpo"
+              }
+            ]
+          },
+          "nl": {
+            "headline": "Jemen en Saoedi-Arabië.",
+            "summary": "De Houthi's zeiden dat bij Saoedische luchtaanvallen tientallen doden zijn gevallen in Mokha, een havenstad aan de Rode Zee; Saoedi-Arabië reageerde niet. De groep eiste vervolgens vier aanvallen op energie-installaties en een luchthaven in Saoedi-Arabië op en riep schepen op de Saoedische havens aan de Rode Zee te mijden. Een tanker werd bij de raffinaderij van Jazan geraakt door een onbekend projectiel; de bemanning was veilig.",
+            "background": "De burgeroorlog in Jemen begon in 2014, toen de door Iran gesteunde Houthi's de regering uit de hoofdstad Sanaa verdreven; een door Saoedi-Arabië geleide coalitie greep in 2015 in om de regering te herstellen. Een informeel staakt-het-vuren van vier jaar viel in juli uiteen, toen de Houthi's een \"maritiem embargo\" tegen Saoedi-Arabië afkondigden. In september namen ze Mokha in, vlak bij de zeestraat Bab al-Mandab, een belangrijke scheepvaartroute. In oktober begon een regeringsoffensief om het gebied te heroveren, maar de troepen trokken zich in november terug om Aden te verdedigen. Saoedi-Arabië is voor zijn olie-export aangewezen op de Rode Zee sinds de oorlog met Iran de Straat van Hormuz ontregelde."
+          }
+        },
+        {
+          "headline": "Gaza.",
+          "summary": "About 85 people have been killed in Gaza since Gadi Eisenkot became Israel's prime minister on December 10th, the Guardian reports. A ten-year-old girl was shot dead in the north, health officials said on Tuesday; Israel's army said it was not aware of her death. The UN's humanitarian envoy said Israel had not loosened its restrictions on aid.",
+          "links": [
+            {
+              "source": "The Guardian",
+              "url": "https://www.theguardian.com/world/2026/dec/29/death-toll-rising-gaza-despite-change-israel-change-of-government"
+            }
+          ],
+          "background": {
+            "text": "The war began after Hamas attacked southern Israel on October 7th 2023, killing about 1,200 people and abducting 250. Gaza's death toll has since passed 75,000. A ceasefire brokered by Mr Trump took effect in October 2025, but more than 1,700 Palestinians have been killed since then. Israeli troops hold roughly two-thirds of Gaza; about 2.3m Palestinians live in the rest. Yair Lapid, the new foreign minister, has called their suffering \"a human tragedy\".",
+            "links": [
+              {
+                "source": "The Guardian",
+                "url": "https://www.theguardian.com/world/2026/dec/29/death-toll-rising-gaza-despite-change-israel-change-of-government"
+              }
+            ]
+          },
+          "nl": {
+            "headline": "Gaza.",
+            "summary": "In Gaza zijn ongeveer 85 mensen gedood sinds Gadi Eisenkot op 10 december premier van Israël werd, meldt The Guardian. Een tienjarig meisje werd in het noorden doodgeschoten, zeiden gezondheidsfunctionarissen dinsdag; het Israëlische leger zei niet op de hoogte te zijn van haar dood. De humanitair gezant van de VN zei dat Israël de beperkingen op hulp niet heeft versoepeld.",
+            "background": "De oorlog begon nadat Hamas op 7 oktober 2023 het zuiden van Israël had aangevallen, waarbij ongeveer 1.200 mensen werden gedood en 250 ontvoerd. Het dodental in Gaza is sindsdien de 75.000 gepasseerd. In oktober 2025 ging een door Trump bemiddeld staakt-het-vuren in, maar sindsdien zijn meer dan 1.700 Palestijnen gedood. Israëlische troepen bezetten ruwweg twee derde van Gaza; in de rest wonen ongeveer 2,3 miljoen Palestijnen. Yair Lapid, de nieuwe minister van Buitenlandse Zaken, noemde hun lijden \"een menselijke tragedie\"."
+          }
+        },
+        {
+          "headline": "Mongolia.",
+          "summary": "An 11-year-old boy born in America was enthroned in Ulaanbaatar as Mongolia's highest Buddhist leader, the tenth Jebtsundamba Khutuktu. The Dalai Lama had recognised him publicly in 2023. China urged Mongolia to \"stand firmly against interference by external forces, the Dalai group in particular\". No Mongolian government representatives attended.",
+          "links": [
+            {
+              "source": "BBC",
+              "url": "https://www.bbc.co.uk/news/articles/cm0rrz0pxwe2o"
+            },
+            {
+              "source": "Financial Times",
+              "url": "https://www.ft.com/content/5f964324-92e3-4fca-937a-4e2c3e077e8c"
+            }
+          ],
+          "background": {
+            "text": "Tibetan Buddhism is the dominant religion in Mongolia. China, which governs Tibet, regards the Dalai Lama, who has lived in exile in India since 1959, as a separatist. He is now 91. He says that only the trust he founded may appoint his successor; China says the successor must come from inside the country and be approved by its government. When the Dalai Lama visited Mongolia in 2016, China closed a vital trade route, and Mongolia has not allowed him back since.",
+            "links": [
+              {
+                "source": "BBC",
+                "url": "https://www.bbc.co.uk/news/articles/cm0rrz0pxwe2o"
+              },
+              {
+                "source": "BBC",
+                "url": "https://www.bbc.co.uk/news/articles/cpvjjd7xw8go"
+              }
+            ]
+          },
+          "nl": {
+            "headline": "Mongolië.",
+            "summary": "Een in Amerika geboren jongen van 11 is in Ulaanbaatar geïnstalleerd als hoogste boeddhistische leider van Mongolië, de tiende Jebtsundamba Khutuktu. De Dalai Lama had hem in 2023 publiekelijk erkend. China riep Mongolië op \"krachtig stelling te nemen tegen inmenging van externe krachten, de Dalai-groep in het bijzonder\". Er waren geen vertegenwoordigers van de Mongoolse regering aanwezig.",
+            "background": "Het Tibetaans boeddhisme is de belangrijkste godsdienst in Mongolië. China, dat Tibet bestuurt, beschouwt de Dalai Lama, die sinds 1959 in ballingschap in India leeft, als een separatist. Hij is nu 91. Hij zegt dat alleen de door hem opgerichte stichting zijn opvolger mag aanwijzen; volgens China moet de opvolger uit het land zelf komen en door de regering worden goedgekeurd. Toen de Dalai Lama in 2016 Mongolië bezocht, sloot China een vitale handelsroute, en Mongolië heeft hem sindsdien niet meer toegelaten."
+          }
+        },
+        {
+          "headline": "Nigeria.",
+          "summary": "A slogan, \"rig and die\", has drawn criticism ahead of the presidential election on January 16th over fears that it could incite violence. Supporters of the opposition use it to warn against vote-rigging. The party of Peter Obi, an opposition candidate, told the BBC that it is not a call to bloodshed.",
+          "links": [
+            {
+              "source": "BBC",
+              "url": "https://www.bbc.co.uk/news/articles/cq999vg4y8lpo"
+            },
+            {
+              "source": "BBC",
+              "url": "https://www.bbc.co.uk/news/articles/cr4gn871pj57o"
+            }
+          ],
+          "background": {
+            "text": "Bola Tinubu, the president, won the 2023 election with 8.7m votes. Atiku Abubakar, with about 7m, and Mr Obi, with more than 6m, contested the result, but the Supreme Court dismissed their claims of widespread rigging. All three are running again. Early in December opposition parties were still struggling to agree on a single candidate to avoid splitting the vote. Nigeria has a history of violence and allegations of fraud at elections.",
+            "links": [
+              {
+                "source": "BBC",
+                "url": "https://www.bbc.co.uk/news/articles/cq999vg4y8lpo"
+              },
+              {
+                "source": "BBC",
+                "url": "https://www.bbc.co.uk/news/articles/cr4gn871pj57o"
+              }
+            ]
+          },
+          "nl": {
+            "headline": "Nigeria.",
+            "summary": "De leus \"rig and die\" (\"fraudeer en sterf\") krijgt in de aanloop naar de presidentsverkiezingen van 16 januari kritiek, uit vrees dat hij tot geweld aanzet. Aanhangers van de oppositie gebruiken hem om te waarschuwen tegen verkiezingsfraude. De partij van oppositiekandidaat Peter Obi zei tegen de BBC dat het geen oproep tot bloedvergieten is.",
+            "background": "President Bola Tinubu won de verkiezingen van 2023 met 8,7 miljoen stemmen. Atiku Abubakar, met ongeveer 7 miljoen, en Obi, met ruim 6 miljoen, vochten de uitslag aan, maar het hooggerechtshof verwierp hun claims van grootschalige fraude. Alle drie doen opnieuw mee. Begin december lukte het de oppositiepartijen nog niet om het eens te worden over één kandidaat, zodat de stemmen niet versnipperen. Nigeria kent een geschiedenis van geweld en beschuldigingen van fraude bij verkiezingen."
+          }
+        },
+        {
+          "headline": "Colombia.",
+          "summary": "Gustavo Petro, the former president, denied exchanging government jobs for sex, as a scandal over \"sex contracts\" gripped the country. The accusations come as a new conservative government is targeting opposition figures and critical journalists, the New York Times writes.",
+          "links": [
+            {
+              "source": "The New York Times",
+              "url": "https://www.nytimes.com/2026/12/29/world/americas/colombia-sex-contracts-gustavo-petro.html"
+            }
+          ],
+          "background": {
+            "text": "Mr Petro was Colombia's first left-wing leader. He clashed with Mr Trump over American strikes on boats suspected of smuggling drugs, and America imposed sanctions on him in October 2025, accusing him of letting drug cartels flourish; he said he had fought trafficking \"for decades\". He was succeeded in August 2026 by Abelardo de la Espriella, a right-winger who promised to crush drug traffickers and has moved to end Mr Petro's plan to negotiate peace with armed groups.",
+            "links": [
+              {
+                "source": "BBC",
+                "url": "https://www.bbc.co.uk/news/articles/crkl2dm2glxo"
+              },
+              {
+                "source": "BBC",
+                "url": "https://www.bbc.co.uk/news/articles/cvgy45zv8e2o"
+              }
+            ]
+          },
+          "nl": {
+            "headline": "Colombia.",
+            "summary": "Oud-president Gustavo Petro ontkende overheidsbanen te hebben geruild voor seks, terwijl een schandaal over \"sekscontracten\" het land in zijn greep houdt. De beschuldigingen komen op een moment dat een nieuwe conservatieve regering het gemunt heeft op oppositiefiguren en kritische journalisten, schrijft The New York Times.",
+            "background": "Petro was de eerste linkse leider van Colombia. Hij botste met Trump over Amerikaanse aanvallen op boten die van drugssmokkel werden verdacht, en Amerika legde hem in oktober 2025 sancties op omdat hij drugskartels zou hebben laten floreren; hij zei \"al decennia\" tegen drugshandel te hebben gestreden. In augustus 2026 werd hij opgevolgd door Abelardo de la Espriella, een rechtse politicus die beloofde drugshandelaren te verpletteren en die stappen heeft gezet om een einde te maken aan Petro's plan om met gewapende groepen over vrede te onderhandelen."
+          }
+        }
+      ]
+    }
+  ]
+}
