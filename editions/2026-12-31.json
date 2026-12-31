@@ -1,0 +1,572 @@
+{
+  "date": "2026-12-31",
+  "coversFrom": "2026-12-30T08:00:00+01:00",
+  "coversTo": "2026-12-31T08:00:00+01:00",
+  "generatedAt": "2026-12-31T07:43:38+01:00",
+  "lede": "Donald Trump weighed new strikes on Iran, days after bombing Cuba, and signed a ban on Chinese cars. A 48-hour New Year truce took effect in Ukraine after a day of deadly attacks on both sides.",
+  "nl": {
+    "lede": "Donald Trump overwoog nieuwe aanvallen op Iran, dagen na het bombardement op Cuba, en ondertekende een verbod op Chinese auto's. In Oekraïne ging een nieuwjaarsbestand van 48 uur in, na een dag van dodelijke aanvallen aan beide kanten."
+  },
+  "sections": [
+    {
+      "key": "world",
+      "items": [
+        {
+          "headline": "Iran.",
+          "summary": "Donald Trump met his national-security team at Mar-a-Lago to weigh new strikes on Iran, according to American media. An unnamed official told Axios that the aim would be to get Iran back to the negotiating table and that no decision had been made. Iran's navy said a sixth tanker had caught fire in the Strait of Hormuz within 24 hours; oil prices rose.",
+          "links": [
+            {
+              "source": "The Guardian",
+              "url": "https://www.theguardian.com/world/2026/dec/31/trump-us-mulling-new-iran-strikes-reports"
+            },
+            {
+              "source": "Al Jazeera",
+              "url": "https://www.aljazeera.com/news/liveblog/2026/12/31/iran-war-live-more-tankers-catch-fire-after-hitting-strait-of-hormuz-mines"
+            },
+            {
+              "source": "Financial Times",
+              "url": "https://www.ft.com/content/8926a9f4-670c-436a-afd2-c8eab8d94893"
+            }
+          ],
+          "background": {
+            "text": "America and Israel attacked Iran in February, killing Ayatollah Ali Khamenei, the supreme leader. Mr Trump said the aim was to stop Iran from developing a nuclear weapon, which Iran denies seeking. Major combat has been paused for months, but the two sides still exchange intermittent strikes, and America has blockaded Iranian ports since mid-July. Only last week Mr Trump said there were no immediate plans for further military action. Democrats, who take control of Congress next week, have promised a vote to restrict it.",
+            "links": [
+              {
+                "source": "The Guardian",
+                "url": "https://www.theguardian.com/world/2026/dec/31/trump-us-mulling-new-iran-strikes-reports"
+              },
+              {
+                "source": "BBC",
+                "url": "https://www.bbc.co.uk/news/articles/cj3vvk1e9wd4o"
+              },
+              {
+                "source": "BBC",
+                "url": "https://www.bbc.co.uk/news/articles/cmn002vzxyg9o"
+              }
+            ]
+          },
+          "nl": {
+            "headline": "Iran.",
+            "summary": "Donald Trump overlegde op Mar-a-Lago met zijn nationale veiligheidsteam over nieuwe aanvallen op Iran, aldus Amerikaanse media. Een anonieme functionaris zei tegen Axios dat het doel zou zijn Iran terug aan de onderhandelingstafel te krijgen en dat er nog geen besluit was genomen. De Iraanse marine zei dat binnen 24 uur een zesde tanker in brand was gevlogen in de Straat van Hormuz; de olieprijs steeg.",
+            "background": "Amerika en Israël vielen Iran in februari aan, waarbij de opperste leider, ayatollah Ali Khamenei, werd gedood. Volgens Trump was het doel te voorkomen dat Iran een kernwapen ontwikkelt; Iran ontkent daarnaar te streven. De grootschalige gevechten liggen al maanden stil, maar de twee partijen voeren nog af en toe aanvallen op elkaar uit, en Amerika blokkeert sinds half juli de Iraanse havens. Vorige week nog zei Trump dat er geen directe plannen waren voor verdere militaire actie. De Democraten, die volgende week de controle over het Congres overnemen, hebben een stemming beloofd om die in te perken."
+          }
+        },
+        {
+          "headline": "Cuba.",
+          "summary": "Miguel Díaz-Canel, Cuba's president, said his country \"will not kneel before the empire\" after America's air strike on a Havana shipyard. America's embassy told its citizens to consider leaving the island. Germany said that, on the information so far, it does not conclude that the strike was in line with international law.",
+          "links": [
+            {
+              "source": "BBC",
+              "url": "https://www.bbc.co.uk/news/articles/c5y448l1mv9ko"
+            },
+            {
+              "source": "The Guardian",
+              "url": "https://www.theguardian.com/world/2026/dec/30/cuban-president-vows-never-to-surrender-as-world-leaders-condemn-trumps-airstrike"
+            }
+          ],
+          "background": {
+            "text": "American jets bombed the shipyard on Monday. America accuses Cuba of \"covertly building, developing and testing\" weapons there, including attack drones. Cuba says its drones, many of them commercial, pose no threat. Mr Trump has kept open the option of more strikes while hailing \"extremely good talks\" with Cuban figures. UN experts have called on America to lift the fuel blockade and sanctions that have crippled the island's economy.",
+            "links": [
+              {
+                "source": "BBC",
+                "url": "https://www.bbc.co.uk/news/articles/c5y448l1mv9ko"
+              },
+              {
+                "source": "The Guardian",
+                "url": "https://www.theguardian.com/world/2026/dec/30/cuban-president-vows-never-to-surrender-as-world-leaders-condemn-trumps-airstrike"
+              }
+            ]
+          },
+          "nl": {
+            "headline": "Cuba.",
+            "summary": "De Cubaanse president Miguel Díaz-Canel zei dat zijn land \"niet zal knielen voor het imperium\" na de Amerikaanse luchtaanval op een scheepswerf in Havana. De Amerikaanse ambassade riep haar burgers op te overwegen het eiland te verlaten. Duitsland zei op basis van de informatie tot nu toe niet te concluderen dat de aanval in overeenstemming was met het internationaal recht.",
+            "background": "Amerikaanse straaljagers bombardeerden de werf maandag. Amerika beschuldigt Cuba ervan daar \"heimelijk wapens te bouwen, ontwikkelen en testen\", waaronder aanvalsdrones. Cuba zegt dat zijn drones, waarvan veel commerciële, geen bedreiging vormen. Trump houdt de mogelijkheid van meer aanvallen open en prijst tegelijk de \"uiterst goede gesprekken\" met Cubaanse figuren. VN-experts hebben Amerika opgeroepen de brandstofblokkade en de sancties op te heffen die de economie van het eiland hebben verlamd."
+          }
+        },
+        {
+          "headline": "American trade.",
+          "summary": "Mr Trump signed a law banning the import, manufacture and sale of Chinese cars in America until at least 2042. He also imposed a 15% tariff on refined copper from January 1st, doubling to 30% a year later. The most-traded copper contract in Shanghai rose by nearly 9%.",
+          "links": [
+            {
+              "source": "BBC",
+              "url": "https://www.bbc.co.uk/news/articles/cr622xg3x9z9o"
+            },
+            {
+              "source": "The New York Times",
+              "url": "https://www.nytimes.com/2026/12/31/us/politics/trump-us-chinese-cars-ban.html"
+            },
+            {
+              "source": "Financial Times",
+              "url": "https://www.ft.com/content/3550cf7d-9542-4ab7-ad07-83766778366b"
+            }
+          ],
+          "background": {
+            "text": "High tariffs already kept Chinese cars out of the American market, so the ban is mostly symbolic. Congress passed it on December 17th with support from both parties, citing national security and jobs; it also covers cars from Russia, Iran and North Korea. China calls it \"typical protectionism and economic coercion\". The law comes after months in which Mr Trump and Xi Jinping, China's president, publicly stressed co-operation. The copper tariff follows a national-security investigation that began in February 2025.",
+            "links": [
+              {
+                "source": "BBC",
+                "url": "https://www.bbc.co.uk/news/articles/cr622xg3x9z9o"
+              },
+              {
+                "source": "BBC",
+                "url": "https://www.bbc.co.uk/news/articles/c6g7llryv48ko"
+              }
+            ]
+          },
+          "nl": {
+            "headline": "Amerikaanse handel.",
+            "summary": "Trump ondertekende een wet die de invoer, productie en verkoop van Chinese auto's in Amerika tot zeker 2042 verbiedt. Ook legde hij vanaf 1 januari een heffing van 15% op geraffineerd koper op, die een jaar later verdubbelt naar 30%. Het meest verhandelde kopercontract in Shanghai steeg met bijna 9%.",
+            "background": "Hoge heffingen hielden Chinese auto's al van de Amerikaanse markt, dus het verbod is vooral symbolisch. Het Congres nam het op 17 december aan met steun van beide partijen, met een beroep op de nationale veiligheid en banen; het geldt ook voor auto's uit Rusland, Iran en Noord-Korea. China noemt het \"typisch protectionisme en economische dwang\". De wet volgt op maanden waarin Trump en de Chinese president Xi Jinping publiekelijk de nadruk legden op samenwerking. De koperheffing volgt op een onderzoek naar de nationale veiligheid dat in februari 2025 begon."
+          }
+        },
+        {
+          "headline": "United Nations.",
+          "summary": "António Guterres's ten years as secretary-general of the UN end on Thursday without a permanent successor. The Security Council has recommended Catherine Pollard, a UN official from Guyana, as caretaker until February 28th.",
+          "links": [
+            {
+              "source": "NRC",
+              "url": "https://www.nrc.nl/nieuws/2026/12/30/onder-secretaris-generaal-antonio-guterres-brokkelden-invloed-en-reputatie-van-de-vn-af-met-dank-aan-de-grootmachten-a4944143"
+            },
+            {
+              "source": "BBC",
+              "url": "https://www.bbc.co.uk/news/articles/cq62282nr221o"
+            }
+          ],
+          "background": {
+            "text": "A secretary-general needs at least nine votes in the Security Council and no veto from its five permanent members, before the General Assembly approves the choice. Eleven rounds of voting, the longest selection process in the UN's history, produced no winner. Rebeca Grynspan of Costa Rica leads but is opposed by America and Russia; Britain is blocking Lana Nusseibeh of the United Arab Emirates. It is the first leadership deadlock since 1961. Ms Pollard is not expected to launch major initiatives.",
+            "links": [
+              {
+                "source": "BBC",
+                "url": "https://www.bbc.co.uk/news/articles/cq62282nr221o"
+              }
+            ]
+          },
+          "nl": {
+            "headline": "Verenigde Naties.",
+            "summary": "De tien jaar van António Guterres als secretaris-generaal van de VN eindigen donderdag zonder permanente opvolger. De Veiligheidsraad heeft Catherine Pollard, een VN-functionaris uit Guyana, voorgedragen als waarnemer tot en met 28 februari.",
+            "background": "Een secretaris-generaal heeft minstens negen stemmen in de Veiligheidsraad nodig en geen veto van de vijf permanente leden, waarna de Algemene Vergadering de keuze goedkeurt. Elf stemrondes, de langste selectieprocedure in de geschiedenis van de VN, leverden geen winnaar op. Rebeca Grynspan uit Costa Rica ligt voorop, maar Amerika en Rusland zijn tegen haar; Groot-Brittannië blokkeert Lana Nusseibeh uit de Verenigde Arabische Emiraten. Het is de eerste impasse over het leiderschap sinds 1961. Van Pollard worden geen grote initiatieven verwacht."
+          }
+        },
+        {
+          "headline": "Lebanon.",
+          "summary": "The mandate of UNIFIL, the UN's peacekeeping force in Lebanon, expires on Thursday after 48 years. Its roughly 7,500 personnel will withdraw over the coming year while carrying on limited tasks such as mine clearance. No agreement has been reached on what will replace it.",
+          "links": [
+            {
+              "source": "Al Jazeera",
+              "url": "https://www.aljazeera.com/news/2026/12/31/guterres-praises-unifil-mission-in-lebanon-as-peacekeepers-mandate-ends"
+            }
+          ],
+          "background": {
+            "text": "UNIFIL was set up in 1978 after Israel invaded southern Lebanon. In 2006 it was also given the task of monitoring a cessation of hostilities between Israel and Hezbollah, an armed group. America and Israel pushed to end the mission, accusing it of failing to rein in Hezbollah. Israeli forces again occupy parts of the south after an invasion in March, and Hezbollah refuses to give up its weapons while they remain. The Security Council intends to decide on future support for Lebanon by March 31st 2027.",
+            "links": [
+              {
+                "source": "Al Jazeera",
+                "url": "https://www.aljazeera.com/news/2026/12/31/guterres-praises-unifil-mission-in-lebanon-as-peacekeepers-mandate-ends"
+              }
+            ]
+          },
+          "nl": {
+            "headline": "Libanon.",
+            "summary": "Het mandaat van UNIFIL, de VN-vredesmacht in Libanon, loopt donderdag na 48 jaar af. De ongeveer 7.500 personeelsleden trekken zich in het komende jaar terug, maar blijven beperkte taken uitvoeren, zoals mijnen ruimen. Er is nog geen overeenstemming over wat ervoor in de plaats komt.",
+            "background": "UNIFIL werd in 1978 opgericht nadat Israël het zuiden van Libanon was binnengevallen. In 2006 kreeg de missie ook de taak toe te zien op het staken van de vijandelijkheden tussen Israël en de gewapende groep Hezbollah. Amerika en Israël drongen aan op beëindiging van de missie, die Hezbollah volgens hen niet in toom wist te houden. Israëlische troepen bezetten na een invasie in maart opnieuw delen van het zuiden, en Hezbollah weigert zijn wapens op te geven zolang zij er zijn. De Veiligheidsraad wil uiterlijk op 31 maart 2027 beslissen over toekomstige steun aan Libanon."
+          }
+        },
+        {
+          "headline": "Cyber-attacks.",
+          "summary": "Woolworths, Australia's largest supermarket chain, said cyber-attacks had cost it about A$1bn ($647m) in lost sales between December 8th and 30th. It expects online shopping to be restored by the end of January.",
+          "links": [
+            {
+              "source": "BBC",
+              "url": "https://www.bbc.co.uk/news/articles/cm933gg8dwl2o"
+            },
+            {
+              "source": "The Guardian",
+              "url": "https://www.theguardian.com/technology/2026/dec/31/woolworths-announces-1bn-in-lost-sales-from-cyber-attacks"
+            },
+            {
+              "source": "Financial Times",
+              "url": "https://www.ft.com/content/0ca29f2d-4e5d-4edb-8482-a0557559afbf"
+            }
+          ],
+          "background": {
+            "text": "Woolworths said in early December that a database with information on 14m customers had been breached; days later it shut its websites after detecting further suspicious activity. Its shops stayed open, but some had empty shelves. Australia Post, Coles and two government departments have also reported attacks or breaches. The hacks have raised concerns that artificial intelligence makes it easier for criminals to attack companies and vital infrastructure.",
+            "links": [
+              {
+                "source": "BBC",
+                "url": "https://www.bbc.co.uk/news/articles/cm933gg8dwl2o"
+              }
+            ]
+          },
+          "nl": {
+            "headline": "Cyberaanvallen.",
+            "summary": "Woolworths, de grootste supermarktketen van Australië, zei dat cyberaanvallen tussen 8 en 30 december ongeveer 1 miljard Australische dollar (647 miljoen Amerikaanse dollar) aan omzet hebben gekost. Het bedrijf verwacht dat online winkelen eind januari hersteld is.",
+            "background": "Woolworths meldde begin december dat was ingebroken in een database met gegevens van 14 miljoen klanten; dagen later haalde het zijn websites offline na nieuwe verdachte activiteit. De winkels bleven open, maar sommige hadden lege schappen. Ook Australia Post, Coles en twee ministeries hebben aanvallen of inbraken gemeld. De hacks wekken de vrees dat kunstmatige intelligentie het voor criminelen makkelijker maakt om bedrijven en vitale infrastructuur aan te vallen."
+          }
+        },
+        {
+          "headline": "Flydubai.",
+          "summary": "The United Arab Emirates will put a flydubai co-pilot on trial for hijacking, attempted murder and promoting terrorism. The Omani is accused of attacking the captain with an axe on a flight from Dubai to Tel Aviv on September 30th in order to crash the plane, which had more than 170 people on board.",
+          "links": [
+            {
+              "source": "BBC",
+              "url": "https://www.bbc.co.uk/news/articles/ckwyydy89njyo"
+            },
+            {
+              "source": "The New York Times",
+              "url": "https://www.nytimes.com/2026/12/30/world/middleeast/flydubai-pilot-israel-terrorism-charges.html"
+            }
+          ],
+          "nl": {
+            "headline": "Flydubai.",
+            "summary": "De Verenigde Arabische Emiraten brengen een copiloot van flydubai voor de rechter wegens kaping, poging tot moord en het promoten van terrorisme. De Omani wordt ervan beschuldigd op 30 september tijdens een vlucht van Dubai naar Tel Aviv de gezagvoerder met een bijl te hebben aangevallen om het toestel te laten neerstorten. Er waren meer dan 170 mensen aan boord."
+          }
+        }
+      ]
+    },
+    {
+      "key": "europe",
+      "items": [
+        {
+          "headline": "Ukraine.",
+          "summary": "A 48-hour New Year truce between Russia and Ukraine took effect on Wednesday, after a day of heavy strikes. Russia fired more than 50 missiles and about 350 drones, mainly at energy, heating and water infrastructure, Volodymyr Zelensky said; preliminary reports put the dead at eight. A Ukrainian drone attack killed 18 people in Russia's Kursk region, its governor said.",
+          "links": [
+            {
+              "source": "BBC",
+              "url": "https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo"
+            },
+            {
+              "source": "The Guardian",
+              "url": "https://www.theguardian.com/world/2026/dec/30/ukraine-hit-by-huge-missile-and-drone-attack-on-eve-of-new-year-ceasefire"
+            },
+            {
+              "source": "The New York Times",
+              "url": "https://www.nytimes.com/2026/12/30/world/europe/ukraine-russia-strikes-kyiv-cease-fire.html"
+            }
+          ],
+          "background": {
+            "text": "This is the second of three short truces brokered by America over the holidays. The first, on December 24th and 25th, largely held; the third is planned for Orthodox Christmas, on January 6th and 7th. Some Ukrainians question their value, because the calm is bracketed by days of more intense attacks. Russia has targeted the energy system, leaving many in Kyiv without electricity at home for up to 21 hours a day.",
+            "links": [
+              {
+                "source": "BBC",
+                "url": "https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo"
+              },
+              {
+                "source": "The Guardian",
+                "url": "https://www.theguardian.com/world/2026/dec/30/ukraine-hit-by-huge-missile-and-drone-attack-on-eve-of-new-year-ceasefire"
+              }
+            ]
+          },
+          "nl": {
+            "headline": "Oekraïne.",
+            "summary": "Een nieuwjaarsbestand van 48 uur tussen Rusland en Oekraïne ging woensdag in, na een dag van zware aanvallen. Rusland vuurde meer dan 50 raketten en ongeveer 350 drones af, vooral op energie-, verwarmings- en waterinfrastructuur, zei Volodymyr Zelensky; volgens voorlopige berichten vielen er acht doden. Bij een Oekraïense droneaanval in de Russische regio Koersk kwamen 18 mensen om, zei de gouverneur.",
+            "background": "Dit is het tweede van drie korte bestanden die Amerika voor de feestdagen heeft bemiddeld. Het eerste, op 24 en 25 december, hield grotendeels stand; het derde staat gepland voor het orthodoxe kerstfeest, op 6 en 7 januari. Sommige Oekraïners betwijfelen het nut ervan, omdat de rust wordt voorafgegaan en gevolgd door dagen met hevigere aanvallen. Rusland heeft het gemunt op het energiesysteem, waardoor velen in Kyiv thuis tot 21 uur per dag zonder stroom zitten."
+          }
+        },
+        {
+          "headline": "Trump and Putin.",
+          "summary": "Mr Trump said after a call with Vladimir Putin that he had a \"strong feeling\" that Russia's president wants to end the war. Mr Zelensky rejected that: \"All he actually wants is to inflict pain on Ukraine and Ukrainians.\" The two presidents discussed a new round of talks in Abu Dhabi in January. Russia and Ukraine began a two-day exchange of 1,400 prisoners in Belarus.",
+          "links": [
+            {
+              "source": "BBC",
+              "url": "https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo"
+            },
+            {
+              "source": "The Guardian",
+              "url": "https://www.theguardian.com/world/2026/dec/30/ukraine-hit-by-huge-missile-and-drone-attack-on-eve-of-new-year-ceasefire"
+            }
+          ],
+          "background": {
+            "text": "It was the eighth call between the two men this year. Several rounds of peace talks in 2026 produced three ceasefires and a large prisoner exchange, but few other signs of progress. Russia's demands remain far from what Ukraine is willing to give up. Two days before the call Sergei Lavrov, Russia's foreign minister, dismissed the prospect of a permanent ceasefire; the Kremlin says it wants a comprehensive settlement instead.",
+            "links": [
+              {
+                "source": "BBC",
+                "url": "https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo"
+              },
+              {
+                "source": "The Guardian",
+                "url": "https://www.theguardian.com/world/2026/dec/30/ukraine-hit-by-huge-missile-and-drone-attack-on-eve-of-new-year-ceasefire"
+              }
+            ]
+          },
+          "nl": {
+            "headline": "Trump en Poetin.",
+            "summary": "Trump zei na een telefoongesprek met Vladimir Poetin \"sterk het gevoel\" te hebben dat de Russische president de oorlog wil beëindigen. Zelensky verwierp dat: \"Het enige wat hij werkelijk wil, is Oekraïne en de Oekraïners pijn doen.\" De twee presidenten bespraken een nieuwe gespreksronde in Abu Dhabi in januari. Rusland en Oekraïne begonnen in Belarus aan een tweedaagse ruil van 1.400 gevangenen.",
+            "background": "Het was dit jaar het achtste telefoongesprek tussen de twee. Meerdere rondes vredesoverleg in 2026 leverden drie bestanden en een grote gevangenenruil op, maar weinig andere tekenen van vooruitgang. De Russische eisen liggen nog ver af van wat Oekraïne wil opgeven. Twee dagen voor het gesprek wees de Russische minister van Buitenlandse Zaken Sergej Lavrov het vooruitzicht van een permanent staakt-het-vuren af; het Kremlin zegt in plaats daarvan een alomvattende regeling te willen."
+          }
+        },
+        {
+          "headline": "Greece.",
+          "summary": "The Greek government barred its ministers from testifying in a trial over the Predator spyware scandal, citing national security. They had been due to give evidence from January 15th. Pasok, an opposition party, called the ban a \"coup-like departure from constitutional order\".",
+          "links": [
+            {
+              "source": "The Guardian",
+              "url": "https://www.theguardian.com/world/2026/dec/31/greece-cabinet-ministers-barred-trial-predator-spyware-surveillance"
+            }
+          ],
+          "background": {
+            "text": "The scandal broke in 2022, when a financial journalist and Nikos Androulakis, Pasok's leader, revealed that they had been targeted with Predator, which can read a phone's messages and switch on its microphone. Traces were later found on the phones of politicians, business leaders, military officials and ministers. The government of Kyriakos Mitsotakis denies ever acquiring or using it. Four people, including the founder of Intellexa, the firm that made it, were convicted in February and are appealing against eight-year sentences. Elections are expected in the first half of 2027.",
+            "links": [
+              {
+                "source": "The Guardian",
+                "url": "https://www.theguardian.com/world/2026/dec/31/greece-cabinet-ministers-barred-trial-predator-spyware-surveillance"
+              }
+            ]
+          },
+          "nl": {
+            "headline": "Griekenland.",
+            "summary": "De Griekse regering verbood haar ministers te getuigen in een proces over het schandaal rond de spionagesoftware Predator, met een beroep op de nationale veiligheid. Zij zouden vanaf 15 januari getuigen. Oppositiepartij Pasok noemde het verbod een \"coupachtige afwijking van de constitutionele orde\".",
+            "background": "Het schandaal barstte los in 2022, toen een financieel journalist en Pasok-leider Nikos Androulakis onthulden dat zij doelwit waren geweest van Predator, dat berichten op een telefoon kan lezen en de microfoon kan inschakelen. Later werden sporen gevonden op telefoons van politici, zakenlieden, militairen en ministers. De regering van Kyriakos Mitsotakis ontkent de software ooit te hebben aangeschaft of gebruikt. Vier mensen, onder wie de oprichter van Intellexa, het bedrijf dat de software maakte, werden in februari veroordeeld en zijn in beroep gegaan tegen celstraffen van acht jaar. In de eerste helft van 2027 worden verkiezingen verwacht."
+          }
+        },
+        {
+          "headline": "Turkey.",
+          "summary": "Turkey says it has rid itself of its Russian missiles, the New York Times reports. It has long wanted to buy American F-35 stealth fighters, but was barred from doing so while the Russian weapons were on its soil.",
+          "links": [
+            {
+              "source": "The New York Times",
+              "url": "https://www.nytimes.com/2026/12/30/world/europe/turkey-russia-missiles-f-35.html"
+            }
+          ],
+          "background": {
+            "text": "Turkey was expelled in 2019 from the F-35 programme, for which it made parts, after it acquired S-400 air-defence missiles from Russia. America imposed sanctions on it in 2020. A defence bill passed that year barred a sale of F-35s unless the American government could certify that Turkey had given up the S-400s. Some American lawmakers have also objected to a sale because of Turkey's incursions into Syria and past violations of Greek airspace.",
+            "links": [
+              {
+                "source": "BBC",
+                "url": "https://www.bbc.co.uk/news/articles/c8jm3lr7vkyo"
+              }
+            ]
+          },
+          "nl": {
+            "headline": "Turkije.",
+            "summary": "Turkije zegt zijn Russische raketten te hebben weggedaan, meldt The New York Times. Het land wil al lang Amerikaanse F-35-gevechtsvliegtuigen kopen, maar mocht dat niet zolang de Russische wapens op zijn grondgebied stonden.",
+            "background": "Turkije werd in 2019 uit het F-35-programma gezet, waarvoor het onderdelen maakte, nadat het S-400-luchtafweerraketten van Rusland had aangeschaft. Amerika legde het land in 2020 sancties op. Een defensiewet uit dat jaar verbood de verkoop van F-35's, tenzij de Amerikaanse regering kon bevestigen dat Turkije de S-400's had opgegeven. Sommige Amerikaanse parlementariërs hadden ook bezwaar tegen een verkoop vanwege Turkse invallen in Syrië en eerdere schendingen van het Griekse luchtruim."
+          }
+        },
+        {
+          "headline": "Germany.",
+          "summary": "The body of the last missing person was found in the rubble of the block of flats that collapsed in Leverkusen on Monday, bringing the death toll to eight, including a seven-year-old girl. A 56-year-old resident is suspected of causing the explosion; police say the exact cause and any motive remain unclear.",
+          "links": [
+            {
+              "source": "BBC",
+              "url": "https://www.bbc.co.uk/news/articles/cxvggedm53j8o"
+            }
+          ],
+          "nl": {
+            "headline": "Duitsland.",
+            "summary": "In het puin van het maandag ingestorte appartementengebouw in Leverkusen is het lichaam van de laatste vermiste gevonden. Het dodental komt daarmee op acht, onder wie een meisje van zeven. Een 56-jarige bewoner wordt ervan verdacht de explosie te hebben veroorzaakt; volgens de politie zijn de precieze oorzaak en een eventueel motief nog onduidelijk."
+          }
+        }
+      ]
+    },
+    {
+      "key": "netherlands",
+      "items": [
+        {
+          "headline": "Cyber-attacks.",
+          "summary": "The Dutch National Cyber Security Centre (NCSC) warned of \"large-scale, automated attacks\" on the financial sector since late December. It thinks it \"very likely\" that other sectors will soon be hit too. BNG Bank, which serves nearly all municipalities, was still working on its recovery on Wednesday, leaving several unable to pay benefits or living allowances to vulnerable residents.",
+          "links": [
+            {
+              "source": "NRC",
+              "url": "https://www.nrc.nl/nieuws/2026/12/30/nationaal-cyber-security-centrum-toename-van-verdachte-cyberactiviteit-in-financiele-sector-waarschijnlijk-dat-andere-sectoren-getroffen-worden-a4944917"
+            }
+          ],
+          "background": {
+            "text": "Several Dutch banks had to shut down digital services this week because of \"security incidents\". Most of the attacks were exploratory, the NCSC says: hackers tried to map systems or register customer accounts. By far the most were stopped before the attackers reached systems or sensitive information, because banks generally have their basic security in order. The centre links the increase to AI tools that make hacking easier, and names Artex as an example.",
+            "links": [
+              {
+                "source": "NRC",
+                "url": "https://www.nrc.nl/nieuws/2026/12/30/nationaal-cyber-security-centrum-toename-van-verdachte-cyberactiviteit-in-financiele-sector-waarschijnlijk-dat-andere-sectoren-getroffen-worden-a4944917"
+              }
+            ]
+          },
+          "nl": {
+            "headline": "Cyberaanvallen.",
+            "summary": "Het Nationaal Cyber Security Centrum (NCSC) waarschuwde voor \"grootschalige, geautomatiseerde aanvallen\" op de financiële sector sinds eind december. Het acht het \"zeer waarschijnlijk\" dat binnenkort ook andere sectoren worden getroffen. BNG Bank, de huisbank van vrijwel alle gemeenten, was woensdag nog bezig met herstel, waardoor meerdere gemeenten geen uitkeringen of leefgeld konden overmaken aan kwetsbare inwoners.",
+            "background": "Meerdere Nederlandse banken moesten deze week digitale diensten afsluiten wegens \"security-incidenten\". De meeste aanvallen waren verkennend, zegt het NCSC: hackers probeerden systemen in kaart te brengen of klantaccounts te registreren. Veruit de meeste werden gestopt voordat de aanvallers bij systemen of gevoelige informatie konden, doordat banken hun basisbeveiliging over het algemeen op orde hebben. Het centrum brengt de toename in verband met AI-tools die hacken makkelijker maken, en noemt Artex als voorbeeld."
+          }
+        },
+        {
+          "headline": "Fireworks.",
+          "summary": "The Netherlands sees in the new year under a national ban on consumer fireworks for the first time. Many municipalities have had fewer complaints: reported bangs fell by more than 40% in Utrecht and by more than 60% in Arnhem, though they rose in Haarlem. Police seized more than 3,000kg of illegal fireworks in Wateringen on Wednesday and arrested a 68-year-old man.",
+          "links": [
+            {
+              "source": "NRC",
+              "url": "https://www.nrc.nl/nieuws/2026/12/30/aantal-meldingen-van-knallen-en-vuurwerkoverlast-op-de-meeste-plekken-flink-gedaald-a4944827"
+            },
+            {
+              "source": "NRC",
+              "url": "https://www.nrc.nl/nieuws/2026/12/30/ruim-3-000-kilo-vuurwerk-in-beslag-genomen-in-wateringen-op-geld-beluste-handelaar-speelde-met-leven-van-tientallen-mensen-a4944943"
+            }
+          ],
+          "background": {
+            "text": "Parliament voted for the ban after years of rising injuries and damage, but delayed it because of possible compensation claims from suppliers. Only the lightest category, such as sparklers, may still be sold. At the last new year two people were killed in fireworks incidents, 474 went to emergency departments with fireworks injuries, 29% more than a year earlier, and police reported an \"unprecedented amount of violence\". The head of the association of emergency doctors fears that some people will respond to the ban by setting off heavier fireworks.",
+            "links": [
+              {
+                "source": "NRC",
+                "url": "https://www.nrc.nl/nieuws/2026/12/30/aantal-meldingen-van-knallen-en-vuurwerkoverlast-op-de-meeste-plekken-flink-gedaald-a4944827"
+              },
+              {
+                "source": "NRC",
+                "url": "https://www.nrc.nl/nieuws/2026/12/30/ook-met-vuurwerkverbod-zet-de-spoedzorg-zich-schrap-met-oud-en-nieuw-alcoholslachtoffers-kosten-het-meeste-werk-a4944361"
+              },
+              {
+                "source": "BBC",
+                "url": "https://www.bbc.co.uk/news/articles/c7vnzgvqpdro"
+              },
+              {
+                "source": "BBC",
+                "url": "https://www.bbc.co.uk/news/articles/c3r1lx75nl8o"
+              }
+            ]
+          },
+          "nl": {
+            "headline": "Vuurwerk.",
+            "summary": "Nederland viert voor het eerst de jaarwisseling met een landelijk verbod op consumentenvuurwerk. Veel gemeenten kregen minder meldingen: het aantal gemelde knallen daalde in Utrecht met ruim 40% en in Arnhem met ruim 60%, al steeg het in Haarlem. De politie nam woensdag in Wateringen ruim 3.000 kilo illegaal vuurwerk in beslag en hield een man van 68 aan.",
+            "background": "De Tweede Kamer stemde voor het verbod na jaren van toenemend letsel en schade, maar stelde het uit vanwege mogelijke schadeclaims van leveranciers. Alleen de lichtste categorie, zoals sterretjes, mag nog worden verkocht. Tijdens de vorige jaarwisseling kwamen twee mensen om bij vuurwerkincidenten, belandden 474 mensen met vuurwerkletsel op de spoedeisende hulp, 29% meer dan een jaar eerder, en meldde de politie een \"ongekende hoeveelheid geweld\". De voorzitter van de vereniging van spoedeisendehulpartsen vreest dat sommige mensen op het verbod reageren door zwaarder vuurwerk af te steken."
+          }
+        }
+      ]
+    },
+    {
+      "key": "globalsouth",
+      "items": [
+        {
+          "headline": "Sudan.",
+          "summary": "Drones hit a hotel in the eastern city of Gedaref, killing Al-Tayeb Hassan, a cameraman for Al Jazeera. The Sudan Doctors Network said three civilians were killed and 18 people injured. Sudanese military sources blamed the paramilitary Rapid Support Forces (RSF), which have not commented.",
+          "links": [
+            {
+              "source": "BBC",
+              "url": "https://www.bbc.co.uk/news/articles/cw0kkx3gdgz4o"
+            }
+          ],
+          "background": {
+            "text": "The army and the RSF have fought for power since April 2023, in a war that has killed at least 150,000 people. On December 25th the RSF opened a front near the border town of Gallabat; eyewitnesses saw its fighters cross from Ethiopia. Sudan has since declared Ethiopia an \"aggressor state\". Ethiopia denies involvement and accuses Sudan's army of shelling its border towns. Gedaref had largely been spared and shelters hundreds of thousands of refugees; the UN warns of a wider regional conflict.",
+            "links": [
+              {
+                "source": "BBC",
+                "url": "https://www.bbc.co.uk/news/articles/cw0kkx3gdgz4o"
+              },
+              {
+                "source": "NRC",
+                "url": "https://www.nrc.nl/nieuws/2026/12/30/ethiopie-lijkt-zich-in-toenemende-mate-te-mengen-in-de-strijd-in-soedan-dreigt-een-regionale-oorlog-a4944899"
+              }
+            ]
+          },
+          "nl": {
+            "headline": "Soedan.",
+            "summary": "Drones troffen een hotel in de oostelijke stad Gedaref en doodden Al-Tayeb Hassan, cameraman van Al Jazeera. Volgens het Sudan Doctors Network kwamen drie burgers om en raakten 18 mensen gewond. Soedanese militaire bronnen wezen naar de paramilitaire Rapid Support Forces (RSF), die niet hebben gereageerd.",
+            "background": "Het leger en de RSF vechten sinds april 2023 om de macht, in een oorlog die aan minstens 150.000 mensen het leven heeft gekost. Op 25 december opende de RSF een front bij de grensstad Gallabat; ooggetuigen zagen strijders vanuit Ethiopië de grens oversteken. Soedan heeft Ethiopië sindsdien tot \"agressorstaat\" verklaard. Ethiopië ontkent betrokkenheid en beschuldigt het Soedanese leger ervan Ethiopische grenssteden te beschieten. Gedaref was grotendeels gespaard gebleven en vangt honderdduizenden vluchtelingen op; de VN waarschuwt voor een breder regionaal conflict."
+          }
+        },
+        {
+          "headline": "Mozambique.",
+          "summary": "A Catholic bishop told the BBC that 34 people abducted from churches in a remote village in Niassa province, in the north, had been found beheaded. Two more were shot dead in the attack, on December 20th, and others are missing. The defence ministry condemned the violence but gave no death toll.",
+          "links": [
+            {
+              "source": "BBC",
+              "url": "https://www.bbc.co.uk/news/articles/cm3vvwq30vx2o"
+            }
+          ],
+          "background": {
+            "text": "An insurgency linked to Islamic State has raged in the northern province of Cabo Delgado since 2017 and has spilled into neighbouring provinces. Aid to the Church in Need, a Catholic charity, says it has killed more than 6,600 people and displaced more than 1.2m. The UN says violence and displacement have escalated since last month. Mozambique's Islamic Council condemned the killings, saying that \"nothing justifies such cruelty\".",
+            "links": [
+              {
+                "source": "BBC",
+                "url": "https://www.bbc.co.uk/news/articles/cm3vvwq30vx2o"
+              }
+            ]
+          },
+          "nl": {
+            "headline": "Mozambique.",
+            "summary": "Een katholieke bisschop zei tegen de BBC dat 34 mensen die uit kerken waren ontvoerd in een afgelegen dorp in de noordelijke provincie Niassa, onthoofd zijn teruggevonden. Twee anderen werden doodgeschoten bij de aanval, op 20 december, en er worden nog mensen vermist. Het ministerie van Defensie veroordeelde het geweld, maar noemde geen dodental.",
+            "background": "In de noordelijke provincie Cabo Delgado woedt sinds 2017 een opstand die banden heeft met Islamitische Staat en die is overgeslagen naar buurprovincies. Volgens de katholieke hulporganisatie Kerk in Nood zijn daarbij meer dan 6.600 mensen gedood en ruim 1,2 miljoen mensen ontheemd geraakt. De VN zegt dat geweld en ontheemding sinds vorige maand zijn toegenomen. De Islamitische Raad van Mozambique veroordeelde de moorden en zei dat \"niets zulke wreedheid rechtvaardigt\"."
+          }
+        },
+        {
+          "headline": "Niger.",
+          "summary": "Tens of thousands of Mahamid Arabs have fled Niger ahead of Thursday's deadline for them to leave. About 27,000 have crossed into Nigeria's Yobe state and another 10,000 into Chad. The ruling junta alleges that some of them support jihadists; the community denies it.",
+          "links": [
+            {
+              "source": "The Guardian",
+              "url": "https://www.theguardian.com/world/2026/dec/31/minority-arabs-flee-niger-ahead-of-expulsion-order"
+            }
+          ],
+          "background": {
+            "text": "The Mahamid are nomadic herders from Chad and Sudan who moved to Niger in the early 1970s to escape conflict and drought; some have gained citizenship. The junta, which seized power in a coup in July 2023, announced the expulsion in April and stripped members of the community of their civil-status papers. Rights groups call it unlawful and warn that thousands could be left stateless. Two decades ago Niger tried to expel roughly 150,000 Mahamid, but dropped the plan under regional pressure.",
+            "links": [
+              {
+                "source": "The Guardian",
+                "url": "https://www.theguardian.com/world/2026/dec/31/minority-arabs-flee-niger-ahead-of-expulsion-order"
+              }
+            ]
+          },
+          "nl": {
+            "headline": "Niger.",
+            "summary": "Tienduizenden Mahamid-Arabieren zijn Niger ontvlucht voordat donderdag de termijn afloopt waarbinnen zij het land moeten verlaten. Ongeveer 27.000 van hen zijn de grens overgestoken naar de Nigeriaanse deelstaat Yobe en nog eens 10.000 naar Tsjaad. De regerende junta beweert dat sommigen van hen jihadisten steunen; de gemeenschap ontkent dat.",
+            "background": "De Mahamid zijn nomadische herders uit Tsjaad en Soedan die begin jaren zeventig naar Niger trokken om aan conflict en droogte te ontkomen; sommigen hebben het staatsburgerschap gekregen. De junta, die in juli 2023 met een coup de macht greep, kondigde de uitzetting in april aan en nam leden van de gemeenschap hun papieren van de burgerlijke stand af. Mensenrechtenorganisaties noemen de uitzetting onrechtmatig en waarschuwen dat duizenden mensen staatloos kunnen worden. Twee decennia geleden probeerde Niger ongeveer 150.000 Mahamid uit te zetten, maar het zag daar onder regionale druk van af."
+          }
+        },
+        {
+          "headline": "Saudi Arabia.",
+          "summary": "Saudi authorities briefly issued an aerial-threat warning in part of Riyadh on Thursday morning, after Yemen's Houthis threatened to strike a 54-storey skyscraper. An AFP journalist heard an explosion but saw no major damage to the tower. The Saudi-led coalition said a Houthi projectile had also landed in the Jazan region.",
+          "links": [
+            {
+              "source": "The Guardian",
+              "url": "https://www.theguardian.com/world/2026/dec/30/yemens-houthis-attack-saudi-ports-airport-and-power-station"
+            }
+          ],
+          "background": {
+            "text": "Fighting between Saudi Arabia and the Houthis, who are backed by Iran, resumed in July after four years of relative calm. Saudi Arabia has launched air strikes in Yemen, and the Houthis have attacked Saudi ports, airports, energy sites and skyscrapers. The conflict is a spillover from the war that began when America and Israel attacked Iran in February. The attacks threaten the plan of Muhammad bin Salman, the crown prince, to make the economy less dependent on oil.",
+            "links": [
+              {
+                "source": "The Guardian",
+                "url": "https://www.theguardian.com/world/2026/dec/30/yemens-houthis-attack-saudi-ports-airport-and-power-station"
+              }
+            ]
+          },
+          "nl": {
+            "headline": "Saoedi-Arabië.",
+            "summary": "De Saoedische autoriteiten gaven donderdagochtend korte tijd een waarschuwing voor een luchtdreiging in een deel van Riyad, nadat de Houthi's uit Jemen hadden gedreigd een wolkenkrabber van 54 verdiepingen aan te vallen. Een journalist van AFP hoorde een explosie, maar zag geen grote schade aan de toren. De door Saoedi-Arabië geleide coalitie zei dat ook een projectiel van de Houthi's in de regio Jazan was neergekomen.",
+            "background": "De gevechten tussen Saoedi-Arabië en de door Iran gesteunde Houthi's laaiden in juli weer op na vier jaar van betrekkelijke rust. Saoedi-Arabië voert luchtaanvallen uit in Jemen, en de Houthi's hebben Saoedische havens, luchthavens, energie-installaties en wolkenkrabbers aangevallen. Het conflict is een uitvloeisel van de oorlog die begon toen Amerika en Israël in februari Iran aanvielen. De aanvallen bedreigen het plan van kroonprins Mohammed bin Salman om de economie minder afhankelijk te maken van olie."
+          }
+        },
+        {
+          "headline": "India.",
+          "summary": "The government set up the commission that will redraw India's electoral map, headed by S.C. Sharma, a retired Supreme Court judge. Congress, the main opposition party, questioned his appointment, citing possible conflicts of interest over his son's role at the Election Commission.",
+          "links": [
+            {
+              "source": "The Times of India",
+              "url": "https://timesofindia.indiatimes.com/india/will-redraw-electoral-map-congress-questions-ex-sc-judge-sc-sharma-cec-gyanesh-kumars-appointment-to-delimitation-panel/articleshow/137186579.cms"
+            },
+            {
+              "source": "The Times of India",
+              "url": "https://timesofindia.indiatimes.com/india/delimitation-inflation-paper-leaks-kharge-tears-into-centre-in-year-end-recap/articleshow/137189692.cms"
+            }
+          ],
+          "background": {
+            "text": "Parliament recently passed bills to expand the lower house from 543 to as many as 850 seats, bring forward the reservation of a third of them for women and redraw constituencies using the 2011 census. The government of Narendra Modi says this is needed to reflect population growth. Southern states, whose populations have grown more slowly, feared losing influence; the final version gives every state 50% more seats. Some opposition parties say the ruling BJP wants to redraw boundaries in its favour before the 2029 election, which it denies.",
+            "links": [
+              {
+                "source": "BBC",
+                "url": "https://www.bbc.co.uk/news/articles/c6d91e88kv40o"
+              },
+              {
+                "source": "BBC",
+                "url": "https://www.bbc.co.uk/news/articles/c60qjpp72l3go"
+              },
+              {
+                "source": "BBC",
+                "url": "https://www.bbc.co.uk/news/articles/c3y0xk5488v9o"
+              }
+            ]
+          },
+          "nl": {
+            "headline": "India.",
+            "summary": "De regering stelde de commissie in die de Indiase kieskaart opnieuw gaat tekenen, onder leiding van S.C. Sharma, een gepensioneerd rechter van het hooggerechtshof. Congress, de grootste oppositiepartij, plaatste vraagtekens bij zijn benoeming en wees op mogelijke belangenconflicten vanwege de rol van zijn zoon bij de kiescommissie.",
+            "background": "Het parlement nam onlangs wetsvoorstellen aan om het lagerhuis uit te breiden van 543 naar maximaal 850 zetels, een derde daarvan eerder voor vrouwen te reserveren en de kiesdistricten opnieuw in te delen op basis van de volkstelling van 2011. De regering van Narendra Modi zegt dat dit nodig is vanwege de bevolkingsgroei. Zuidelijke deelstaten, waar de bevolking langzamer is gegroeid, vreesden invloed te verliezen; de definitieve versie geeft elke deelstaat 50% meer zetels. Sommige oppositiepartijen zeggen dat de regerende BJP de grenzen vóór de verkiezingen van 2029 in haar voordeel wil hertekenen, wat de partij ontkent."
+          }
+        }
+      ]
+    }
+  ]
+}
