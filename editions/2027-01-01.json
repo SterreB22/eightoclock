@@ -1,0 +1,590 @@
+{
+  "date": "2027-01-01",
+  "coversFrom": "2026-12-31T08:00:00+01:00",
+  "coversTo": "2027-01-01T08:00:00+01:00",
+  "generatedAt": "2027-01-01T07:43:51+01:00",
+  "lede": "Donald Trump said nothing was imminent on Iran, which declared itself ready for war, and raised tariffs on Canadian cars. An avalanche buried a village in Kashmir, and the New Year truce in Ukraine largely held.",
+  "nl": {
+    "lede": "Donald Trump zei dat er tegen Iran niets op handen was, terwijl dat land verklaarde klaar te zijn voor oorlog, en verhoogde de heffingen op Canadese auto's. Een lawine bedolf een dorp in Kasjmir, en het nieuwjaarsbestand in Oekraïne hield grotendeels stand."
+  },
+  "sections": [
+    {
+      "key": "world",
+      "items": [
+        {
+          "headline": "Iran.",
+          "summary": "Donald Trump said there was \"nothing imminent\" about new strikes on Iran, a day after discussing his options with his national-security team, but added that Iran was \"misbehaving\". Abbas Araghchi, Iran's foreign minister, said his country was \"ready for war, more ready than any time before\". Brent crude rose by more than 6% on Thursday, to about $90 a barrel.",
+          "links": [
+            {
+              "source": "Al Jazeera",
+              "url": "https://www.aljazeera.com/news/2027/1/1/iranian-foreign-minister-says-tehran-ready-for-war-as-us-mulls-next-steps"
+            },
+            {
+              "source": "BBC",
+              "url": "https://www.bbc.co.uk/news/articles/c6zjjnpp0nmko"
+            },
+            {
+              "source": "Financial Times",
+              "url": "https://www.ft.com/content/5f3fc329-58a8-4fd6-bba2-ca1a603dd800"
+            }
+          ],
+          "background": {
+            "text": "America and Israel attacked Iran in February, killing Ayatollah Ali Khamenei, the supreme leader. A preliminary deal in June to end the war and reopen the Strait of Hormuz collapsed within weeks, after Iran resumed attacks on commercial ships and America reinstated its naval blockade of Iranian ports. Iran demands an end to that blockade and to sanctions. According to Axios, the foreign ministers of Qatar, Turkey, Saudi Arabia, Egypt and Pakistan plan to visit Tehran on Sunday. Brent crude was on track to end 2026 about 45% higher than it began.",
+            "links": [
+              {
+                "source": "BBC",
+                "url": "https://www.bbc.co.uk/news/articles/c6zjjnpp0nmko"
+              },
+              {
+                "source": "Al Jazeera",
+                "url": "https://www.aljazeera.com/news/2027/1/1/iranian-foreign-minister-says-tehran-ready-for-war-as-us-mulls-next-steps"
+              },
+              {
+                "source": "The Guardian",
+                "url": "https://www.theguardian.com/business/2026/dec/31/oil-price-donald-trump-weighing-up-fresh-strikes-iran"
+              }
+            ]
+          },
+          "nl": {
+            "headline": "Iran.",
+            "summary": "Donald Trump zei dat er \"niets op handen\" was wat betreft nieuwe aanvallen op Iran, een dag nadat hij zijn opties met zijn nationale veiligheidsteam had besproken, maar voegde eraan toe dat Iran zich \"misdraagt\". De Iraanse minister van Buitenlandse Zaken Abbas Araghchi zei dat zijn land \"klaar voor oorlog is, meer dan ooit tevoren\". De prijs van Brent-olie steeg donderdag met ruim 6% tot ongeveer 90 dollar per vat.",
+            "background": "Amerika en Israël vielen Iran in februari aan, waarbij de opperste leider, ayatollah Ali Khamenei, werd gedood. Een voorlopig akkoord in juni om de oorlog te beëindigen en de Straat van Hormuz te heropenen, strandde binnen enkele weken, nadat Iran de aanvallen op koopvaardijschepen had hervat en Amerika de zeeblokkade van Iraanse havens opnieuw had ingesteld. Iran eist een einde aan die blokkade en aan de sancties. Volgens Axios willen de ministers van Buitenlandse Zaken van Qatar, Turkije, Saoedi-Arabië, Egypte en Pakistan zondag Teheran bezoeken. Brent-olie lag op koers om 2026 ongeveer 45% hoger af te sluiten dan het jaar begon."
+          }
+        },
+        {
+          "headline": "Canada.",
+          "summary": "Mr Trump raised American tariffs on Canadian cars and core car parts from 25% to 35%, effective in about a week. Mark Carney, Canada's prime minister, called the move \"entirely unjustified\" and a violation of the North American trade agreement. Mr Trump said the two countries would \"probably make a deal\".",
+          "links": [
+            {
+              "source": "BBC",
+              "url": "https://www.bbc.co.uk/news/articles/cxr556j571y1o"
+            },
+            {
+              "source": "Financial Times",
+              "url": "https://www.ft.com/content/84a0eb67-c37c-427c-9ffa-6889de124063"
+            },
+            {
+              "source": "The Guardian",
+              "url": "https://www.theguardian.com/world/2026/dec/31/trump-raises-tariffs-canadian-cars-auto-parts"
+            }
+          ],
+          "background": {
+            "text": "Trade talks between the two countries collapsed in August, with each side accusing the other of making unreasonable last-minute demands. Mr Trump then threatened to raise car tariffs to 50% from January 1st. Canada hit back in September with tariffs of up to 50% on nearly C$28bn ($20bn) of American goods. The car industries of Canada, America and Mexico are closely intertwined: a car crosses their borders several times before it is ready to be sold. For vehicles and parts that qualify under the trade agreement, the tariff applies only to the value of their non-American content.",
+            "links": [
+              {
+                "source": "BBC",
+                "url": "https://www.bbc.co.uk/news/articles/cxr556j571y1o"
+              },
+              {
+                "source": "BBC",
+                "url": "https://www.bbc.co.uk/news/articles/c93vpd60654o"
+              },
+              {
+                "source": "BBC",
+                "url": "https://www.bbc.co.uk/news/articles/c8jdev0422jo"
+              },
+              {
+                "source": "The Guardian",
+                "url": "https://www.theguardian.com/world/2026/dec/31/trump-raises-tariffs-canadian-cars-auto-parts"
+              }
+            ]
+          },
+          "nl": {
+            "headline": "Canada.",
+            "summary": "Trump verhoogde de Amerikaanse heffingen op Canadese auto's en belangrijke auto-onderdelen van 25% naar 35%, met ingang van ongeveer een week. De Canadese premier Mark Carney noemde de stap \"volkomen ongerechtvaardigd\" en een schending van het Noord-Amerikaanse handelsakkoord. Trump zei dat de twee landen \"waarschijnlijk een deal sluiten\".",
+            "background": "De handelsbesprekingen tussen de twee landen liepen in augustus stuk, waarbij beide partijen elkaar ervan beschuldigden op het laatste moment onredelijke eisen te stellen. Trump dreigde daarop de autoheffingen per 1 januari te verhogen naar 50%. Canada sloeg in september terug met heffingen tot 50% op Amerikaanse goederen ter waarde van bijna 28 miljard Canadese dollar (20 miljard Amerikaanse dollar). De auto-industrieën van Canada, Amerika en Mexico zijn nauw verweven: een auto gaat meerdere keren de grenzen over voordat hij klaar is voor de verkoop. Voor voertuigen en onderdelen die onder het handelsakkoord vallen, geldt de heffing alleen over de waarde van de niet-Amerikaanse inhoud."
+          }
+        },
+        {
+          "headline": "Cuba.",
+          "summary": "Mr Trump ordered his attorney-general to determine whether people and organisations involved with Cuba's government can be held liable under the Communist Control Act, a rarely used law from 1954. He also said America was working to get stranded citizens off the island. American media reported that a CIA assessment had found that Cuban drones could not reach the American mainland; the agency criticised the leak.",
+          "links": [
+            {
+              "source": "The Guardian",
+              "url": "https://www.theguardian.com/us-news/2026/dec/31/trump-cuba-communist-law"
+            },
+            {
+              "source": "BBC",
+              "url": "https://www.bbc.co.uk/news/articles/c6d99l5721g3o"
+            },
+            {
+              "source": "Financial Times",
+              "url": "https://www.ft.com/content/8d3a855b-b053-4413-8759-54abc226d652"
+            }
+          ],
+          "background": {
+            "text": "American jets bombed a naval shipyard in Havana on Monday. Mr Trump says the strike targeted drones and missiles that threatened America; Cuba denies this. The 1954 law dates from the height of the \"red scare\" over communist infiltration, and courts have repeatedly limited its use. Free-speech experts say applying it to supporters of Cuba's government would be unconstitutional. In Cuba, Manuel Cuesta Morúa, a prominent dissident detained shortly after the strike, was fined and moved to house arrest.",
+            "links": [
+              {
+                "source": "The Guardian",
+                "url": "https://www.theguardian.com/us-news/2026/dec/31/trump-cuba-communist-law"
+              },
+              {
+                "source": "BBC",
+                "url": "https://www.bbc.co.uk/news/articles/c6d99l5721g3o"
+              },
+              {
+                "source": "The Guardian",
+                "url": "https://www.theguardian.com/world/2026/dec/31/cuban-authorities-release-activist-manuel-cuesta-morua"
+              }
+            ]
+          },
+          "nl": {
+            "headline": "Cuba.",
+            "summary": "Trump gaf zijn minister van Justitie opdracht te bepalen of personen en organisaties die betrokken zijn bij de Cubaanse regering aansprakelijk kunnen worden gesteld op grond van de Communist Control Act, een zelden gebruikte wet uit 1954. Ook zei hij dat Amerika eraan werkt gestrande burgers van het eiland te krijgen. Amerikaanse media meldden dat de Cubaanse drones volgens een beoordeling van de CIA het Amerikaanse vasteland niet kunnen bereiken; de dienst hekelde het lek.",
+            "background": "Amerikaanse straaljagers bombardeerden maandag een marinewerf in Havana. Volgens Trump was de aanval gericht op drones en raketten die Amerika bedreigden; Cuba ontkent dat. De wet uit 1954 stamt uit het hoogtepunt van de \"red scare\", de angst voor communistische infiltratie, en rechters hebben het gebruik ervan herhaaldelijk beperkt. Deskundigen op het gebied van de vrijheid van meningsuiting zeggen dat het ongrondwettig zou zijn de wet toe te passen op aanhangers van de Cubaanse regering. In Cuba kreeg Manuel Cuesta Morúa, een prominente dissident die kort na de aanval was opgepakt, een boete en huisarrest."
+          }
+        },
+        {
+          "headline": "Gaza and the West Bank.",
+          "summary": "B'Tselem, an Israeli human-rights group, said Israel killed 1,535 Palestinians in Gaza and the West Bank between January 1st and December 28th, 259 of them children and teenagers. About 93% died in Gaza, despite a ceasefire. The UN's human-rights office said 125 people were killed there in December.",
+          "links": [
+            {
+              "source": "Al Jazeera",
+              "url": "https://www.aljazeera.com/news/2026/12/31/israel-killed-one-palestinian-every-six-hours-in-2026-btselem-says"
+            },
+            {
+              "source": "Al Jazeera",
+              "url": "https://www.aljazeera.com/news/2026/12/31/nothing-changed-in-israeli-violations-of-palestinian-rights-in-2026-un"
+            }
+          ],
+          "background": {
+            "text": "An American-brokered ceasefire between Israel and Hamas took effect in October 2025. The Palestinian health ministry puts the death toll in Gaza since October 2023 at 75,000, including more than 1,800 since the ceasefire. The UN office says more than 80% of Gaza's buildings and infrastructure have been destroyed or damaged, and about 1.4m people live in tents or temporary shelters. In the West Bank, B'Tselem counted the highest number of demolitions of Palestinian structures since its records began two decades ago.",
+            "links": [
+              {
+                "source": "Al Jazeera",
+                "url": "https://www.aljazeera.com/news/2026/12/31/israel-killed-one-palestinian-every-six-hours-in-2026-btselem-says"
+              },
+              {
+                "source": "Al Jazeera",
+                "url": "https://www.aljazeera.com/news/2026/12/31/nothing-changed-in-israeli-violations-of-palestinian-rights-in-2026-un"
+              }
+            ]
+          },
+          "nl": {
+            "headline": "Gaza en de Westelijke Jordaanoever.",
+            "summary": "De Israëlische mensenrechtenorganisatie B'Tselem zei dat Israël tussen 1 januari en 28 december 1.535 Palestijnen heeft gedood in Gaza en op de Westelijke Jordaanoever, onder wie 259 kinderen en tieners. Ongeveer 93% kwam om in Gaza, ondanks een staakt-het-vuren. Volgens het VN-mensenrechtenkantoor werden daar in december 125 mensen gedood.",
+            "background": "Een door Amerika bemiddeld staakt-het-vuren tussen Israël en Hamas ging in oktober 2025 in. Het Palestijnse ministerie van Gezondheid stelt het dodental in Gaza sinds oktober 2023 op 75.000, van wie ruim 1.800 sinds het staakt-het-vuren. Volgens het VN-kantoor is meer dan 80% van de gebouwen en infrastructuur in Gaza verwoest of beschadigd en leven ongeveer 1,4 miljoen mensen in tenten of tijdelijke onderkomens. Op de Westelijke Jordaanoever telde B'Tselem het hoogste aantal slopingen van Palestijnse bouwwerken sinds het twee decennia geleden begon met registreren."
+          }
+        },
+        {
+          "headline": "California.",
+          "summary": "A powerful storm brought floods, evacuations and a tornado to California on New Year's Eve. Forecasters warned of a potentially \"life-threatening, catastrophic weather event\" in the south, with the worst due overnight. Pasadena's Rose Parade was postponed because of the weather for the first time in its history.",
+          "links": [
+            {
+              "source": "BBC",
+              "url": "https://www.bbc.co.uk/news/articles/cw622g1xkmn2o"
+            },
+            {
+              "source": "The Guardian",
+              "url": "https://www.theguardian.com/us-news/2026/dec/31/southern-california-storm-new-year"
+            },
+            {
+              "source": "BBC",
+              "url": "https://www.bbc.co.uk/news/articles/cm2kkvd35dldo"
+            }
+          ],
+          "nl": {
+            "headline": "Californië.",
+            "summary": "Een krachtige storm zorgde op oudejaarsdag voor overstromingen, evacuaties en een tornado in Californië. Meteorologen waarschuwden voor een mogelijk \"levensbedreigende, catastrofale weersgebeurtenis\" in het zuiden, met het ergste in de nacht. De Rose Parade in Pasadena werd voor het eerst in haar geschiedenis vanwege het weer uitgesteld."
+          }
+        },
+        {
+          "headline": "China.",
+          "summary": "China pursued a crackdown on unregistered Christian groups throughout 2026, according to reports by churches and rights groups collated by the Guardian. They describe at least 30 incidents, in which about 160 people were initially detained; many have since been released, but more than a dozen were formally arrested. The public-security ministry did not respond to the newspaper.",
+          "links": [
+            {
+              "source": "The Guardian",
+              "url": "https://www.theguardian.com/world/2026/dec/31/china-unofficial-christian-groups-raids-arrests"
+            }
+          ],
+          "background": {
+            "text": "China's constitution guarantees religious freedom, but practising organisations must register with the government. Some Christians think that gives the state too much control over church affairs, and worship in \"underground\" or \"house\" churches instead. Scrutiny of these has tightened under Xi Jinping, the president; most observers say a new phase began in 2025. In December a pastor in Zhejiang province was sentenced to six and a half years over the distribution of audio Bibles. The authorities have previously said that China manages religious affairs in accordance with the law.",
+            "links": [
+              {
+                "source": "The Guardian",
+                "url": "https://www.theguardian.com/world/2026/dec/31/china-unofficial-christian-groups-raids-arrests"
+              }
+            ]
+          },
+          "nl": {
+            "headline": "China.",
+            "summary": "China trad in heel 2026 hard op tegen niet-geregistreerde christelijke groepen, blijkt uit meldingen van kerken en mensenrechtenorganisaties die The Guardian bundelde. Zij beschrijven minstens 30 incidenten waarbij in eerste instantie ongeveer 160 mensen werden vastgehouden; velen zijn inmiddels vrij, maar meer dan een dozijn werd formeel gearresteerd. Het ministerie van Openbare Veiligheid reageerde niet op vragen van de krant.",
+            "background": "De Chinese grondwet garandeert godsdienstvrijheid, maar religieuze organisaties moeten zich bij de overheid registreren. Sommige christenen vinden dat de staat daarmee te veel zeggenschap krijgt over kerkelijke zaken en komen daarom bijeen in \"ondergrondse\" of \"huiskerken\". Onder president Xi Jinping is het toezicht daarop verscherpt; volgens de meeste waarnemers begon in 2025 een nieuwe fase. In december kreeg een voorganger in de provincie Zhejiang zes en een half jaar cel vanwege de verspreiding van audiobijbels. De autoriteiten hebben eerder gezegd dat China religieuze zaken volgens de wet beheert."
+          }
+        }
+      ]
+    },
+    {
+      "key": "europe",
+      "items": [
+        {
+          "headline": "Ukraine.",
+          "summary": "The New Year truce appeared to be largely holding, although both sides reported violations. Ukraine said three people had been killed since it began, including a 16-year-old boy in Kharkiv; Russia counted 420 Ukrainian violations. Another 700 prisoners of war were released on Thursday, completing the largest exchange so far.",
+          "links": [
+            {
+              "source": "BBC",
+              "url": "https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo"
+            },
+            {
+              "source": "The Guardian",
+              "url": "https://www.theguardian.com/world/2027/jan/01/ukraine-war-briefing-russia-made-almost-no-battlefield-advances-in-2026-isw-analysis"
+            }
+          ],
+          "background": {
+            "text": "The 48-hour truce, the second of three agreed for the holidays, is due to end on Friday evening; the last is set for January 6th and 7th. It followed deadly strikes by both sides: the governor of Russia's Kursk region now puts the death toll of a Ukrainian drone strike on the town of Lgov on Wednesday at 23. Mr Trump and Vladimir Putin have discussed a new round of talks in Abu Dhabi in January. Russian forces gained less than 70 sq km in Ukraine in 2026, their smallest annual advance since the start of the war in 2022, according to an AFP analysis of data from the Institute for the Study of War.",
+            "links": [
+              {
+                "source": "BBC",
+                "url": "https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo"
+              },
+              {
+                "source": "The Guardian",
+                "url": "https://www.theguardian.com/world/2027/jan/01/ukraine-war-briefing-russia-made-almost-no-battlefield-advances-in-2026-isw-analysis"
+              }
+            ]
+          },
+          "nl": {
+            "headline": "Oekraïne.",
+            "summary": "Het nieuwjaarsbestand leek grotendeels stand te houden, al meldden beide partijen schendingen. Volgens Oekraïne zijn sinds het begin drie mensen gedood, onder wie een jongen van 16 in Charkiv; Rusland telde 420 Oekraïense schendingen. Donderdag kwamen nog eens 700 krijgsgevangenen vrij, waarmee de grootste ruil tot nu toe is voltooid.",
+            "background": "Het bestand van 48 uur, het tweede van drie die voor de feestdagen zijn afgesproken, loopt vrijdagavond af; het laatste staat gepland voor 6 en 7 januari. Het volgde op dodelijke aanvallen van beide kanten: de gouverneur van de Russische regio Koersk stelt het dodental van een Oekraïense droneaanval op de stad Lgov op woensdag nu op 23. Trump en Vladimir Poetin hebben gesproken over een nieuwe gespreksronde in Abu Dhabi in januari. Russische troepen veroverden in 2026 minder dan 70 vierkante kilometer in Oekraïne, hun kleinste jaarlijkse opmars sinds het begin van de oorlog in 2022, aldus een analyse door AFP van gegevens van het Institute for the Study of War."
+          }
+        },
+        {
+          "headline": "Russian gas.",
+          "summary": "The European Union ended imports of Russian liquefied natural gas (LNG) as of midnight on Thursday. Russian gas can still enter the bloc by pipeline until the end of 2027.",
+          "links": [
+            {
+              "source": "The Guardian",
+              "url": "https://www.theguardian.com/world/2027/jan/01/ukraine-war-briefing-russia-made-almost-no-battlefield-advances-in-2026-isw-analysis"
+            }
+          ],
+          "background": {
+            "text": "The EU has been reducing its dependence on Russian energy since Russia invaded Ukraine in February 2022, partly to shrink the money available for the war. Russian LNG still made up about 12% of the EU's LNG imports in 2026, second only to America's. Fossil-fuel imports from Russia covered 4% of Europe's needs in 2026, down from 30% in 2021.",
+            "links": [
+              {
+                "source": "The Guardian",
+                "url": "https://www.theguardian.com/world/2027/jan/01/ukraine-war-briefing-russia-made-almost-no-battlefield-advances-in-2026-isw-analysis"
+              }
+            ]
+          },
+          "nl": {
+            "headline": "Russisch gas.",
+            "summary": "De Europese Unie heeft de invoer van Russisch vloeibaar aardgas (lng) donderdag om middernacht beëindigd. Via pijpleidingen mag Russisch gas nog tot eind 2027 de EU binnenkomen.",
+            "background": "De EU bouwt haar afhankelijkheid van Russische energie af sinds Rusland in februari 2022 Oekraïne binnenviel, deels om het geld dat beschikbaar is voor de oorlog te verminderen. Russisch lng was in 2026 nog goed voor ongeveer 12% van de lng-invoer van de EU, na Amerika de grootste bron. De invoer van fossiele brandstoffen uit Rusland dekte in 2026 4% van de Europese behoefte, tegen 30% in 2021."
+          }
+        },
+        {
+          "headline": "Britain.",
+          "summary": "A lifelong ban on selling cigarettes and other tobacco products to anyone born on or after January 1st 2009 took effect. Breaches can be punished with fines of up to £2,500. Vapes are not covered by it.",
+          "links": [
+            {
+              "source": "BBC",
+              "url": "https://www.bbc.co.uk/news/articles/cvy0ee88rwpxo"
+            },
+            {
+              "source": "The Guardian",
+              "url": "https://www.theguardian.com/society/2027/jan/01/uk-new-smoking-tobacco-ban-sales-anyone-born-after-2008"
+            },
+            {
+              "source": "The New York Times",
+              "url": "https://www.nytimes.com/2027/01/01/world/europe/uk-smoking-ban-tobacco.html"
+            }
+          ],
+          "background": {
+            "text": "The policy was first announced in 2023 by Rishi Sunak, then prime minister; Parliament approved it in April 2026. In practice the legal age for buying tobacco will keep rising as this generation grows older. About 10% of British adults smoke, down from around 20% in 2011. Supporters call it a landmark in public health; opponents call it illiberal, and there are concerns that it will be hard to enforce. The first ban of this kind took effect in the Maldives in 2025.",
+            "links": [
+              {
+                "source": "BBC",
+                "url": "https://www.bbc.co.uk/news/articles/cvy0ee88rwpxo"
+              },
+              {
+                "source": "The Guardian",
+                "url": "https://www.theguardian.com/society/2027/jan/01/uk-new-smoking-tobacco-ban-sales-anyone-born-after-2008"
+              },
+              {
+                "source": "BBC",
+                "url": "https://www.bbc.co.uk/news/articles/cn08jy6w0l5o"
+              }
+            ]
+          },
+          "nl": {
+            "headline": "Groot-Brittannië.",
+            "summary": "Een levenslang verbod op de verkoop van sigaretten en andere tabaksproducten aan iedereen die op of na 1 januari 2009 is geboren, is ingegaan. Op overtredingen staan boetes tot 2.500 pond. Vapes vallen er niet onder.",
+            "background": "Het beleid werd in 2023 aangekondigd door de toenmalige premier Rishi Sunak; het parlement keurde het in april 2026 goed. In de praktijk blijft de leeftijd waarop iemand tabak mag kopen stijgen naarmate deze generatie ouder wordt. Ongeveer 10% van de Britse volwassenen rookt, tegen ongeveer 20% in 2011. Voorstanders noemen het een mijlpaal voor de volksgezondheid; tegenstanders vinden het onliberaal, en er zijn zorgen dat het moeilijk te handhaven is. Het eerste verbod van dit type ging in 2025 in op de Malediven."
+          }
+        },
+        {
+          "headline": "Hungary.",
+          "summary": "Police arrested a 56-year-old man after a nine-year-old Roma girl was shot dead in her home in the village of Zalaszentbalázs on Wednesday. He is suspected of having posted racist threats online. Péter Magyar, the prime minister, broke off his holiday and promised a thorough investigation, including of any racist motive and of the police response.",
+          "links": [
+            {
+              "source": "The Guardian",
+              "url": "https://www.theguardian.com/world/2026/dec/31/hungarian-police-arrest-man-roma-girl-shot-killed"
+            }
+          ],
+          "background": {
+            "text": "The family reportedly filed a police report about the suspect the day before the shooting. Police went to search his home on Wednesday but said he was not there. Hungary's Roma, estimated at 700,000 to 900,000 people, are its largest minority and have long suffered poverty, discrimination and sometimes violence. In 2008 and 2009 a series of neo-Nazi attacks on Roma communities killed six people, including a five-year-old boy.",
+            "links": [
+              {
+                "source": "The Guardian",
+                "url": "https://www.theguardian.com/world/2026/dec/31/hungarian-police-arrest-man-roma-girl-shot-killed"
+              }
+            ]
+          },
+          "nl": {
+            "headline": "Hongarije.",
+            "summary": "De politie heeft een man van 56 aangehouden nadat woensdag in het dorp Zalaszentbalázs een Roma-meisje van negen in haar huis was doodgeschoten. Hij wordt ervan verdacht online racistische dreigementen te hebben geplaatst. Premier Péter Magyar brak zijn vakantie af en beloofde een grondig onderzoek, ook naar een mogelijk racistisch motief en naar het optreden van de politie.",
+            "background": "De familie zou de dag voor de schietpartij aangifte tegen de verdachte hebben gedaan. De politie ging woensdag zijn huis doorzoeken, maar zei dat hij er niet was. De Roma, naar schatting 700.000 tot 900.000 mensen, zijn de grootste minderheid van Hongarije en hebben al lang te maken met armoede, discriminatie en soms geweld. In 2008 en 2009 kwamen bij een reeks neonazistische aanvallen op Roma-gemeenschappen zes mensen om, onder wie een jongen van vijf."
+          }
+        },
+        {
+          "headline": "Turkey.",
+          "summary": "At least 23 people were killed and 25 injured when a tour bus skidded off an icy mountain road in the eastern province of Erzurum and fell about 50 metres. It was on its way from Diyarbakir to Georgia for the new year. The governor said it had not been driven appropriately for the conditions.",
+          "links": [
+            {
+              "source": "BBC",
+              "url": "https://www.bbc.co.uk/news/articles/cxg55q0zp831o"
+            },
+            {
+              "source": "The Guardian",
+              "url": "https://www.theguardian.com/food/2026/dec/31/turkey-bus-crash-tourists-killed"
+            },
+            {
+              "source": "The New York Times",
+              "url": "https://www.nytimes.com/2026/12/31/world/europe/turkey-bus-crash.html"
+            }
+          ],
+          "nl": {
+            "headline": "Turkije.",
+            "summary": "Minstens 23 mensen kwamen om en 25 raakten gewond toen een touringcar in de oostelijke provincie Erzurum van een beijzelde bergweg gleed en ongeveer 50 meter naar beneden stortte. De bus was voor de jaarwisseling onderweg van Diyarbakir naar Georgië. Volgens de gouverneur was de rijstijl niet aangepast aan de omstandigheden."
+          }
+        }
+      ]
+    },
+    {
+      "key": "netherlands",
+      "items": [
+        {
+          "headline": "New Year's Eve.",
+          "summary": "The first new year under a national fireworks ban still brought many fireworks, emergency orders, arrests and riot-police charges, but fewer than before, de Volkskrant reports. One person died in a fireworks incident in Oldenzaal. An early tally put the number of emergency orders at five and arrests at nearly 50.",
+          "links": [
+            {
+              "source": "de Volkskrant",
+              "url": "https://www.volkskrant.nl/binnenland/eerste-vuurwerkvrije-jaarwisseling-nog-steeds-veel-vuurwerk-noodbevelen-arrestaties-en-me-charges-maar-minder-dan-voorheen~b3545da8/"
+            },
+            {
+              "source": "de Volkskrant",
+              "url": "https://www.volkskrant.nl/binnenland/live-nieuwe-jaar-ingeluid-met-vijf-noodbevelen-en-bijna-vijftig-arrestaties-dode-door-vuurwerkincident-in-oldenzaal~b27d6b010/"
+            },
+            {
+              "source": "NRC",
+              "url": "https://www.nrc.nl/nieuws/2027/01/01/legaal-knallen-in-duitsland-vuurwerktoeristen-gaan-de-grens-over-a4945012"
+            }
+          ],
+          "background": {
+            "text": "Parliament voted for the ban in 2025 after years of rising injuries and damage, but postponed it because of possible compensation claims from suppliers. Only the lightest category, such as sparklers, may still be sold. At the previous new year two people were killed in fireworks incidents and police reported an \"unprecedented amount of violence\". Some enthusiasts went abroad this time: searches on Booking.com for places to stay just across the border with check-in on December 31st were about 56% higher than a year earlier.",
+            "links": [
+              {
+                "source": "BBC",
+                "url": "https://www.bbc.co.uk/news/articles/c7vnzgvqpdro"
+              },
+              {
+                "source": "BBC",
+                "url": "https://www.bbc.co.uk/news/articles/c3r1lx75nl8o"
+              },
+              {
+                "source": "NRC",
+                "url": "https://www.nrc.nl/nieuws/2026/12/30/aantal-meldingen-van-knallen-en-vuurwerkoverlast-op-de-meeste-plekken-flink-gedaald-a4944827"
+              },
+              {
+                "source": "NRC",
+                "url": "https://www.nrc.nl/nieuws/2027/01/01/legaal-knallen-in-duitsland-vuurwerktoeristen-gaan-de-grens-over-a4945012"
+              }
+            ]
+          },
+          "nl": {
+            "headline": "Jaarwisseling.",
+            "summary": "De eerste jaarwisseling met een landelijk vuurwerkverbod bracht nog steeds veel vuurwerk, noodbevelen, arrestaties en ME-charges, maar minder dan voorheen, meldt de Volkskrant. In Oldenzaal viel een dode door een vuurwerkincident. Een vroege telling kwam uit op vijf noodbevelen en bijna 50 arrestaties.",
+            "background": "De Tweede Kamer stemde in 2025 voor het verbod na jaren van toenemend letsel en schade, maar stelde het uit vanwege mogelijke schadeclaims van leveranciers. Alleen de lichtste categorie, zoals sterretjes, mag nog worden verkocht. Tijdens de vorige jaarwisseling kwamen twee mensen om bij vuurwerkincidenten en meldde de politie een \"ongekende hoeveelheid geweld\". Sommige liefhebbers weken dit keer uit naar het buitenland: op Booking.com werd ongeveer 56% vaker dan een jaar eerder gezocht naar verblijven vlak over de grens met 31 december als incheckdatum."
+          }
+        },
+        {
+          "headline": "Cyber-attacks.",
+          "summary": "ASN Bank stopped new customers from opening accounts or taking out insurance, as a precaution against cybercrime. De Nederlandsche Bank, the central bank, said there were no signs of wider disruption to payments. Separately, Ubeeo, which makes recruitment software, confirmed that data on job applicants at several large employers, including Albert Heijn, NS and Odido, had been stolen.",
+          "links": [
+            {
+              "source": "NRC",
+              "url": "https://www.nrc.nl/nieuws/2026/12/31/dnb-bezweert-onrust-over-cyberaanvallen-met-verklaring-dat-er-geen-verstoringen-zijn-in-betalingsverkeer-a4944984"
+            },
+            {
+              "source": "NRC",
+              "url": "https://www.nrc.nl/nieuws/2026/12/31/ook-asn-bank-haalt-diensten-offline-om-cyberdreiging-rekening-open-tijdelijk-niet-mogelijk-a4944957"
+            },
+            {
+              "source": "NRC",
+              "url": "https://www.nrc.nl/nieuws/2026/12/31/data-van-sollicitanten-gestolen-bij-hack-van-ubeeo-cyberaanval-opgeeist-door-shinyhunters-a4944997"
+            }
+          ],
+          "background": {
+            "text": "Earlier this week BNG Bank, Ayvens Bank and NIBC took their internet-banking services offline because of cyber-threats. The National Cyber Security Centre says most of the attacks on the financial sector were exploratory and links the increase to AI tools that make hacking easier. The central bank last month named AI-driven cyber-threats as one of the main risks to the financial system. Ubeeo says it noticed the theft on December 24th and reported it to the police and the privacy regulator; RTL Nieuws reports that a ransom was demanded.",
+            "links": [
+              {
+                "source": "NRC",
+                "url": "https://www.nrc.nl/nieuws/2026/12/31/dnb-bezweert-onrust-over-cyberaanvallen-met-verklaring-dat-er-geen-verstoringen-zijn-in-betalingsverkeer-a4944984"
+              },
+              {
+                "source": "NRC",
+                "url": "https://www.nrc.nl/nieuws/2026/12/31/ook-asn-bank-haalt-diensten-offline-om-cyberdreiging-rekening-open-tijdelijk-niet-mogelijk-a4944957"
+              },
+              {
+                "source": "NRC",
+                "url": "https://www.nrc.nl/nieuws/2026/12/30/nationaal-cyber-security-centrum-toename-van-verdachte-cyberactiviteit-in-financiele-sector-waarschijnlijk-dat-andere-sectoren-getroffen-worden-a4944917"
+              },
+              {
+                "source": "NRC",
+                "url": "https://www.nrc.nl/nieuws/2026/12/31/data-van-sollicitanten-gestolen-bij-hack-van-ubeeo-cyberaanval-opgeeist-door-shinyhunters-a4944997"
+              }
+            ]
+          },
+          "nl": {
+            "headline": "Cyberaanvallen.",
+            "summary": "Bij ASN Bank kunnen nieuwe klanten uit voorzorg tegen cybercriminaliteit tijdelijk geen rekening openen of verzekering afsluiten. De Nederlandsche Bank zei dat er geen aanwijzingen zijn voor bredere verstoringen van het betalingsverkeer. Los daarvan bevestigde Ubeeo, dat software voor sollicitatieprocedures maakt, dat gegevens van sollicitanten bij meerdere grote werkgevers, waaronder Albert Heijn, NS en Odido, zijn gestolen.",
+            "background": "Eerder deze week haalden BNG Bank, Ayvens Bank en NIBC hun internetbankieren offline vanwege cyberdreiging. Volgens het Nationaal Cyber Security Centrum waren de meeste aanvallen op de financiële sector verkennend; het brengt de toename in verband met AI-tools die hacken makkelijker maken. De centrale bank noemde door AI aangewakkerde cyberdreiging vorige maand een van de belangrijkste risico's voor het financiële systeem. Ubeeo zegt de diefstal op 24 december te hebben opgemerkt en te hebben gemeld bij de politie en de Autoriteit Persoonsgegevens; RTL Nieuws meldt dat er losgeld is geëist."
+          }
+        }
+      ]
+    },
+    {
+      "key": "globalsouth",
+      "items": [
+        {
+          "headline": "Kashmir.",
+          "summary": "An avalanche buried the remote village of GG Sheikh, in the Gurez valley in Indian-administered Kashmir. Reports put the dead at 60 or more, and a federal minister at 65, but the toll is uncertain: the Times of India reported on Friday morning a toll of 30, with 26 missing. Heavy snow has blocked roads and hampered helicopters.",
+          "links": [
+            {
+              "source": "BBC",
+              "url": "https://www.bbc.co.uk/news/articles/cw0778394981o"
+            },
+            {
+              "source": "The Guardian",
+              "url": "https://www.theguardian.com/world/2026/dec/31/people-dead-in-kashmir-avalanche-gg-sheikh-heaviest-snowfall-in-decades"
+            },
+            {
+              "source": "The Times of India",
+              "url": "https://timesofindia.indiatimes.com/india/situation-really-bad-8-army-teams-reach-avalanche-hit-gurez-toll-30-26-missing/articleshow/137215375.cms"
+            }
+          ],
+          "background": {
+            "text": "The village lies close to the Line of Control, which separates the Indian- and Pakistani-administered parts of Kashmir. It had been cut off for a week by snow, and news of the disaster came out only when some villagers climbed down to an area with mobile coverage. Local officials call it the region's worst winter storm in more than half a century. More than 20 people had already died in weather-related incidents in the region before this avalanche, and more snow is forecast.",
+            "links": [
+              {
+                "source": "BBC",
+                "url": "https://www.bbc.co.uk/news/articles/cw0778394981o"
+              },
+              {
+                "source": "The Guardian",
+                "url": "https://www.theguardian.com/world/2026/dec/31/people-dead-in-kashmir-avalanche-gg-sheikh-heaviest-snowfall-in-decades"
+              }
+            ]
+          },
+          "nl": {
+            "headline": "Kasjmir.",
+            "summary": "Een lawine heeft het afgelegen dorp GG Sheikh bedolven, in de Gurez-vallei in het door India bestuurde deel van Kasjmir. Berichten spreken van 60 of meer doden en een federale minister van 65, maar het dodental is onzeker: The Times of India meldde vrijdagochtend 30 doden en 26 vermisten. Zware sneeuwval blokkeert wegen en hindert helikopters.",
+            "background": "Het dorp ligt dicht bij de Line of Control, die de door India en Pakistan bestuurde delen van Kasjmir scheidt. Het was al een week door sneeuw afgesloten, en het nieuws over de ramp kwam pas naar buiten toen enkele dorpelingen afdaalden naar een gebied met mobiel bereik. Lokale functionarissen spreken van de zwaarste winterstorm in de regio in meer dan een halve eeuw. Vóór deze lawine waren in de regio al ruim 20 mensen omgekomen door het weer, en er wordt meer sneeuw verwacht."
+          }
+        },
+        {
+          "headline": "Yemen.",
+          "summary": "Yemeni political parties said a Houthi attack on residential areas of Taiz on Wednesday killed two people and wounded at least 47. The Houthis denied firing any projectiles at the city. The parties called on the UN Security Council to condemn the attack and tighten the arms embargo on the group.",
+          "links": [
+            {
+              "source": "Al Jazeera",
+              "url": "https://www.aljazeera.com/news/2026/12/31/yemeni-parties-demand-un-action-after-houthi-attack-kills-two-in-taiz"
+            }
+          ],
+          "background": {
+            "text": "Taiz, Yemen's third-largest city, is held by government forces but has been besieged by the Houthis for months. Government forces say the siege has displaced 34,000 people in the province and cut supplies of food and medicine by 90%. A Saudi-led coalition has fought the Iran-backed Houthis for more than a decade in support of the internationally recognised government. An informal ceasefire unravelled in July, and the Houthis have since attacked Saudi airports, oil facilities and tankers.",
+            "links": [
+              {
+                "source": "Al Jazeera",
+                "url": "https://www.aljazeera.com/news/2026/12/31/yemeni-parties-demand-un-action-after-houthi-attack-kills-two-in-taiz"
+              },
+              {
+                "source": "BBC",
+                "url": "https://www.bbc.co.uk/news/articles/cmrllk3glgp1o"
+              }
+            ]
+          },
+          "nl": {
+            "headline": "Jemen.",
+            "summary": "Jemenitische politieke partijen zeiden dat bij een aanval van de Houthi's op woonwijken in Taiz woensdag twee mensen zijn gedood en minstens 47 gewond geraakt. De Houthi's ontkenden projectielen op de stad te hebben afgevuurd. De partijen riepen de VN-Veiligheidsraad op de aanval te veroordelen en het wapenembargo tegen de groep aan te scherpen.",
+            "background": "Taiz, de derde stad van Jemen, is in handen van regeringstroepen maar wordt al maanden belegerd door de Houthi's. Volgens de regeringstroepen heeft het beleg in de provincie 34.000 mensen ontheemd en de aanvoer van voedsel en medicijnen met 90% verminderd. Een door Saoedi-Arabië geleide coalitie vecht al meer dan tien jaar tegen de door Iran gesteunde Houthi's, ter ondersteuning van de internationaal erkende regering. Een informeel staakt-het-vuren viel in juli uiteen, en sindsdien hebben de Houthi's Saoedische luchthavens, olie-installaties en tankers aangevallen."
+          }
+        },
+        {
+          "headline": "Liberia.",
+          "summary": "A court ordered Jewel Howard-Taylor, a former vice-president, back to prison pending her trial for drug trafficking and money laundering, after prosecutors said her health had improved. She has pleaded not guilty. Her lawyers and opposition figures call the case politically motivated.",
+          "links": [
+            {
+              "source": "BBC",
+              "url": "https://www.bbc.co.uk/news/articles/crpddzjznj4yo"
+            }
+          ],
+          "background": {
+            "text": "Ms Howard-Taylor was vice-president from 2018 to 2024 and was once married to Charles Taylor, a former president. She was arrested in August and moved to home detention in September on medical grounds. Police have linked her to a $317m drug seizure in July. West Africa has increasingly become a transit route for cocaine bound for Europe, and Joseph Boakai, the president, vowed in June to \"expose and destroy\" trafficking networks.",
+            "links": [
+              {
+                "source": "BBC",
+                "url": "https://www.bbc.co.uk/news/articles/crpddzjznj4yo"
+              }
+            ]
+          },
+          "nl": {
+            "headline": "Liberia.",
+            "summary": "Een rechtbank heeft bepaald dat voormalig vicepresident Jewel Howard-Taylor terug moet naar de gevangenis in afwachting van haar proces wegens drugshandel en witwassen, nadat aanklagers hadden gezegd dat haar gezondheid was verbeterd. Zij zegt onschuldig te zijn. Haar advocaten en oppositieleden noemen de zaak politiek gemotiveerd.",
+            "background": "Howard-Taylor was vicepresident van 2018 tot 2024 en was ooit getrouwd met oud-president Charles Taylor. Zij werd in augustus gearresteerd en kreeg in september om medische redenen huisarrest. De politie brengt haar in verband met een drugsvangst ter waarde van 317 miljoen dollar in juli. West-Afrika is steeds meer een doorvoerroute geworden voor cocaïne met bestemming Europa, en president Joseph Boakai beloofde in juni smokkelnetwerken te \"ontmaskeren en vernietigen\"."
+          }
+        },
+        {
+          "headline": "Indian drought.",
+          "summary": "More than 50 farmers in Maharashtra, in western India, wrote to the state's chief minister that drought had destroyed their livelihoods, threatening to take their own lives if they did not get help. They said their soyabean, cotton and black-gram crops had dried up while banks were demanding repayment of loans.",
+          "links": [
+            {
+              "source": "The Guardian",
+              "url": "https://www.theguardian.com/environment/2026/dec/31/indian-farmers-el-nino-ruins-crops"
+            }
+          ],
+          "background": {
+            "text": "A record-breaking El Niño, a periodic warming of the eastern Pacific that disrupts weather worldwide, has caused India's worst drought in more than a decade. Rainfall in 2026 was 12.6% below average nationally and 19% below normal in Maharashtra. The UN has predicted that El Niño could push 50m people into acute hunger before the end of 2027. Its Food and Agriculture Organisation says the worst effects are still to come.",
+            "links": [
+              {
+                "source": "The Guardian",
+                "url": "https://www.theguardian.com/environment/2026/dec/31/indian-farmers-el-nino-ruins-crops"
+              }
+            ]
+          },
+          "nl": {
+            "headline": "Droogte in India.",
+            "summary": "Meer dan 50 boeren in Maharashtra, in het westen van India, schreven aan de premier van de deelstaat dat droogte hun bestaan heeft verwoest en dreigden een einde aan hun leven te maken als zij geen hulp krijgen. Hun soja, katoen en urdbonen zijn volgens hen verdroogd, terwijl banken aflossing van leningen eisen.",
+            "background": "Een recordbrekende El Niño, een periodieke opwarming van het oosten van de Stille Oceaan die wereldwijd het weer ontregelt, heeft de ergste droogte in India in meer dan tien jaar veroorzaakt. In 2026 viel er landelijk 12,6% minder regen dan gemiddeld en in Maharashtra 19% minder dan normaal. De VN heeft voorspeld dat El Niño vóór eind 2027 50 miljoen mensen in acute honger kan storten. Volgens de VN-Voedsel- en Landbouworganisatie moeten de ergste gevolgen nog komen."
+          }
+        },
+        {
+          "headline": "Panama.",
+          "summary": "Ricardo Martinelli, Panama's president from 2009 to 2014, was convicted and sentenced to prison in a case stemming from the Odebrecht corruption scandal, the New York Times reports.",
+          "links": [
+            {
+              "source": "The New York Times",
+              "url": "https://www.nytimes.com/2026/12/31/world/americas/panama-ex-president-ricardo-martinelli-convicted.html"
+            }
+          ],
+          "nl": {
+            "headline": "Panama.",
+            "summary": "Ricardo Martinelli, president van Panama van 2009 tot 2014, is veroordeeld tot een gevangenisstraf in een zaak die voortkomt uit het Odebrecht-corruptieschandaal, meldt The New York Times."
+          }
+        }
+      ]
+    }
+  ]
+}
