@@ -1,0 +1,536 @@
+{
+  "date": "2027-01-02",
+  "coversFrom": "2027-01-01T08:00:00+01:00",
+  "coversTo": "2027-01-02T08:00:00+01:00",
+  "generatedAt": "2027-01-02T07:43:24+01:00",
+  "lede": "America and Israel resumed large-scale strikes on Iran, reportedly targeting its supreme leader, and Iran fired back at Israel and American bases in the region. Democrats about to take over Congress vowed to end the war.",
+  "nl": {
+    "lede": "Amerika en Israël hervatten de grootschalige aanvallen op Iran, naar verluidt met de opperste leider als doelwit, en Iran schoot terug op Israël en Amerikaanse bases in de regio. De Democraten, die op het punt staan het Congres over te nemen, beloofden de oorlog te beëindigen."
+  },
+  "sections": [
+    {
+      "key": "world",
+      "items": [
+        {
+          "headline": "Iran.",
+          "summary": "America and Israel resumed large-scale strikes on Iran, hitting Tehran, Mashhad, Isfahan and other cities. Mojtaba Khamenei, the supreme leader, was reportedly a target; his fate is unknown, though Donald Trump put the chance that he had been killed at \"50-50, maybe 70-30\". Iranian media said that Saeed Jalili, a senior adviser and former nuclear negotiator, was dead, and reported at least 13 people killed in Fars province.",
+          "links": [
+            {
+              "source": "BBC",
+              "url": "https://www.bbc.co.uk/news/articles/ck9ddqxx042do"
+            },
+            {
+              "source": "The Guardian",
+              "url": "https://www.theguardian.com/world/2027/jan/01/iran-explosions-trump"
+            },
+            {
+              "source": "The New York Times",
+              "url": "https://www.nytimes.com/2027/01/01/world/middleeast/iran-war-us-trump-interview.html"
+            }
+          ],
+          "background": {
+            "text": "The war began on February 28th, when American and Israeli strikes killed Ali Khamenei, the supreme leader; his son Mojtaba succeeded him and has not been seen in public since. A ceasefire followed in April but collapsed on July 8th, and diplomacy then stalled. Iran set seven conditions for new talks, including the lifting of sanctions and an end to America's naval blockade of its ports. Mr Trump now accuses Iran of plotting to assassinate American officials and of developing chemical weapons, without having provided evidence in his announcement. Israel says the diplomatic track is exhausted and that it wants to degrade Iran's nuclear programme.",
+            "links": [
+              {
+                "source": "Al Jazeera",
+                "url": "https://www.aljazeera.com/news/2027/1/2/us-and-israel-attack-iran-again-what-we-know-so-far"
+              },
+              {
+                "source": "BBC",
+                "url": "https://www.bbc.co.uk/news/articles/ck9ddqxx042do"
+              },
+              {
+                "source": "The Guardian",
+                "url": "https://www.theguardian.com/world/live/2027/jan/01/explosions-iran-tehran-cities-us-israel-military-operations"
+              },
+              {
+                "source": "The Guardian",
+                "url": "https://www.theguardian.com/world/2027/jan/01/iran-explosions-trump"
+              }
+            ]
+          },
+          "nl": {
+            "headline": "Iran.",
+            "summary": "Amerika en Israël hebben de grootschalige aanvallen op Iran hervat en troffen Teheran, Mashhad, Isfahan en andere steden. Opperste leider Mojtaba Khamenei was naar verluidt een doelwit; zijn lot is onbekend, al schatte Donald Trump de kans dat hij is gedood op \"50-50, misschien 70-30\". Iraanse media meldden dat Saeed Jalili, een belangrijke adviseur en voormalig kernonderhandelaar, dood is, en dat in de provincie Fars minstens 13 mensen zijn omgekomen.",
+            "background": "De oorlog begon op 28 februari, toen Amerikaanse en Israëlische aanvallen opperste leider Ali Khamenei doodden; zijn zoon Mojtaba volgde hem op en is sindsdien niet in het openbaar gezien. In april volgde een staakt-het-vuren, maar dat klapte op 8 juli, waarna de diplomatie vastliep. Iran stelde zeven voorwaarden voor nieuwe gesprekken, waaronder het opheffen van de sancties en een einde aan de Amerikaanse zeeblokkade van zijn havens. Trump beschuldigt Iran er nu van moordaanslagen op Amerikaanse functionarissen te beramen en chemische wapens te ontwikkelen, zonder in zijn aankondiging bewijs te leveren. Israël zegt dat de diplomatieke weg is uitgeput en dat het het Iraanse kernprogramma wil verzwakken."
+          }
+        },
+        {
+          "headline": "The Gulf.",
+          "summary": "Iran retaliated with missiles and drones aimed at Israel and at American bases in the region. Saudi Arabia said it had intercepted five ballistic missiles; falling debris killed an Indian national in Dubai, where flights were disrupted. Iran's Revolutionary Guards said they would bar oil tankers from docking at terminals in the Gulf and the Gulf of Oman from 5pm Tehran time on Saturday.",
+          "links": [
+            {
+              "source": "The Guardian",
+              "url": "https://www.theguardian.com/world/live/2027/jan/01/explosions-iran-tehran-cities-us-israel-military-operations"
+            },
+            {
+              "source": "Al Jazeera",
+              "url": "https://www.aljazeera.com/news/2027/1/2/us-and-israel-attack-iran-again-what-we-know-so-far"
+            },
+            {
+              "source": "BBC",
+              "url": "https://www.bbc.co.uk/news/articles/ck9ddqxx042do"
+            }
+          ],
+          "background": {
+            "text": "Gulf states host American military bases, which has made them targets for Iran. In earlier rounds of the war Iran hit energy sites in Qatar, the United Arab Emirates and Kuwait, and it severely restricted shipping through the Strait of Hormuz. Gulf states had urged America to show restraint, partly out of fear for their oil facilities. Brent crude settled at $90.33 a barrel on Thursday, before the attack, up 7.1% on reports that strikes might come. Oil futures trading reopens on Sunday evening.",
+            "links": [
+              {
+                "source": "Al Jazeera",
+                "url": "https://www.aljazeera.com/news/2027/1/2/us-and-israel-attack-iran-again-what-we-know-so-far"
+              },
+              {
+                "source": "BBC",
+                "url": "https://www.bbc.co.uk/news/articles/ck9ddqxx042do"
+              }
+            ]
+          },
+          "nl": {
+            "headline": "De Golf.",
+            "summary": "Iran sloeg terug met raketten en drones, gericht op Israël en op Amerikaanse bases in de regio. Saoedi-Arabië zei vijf ballistische raketten te hebben onderschept; in Dubai, waar het vliegverkeer werd ontregeld, kwam een Indiase staatsburger om door vallende brokstukken. De Iraanse Revolutionaire Garde zei olietankers vanaf zaterdag 17.00 uur Teheraanse tijd te zullen verbieden aan te meren bij terminals in de Golf en de Golf van Oman.",
+            "background": "In de Golfstaten liggen Amerikaanse militaire bases, waardoor die landen een doelwit voor Iran zijn geworden. In eerdere fasen van de oorlog trof Iran energie-installaties in Qatar, de Verenigde Arabische Emiraten en Koeweit, en beperkte het de scheepvaart door de Straat van Hormuz ernstig. De Golfstaten hadden Amerika opgeroepen tot terughoudendheid, deels uit vrees voor hun olie-installaties. Brent-olie sloot donderdag, vóór de aanval, op 90,33 dollar per vat, 7,1% hoger door berichten over mogelijke aanvallen. De handel in oliefutures gaat zondagavond weer open."
+          }
+        },
+        {
+          "headline": "Congress.",
+          "summary": "Democrats, who take control of both chambers of America's Congress within days, vowed to curb Mr Trump's use of military force. Hakeem Jeffries, the incoming speaker of the House, promised \"binding legislation\" to end the war in Iran. Ro Khanna, a congressman from California, said he would introduce articles of impeachment.",
+          "links": [
+            {
+              "source": "The Guardian",
+              "url": "https://www.theguardian.com/world/2027/jan/01/iran-attack-democrats-reaction"
+            },
+            {
+              "source": "BBC",
+              "url": "https://www.bbc.co.uk/news/articles/cmkggry0lkxgo"
+            },
+            {
+              "source": "The New York Times",
+              "url": "https://www.nytimes.com/2027/01/01/world/middleeast/iran-war-us-strikes-trump-congress-democrats.html"
+            }
+          ],
+          "background": {
+            "text": "Democrats won majorities in the House and the Senate in November's midterm elections. Polls indicated that the economic costs of the Iran war, notably rising fuel prices, were a major reason for the Republicans' defeat. Democrats also say they will vote to cut off funding for offensive operations against Iran and Cuba. The BBC's correspondent expects Mr Trump to veto any such measures. He has two years left in office.",
+            "links": [
+              {
+                "source": "BBC",
+                "url": "https://www.bbc.co.uk/news/articles/cmkggry0lkxgo"
+              }
+            ]
+          },
+          "nl": {
+            "headline": "Het Congres.",
+            "summary": "De Democraten, die binnen enkele dagen in beide kamers van het Amerikaanse Congres de macht overnemen, beloofden Trumps inzet van militair geweld aan banden te leggen. Hakeem Jeffries, de aankomende voorzitter van het Huis van Afgevaardigden, beloofde \"bindende wetgeving\" om de oorlog in Iran te beëindigen. Ro Khanna, afgevaardigde uit Californië, zei een afzettingsprocedure in gang te zullen zetten.",
+            "background": "De Democraten wonnen bij de tussentijdse verkiezingen in november een meerderheid in het Huis van Afgevaardigden en de Senaat. Peilingen wezen erop dat de economische kosten van de Iranoorlog, vooral de stijgende brandstofprijzen, een belangrijke oorzaak waren van de nederlaag van de Republikeinen. De Democraten zeggen ook te zullen stemmen voor het stopzetten van de financiering van offensieve operaties tegen Iran en Cuba. De correspondent van de BBC verwacht dat Trump zijn veto over zulke maatregelen uitspreekt. Hij is nog twee jaar in functie."
+          }
+        },
+        {
+          "headline": "Cuba.",
+          "summary": "Cuba showed journalists the Havana military site that America bombed on Monday, and said the drones made there were purely defensive. American intelligence agencies told Congress that Cuba had developed drones with more urgency over the past year, but their letter stopped short of describing an imminent threat. De Volkskrant, citing the Wall Street Journal, reported that America's armed forces were preparing a second attack.",
+          "links": [
+            {
+              "source": "BBC",
+              "url": "https://www.bbc.co.uk/news/articles/c94ggked2rzjo"
+            },
+            {
+              "source": "The Guardian",
+              "url": "https://www.theguardian.com/world/2027/jan/01/raul-castro-confidence-cubans-overcome-obstacles"
+            },
+            {
+              "source": "de Volkskrant",
+              "url": "https://www.volkskrant.nl/buitenland/cuba-trump-amerika-castro~b34ee7cf/"
+            }
+          ],
+          "background": {
+            "text": "Mr Trump says he ordered the strike because the site was being used to develop \"offensive weapons\"; Miguel Díaz-Canel, Cuba's president, calls that slanderous and false. The two countries have been at odds since Fidel Castro's revolution in 1959. Mr Trump has said he expects the Castro family to leave the island. Emmanuel Macron, France's president, said the strike violated international law, and Britain said it had seen no evidence to justify it. Cuba's deputy foreign minister has said that a \"serious and responsible dialogue\" with America remains possible.",
+            "links": [
+              {
+                "source": "BBC",
+                "url": "https://www.bbc.co.uk/news/articles/c94ggked2rzjo"
+              },
+              {
+                "source": "The Guardian",
+                "url": "https://www.theguardian.com/world/2027/jan/01/raul-castro-confidence-cubans-overcome-obstacles"
+              }
+            ]
+          },
+          "nl": {
+            "headline": "Cuba.",
+            "summary": "Cuba toonde journalisten het militaire complex in Havana dat Amerika maandag bombardeerde, en zei dat de drones die daar werden gemaakt louter defensief waren. Amerikaanse inlichtingendiensten lieten het Congres weten dat Cuba het afgelopen jaar met meer urgentie drones ontwikkelde, maar spraken in hun brief niet van een onmiddellijke dreiging. De Volkskrant meldde op gezag van The Wall Street Journal dat het Amerikaanse leger een tweede aanval voorbereidt.",
+            "background": "Trump zegt dat hij de aanval beval omdat op het complex \"offensieve wapens\" werden ontwikkeld; de Cubaanse president Miguel Díaz-Canel noemt dat lasterlijk en onwaar. De twee landen staan al sinds de revolutie van Fidel Castro in 1959 op gespannen voet. Trump heeft gezegd te verwachten dat de familie Castro het eiland verlaat. De Franse president Emmanuel Macron zei dat de aanval in strijd was met het internationaal recht, en Groot-Brittannië zei geen bewijs te hebben gezien dat de aanval rechtvaardigt. De Cubaanse onderminister van Buitenlandse Zaken heeft gezegd dat een \"serieuze en verantwoordelijke dialoog\" met Amerika mogelijk blijft."
+          }
+        },
+        {
+          "headline": "Gaza.",
+          "summary": "Israeli air strikes and shelling killed 20 Palestinians as the new year began, medical sources said. Seven members of one family, two of them children, died when a home in Gaza City was hit. Israel said it had targeted militants, and named five of the dead as members of Hamas's military wing.",
+          "links": [
+            {
+              "source": "BBC",
+              "url": "https://www.bbc.co.uk/news/articles/cmzxx0gyj8k0o"
+            },
+            {
+              "source": "The New York Times",
+              "url": "https://www.nytimes.com/2027/01/01/world/middleeast/gaza-israel-strikes.html"
+            }
+          ],
+          "background": {
+            "text": "There have been near-daily Israeli attacks since Gadi Eisenkot became Israel's prime minister last month, vowing to end Hamas's rule in Gaza. The health ministry there says more than 1,800 Palestinians have been killed since an American-brokered ceasefire took effect in October 2025. Mr Trump's peace plan has largely stalled, with Hamas's disarmament a key sticking point. Hamas has agreed to give up its weapons in exchange for a phased Israeli withdrawal; Israel insists that it must fully disarm first. Most of Gaza's people are displaced.",
+            "links": [
+              {
+                "source": "BBC",
+                "url": "https://www.bbc.co.uk/news/articles/cmzxx0gyj8k0o"
+              },
+              {
+                "source": "The New York Times",
+                "url": "https://www.nytimes.com/2027/01/01/world/middleeast/gaza-israel-strikes.html"
+              }
+            ]
+          },
+          "nl": {
+            "headline": "Gaza.",
+            "summary": "Bij Israëlische luchtaanvallen en beschietingen zijn rond de jaarwisseling 20 Palestijnen gedood, aldus medische bronnen. Zeven leden van één familie, onder wie twee kinderen, kwamen om toen een huis in Gaza-Stad werd getroffen. Israël zei militanten te hebben aangevallen en noemde vijf van de doden leden van de militaire tak van Hamas.",
+            "background": "Sinds Gadi Eisenkot vorige maand premier van Israël werd en beloofde een einde te maken aan het bewind van Hamas in Gaza, zijn er bijna dagelijks Israëlische aanvallen. Volgens het ministerie van Gezondheid daar zijn meer dan 1.800 Palestijnen gedood sinds in oktober 2025 een door Amerika bemiddeld staakt-het-vuren inging. Het vredesplan van Trump is grotendeels vastgelopen, met de ontwapening van Hamas als belangrijk struikelblok. Hamas heeft ermee ingestemd zijn wapens in te leveren in ruil voor een gefaseerde Israëlische terugtrekking; Israël eist dat de groep eerst volledig ontwapent. De meeste inwoners van Gaza zijn ontheemd."
+          }
+        },
+        {
+          "headline": "China and AI.",
+          "summary": "China published the draft of its first comprehensive law on artificial intelligence. It would let the authorities shut down systems that escape human control or cause casualties, but does not require independent safety tests before release. The law appears likely to pass in 2027.",
+          "links": [
+            {
+              "source": "The Guardian",
+              "url": "https://www.theguardian.com/technology/2027/jan/01/china-proposes-law-curb-ai-hope-us-safety-pact"
+            },
+            {
+              "source": "Financial Times",
+              "url": "https://www.ft.com/content/7d4760de-a28f-4aba-804f-4adae6beb946"
+            }
+          ],
+          "background": {
+            "text": "The draft has 81 articles and covers risks such as the spread of biological and nuclear weapons, manipulation of people and autonomous cyber-attacks. Mr Trump has portrayed AI as a race between America and China. At the G20 summit in December he said America could not adopt guardrails unless China did so too. Some experts therefore hope the draft could encourage a safety pact between the two countries. In September the leaders of 22 countries signed a Finnish-led letter calling for mandatory testing and independent evaluation of AI models, which the Chinese draft does not include.",
+            "links": [
+              {
+                "source": "The Guardian",
+                "url": "https://www.theguardian.com/technology/2027/jan/01/china-proposes-law-curb-ai-hope-us-safety-pact"
+              }
+            ]
+          },
+          "nl": {
+            "headline": "China en AI.",
+            "summary": "China publiceerde het ontwerp van zijn eerste allesomvattende wet over kunstmatige intelligentie. Daarmee zouden de autoriteiten systemen kunnen uitschakelen die aan menselijke controle ontsnappen of slachtoffers maken, maar onafhankelijke veiligheidstests vóór de introductie zijn niet verplicht. De wet wordt waarschijnlijk in 2027 aangenomen.",
+            "background": "Het ontwerp telt 81 artikelen en gaat over risico's zoals de verspreiding van biologische en nucleaire wapens, manipulatie van mensen en autonome cyberaanvallen. Trump heeft AI afgeschilderd als een race tussen Amerika en China. Op de G20-top in december zei hij dat Amerika geen veiligheidsregels kan invoeren als China dat niet ook doet. Sommige deskundigen hopen daarom dat het ontwerp een veiligheidspact tussen de twee landen dichterbij brengt. In september ondertekenden de leiders van 22 landen een brief op initiatief van Finland, met een oproep tot verplichte tests en onafhankelijke beoordeling van AI-modellen; die ontbreken in het Chinese ontwerp."
+          }
+        }
+      ]
+    },
+    {
+      "key": "europe",
+      "items": [
+        {
+          "headline": "Ukraine.",
+          "summary": "The 48-hour New Year truce expired on Friday evening, with Ukraine and Russia accusing each other of thousands of violations. Ukraine said Russian attacks had killed at least six civilians since it began. America's European Command said there had been no major long-range strikes, which it called a \"notable milestone\".",
+          "links": [
+            {
+              "source": "NRC",
+              "url": "https://www.nrc.nl/nieuws/2027/01/01/oorlog-in-oekraine-a4944907"
+            },
+            {
+              "source": "The Guardian",
+              "url": "https://www.theguardian.com/world/2027/jan/02/ukraine-war-briefing-kyiv-and-moscow-accuse-each-other-of-multiple-ceasefire-violations-as-new-years-truce-ends"
+            }
+          ],
+          "background": {
+            "text": "This was the second of three truces agreed for the holidays; the next is due to start on January 6th, around Orthodox Christmas. The truces are among the few concrete results of long American-led negotiations to end the war, which began with Russia's full-scale invasion in February 2022. The talks have also produced a series of prisoner swaps. Ukraine counted 4,681 drone attacks during the truce and Russia counted 3,840; both said they had strictly observed it. Kyiv, a regular target in recent weeks, was spared.",
+            "links": [
+              {
+                "source": "The Guardian",
+                "url": "https://www.theguardian.com/world/2027/jan/02/ukraine-war-briefing-kyiv-and-moscow-accuse-each-other-of-multiple-ceasefire-violations-as-new-years-truce-ends"
+              },
+              {
+                "source": "NRC",
+                "url": "https://www.nrc.nl/nieuws/2027/01/01/oorlog-in-oekraine-a4944907"
+              }
+            ]
+          },
+          "nl": {
+            "headline": "Oekraïne.",
+            "summary": "Het nieuwjaarsbestand van 48 uur liep vrijdagavond af; Oekraïne en Rusland beschuldigden elkaar van duizenden schendingen. Volgens Oekraïne zijn sinds het begin ervan minstens zes burgers gedood door Russische aanvallen. Het Europese commando van het Amerikaanse leger zei dat er geen grote langeafstandsaanvallen waren geweest en noemde dat een \"opmerkelijke mijlpaal\".",
+            "background": "Dit was het tweede van drie bestanden die voor de feestdagen zijn afgesproken; het volgende begint naar verwachting op 6 januari, rond de orthodoxe kerst. De bestanden behoren tot de weinige concrete resultaten van langdurige onderhandelingen onder leiding van Amerika om de oorlog te beëindigen, die begon met de grootschalige Russische invasie in februari 2022. De gesprekken hebben ook een reeks gevangenenruilen opgeleverd. Oekraïne telde tijdens het bestand 4.681 droneaanvallen en Rusland 3.840; beide zeiden zich er strikt aan te hebben gehouden. Kyiv, de afgelopen weken regelmatig doelwit, bleef gespaard."
+          }
+        },
+        {
+          "headline": "Channel crossings.",
+          "summary": "The number of migrants reaching Britain in small boats fell by 38% in 2026, to 25,636, the lowest in five years. At least 24 people died attempting the crossing. Frontex, the EU's border agency, recorded 29% fewer irregular arrivals in Europe in the first ten months of the year.",
+          "links": [
+            {
+              "source": "BBC",
+              "url": "https://www.bbc.co.uk/news/articles/c64gg5nzdd15o"
+            },
+            {
+              "source": "BBC",
+              "url": "https://www.bbc.co.uk/news/articles/c70989jrdweo"
+            }
+          ],
+          "background": {
+            "text": "Small boats have been the most common way for people to be detected entering Britain illegally since 2020, and nearly all those who arrive this way claim asylum. They account for less than 4% of overall migration to the country. An expert at Oxford University's Migration Observatory says policies in Britain and the EU and developments elsewhere all contributed to the fall, but are \"impossible to disentangle\". Bulgaria now has a fence along its entire border with Turkey, while arrivals across the western Mediterranean rose by 21%.",
+            "links": [
+              {
+                "source": "BBC",
+                "url": "https://www.bbc.co.uk/news/articles/c64gg5nzdd15o"
+              },
+              {
+                "source": "BBC",
+                "url": "https://www.bbc.co.uk/news/articles/c70989jrdweo"
+              }
+            ]
+          },
+          "nl": {
+            "headline": "Oversteek van het Kanaal.",
+            "summary": "Het aantal migranten dat Groot-Brittannië in kleine boten bereikte, daalde in 2026 met 38% tot 25.636, het laagste aantal in vijf jaar. Minstens 24 mensen kwamen om bij een poging tot oversteek. Frontex, het grensagentschap van de EU, registreerde in de eerste tien maanden van het jaar 29% minder irreguliere aankomsten in Europa.",
+            "background": "Kleine boten zijn sinds 2020 de meest voorkomende manier waarop mensen worden aangetroffen die Groot-Brittannië illegaal binnenkomen, en bijna iedereen die zo aankomt vraagt asiel aan. Het gaat om minder dan 4% van de totale migratie naar het land. Een deskundige van het Migration Observatory van de Universiteit van Oxford zegt dat beleid in Groot-Brittannië en de EU en ontwikkelingen elders allemaal aan de daling hebben bijgedragen, maar \"onmogelijk te ontwarren\" zijn. Bulgarije heeft nu een hek langs de hele grens met Turkije, terwijl het aantal aankomsten via de westelijke Middellandse Zee met 21% steeg."
+          }
+        },
+        {
+          "headline": "Switzerland.",
+          "summary": "Ignazio Cassis, the president, told survivors and bereaved families that they had a \"right to justice\", a year after a fire in a bar in the ski resort of Crans-Montana killed 41 people. Seventeen people are under formal investigation, including the bar's owners and the mayor. A lawyer for some of the victims said the proceedings could take seven or eight years.",
+          "links": [
+            {
+              "source": "The Guardian",
+              "url": "https://www.theguardian.com/world/2027/jan/01/crans-montana-fire-anniversary-switzerland"
+            },
+            {
+              "source": "BBC",
+              "url": "https://www.bbc.co.uk/news/articles/cmy44k8v3pk1o"
+            }
+          ],
+          "background": {
+            "text": "The fire broke out at Le Constellation bar at 1.26am on January 1st 2026 and injured another 115 people. Prosecutors believe it started when champagne bottles fitted with sparklers were held too close to the basement ceiling, setting light to the insulation foam. More than half of the victims were under 18. Authorities have admitted that the annual fire or safety inspections had not been carried out since 2019. The owners have expressed deep regret but deny responsibility.",
+            "links": [
+              {
+                "source": "The Guardian",
+                "url": "https://www.theguardian.com/world/2027/jan/01/crans-montana-fire-anniversary-switzerland"
+              }
+            ]
+          },
+          "nl": {
+            "headline": "Zwitserland.",
+            "summary": "President Ignazio Cassis zei tegen overlevenden en nabestaanden dat zij \"recht op gerechtigheid\" hebben, een jaar nadat bij een brand in een bar in de skiplaats Crans-Montana 41 mensen omkwamen. Tegen zeventien mensen loopt een formeel onderzoek, onder wie de eigenaren van de bar en de burgemeester. Een advocaat van een deel van de slachtoffers zei dat de procedures zeven of acht jaar kunnen duren.",
+            "background": "De brand brak op 1 januari 2026 om 1.26 uur uit in bar Le Constellation; daarbij raakten nog eens 115 mensen gewond. Volgens het Openbaar Ministerie ontstond het vuur doordat champagneflessen met sterretjes te dicht bij het plafond van de kelder werden gehouden, waardoor het isolatieschuim vlam vatte. Meer dan de helft van de slachtoffers was jonger dan 18. De autoriteiten hebben toegegeven dat de jaarlijkse brand- of veiligheidsinspecties sinds 2019 niet waren uitgevoerd. De eigenaren hebben diepe spijt betuigd, maar ontkennen verantwoordelijk te zijn."
+          }
+        }
+      ]
+    },
+    {
+      "key": "netherlands",
+      "items": [
+        {
+          "headline": "Rabobank.",
+          "summary": "Rabobank became the first big Dutch bank to restrict its services in the current wave of cyber-attacks. Customers temporarily cannot open, change or close savings accounts. Payments and withdrawals, including from savings, still work.",
+          "links": [
+            {
+              "source": "NRC",
+              "url": "https://www.nrc.nl/nieuws/2027/01/01/ook-klanten-rabobank-hebben-last-van-cyberaanvallen-wat-is-er-aan-de-hand-a4945034"
+            },
+            {
+              "source": "NRC",
+              "url": "https://www.nrc.nl/nieuws/2027/01/01/nu-ook-rabobank-getroffen-door-cyberincident-a4945024"
+            },
+            {
+              "source": "de Volkskrant",
+              "url": "https://www.volkskrant.nl/tech/live-rabobank-neemt-voorzorgsmaatregel-als-gevolg-cyberdreiging-tijdelijk-niet-mogelijk-spaarrekening-te-openen-of-sluiten~b9d8653c/"
+            }
+          ],
+          "background": {
+            "text": "Rabobank is the seventh financial institution supervised by De Nederlandsche Bank, the central bank, to limit its services because of cyber-attacks. NIBC took its whole website offline on New Year's Eve, leaving customers unable to reach their savings. The National Cyber Security Centre has warned that attackers try to get into banks' systems by creating new accounts as if they were real customers. The central bank says no common cause has been found, but that AI seems to play a role by making attacks faster. It stresses that money people cannot reach is not lost, and advises keeping some cash at home: €70 per adult and €30 per child.",
+            "links": [
+              {
+                "source": "NRC",
+                "url": "https://www.nrc.nl/nieuws/2027/01/01/ook-klanten-rabobank-hebben-last-van-cyberaanvallen-wat-is-er-aan-de-hand-a4945034"
+              }
+            ]
+          },
+          "nl": {
+            "headline": "Rabobank.",
+            "summary": "Rabobank is de eerste grote Nederlandse bank die in de huidige golf van cyberaanvallen haar dienstverlening beperkt. Klanten kunnen tijdelijk geen spaarrekeningen openen, wijzigen of opheffen. Betalen en geld opnemen, ook van spaarrekeningen, kan nog wel.",
+            "background": "Rabobank is de zevende financiële instelling onder toezicht van De Nederlandsche Bank die haar dienstverlening beperkt vanwege cyberaanvallen. NIBC haalde op oudjaarsavond haar hele website uit de lucht, waardoor klanten niet bij hun spaargeld konden. Het Nationaal Cyber Security Centrum heeft gewaarschuwd dat aanvallers de systemen van banken proberen binnen te dringen door nieuwe rekeningen aan te maken alsof zij echte klanten zijn. Volgens DNB is er geen gemeenschappelijke oorzaak vastgesteld, maar lijkt AI een rol te spelen doordat aanvallen er sneller mee kunnen worden uitgevoerd. DNB benadrukt dat geld waar mensen niet bij kunnen niet weg is, en adviseert contant geld in huis te houden: 70 euro per volwassene en 30 euro per kind."
+          }
+        },
+        {
+          "headline": "New rules for 2027.",
+          "summary": "A scheme that let owners of solar panels offset the power they generate against the power they use ended after 28 years. The compulsory excess in health insurance rose for the first time in 11 years, from €385 to €400. A ban on \"conversion therapy\" also takes effect this year, with prison sentences of up to two years.",
+          "links": [
+            {
+              "source": "NRC",
+              "url": "https://www.nrc.nl/nieuws/2027/01/01/een-gelukkig-2027-o-ja-het-wordt-allemaal-wel-wat-duurder-a4944443"
+            }
+          ],
+          "background": {
+            "text": "Solar-panel owners will still be paid for the power they feed into the grid; for three years that payment must be at least half of the supplier's basic electricity rate, excluding taxes. The government has postponed by a year an extra €60 rise in the health-insurance excess that it had announced earlier. ADP, a payroll company, expects someone on a typical income to take home about €16 more a month. The minimum wage for 15- to 20-year-olds rises by more than inflation: a 19-year-old will earn 75% of the full minimum wage, up from 60%.",
+            "links": [
+              {
+                "source": "NRC",
+                "url": "https://www.nrc.nl/nieuws/2027/01/01/een-gelukkig-2027-o-ja-het-wordt-allemaal-wel-wat-duurder-a4944443"
+              }
+            ]
+          },
+          "nl": {
+            "headline": "Nieuwe regels voor 2027.",
+            "summary": "De regeling waarmee eigenaren van zonnepanelen hun opgewekte stroom konden wegstrepen tegen hun eigen verbruik, is na 28 jaar beëindigd. Het eigen risico in de zorg steeg voor het eerst in elf jaar, van 385 naar 400 euro. Ook wordt dit jaar een verbod op \"homogenezing\" van kracht, met celstraffen tot twee jaar.",
+            "background": "Eigenaren van zonnepanelen krijgen nog wel een vergoeding voor de stroom die zij aan het net leveren; drie jaar lang moet die minstens de helft bedragen van het kale stroomtarief van de leverancier, zonder belastingen. Een eerder aangekondigde extra verhoging van het eigen risico met 60 euro heeft het kabinet een jaar uitgesteld. Salarisdienstverlener ADP verwacht dat iemand met een modaal inkomen netto ongeveer 16 euro per maand meer overhoudt. Het minimumloon voor 15- tot 20-jarigen stijgt met meer dan de inflatie: een 19-jarige gaat 75% van het volledige minimumloon verdienen, tegen 60% eerder."
+          }
+        }
+      ]
+    },
+    {
+      "key": "globalsouth",
+      "items": [
+        {
+          "headline": "DR Congo.",
+          "summary": "The government and a rebel alliance agreed to a one-month \"humanitarian pause\" in the east of the country, where fighting has made it harder to contain an outbreak of Ebola. It came into force late on Thursday in parts of North and South Kivu. The outbreak has killed more than 7,000 people since May, with 14,324 confirmed cases.",
+          "links": [
+            {
+              "source": "The Guardian",
+              "url": "https://www.theguardian.com/world/2027/jan/01/dr-congo-ceasefire-rebel-groups"
+            }
+          ],
+          "background": {
+            "text": "Rebels backed by neighbouring Rwanda seized two of the largest cities in the mineral-rich region in early 2025, and the conflict has displaced more than 5m people. The rebel alliance, announced in October under Joseph Kabila, a former president, includes the M23 group. A peace agreement signed in Washington in late 2025 was meant to secure the withdrawal of Rwandan troops, but UN experts said last month that Rwanda had reinforced its presence. Rwanda denies supporting the rebels. America, Qatar, Switzerland and Togo helped to broker the pause.",
+            "links": [
+              {
+                "source": "The Guardian",
+                "url": "https://www.theguardian.com/world/2027/jan/01/dr-congo-ceasefire-rebel-groups"
+              }
+            ]
+          },
+          "nl": {
+            "headline": "DR Congo.",
+            "summary": "De regering en een rebellenalliantie zijn een \"humanitaire pauze\" van een maand overeengekomen in het oosten van het land, waar gevechten het indammen van een ebola-uitbraak bemoeilijken. De pauze ging donderdagavond laat in in delen van Noord- en Zuid-Kivu. De uitbraak heeft sinds mei aan meer dan 7.000 mensen het leven gekost, bij 14.324 bevestigde besmettingen.",
+            "background": "Rebellen die door buurland Rwanda worden gesteund, namen begin 2025 twee van de grootste steden in de grondstoffenrijke regio in, en het conflict heeft meer dan 5 miljoen mensen ontheemd. De rebellenalliantie, die in oktober werd aangekondigd onder leiding van oud-president Joseph Kabila, omvat onder meer de groep M23. Een vredesakkoord dat eind 2025 in Washington werd getekend, moest de terugtrekking van Rwandese troepen regelen, maar VN-experts zeiden vorige maand dat Rwanda zijn aanwezigheid had versterkt. Rwanda ontkent de rebellen te steunen. Amerika, Qatar, Zwitserland en Togo bemiddelden bij de pauze."
+          }
+        },
+        {
+          "headline": "Kashmir.",
+          "summary": "The death toll from avalanches in the Gurez valley, in Indian-administered Kashmir, rose to at least 72, with ten people missing. At least 47 died in the village of GG Sheikh and 13 in a separate avalanche in Abdulahan. Residents protested in Bandipora, alleging that official lapses had cost lives. A 17-year-old boy was rescued after five days under the snow.",
+          "links": [
+            {
+              "source": "BBC",
+              "url": "https://www.bbc.co.uk/news/articles/cw0778394981o"
+            },
+            {
+              "source": "The Guardian",
+              "url": "https://www.theguardian.com/world/2027/jan/01/rescue-efforts-avalanche-gund-gul-sheikh-kashmir"
+            },
+            {
+              "source": "The Times of India",
+              "url": "https://timesofindia.indiatimes.com/india/teenager-rescued-after-5-days-buried-under-snow-wreckage-in-north-kashmir/articleshow/137232328.cms"
+            }
+          ],
+          "background": {
+            "text": "People from neighbouring villages say the main avalanche struck on December 27th, but phone networks were down and news of it reached the authorities only on Thursday. Omar Abdullah, the chief minister of Jammu and Kashmir, called it perhaps the heaviest snowfall since 1990. According to the New York Times, some residents say the local government had ignored pleas to build barriers on a nearby ridge. Avalanches are common in mountainous Kashmir, but some experts say one of this scale is unusual in December. More snow is forecast.",
+            "links": [
+              {
+                "source": "BBC",
+                "url": "https://www.bbc.co.uk/news/articles/cw0778394981o"
+              },
+              {
+                "source": "The New York Times",
+                "url": "https://www.nytimes.com/2027/01/01/world/asia/kashmir-avalanche-india-rescue.html"
+              }
+            ]
+          },
+          "nl": {
+            "headline": "Kasjmir.",
+            "summary": "Het dodental door lawines in de Gurezvallei, in het door India bestuurde deel van Kasjmir, is opgelopen tot minstens 72; tien mensen worden vermist. Minstens 47 mensen kwamen om in het dorp GG Sheikh en 13 bij een andere lawine in Abdulahan. Inwoners protesteerden in Bandipora en stelden dat nalatigheid van de overheid levens heeft gekost. Een jongen van 17 werd na vijf dagen onder de sneeuw gered.",
+            "background": "Inwoners van naburige dorpen zeggen dat de grootste lawine op 27 december plaatsvond, maar doordat de telefoonnetwerken plat lagen, bereikte het nieuws de autoriteiten pas donderdag. Omar Abdullah, de regeringsleider van Jammu en Kasjmir, sprak van misschien wel de zwaarste sneeuwval sinds 1990. Volgens The New York Times zeggen sommige bewoners dat de lokale overheid verzoeken om barrières op een nabijgelegen bergkam te bouwen had genegeerd. Lawines komen in het bergachtige Kasjmir vaak voor, maar volgens sommige deskundigen is een lawine van deze omvang in december ongebruikelijk. Er wordt meer sneeuw verwacht."
+          }
+        },
+        {
+          "headline": "Lebanon.",
+          "summary": "The army said 24 soldiers and security personnel were wounded, two of them seriously, in New Year's Eve protests in Beirut over the disarmament of Hezbollah. They came under attack with military weapons, including a hand grenade. Separately, the UN's peacekeeping force began withdrawing after its mandate ended; it is due to be gone by the end of 2027.",
+          "links": [
+            {
+              "source": "Al Jazeera",
+              "url": "https://www.aljazeera.com/news/2027/1/1/lebanon-says-24-soldiers-security-personnel-wounded-by-protesters"
+            },
+            {
+              "source": "Al Jazeera",
+              "url": "https://www.aljazeera.com/news/2027/1/1/un-peacekeepers-begin-phased-withdrawal-from-lebanon-after-mandate-ends"
+            },
+            {
+              "source": "The New York Times",
+              "url": "https://www.nytimes.com/2027/01/01/world/middleeast/lebanon-new-years-eve-protests.html"
+            }
+          ],
+          "background": {
+            "text": "Lebanon's government banned the military activities of Hezbollah, an Iran-backed militia, in March, after the group attacked Israel two days into the war on Iran. Weeks of protests followed a government decision on December 1st to put 13 people accused of smuggling explosives for Hezbollah on trial. The group says the explosives were meant for use against Israeli forces occupying southern Lebanon. An American-brokered ceasefire brought relative calm, but Israel has continued its attacks in the south. UN peacekeepers have acted as a buffer between the two countries since 1978.",
+            "links": [
+              {
+                "source": "Al Jazeera",
+                "url": "https://www.aljazeera.com/news/2027/1/1/lebanon-says-24-soldiers-security-personnel-wounded-by-protesters"
+              },
+              {
+                "source": "Al Jazeera",
+                "url": "https://www.aljazeera.com/news/2027/1/1/un-peacekeepers-begin-phased-withdrawal-from-lebanon-after-mandate-ends"
+              },
+              {
+                "source": "The New York Times",
+                "url": "https://www.nytimes.com/2027/01/01/world/middleeast/lebanon-new-years-eve-protests.html"
+              }
+            ]
+          },
+          "nl": {
+            "headline": "Libanon.",
+            "summary": "Het leger zei dat 24 militairen en veiligheidsmensen gewond zijn geraakt, van wie twee ernstig, bij protesten in Beiroet op oudejaarsavond tegen de ontwapening van Hezbollah. Zij werden aangevallen met militaire wapens, waaronder een handgranaat. Los daarvan begon de VN-vredesmacht zich terug te trekken nu haar mandaat is afgelopen; eind 2027 moet zij vertrokken zijn.",
+            "background": "De Libanese regering verbood in maart de militaire activiteiten van Hezbollah, een door Iran gesteunde militie, nadat de groep twee dagen na het begin van de oorlog tegen Iran Israël had aangevallen. Op een regeringsbesluit van 1 december om 13 mensen te berechten die ervan worden beschuldigd explosieven voor Hezbollah te hebben gesmokkeld, volgden wekenlange protesten. De groep zegt dat de explosieven bedoeld waren voor gebruik tegen Israëlische troepen die Zuid-Libanon bezetten. Een door Amerika bemiddeld staakt-het-vuren bracht betrekkelijke rust, maar Israël is doorgegaan met aanvallen in het zuiden. VN-vredestroepen vormen sinds 1978 een buffer tussen de twee landen."
+          }
+        },
+        {
+          "headline": "Chinese doctor.",
+          "summary": "The death at 47 of Tan Qindong, a doctor who was jailed for almost 100 days after criticising a brand of traditional medicinal liquor, set off widespread grief and anger online in China. Related hashtags on Weibo were each viewed tens of millions of times. His wife said he had died of a cardiac arrest after a period of severe illness.",
+          "links": [
+            {
+              "source": "The Guardian",
+              "url": "https://www.theguardian.com/world/2027/jan/01/tan-qindong-death-chinese-doctor-outpouring-sadness-china"
+            }
+          ],
+          "background": {
+            "text": "In late 2017 Tan warned online that Hongmao, a herb-infused liquor, could harm some patients. The company complained to its local police in Inner Mongolia, who travelled more than 2,000km to arrest him. He was freed a few days after a state-run outlet reported his story, and the company dropped its legal case only after he apologised. To many the case came to symbolise the helplessness of ordinary people against colluding officials and companies. Chinese media are tightly controlled, but posts about his case appear to be circulating relatively freely.",
+            "links": [
+              {
+                "source": "The Guardian",
+                "url": "https://www.theguardian.com/world/2027/jan/01/tan-qindong-death-chinese-doctor-outpouring-sadness-china"
+              }
+            ]
+          },
+          "nl": {
+            "headline": "Chinese arts.",
+            "summary": "De dood van Tan Qindong, een 47-jarige arts die bijna 100 dagen vastzat nadat hij kritiek had geuit op een merk traditionele medicinale drank, heeft online in China veel verdriet en woede losgemaakt. Hashtags over hem werden op Weibo elk tientallen miljoenen keren bekeken. Volgens zijn vrouw overleed hij aan een hartstilstand na een periode van ernstige ziekte.",
+            "background": "Eind 2017 waarschuwde Tan online dat Hongmao, een drank met kruiden, schadelijk kon zijn voor sommige patiënten. Het bedrijf diende een klacht in bij de lokale politie in Binnen-Mongolië, die meer dan 2.000 kilometer reisde om hem te arresteren. Hij kwam vrij een paar dagen nadat een staatsmedium over zijn zaak had bericht, en het bedrijf liet de rechtszaak pas vallen nadat hij excuses had aangeboden. Voor velen werd de zaak een symbool van de machteloosheid van gewone mensen tegenover samenspannende ambtenaren en bedrijven. Chinese media staan onder streng toezicht, maar berichten over zijn zaak lijken relatief vrij rond te gaan."
+          }
+        },
+        {
+          "headline": "Venezuela.",
+          "summary": "A year after American forces seized Nicolás Maduro, hopes of a swift return to democracy remain unfulfilled, the Guardian reports. Delcy Rodríguez, the interim president, governs with American support and has poured cold water on opposition hopes of an election in July 2027. In one recent poll her approval rating stood at 17%, down from 37% after Mr Maduro was deposed.",
+          "links": [
+            {
+              "source": "The Guardian",
+              "url": "https://www.theguardian.com/world/2027/jan/01/venezuela-one-year-on-democracy-nicolas-maduro"
+            }
+          ],
+          "background": {
+            "text": "Mr Maduro lost the 2024 election to Edmundo González, according to polling-station data gathered by the opposition, but stayed in power and launched a ferocious crackdown. Mr Trump ordered his abduction on January 3rd 2026, and he was jailed in New York. Ms Rodríguez had been his vice-president. She says economic recovery must come first, then political stability. Hundreds of political prisoners have been released, but most Venezuelans still live on very low wages, with regular blackouts.",
+            "links": [
+              {
+                "source": "The Guardian",
+                "url": "https://www.theguardian.com/world/2027/jan/01/venezuela-one-year-on-democracy-nicolas-maduro"
+              }
+            ]
+          },
+          "nl": {
+            "headline": "Venezuela.",
+            "summary": "Een jaar nadat Amerikaanse troepen Nicolás Maduro gevangennamen, is de hoop op een snelle terugkeer naar de democratie niet uitgekomen, meldt The Guardian. Interim-president Delcy Rodríguez regeert met Amerikaanse steun en heeft de hoop van de oppositie op verkiezingen in juli 2027 getemperd. In een recente peiling had zij de steun van 17%, tegen 37% nadat Maduro was afgezet.",
+            "background": "Maduro verloor de verkiezingen van 2024 van Edmundo González, volgens door de oppositie verzamelde gegevens van stembureaus, maar bleef aan de macht en trad keihard op tegen tegenstanders. Trump gaf op 3 januari 2026 opdracht hem te ontvoeren, waarna hij in New York gevangen werd gezet. Rodríguez was zijn vicepresident. Zij zegt dat eerst de economie moet herstellen en dat daarna politieke stabiliteit volgt. Honderden politieke gevangenen zijn vrijgelaten, maar de meeste Venezolanen leven nog altijd van zeer lage lonen en hebben regelmatig te maken met stroomuitval."
+          }
+        }
+      ]
+    }
+  ]
+}
